@@ -617,8 +617,15 @@ sift, where the queued grind inserts), knitting after sanding.
 | #763 | sound: clock-strike (impact ≤ 4 s; whirr 0.25 s band 900 Hz with 45 Hz flutter, coiled-gong partials 0.16/1/2.8/5.49 in beating pairs, hammer click, strokes 1.1 s apart; prototyped in .claude/proto/clock-strike.ts, RMS −17.1 to −27.3 dB; after clang) | accepted (1102) |
 | #764 | sound: cuckoo (effects ≤ 2.5 s; two pipe notes falling `interval` semitones, octave partial, breath band at f, bellows thump via LowPass.run(x, 160); prototyped in .claude/proto/cuckoo.ts, RMS about −9 dB, 2.15 s at the longest; after cork) | accepted (1103) |
 | #765 | model: longcase-clock (furniture, 4 draw calls: wood, paint dial, steel marks/hands, brass pendulum as moving part about z with range narrowed to the trunk; window none/lenticle/long, crest flat/finials/pediment, time for the hands; prototyped in .claude/proto/longcase-clock.ts: 6 184 triangles, bake 0.06 %, glb 0.07 %; after wardrobe) | accepted (1104; own text fix after merge) |
-| #766 | sound: winding (effects; ratchet click bursts per turn of a clock key, rub underneath, rising tension; prototyped in .claude/proto/winding.ts; after cork region, far from cuckoo and clang) | open |
+| #766 | sound: winding (effects; ratchet click bursts per turn of a clock key, rub underneath, rising tension; prototyped in .claude/proto/winding.ts; after cork region, far from cuckoo and clang) | accepted (1105; own text fix after merge: "Eine Uhr wird aufgezogen:") |
 | #767 | icon: hourglass-icon (objects; open neck n = hw·sec + 0.6, sand pieces by inner area, plates or stand; prototyped in .claude/proto/hourglass-icon.ts, sweep slices 2.25 sharp and 1 round 0 of 3087; after anchorIcon) | open |
+
+### Depth 34: post office (estimate 6)
+
+| Task | What | State |
+|---|---|---|
+| #768 | sound: stamp (impact ≤ 2.4 s; ink-pad dab 0.2 s before, two-mode thump of the surface desk/counter/stack with rubber slap, lift-off tack; ring 0.45 s so the counter is not cut; prototyped in .claude/proto/stamp.ts, −22.1 dB RMS at the defaults; after knock) | open |
+| next | postman sprite, parcel model, postage icon: prototype each first | not cut |
 
 ## Next (lead, level D, not cut yet)
 
