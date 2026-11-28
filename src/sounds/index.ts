@@ -35,6 +35,7 @@ import { page } from "./ui/page";
 import { glass } from "./impact/glass";
 import { appleBite } from "./impact/apple-bite";
 import { clang } from "./impact/clang";
+import { clockStrike } from "./impact/clock-strike";
 import { knock } from "./impact/knock";
 import { nailing } from "./impact/nailing";
 import { lockTurn } from "./impact/lock-turn";
@@ -108,6 +109,7 @@ export const SOUNDS: AnySound[] = [
   glass,
   appleBite,
   clang,
+  clockStrike,
   knock,
   nailing,
   lockTurn,
