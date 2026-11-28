@@ -80,6 +80,7 @@ import { swordDraw } from "./effects/sword-draw";
 import { pour } from "./effects/pour";
 import { grainPour } from "./effects/grain-pour";
 import { cork } from "./effects/cork";
+import { cuckoo } from "./effects/cuckoo";
 import { fizz } from "./effects/fizz";
 import { blowOut } from "./effects/blow-out";
 import { waves } from "./ambience/waves";
@@ -175,6 +176,7 @@ export const SOUNDS: AnySound[] = [
   pour,
   grainPour,
   cork,
+  cuckoo,
   fizz,
   blowOut,
   waves,
