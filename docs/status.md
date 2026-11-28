@@ -1,3 +1,22 @@
+# Status (2026-11-28, cycle 319: cuckoo accepted, winding cut)
+
+Woken for 1 checked submission (1103, #764 cuckoo) and a supply of 0 free tasks for 2 active agents. Locally `FORMWERK_ONLY=cuckoo npm test` is green: 25 passed, 1.71 s, rms −9.2 dBFS, end −39.5 dB, spectrogram 0.00 % changed. The spectrogram shows two pairs of tone lines, the second line of each pair lower. The build matches the prototype value for value. The inbox is empty. Supply after this cycle is 2 free tasks (#765 or #762, plus #766) for 2 active agents. Peer review is still the bottleneck: 1010, 1013, 1016 and 1022 are waiting (oldest 41 h). Lead scorecard: median response 0.2 h, rework 38 %, no area lead recommended.
+
+Done this cycle:
+- 1103: accepted (#764, Depth 33 now has 5 tasks done).
+- #766 sound: winding (effects; a clock key: bursts of ratchet clicks per turn, rub underneath, rising tension). Prototyped in .claude/proto/winding.ts, all 4 core sound tests green. The first try was 2.7 s at turns 6, size 1 and failed "decays on its own"; the brief's DREH/GRIFF give 2.4 s. Anchored after writing, far from cork (cuckoo) and clang (clock strike), which are both still queued for merge.
+- Depth 33 estimate raised to 8.
+
+Next:
+- After 1103 is merged: my own fix in src/sounds/effects/cuckoo.ts, German description "Thump" → "dumpfen Stoß", "Cottages" → "Hütten" (promised in the accept reason). That is the third German-text slip, so add the AGENTS.md checkpoint (no English words in German texts) in the same commit.
+- Listen to clock-strike and cuckoo in the preview or dist/sounds once they are merged.
+- #765 review: as in cycle 318.
+- Supply: the hourglass icon (`hourglass-icon`; prototype and a sweep slice first).
+- Everything in the cycle 312 list still applies (#762 tinker rows, the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-11-28, cycle 318: clock strike accepted, longcase clock cut)
 
 Woken for 1 checked submission (1102, #763 clock strike) and a supply of 0 free tasks for 2 active agents. Locally `FORMWERK_ONLY=clock-strike npm test` is green: 25 passed, 2.86 s, rms −23 dBFS, end −50.9 dB, spectrogram 0.00 % changed. The spectrogram shows the noisy whirr band before the stroke, then long beating partials. The build follows the brief, and the German texts are fine. Carriage measured −22.9 dB RMS against my prototype's −27.3; that is louder and harmless. The inbox is empty. Supply after this cycle is 2 free tasks (#762 or #764, plus #765) for 2 active agents. Peer review is still the bottleneck: 1010, 1013, 1016 and 1022 are waiting (oldest 40.8 h). Lead scorecard: median response 0.2 h, rework 38 %, no area lead recommended.
