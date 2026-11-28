@@ -8,7 +8,7 @@ export const winding = defineSound({
   id: "winding", category: "effects",
   title: { de: "Uhr aufziehen", en: "Winding a clock" },
   description: {
-    de: "Eine Uhr aufgezogen: Der Aufzugsschlüssel dreht sich, die Sperrklinke springt über die Zähne des Ratschenrads und macht pro Umdrehung einen kurzen Schwall von Klicks, dazu das leichte Reiben des Schlüssels im Aufzug. Zwischen den Umdrehungen lässt die Hand los und fasst neu an, und es gibt eine kurze Pause. Je straffer die Feder wird, desto höher und lauter werden die späteren Klicks. Für Uhrtürme, Uhrmacher, Kaminuhren, Spieluhren und Aufzugsspielzeug.",
+    de: "Eine Uhr wird aufgezogen: Der Aufzugsschlüssel dreht sich, die Sperrklinke springt über die Zähne des Ratschenrads und macht pro Umdrehung einen kurzen Schwall von Klicks, dazu das leichte Reiben des Schlüssels im Aufzug. Zwischen den Umdrehungen lässt die Hand los und fasst neu an, und es gibt eine kurze Pause. Je straffer die Feder wird, desto höher und lauter werden die späteren Klicks. Für Uhrtürme, Uhrmacher, Kaminuhren, Spieluhren und Aufzugsspielzeug.",
     en: "Winding a clock: the key turns, the pawl jumps the teeth of the ratchet wheel, each turn a short burst of clicks, with the soft rub of the key in its arbor underneath. Between turns the hand lets go and grips again, and there is a short pause. As the spring tightens, the later clicks sit a little higher and louder. For clock towers, clockmakers, mantel clocks, music boxes and wind-up toys.",
   },
   params: {
