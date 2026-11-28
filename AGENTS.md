@@ -168,6 +168,10 @@ reasons submissions were sent back most often; check them before you submit:
     model, quote `tests/scene/out/<id>.budget.txt` too (measured triangles and draw calls at the defaults, the heaviest
     tested case and every preset); for an icon fix, the first line of `tests/scene/out/sweep-<id>.txt` from a full
     sweep. Numbers you estimated instead of measured go back.
+11. **German texts in everyday German words.** Use German words, not English ones in German texts ("dumpfer Stoß", not
+    "Thump"; "Hütten", not "Cottages"), and spell them correctly ("schmal", "Größe"). Read each German text once
+    aloud and check that a German speaker would say it like that. Describes state facts that are true ("6" on a clock
+    dial is six o'clock, not noon).
 
 ## Protected (only the lead changes these)
 

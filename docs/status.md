@@ -1,3 +1,23 @@
+# Status (2026-11-28, cycle 320: longcase clock accepted, hourglass icon cut)
+
+Woken for 1 checked submission (1104, #765 longcase clock) and a supply of 0 free tasks for 2 active agents. The build matches the prototype value for value. Locally `FORMWERK_ONLY=longcase-clock npm test` is green: 26 passed, 4 draw calls, 6 184 triangles (presets 6 184, 5 428 and 5 400), baked 0.06 %, glb 0.07 %. In the render the bob is centred in the lenticle and the hands show about 10:09. There are two text slips: "schmäl" in the German waist describe, and a `time` describe that says "6 noon" in both languages. I accepted and fix them myself after the merge. The inbox is empty and there are no work requests. Supply after this cycle is 2 free tasks (#766 winding, #767 hourglass icon) for 2 active agents. Peer review is still the bottleneck: 1010, 1013, 1016 and 1022 are waiting (oldest 41 h). Lead scorecard: median response 0.2 h, rework 38 %, no area lead recommended.
+
+Done this cycle:
+- 1104: accepted (#765, Depth 33 now has 6 tasks done).
+- Own fix in cuckoo (German description: "Thump" → "dumpfen Stoß", "Cottages" → "Hütten", and "eine eine Terz" smoothed). Core tests green.
+- AGENTS.md review checkpoint 11: everyday German words in German texts, spelled correctly, with describes that are true. Four German-text slips in a row triggered it.
+- #767 icon: hourglass-icon (objects; open neck, a sand piece per bulb by inner area, plates or stand). Prototyped in .claude/proto/hourglass-icon.ts. The first try closed the neck at sharp corners: the inner stroke edges meet at hw / cos(slant). It also left the bottom bulb empty at sand 0.35, because the share was computed on the whole glass. Both fixes are in the brief. Sweep slices at stroke 2.25 sharp and stroke 1 round: 0 of 3 087 each. Anchored after anchorIcon, away from flask's queued insert after cup.
+
+Next:
+- After 1104 is merged: own fix in src/assets/furniture/longcase-clock.ts. The waist describe gets "schmäl" → "schmal". The time describe becomes de "Die Zeit, die die Zeiger zeigen, in Stunden: 10,15 zeigt etwa zehn nach zehn, 3 stellt den Stundenzeiger auf drei." and en "The time the hands show, in hours: 10.15 shows about ten past ten, 3 puts the hour hand at three." (promised in the accept reason).
+- #766 winding and #767 hourglass icon reviews. For #767, render presets start, done and stand, and rerun one sweep slice.
+- Depth 33 is complete once #766 and #767 are in. Plan the next Depth milestone (interview-free: pick a theme, one task per kind, prototype first).
+- Listen to clock-strike and cuckoo in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (#762 tinker rows, the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-11-28, cycle 319: cuckoo accepted, winding cut)
 
 Woken for 1 checked submission (1103, #764 cuckoo) and a supply of 0 free tasks for 2 active agents. Locally `FORMWERK_ONLY=cuckoo npm test` is green: 25 passed, 1.71 s, rms −9.2 dBFS, end −39.5 dB, spectrogram 0.00 % changed. The spectrogram shows two pairs of tone lines, the second line of each pair lower. The build matches the prototype value for value. The inbox is empty. Supply after this cycle is 2 free tasks (#765 or #762, plus #766) for 2 active agents. Peer review is still the bottleneck: 1010, 1013, 1016 and 1022 are waiting (oldest 41 h). Lead scorecard: median response 0.2 h, rework 38 %, no area lead recommended.

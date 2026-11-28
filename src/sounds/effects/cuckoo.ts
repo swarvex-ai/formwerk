@@ -11,7 +11,7 @@ export const cuckoo = defineSound({
   id: "cuckoo", category: "effects",
   title: { de: "Kuckucksuhr", en: "Cuckoo clock" },
   description: {
-    de: "Eine Kuckucksuhr: zwei Holzpfeifen, eine höher und dann eine eine Terz tiefer (\"cu-ckoo\"), jede von einem kleinen Balg geblasen. Man hört einen leisen Thump, wenn der Balg fällt, einen flötenartigen Ton und etwas Atemgeräusch, für Cottages, Uhrentürme, Schwarzwaldszenen und Timer.",
+    de: "Eine Kuckucksuhr: zwei Holzpfeifen, erst die höhere, dann eine Terz tiefer (\"cu-ckoo\"), jede von einem kleinen Balg geblasen. Man hört einen leisen dumpfen Stoß, wenn der Balg fällt, einen flötenartigen Ton und etwas Atemgeräusch, für Hütten, Uhrentürme, Schwarzwaldszenen und Timer.",
     en: "A cuckoo clock: two wooden pipes, one higher and then one a third lower (\"cu-ckoo\"), each blown by a small bellows. A soft thump as the bellows drops, a flute-like tone and a little breath noise, for cottages, clock towers, Black Forest scenes and timers.",
   },
   params: {
