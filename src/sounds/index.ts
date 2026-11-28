@@ -64,6 +64,7 @@ import { hum } from "./ambience/hum";
 import { thunder } from "./ambience/thunder";
 import { coins } from "./effects/coins";
 import { sift } from "./effects/sift";
+import { grind } from "./effects/grind";
 import { nature } from "./ambience/nature";
 import { stream } from "./ambience/stream";
 import { millstone } from "./ambience/millstone";
@@ -161,6 +162,7 @@ export const SOUNDS: AnySound[] = [
   thunder,
   coins,
   sift,
+  grind,
   nature,
   stream,
   millstone,
