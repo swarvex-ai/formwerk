@@ -32,6 +32,7 @@ import { fern as fernAsset } from "./assets/nature/fern";
 import { bed as bedAsset } from "./assets/furniture/bed";
 import { sofa as sofaAsset } from "./assets/furniture/sofa";
 import { wardrobe as wardrobeAsset } from "./assets/furniture/wardrobe";
+import { longcaseClock as longcaseClockAsset } from "./assets/furniture/longcase-clock";
 import { desk as deskAsset } from "./assets/furniture/desk";
 import { door as doorAsset } from "./assets/architecture/door";
 import { windowAsset } from "./assets/architecture/window";
@@ -226,6 +227,7 @@ export const coffin = bauer(coffinAsset);
 export const sack = bauer(sackAsset);
 export const sofa = bauer(sofaAsset);
 export const wardrobe = bauer(wardrobeAsset);
+export const longcaseClock = bauer(longcaseClockAsset);
 export const desk = bauer(deskAsset);
 export const windowModel = bauer(windowAsset);
 
