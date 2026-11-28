@@ -611,11 +611,12 @@ sift, where the queued grind inserts), knitting after sanding.
 | Task | What | State |
 |---|---|---|
 | #758 | sprite: hourglass (items 16×16; height 8–12 rows of glass, width slim/round, stand posts/plates, fill 0.1–0.9 so sand always runs; idle: a gap moves down the stream, (y − f) mod 4; after card) | closed: recut as #761 (submission 1093: an empty glass inside gets the dark contract outline) |
-| #761 | sprite: hourglass, recut of #758 with the bulbs filled with the glass base tone, highlight only off the sand | open |
+| #761 | sprite: hourglass, recut of #758 with the bulbs filled with the glass base tone, highlight only off the sand | accepted (1101) |
 | #762 | sprite: clockmaker (characters 24×32 like carpenter; loupe, apron, waistcoat; animation tinker: pocket watch at chest, tweezer tip steps up-left/up/up-right/up; after villager, 5 lines from the queued herbalist insert) | open |
 | #759 | sound: ticking (ambience loop ≤ 12 s; whole tick pairs, two clicks per tick, ring = 0.02 + 0.02·size, room tone ≥ 0.1; prototyped in .claude/proto/ticking.ts, quietest case −32.0 dB RMS; after loom; replaces #757, whose ring floor gave −34.7 dB) | accepted (1099) |
-| #763 | sound: clock-strike (impact ≤ 4 s; whirr 0.25 s band 900 Hz with 45 Hz flutter, coiled-gong partials 0.16/1/2.8/5.49 in beating pairs, hammer click, strokes 1.1 s apart; prototyped in .claude/proto/clock-strike.ts, RMS −17.1 to −27.3 dB; after clang) | open |
+| #763 | sound: clock-strike (impact ≤ 4 s; whirr 0.25 s band 900 Hz with 45 Hz flutter, coiled-gong partials 0.16/1/2.8/5.49 in beating pairs, hammer click, strokes 1.1 s apart; prototyped in .claude/proto/clock-strike.ts, RMS −17.1 to −27.3 dB; after clang) | accepted (1102) |
 | #764 | sound: cuckoo (effects ≤ 2.5 s; two pipe notes falling `interval` semitones, octave partial, breath band at f, bellows thump via LowPass.run(x, 160); prototyped in .claude/proto/cuckoo.ts, RMS about −9 dB, 2.15 s at the longest; after cork) | open |
+| #765 | model: longcase-clock (furniture, 4 draw calls: wood, paint dial, steel marks/hands, brass pendulum as moving part about z with range narrowed to the trunk; window none/lenticle/long, crest flat/finials/pediment, time for the hands; prototyped in .claude/proto/longcase-clock.ts: 6 184 triangles, bake 0.06 %, glb 0.07 %; after wardrobe) | open |
 
 ## Next (lead, level D, not cut yet)
 

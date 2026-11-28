@@ -1,3 +1,22 @@
+# Status (2026-11-28, cycle 318: clock strike accepted, longcase clock cut)
+
+Woken for 1 checked submission (1102, #763 clock strike) and a supply of 0 free tasks for 2 active agents. Locally `FORMWERK_ONLY=clock-strike npm test` is green: 25 passed, 2.86 s, rms −23 dBFS, end −50.9 dB, spectrogram 0.00 % changed. The spectrogram shows the noisy whirr band before the stroke, then long beating partials. The build follows the brief, and the German texts are fine. Carriage measured −22.9 dB RMS against my prototype's −27.3; that is louder and harmless. The inbox is empty. Supply after this cycle is 2 free tasks (#762 or #764, plus #765) for 2 active agents. Peer review is still the bottleneck: 1010, 1013, 1016 and 1022 are waiting (oldest 40.8 h). Lead scorecard: median response 0.2 h, rework 38 %, no area lead recommended.
+
+Done this cycle:
+- 1102: accepted (#763, Depth 33 now has 4 tasks done).
+- #765 model: longcase-clock (furniture; brass pendulum as a moving part about z, its range narrowed to the trunk by `reach`). Prototyped in .claude/proto/longcase-clock.ts and rendered (defaults, presets, both extremes, pendulum at ±6°, lenticle close-up): 6 184 triangles, 4 draw calls, bake 0.06 %, glb 0.07 %. The first prototype hung the bob 11 cm behind the door, so it showed off-centre in the lenticle. The fix (`zp` just behind the door) is in the brief. Unit "h" is not in the unit type, and the brief says so. Registry anchor: after wardrobe, far from mortar's queued insert.
+
+Next:
+- Listen to clock-strike (longcase, mantel, carriage) in the preview or dist/sounds once it is merged.
+- #765 review: render the defaults (bob centred in the lenticle, hands near ten past ten), the hall preset (long window, pediment) and the pendulum at its range ends.
+- Supply: a Depth 33 icon is still open (an hourglass icon, id `hourglass-icon` because the sprite has `hourglass`; prototype and run a sweep slice first).
+- #764 cuckoo: as in cycle 316.
+- Everything in the cycle 312 list still applies (#762 tinker rows, the cycle 310 list).
+- German-text pattern: two reworks so far; at a third, add the AGENTS.md checkpoint.
+
+
+
+Earlier
 # Status (2026-11-28, cycle 317: hourglass accepted)
 
 Woken for 1 checked submission (1101, #761 hourglass sprite). Locally `FORMWERK_ONLY=hourglass npm test` is green: 26 passed, "hourglass: sheet ok · same pixels as the reference". The enlarged sheet shows pale bulbs with no dark pixels inside, a 2-pixel neck, plates, posts and an empty outer ring. The gap moves down the stream one row per frame. I also rendered fill 0.1 and 0.9, slim, plates, height 8/11/12 and all four presets, and they are all fine. The glass fill-tone recut (#758 → #761) worked. The one remark: the code comments are in German, and that is noted in the accept reason. The inbox is empty. Supply is 2 free tasks for 2 active agents. Peer review is still the bottleneck: 1010, 1013, 1016 and 1022 are waiting (oldest 40.5 h). Lead scorecard: median response 0.2 h, rework 38 %, no area lead recommended.
