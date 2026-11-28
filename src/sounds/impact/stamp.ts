@@ -21,7 +21,7 @@ export const stamp = defineSound({
     stamps: { type: "integer", min: 1, max: 4, default: 1, label: { de: "Stempel", en: "Stamps" },
       describe: { de: "Wie viele Abdrücke nacheinander: 1 ein Brief, 3 ein belebter Postschalter.", en: "How many stamps in a row: 1 one letter, 3 a busy post-office counter." } },
     force: { type: "number", min: 0, max: 1, step: 0.05, default: 0.6, label: { de: "Wucht", en: "Force" },
-      describe: { de: "Wie hart der Stempel aufkommt: 0 ein leichter Druck, 0,6 üblich, 1 aufgeschlagen.", en: "How hard the stamp comes down: 0 a light press, 0.6 usual, 1 slammed down." } },
+      describe: { de: "Wie hart der Stempel aufkommt: 0 ein leichter Druck, 0,6 üblich, 1 kräftig aufgeschlagen.", en: "How hard the stamp comes down: 0 a light press, 0.6 usual, 1 slammed down." } },
     size: { type: "number", min: 0, max: 1, step: 0.05, default: 0.4, label: { de: "Größe", en: "Size" },
       describe: { de: "Wie groß der Stempel ist: 0 ein kleiner Bürostempel (heller Klaps), 0,4 ein Datumsstempel, 1 ein großes Siegel (tieferer, vollerer Schlag).", en: "The size of the stamp: 0 a small office stamp (brighter slap), 0.4 a date stamp, 1 a large seal (lower, fuller thump)." } },
     surface: { type: "choice", options: ["desk", "counter", "stack"], default: "desk",
