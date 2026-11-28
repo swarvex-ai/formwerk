@@ -88,6 +88,7 @@ import { shipBell } from "./effects/ship-bell";
 import { horn } from "./effects/horn";
 import { reel } from "./effects/reel";
 import { writing } from "./effects/writing";
+import { winding } from "./effects/winding";
 import { sanding } from "./effects/sanding";
 import { knitting } from "./effects/knitting";
 import { snip } from "./effects/snip";
@@ -184,6 +185,7 @@ export const SOUNDS: AnySound[] = [
   horn,
   reel,
   writing,
+  winding,
   sanding,
   knitting,
   snip,
