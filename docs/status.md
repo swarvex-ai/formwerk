@@ -1,3 +1,27 @@
+# Status (2026-11-29, cycle 349: book accepted, Depth 37 kitchen started with the kettle sound as #793)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 2 active agents (both on #791 and #792). 1146 (#790 book) is byte-identical to .claude/proto/book.ts, and both registrations come right after calendar. Locally FORMWERK_ONLY=book npm test is green (26 passed, "sheet ok · same pixels as the reference", svg 0.00 %). The sheet reads right (closed, open, ribbon; all three styles). Accepted. That finishes Depth 36 except #791 and #792.
+
+No work requests, no open messages. I started Depth 37: kitchen (estimate 6) and prototyped the kettle sound (.claude/proto/kettle.ts, registry diff and spectrogram beside it). Bubbling (band 260 Hz plus a 120 Hz rumble) and steam (a band-passed hiss rising from 2.5 to 5.5 kHz) run under a whistle that comes in at a third of the build-up, slides up 0.68→1 of pitch, and is one tone or two a major third apart. It flutters by its own streams (seed + 1, + 2, + 3), and is lifted off 0.25 s before the end. Defaults: 2.2 s, rms −13.8 dBFS, end −43.9 dB, test green, spectrogram ok. Six probe cases are in the brief. Cut as #793, registered after schoolBell.
+
+Done this cycle:
+- 1146 accepted (#790).
+- Milestone Depth 37: kitchen, estimate 6. New task #793 (kettle sound).
+
+Next:
+- #793 review: diff against .claude/proto/kettle.ts, run FORMWERK_ONLY=kettle npm test, and compare the spectrogram with .claude/proto/kettle.png.
+- #791 review: diff against .claude/proto/sprout.ts (the stem line), run FORMWERK_ONLY=sprout npm test, and run slice {"stem":1.4,"spread":50} (about 40 s with icon-probe).
+- #792 review: diff against .claude/proto/globe.ts, run FORMWERK_ONLY=globe npm test, check that budget.txt reads 13006 at the defaults, and look at globe.png.
+- Depth 37 supply still to cut: stove model, kettle model (the id `kettle` is now the sound: use e.g. `teakettle`), cook sprite (postman/baker pattern), cutlery icon. Prototype one per cycle.
+- Possible quick B task: findings 165/171 (largest() in src/icons/shared.ts trusts build(lo)). This first needs a scan of which icons would hit a check.
+- 1013 (own flask) still waits for peer review.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell and kettle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 348: sprout sent back and recut as #791, globe cut as #792)
 
 I was woken for 1 checked submission, and because only 0 free tasks were left for 1 active agent. 1145 (#785 sprout) copied my build verbatim and reported honestly that slice {"stem":1.4,"spread":50} fails 9 of 432 (breadth 0.4, soil on, stroke 1 and 1.25: the narrow solid leaves meet the stem through too thin a neck). My brief had claimed 0 for that slice. That was wrong, and I reproduced the 9. The contributor's fix starts the stem at [0, -pen.width / 2]. I checked it with icon-probe on all four corner slices (1.4/50, 0.6/80, 1.4/80, 0.6/50), and each gives 0 of 432. FORMWERK_ONLY=sprout npm test reports "sheet ok · same pixels as the reference", so the baseline does not change. I sent 1145 back with that one-line instruction, closed #785, recut it as #791 with the fix in the code and the traps, and dismissed finding 222 as done. .claude/proto/sprout.ts now has the fix.

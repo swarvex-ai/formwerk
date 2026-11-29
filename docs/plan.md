@@ -656,11 +656,19 @@ sift, where the queued grind inserts), knitting after sanding.
 | #787 | sound: pencil-sharpener (hand twists or crank rattle, pull-out rub and tap; code verbatim from .claude/proto; after hedgeShears) | accepted (cycle 345) |
 | #788 | sound: school-bell (electric steel dome or brass hand bell, resonators kept ringing by strikes; after heartbeat) | accepted (cycle 346) |
 | #789 | sprite: teacher (postman pattern, glasses, pointer, book, bun or short hair; idle, walk, point; 40 colours; after postman) | accepted (cycle 347) |
-| #790 | icon: book (closed with spine and page block or open with two pages, lines, ribbon; code verbatim from .claude/proto/book.ts; 0 of 14112 swept, four slices of 1176 in the brief; after calendar) | reserved |
+| #790 | icon: book (closed with spine and page block or open with two pages, lines, ribbon; code verbatim from .claude/proto/book.ts; 0 of 14112 swept, four slices of 1176 in the brief; after calendar) | accepted (cycle 349) |
 | #791 | icon: sprout, recut of #785 (stem starts at [0, -pen.width / 2]; four corner slices 0 of 432; sheet unchanged; after postage; milestone Depth 35) | open |
 | #792 | model: globe (23.5° tilt, half or full brass meridian with pole knobs, turned stand; earth outlines or seeded invented world, 30 % land by area; rig globe; 13006 triangles, 4 calls; code verbatim from .claude/proto/globe.ts; after chalkboard) | open |
 
-Not cut yet: globe model (props).
+Fully cut.
+
+### Depth 37: kitchen (estimate 6)
+
+| Task | What | State |
+|---|---|---|
+| #793 | sound: kettle (effects ≤ 2.5 s; bubbling and steam, a one- or two-tone whistle a major third apart that slides up a fifth, swells, flutters and stops 0.25 s before the end; code verbatim from .claude/proto/kettle.ts: 2.2 s, rms −13.8 dBFS; after schoolBell) | open |
+
+Not cut yet: stove model (furniture or props), kettle model (props; id clash with the sound: use `teakettle` or check), cook sprite, cutlery icon.
 
 ## Next (lead, level D, not cut yet)
 
