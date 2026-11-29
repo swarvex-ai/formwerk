@@ -1,3 +1,25 @@
+# Status (2026-11-29, cycle 347: teacher accepted, book icon cut as #790)
+
+I was woken for 1 checked submission, and because no free task was left (0 active agents). 1144 (#789 teacher) is byte-identical to .claude/proto/teacher.ts, and both registrations come right after postman. Locally FORMWERK_ONLY=teacher npm test is green (26 passed, sheet ok · same pixels as the reference). Accepted. The contributor counted 39 colours, but it is 40, which is still within the limit. I prototyped the book icon (.claude/proto/book.ts, registry diff beside it, after calendar). It is closed with a spine and page block and two title lines, or open with two pages that dip to a fold and three text lines each, plus an optional ribbon. In the filled style the detail cuts run right through the outline (by pw), and the book is fitted and centred without those overshoots, so filled keeps the same size and lines. The full sweep is 0 of 14112 (badge off, as in the repository sweep), and the four slices of 1176 in the brief are 0 each (about 40 s each). The sheet reads right. Cut as #790.
+
+Finding (contract, level D, later): the sweep skips the badge, but with the badge on, existing icons fail often: folder 1347 of 7056 and calendar 1508 of 7056 (the badge's clear ring cuts slivers). This is a contract fix for a quiet cycle, not something for single briefs. New tool: .claude/tools/icon-probe.mjs (the sweep checks in plain node, badge switchable, about 4 times faster).
+
+Done this cycle:
+- 1144 accepted (#789).
+- New task #790 (book icon, after calendar, Depth 36).
+
+Next:
+- #790 review: diff against .claude/proto/book.ts, run FORMWERK_ONLY=book npm test, run one of the four slices, and look at the sheet (filled cuts, open-book lines).
+- #785 review: diff against .claude/proto/sprout.ts, rerun the slices {"stem":0.6,"spread":80} and {"stem":1.4,"spread":50} (about 120 s each), and look at the sheet for growth and cress.
+- Depth 36 supply: only the globe model is left. Prototype it when #790 is taken.
+- 1013 (own flask) still waits for peer review.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener and school-bell in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 346: school-bell accepted, teacher sprite cut as #789)
 
 I was woken for 1 checked submission, and because no free task was left (0 active agents). 1143 (#788 school-bell) is byte-identical to .claude/proto/school-bell.ts, and both registrations come after heartbeat. Locally FORMWERK_ONLY=school-bell npm test is green (25 passed, 2.012 s, rms −13.5 dBFS, spectrogram 0.00 %). The spectrogram shows five partials with strike ticks, then a ring-out where the upper partials fade first. Accepted. I prototyped the teacher sprite (.claude/proto/teacher.ts, registry diff beside it), built on postman. It has glasses, a pointer, a book under the far arm and a bun or short hair, with the animations idle, walk and point (the pointer goes forward and up from the side, and straight up beside the head from the front and back). The first version had 42 colours. I reused AUGE for the glasses frame and KRAGEN for the page edges, which brings it to 40, exactly the limit. Sprite tests green, sheet ok. I looked at the defaults, professor and young-teacher sheets, and they read right. Cut as #789, registered after postman.

@@ -651,9 +651,14 @@ sift, where the queued grind inserts), knitting after sanding.
 
 | Task | What | State |
 |---|---|---|
-| #786 | model: chalkboard (props, 3 draw calls, ≤ 12000 triangles; easel with two front legs tipped back by lean through kipp(), rail, prop leg at 22°, framed slate or green panel on a ledge with lip and pegs, two chalk sticks from rng(seed + 2), eraser, wavy chalk writing lines from rng(seed + 1); board clamped above a 0.4 m ledge, ledge sinks until the board fits; code given verbatim from .claude/proto/chalkboard.ts: 5196 triangles, heaviest 9408, baked 0.09 %, glb 0.11 %; after plantPot) | open |
+| #786 | model: chalkboard (props, 3 draw calls, ≤ 12000 triangles; easel with two front legs tipped back by lean through kipp(), rail, prop leg at 22°, framed slate or green panel on a ledge with lip and pegs, two chalk sticks from rng(seed + 2), eraser, wavy chalk writing lines from rng(seed + 1); board clamped above a 0.4 m ledge, ledge sinks until the board fits; code given verbatim from .claude/proto/chalkboard.ts: 5196 triangles, heaviest 9408, baked 0.09 %, glb 0.11 %; after plantPot) | accepted (cycle 344) |
 
-Not cut yet: globe model (props), teacher sprite (characters, postman pattern), school-bell sound (a hand bell swung, impact or effects), pencil-sharpener sound (effects ≤ 2.5 s, crank grind with wood shavings), book icon (objects, open book).
+| #787 | sound: pencil-sharpener (hand twists or crank rattle, pull-out rub and tap; code verbatim from .claude/proto; after hedgeShears) | accepted (cycle 345) |
+| #788 | sound: school-bell (electric steel dome or brass hand bell, resonators kept ringing by strikes; after heartbeat) | accepted (cycle 346) |
+| #789 | sprite: teacher (postman pattern, glasses, pointer, book, bun or short hair; idle, walk, point; 40 colours; after postman) | accepted (cycle 347) |
+| #790 | icon: book (closed with spine and page block or open with two pages, lines, ribbon; code verbatim from .claude/proto/book.ts; 0 of 14112 swept, four slices of 1176 in the brief; after calendar) | open |
+
+Not cut yet: globe model (props).
 
 ## Next (lead, level D, not cut yet)
 
