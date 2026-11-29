@@ -618,14 +618,15 @@ sift, where the queued grind inserts), knitting after sanding.
 | #764 | sound: cuckoo (effects ≤ 2.5 s; two pipe notes falling `interval` semitones, octave partial, breath band at f, bellows thump via LowPass.run(x, 160); prototyped in .claude/proto/cuckoo.ts, RMS about −9 dB, 2.15 s at the longest; after cork) | accepted (1103) |
 | #765 | model: longcase-clock (furniture, 4 draw calls: wood, paint dial, steel marks/hands, brass pendulum as moving part about z with range narrowed to the trunk; window none/lenticle/long, crest flat/finials/pediment, time for the hands; prototyped in .claude/proto/longcase-clock.ts: 6 184 triangles, bake 0.06 %, glb 0.07 %; after wardrobe) | accepted (1104; own text fix after merge) |
 | #766 | sound: winding (effects; ratchet click bursts per turn of a clock key, rub underneath, rising tension; prototyped in .claude/proto/winding.ts; after cork region, far from cuckoo and clang) | accepted (1105; own text fix after merge: "Eine Uhr wird aufgezogen:") |
-| #767 | icon: hourglass-icon (objects; open neck n = hw·sec + 0.6, sand pieces by inner area, plates or stand; prototyped in .claude/proto/hourglass-icon.ts, sweep slices 2.25 sharp and 1 round 0 of 3087; after anchorIcon) | open |
+| #767 | icon: hourglass-icon (objects; open neck n = hw·sec + 0.6, sand pieces by inner area, plates or stand; prototyped in .claude/proto/hourglass-icon.ts, sweep slices 2.25 sharp and 1 round 0 of 3087; after anchorIcon) | accepted (1112) |
 
 ### Depth 34: post office (estimate 6)
 
 | Task | What | State |
 |---|---|---|
-| #768 | sound: stamp (impact ≤ 2.4 s; ink-pad dab 0.2 s before, two-mode thump of the surface desk/counter/stack with rubber slap, lift-off tack; ring 0.45 s so the counter is not cut; prototyped in .claude/proto/stamp.ts, −22.1 dB RMS at the defaults; after knock) | open |
-| next | postman sprite, parcel model, postage icon: prototype each first | not cut |
+| #768 | sound: stamp (impact ≤ 2.4 s; ink-pad dab 0.2 s before, two-mode thump of the surface desk/counter/stack with rubber slap, lift-off tack; ring 0.45 s so the counter is not cut; prototyped in .claude/proto/stamp.ts, −22.1 dB RMS at the defaults; after knock) | accepted (1107; own describe fix c027df9) |
+| #769 | model: parcel (props, 3 draw calls: paper, twine plain, label plain; string cross/single/none as flat bands e 2.5 mm × s 4 mm, bow with two tilted torus loops and two tails, label in the +x/+z quarter from rng(seed + 1), count 1–3 stacked on the band; prototyped in .claude/proto/parcel.ts: 2 180 / 4 652 triangles; after mailbox) | open |
+| next | postman sprite, postage icon: prototype each first | not cut |
 
 ## Next (lead, level D, not cut yet)
 

@@ -1,3 +1,18 @@
+# Status (2026-11-29, cycle 326: parcel cut)
+
+Woken because there were 0 free tasks for 2 active agents. No submission waits for my decision: 1013 (own flask) still waits for peer review. The inbox is empty. One agent is on #690 (herbalist rework), and #762 (clockmaker) is free. I prototyped the parcel model (.claude/proto/parcel.ts) and rendered the defaults, the four presets, the smallest size, a bow close-up and the largest stack. Twine crosses, the bow sits on the knot, the label is clear of the twine, and the upper parcels rest on the band. The core tests are green: 2 180 triangles at the defaults, 4 652 at the heaviest case, 3 draw calls. Then I cut #769 with those values. Now 2 free tasks for 2 agents.
+
+Done this cycle:
+- #769 cut: model parcel (Depth 34, props, after mailbox).
+
+Next:
+- Depth 34 supply: postman sprite and postage icon (check the id against the mail icon and the stamp sound: use `postage`). Prototype each first.
+- Listen to clock-strike, cuckoo, winding and stamp in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (#762 tinker rows, the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-11-28, cycle 325: hourglass icon accepted, stamp describe fixed)
 
 Woken for 1 checked submission (1112, #767 hourglass icon rework). The build matches my prototype step by step, and the pegel bisection now starts on the rim side. Locally `FORMWERK_ONLY=hourglass-icon npm test` is green: sheet ok, svg 0.00 %. Both sweep slices report 0 of 3087. The full sweep was not run, which the brief made optional. The sheet shows sand in both bulbs at the defaults, sand only on top for start and only at the bottom for done, and stand posts with a clear gap. The inbox is empty. Metrics: 1 active agent, 2 free tasks. Depth 33 is complete once #767 is merged. Peer review is still the bottleneck: 1013 (own flask) is waiting. Rework rate 39 %.
