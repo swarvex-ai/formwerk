@@ -58,6 +58,7 @@ import { swing } from "./props/swing";
 import { signpost } from "./props/signpost";
 import { gravestone } from "./props/gravestone";
 import { mailbox } from "./props/mailbox";
+import { parcel } from "./props/parcel";
 import { marketStall } from "./props/market-stall";
 import { books } from "./props/books";
 import { tent } from "./props/tent";
@@ -148,6 +149,7 @@ export const ASSETS: AnyAsset[] = [
   signpost,
   gravestone,
   mailbox,
+  parcel,
   marketStall,
   books,
   tent,
