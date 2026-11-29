@@ -1,3 +1,20 @@
+# Status (2026-11-29, cycle 328: herbalist back for rework again, parcel describe fixed)
+
+Woken for 1 checked submission. 1119 is the third attempt at #690 (herbalist). It is green in the tests, and the hood-up front view has improved: sleeves, hands, and a mortar with the pestle circling. In all four directions and in the presets it still does not read as a person. The back view with the hood up shows the face and eyes. With the hood down (healer), the head floats above the body with no eyes, and the back of the head is skin with a block of hair under it. The side view shows a grey S-shape instead of a hood fold. The strap is drawn without a satchel, the side hands still show while grinding, and the 8 × 11 box hood looks like a robot. I sent it back with seven fixes that cite the wizard's head, hood and arm code with exact coordinates. Render helper: .claude/tools/herbalist-draw.mjs (presets × idle and grind directions). My own fix promised in the 1118 accept reason: the parcel label describe now states facts. The inbox is empty. Metrics: 1 active agent, 2 open tasks (#690 held for rework, #762 clockmaker). Peer review is still the bottleneck: 1013 (own flask) is waiting. Rework rate 38 %.
+
+Done this cycle:
+- 1119: rework (#690), 7 points.
+- Own fix: parcel label describe ("Ein weißer Adresszettel oben auf dem obersten Paket, leicht schräg, neben der Schnur.").
+
+Next:
+- If #690 fails a fourth time: close it and recut it with the full pixel layout from a prototype of my own (ruling-recut-task memory).
+- Depth 34 supply: postman sprite and postage icon (id `postage`). Prototype each first. The postman brief must give the back view and the bare-head variant explicitly, with wizard coordinates.
+- Listen to clock-strike, cuckoo, winding and stamp in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (#762 tinker rows, the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-11-29, cycle 327: parcel accepted, herbalist back for rework)
 
 Woken for 2 checked submissions. 1118 (#769 parcel) matches my prototype step by step, with the random calls in the same order. Locally `FORMWERK_ONLY=parcel npm test` is green: 2 180 triangles at the defaults, 4 652 at the heaviest case, 3 draw calls, 0.00 % changed. The render shows the twine crossing, the bow on the knot and the label clear of the twine. Accepted. 1117 (#690 herbalist, the contributor's attempt after my own 1016 went back) is green in the tests but does not read as a person. With the hood up it is a green capsule: no face opening, no shoulder line, no arms. In grind the front mortar is hidden behind the hands, and the back view shows forearms sticking out like a bar. With the hood down the fold looks like a hat brim, and in the side views a hair block stands up behind the head. I sent it back for rework with five concrete fixes. The inbox is empty. Metrics: 0 active agents, 3 open tasks. Peer review is still the bottleneck: 1013 (own flask) is waiting.

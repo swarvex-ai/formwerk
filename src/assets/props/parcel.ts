@@ -23,7 +23,7 @@ export const parcel = defineAsset({
     bow: { type: "boolean", label: { de: "Schleife", en: "Bow" }, default: true,
       describe: { de: "Eine Schleife aus Bindfaden oben in der Mitte, nur wenn es Schnur gibt.", en: "A bow of twine on top in the middle, only when there is string." } },
     label: { type: "boolean", label: { de: "Zettel", en: "Label" }, default: true,
-      describe: { de: "Eine weiße Adresskarte oben auf dem Paket, nur auf dem obersten Paket eines Stapels; ihre Neigung wirkt nur auf sie selbst.", en: "A white address card on top of the parcel, only on the top parcel of a stack; its angle affects only itself." } },
+      describe: { de: "Ein weißer Adresszettel oben auf dem obersten Paket, leicht schräg, neben der Schnur.", en: "A white address label on top of the top parcel, slightly askew, beside the twine." } },
     count: { type: "integer", label: { de: "Anzahl", en: "Count" }, min: 1, max: 3, default: 1,
       describe: { de: "Pakete im Stapel, das größte unten: 1 ein Paket, 3 ein kleiner Stapel an der Post.", en: "Parcels in a stack, the biggest at the bottom: 1 a single parcel, 3 a little stack at the post office." } },
     paper: { type: "color", label: { de: "Papier", en: "Paper" }, default: "#a8835a",
