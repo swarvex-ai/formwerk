@@ -9,6 +9,7 @@ import { blacksmith } from "./characters/blacksmith";
 import { baker } from "./characters/baker";
 import { laundress } from "./characters/laundress";
 import { wizard } from "./characters/wizard";
+import { herbalist } from "./characters/herbalist";
 import { knight } from "./characters/knight";
 import { slime } from "./creatures/slime";
 import { potion } from "./items/potion";
@@ -70,6 +71,7 @@ export const SPRITES: AnySprite[] = [
   baker,
   laundress,
   wizard,
+  herbalist,
   knight,
   slime,
   bee,
