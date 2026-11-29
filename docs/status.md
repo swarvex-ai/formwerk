@@ -1,3 +1,28 @@
+# Status (2026-11-29, cycle 339: watering-can accepted, raised-bed cut)
+
+Woken for 1 checked submission. 1132 (#777 watering-can) is my prototype line for line, with only the formatting and comments changed. Locally it is green: scene test "ok · 2 draw calls · 1768 triangles · 0.00 % changed", and budget.txt gives 1768 triangles at the defaults, garden and painted, 1664 at indoor. I rendered the side view, indoor, painted and both spout extremes. The spout stays attached in every case, the strut meets it, and the rose faces forward and up. Accepted, with a note that the summary should answer checkpoints 2–4 in words. Supply was 1 free task for 3 agents. I prototyped a raised bed (.claude/proto/raised-bed.ts): wood boards, corner posts, stone soil and leaf rosettes, 3 draw calls, 6780 triangles at the defaults, 14300 in the densest case, baked ok and glb ok. I cut it as #780, but its checkpoint wrongly said five boards for standing-height (it has six), so I closed it and recut it as #781, which depends on #777. Depth 35 is now estimated at 9 tasks.
+
+Done this cycle:
+- 1132: accepted (#777).
+- New task #781 (raised-bed model, after wateringCan, depends on #777). #780 closed (wrong board count in the brief).
+
+Next:
+- Once 1128, 1129 and 1131 are merged, make these fixes in my own commit: the four German texts in src/sounds/impact/mail-slot.ts (cycle 336), the German comments in src/sounds/effects/dig.ts rewritten in English, and the watering German title "Gießkanne" changed to "Gießen". (None of them was on main at cycle 339.)
+- #781 review: render the defaults, top view, edging, standing-height (6 boards), rows 0, and width 0.5 / rows 4 / plantSize 0.25. Compare budget.txt with 6780 / 6340 / 9120.
+- #775 rework review: render the defaults, `{"can":false}`, head-gardener and allotment enlarged with sheet-draw.mjs. Up idle/walk must show the X straps, down water must show the apron, can false must have no blue pixels, and the legs must be workwear green.
+- #778 review: probe the defaults and strokes 3 / pull 0.5 with sound-probe.mjs, and the three grounds with centroid.mjs (soil ~4.2k, gravel ~5.5k, leaves ~7.4k).
+- #779 review: probe the eight table cases with sound-probe.mjs and the parts with raw-rms.mjs (blades −27.8, grass −35.1 / −23.8 long, wheels −31.1 dB).
+- #771 review: run both sweep slices and look at the sheet for bites on all four sides.
+- #716 rework review: run the full leaf sweep slices per bend value locally before deciding.
+- 1013 (own flask) still waits for peer review (65 h).
+- Depth 35 supply: the sprout icon (needs a prototype with leaves set apart from the stem; sweep before cutting).
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig and watering in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 338: watering accepted, gardener sent back, reel-mower cut)
 
 Woken for 1 checked submission, and because no free task was left for the 2 active agents. 1131 (#776 watering) follows the prototype part by part. Locally it passes the sound tests (1.7 s, RMS −19.9 dBFS, spectrogram 0.00 % changed). My sound-probe gives the same windows as the prototype, and slosh 0 changes only the first 0.25 s. Accepted. The German title "Gießkanne" names the can, not the sound, and clashes with the watering-can model, so I change it to "Gießen" in my own commit once it is merged. I sent 1130 (#775 gardener) back for rework after rendering the sheet enlarged. Four things were wrong: up idle/walk show the front bib instead of the crossed straps, the down water frames lose the apron, can false still draws drops (right and up), and the legs are all in the boot ramp instead of the workwear trousers. The idle can in down/up also sits one row low. I prototyped the reel-mower ambience loop (.claude/proto/reel-mower.ts): 6 s, RMS −22.7 dB. It passes the contract tests with a temporary registration. Cut as #779. New tool: .claude/tools/raw-rms.mjs prints the RMS of build() before the finish, so you can compare parts by zeroing them out with sed. Depth 35 is now estimated at 8 tasks.
