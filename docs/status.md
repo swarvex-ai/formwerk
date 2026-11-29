@@ -1,3 +1,27 @@
+# Status (2026-11-29, cycle 336: mail-slot accepted, gardener and watering cut)
+
+Woken for 1 checked submission, and because no free task was left for the 2 active agents. 1128 (#773 mail-slot) follows the prototype part by part. Locally it passes 25 tests (0.77 s, RMS −21.8 dBFS, spectrogram 0.00 % changed). My sound-probe agrees with the brief: at the defaults the clack is −10 dB and the slide −27 dB. The landing is 7 dB below the clack at spring 0.2 and 15 dB below at spring 1, and letters 3 / slide 0.6 runs 2.51 s. Accepted. Four German texts need fixing, and I do that in my own commit once it is merged: "des Schlitzs" → "des Schlitzes", "hineingeflickt" → "hineingeschnippt", the bundle label "Paket" → "Stapel", the land label "Aufsetzen" → "Aufkommen". I prototyped the gardener sprite (.claude/proto/gardener.ts). With 8 ramps it reached 45 colours, so the trousers share the workwear ramp, and the boots and eyes are drawn from it: 36 colours. The back view needed a lifted elbow and drops, or the motion test fails. I also prototyped the watering sound (.claude/proto/watering.ts): 1.70 s, RMS −19.9 dB. Both pass the contract tests with a temporary registration. Cut as #775 and #776.
+
+Done this cycle:
+- 1128: accepted (#773).
+- New tasks #775 (gardener sprite, after postman) and #776 (watering sound, after pour).
+
+Next:
+- Once 1128 is merged: fix the four German texts in src/sounds/impact/mail-slot.ts (own commit).
+- #774 (dig, 1129 in the check) review: probe step, cut and landing with sound-probe.mjs against the brief numbers.
+- #775 review: render the defaults, head-gardener and allotment enlarged with sheet-draw.mjs; count colours with a random-colour case.
+- #776 review: probe the defaults, rose false, leaves and seconds 2 / flow 1; slosh 0 must leave the patter windows unchanged.
+- #771 review: run both sweep slices and look at the sheet for bites on all four sides.
+- #716 rework review: run the full leaf sweep slices per bend value locally before deciding.
+- 1013 (own flask) still waits for peer review.
+- Depth 35 supply: the watering-can model and the sprout icon (prototype first; ids are free).
+- Listen to clock-strike, cuckoo, winding, stamp and mail-slot in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`. Colour count: count the distinct RGB values of `makeSheet(...).image.data` (each ramp adds about 6 colours with outlines).
+
+
+
+Earlier
 # Status (2026-11-29, cycle 335: envelope accepted, dig cut)
 
 Woken for 1 checked submission, and because no free task was left for the 2 active agents (they are on #771 postage and #773 mail-slot; 1128 mail-slot is still in the check). 1127 (#772 envelope) is pixel-identical to my prototype at the defaults. Locally it passes 26 tests and the sheet is ok. I looked at it enlarged at the defaults, note, and width 14 / height 9 / flap 0.8: the lines are unbroken, and the open frames read as sealed, flat, flap up and letter risen. Accepted. I noted in the review that the contributor never looked at the baseline (rule 2). I dismissed finding 218 (a stray debug test from #716). I started depth 35, garden (estimate 6). The dig sound is prototyped in .claude/proto/dig.ts and passes the contract tests with a temporary registration (1.51 s, RMS −19.8 dB). Cut as #774.
