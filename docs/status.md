@@ -1,3 +1,28 @@
+# Status (2026-11-29, cycle 337: dig accepted, watering-can and rake cut)
+
+Woken for 1 checked submission, and because no free task was left for the 3 active agents. 1129 (#774 dig) follows the brief step by step. Locally it passes the sound tests (1.51 s, RMS −19.8 dBFS, spectrogram 0.00 % changed). My sound-probe agrees with the brief. The step is −9 dB, the cut −14 to −17 dB, the gap ~0.35 s and the landing −11 dB. The cut is −19/−20 dB at wetness 1 and −13/−15 dB at wetness 0. Accepted. Its code comments are in German and the last one mistranslates "raised cosine", so I rewrite them in English in my own commit once it is merged. I prototyped the watering-can model (.claude/proto/watering-can.ts) and rendered the defaults, the presets and both extremes: 1768 triangles, 2 draw calls, scene test ok. Cut as #777. I also prototyped the rake sound (.claude/proto/rake.ts): 1.03 s, RMS −17.6 dB, knock −10 dB, scrape −14 to −19 dB. Soil, gravel and leaves move from dull to bright (new tool .claude/tools/centroid.mjs). Cut as #778, which waits for #774 because it registers after dig. I set aside the sprout icon for now. Its leaves meet the stem at acute joints (memory icon-acute-joints), and the sweep takes up to an hour. Depth 35 is now estimated at 7 tasks.
+
+Done this cycle:
+- 1129: accepted (#774).
+- New tasks #777 (watering-can model, after parcel) and #778 (rake sound, after dig, depends on #774).
+
+Next:
+- Once 1128 and 1129 are merged: fix the four German texts in src/sounds/impact/mail-slot.ts (see cycle 336), and rewrite the German comments in src/sounds/effects/dig.ts in English (own commit).
+- #775 review: render the defaults, head-gardener and allotment enlarged with sheet-draw.mjs; count colours with a random-colour case.
+- #776 review: probe the defaults, rose false, leaves and seconds 2 / flow 1; slosh 0 must leave the patter windows unchanged.
+- #777 review: render side (cam 1,0.3,0), the presets, and spoutAngle 25 / spoutLength 0.6 and 60 / 0.2 / height 0.4; the spout must meet the wall low at the front. Close-ups at zoom 4 mislead in perspective; use zoom ≤ 1.5 for the side view.
+- #778 review: probe the defaults and strokes 3 / pull 0.5 with sound-probe.mjs, and the three grounds with centroid.mjs (prototype: soil ~4.2k, gravel ~5.5k, leaves ~7.4k, magnitude-weighted).
+- #771 review: run both sweep slices and look at the sheet for bites on all four sides.
+- #716 rework review: run the full leaf sweep slices per bend value locally before deciding.
+- 1013 (own flask) still waits for peer review.
+- Depth 35 supply: the sprout icon (prototype with leaves set apart from the stem, or a seed-leaf pair on a short stem with a wide joint angle; sweep before cutting).
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot and dig in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 336: mail-slot accepted, gardener and watering cut)
 
 Woken for 1 checked submission, and because no free task was left for the 2 active agents. 1128 (#773 mail-slot) follows the prototype part by part. Locally it passes 25 tests (0.77 s, RMS −21.8 dBFS, spectrogram 0.00 % changed). My sound-probe agrees with the brief: at the defaults the clack is −10 dB and the slide −27 dB. The landing is 7 dB below the clack at spring 0.2 and 15 dB below at spring 1, and letters 3 / slide 0.6 runs 2.51 s. Accepted. Four German texts need fixing, and I do that in my own commit once it is merged: "des Schlitzs" → "des Schlitzes", "hineingeflickt" → "hineingeschnippt", the bundle label "Paket" → "Stapel", the land label "Aufsetzen" → "Aufkommen". I prototyped the gardener sprite (.claude/proto/gardener.ts). With 8 ramps it reached 45 colours, so the trousers share the workwear ramp, and the boots and eyes are drawn from it: 36 colours. The back view needed a lifted elbow and drops, or the motion test fails. I also prototyped the watering sound (.claude/proto/watering.ts): 1.70 s, RMS −19.9 dB. Both pass the contract tests with a temporary registration. Cut as #775 and #776.
