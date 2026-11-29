@@ -31,6 +31,7 @@ import { tools } from "./items/tools";
 import { torch } from "./items/torch";
 import { candle } from "./items/candle";
 import { hourglass } from "./items/hourglass";
+import { envelope } from "./items/envelope";
 import { spikes } from "./items/spikes";
 import { lever } from "./items/lever";
 import { pot } from "./items/pot";
@@ -120,6 +121,7 @@ export const SPRITES: AnySprite[] = [
   torch,
   candle,
   hourglass,
+  envelope,
   spikes,
   lever,
   pot,
