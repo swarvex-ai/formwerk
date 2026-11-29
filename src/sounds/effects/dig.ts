@@ -33,7 +33,7 @@ export const dig = defineSound({
     const t0 = p.step ? 0.06 : 0.01;
     const land = t0 + p.cut + 0.4;
     const s = buffer(p.toss ? land + 0.75 : t0 + p.cut + 0.25);
-    // Der Stiefel tritt auf das Blatt: ein dumpfer Stoß, ein kurzes Klingen des Stahls und ein hoher Tick
+    // The boot steps on the blade: a dull thump, a short ring of the steel and a high tick
     if (p.step) {
       const lp = new LowPass(), o = new Osc("sine", r());
       for (let i = 0; i < 0.25 * RATE; i++) {
@@ -42,7 +42,7 @@ export const dig = defineSound({
         s[i] += Math.sin(2 * Math.PI * 1150 * t) * envelope(t, 0.0005, 0.012) * 0.12;
       }
     }
-    // Das Blatt fährt in den Boden: ein fallendes Band, das bei nasser Erde tiefer sitzt
+    // The blade cuts into the soil: a falling band that sits lower in wet soil
     const a = Math.round(t0 * RATE), n = Math.round(p.cut * RATE);
     const bp = new Biquad("bandpass", 1500, 0.9), rough = smooth(r, p.cut + 0.1, 0.02);
     for (let i = 0; i < n + 0.08 * RATE && a + i < s.length; i++) {
@@ -51,14 +51,14 @@ export const dig = defineSound({
       const level = (i < n ? Math.min(1, t / 0.02) : Math.exp(-(i - n) / RATE / 0.02)) * (0.55 + 0.45 * rough(t));
       s[a + i] += bp.run(white(r)) * level * 0.6;
     }
-    // Das Knirschen im Boden
+    // The crunch in the soil
     grains(s, r, { start: t0, seconds: p.cut, count: Math.round(p.cut * (120 - 70 * w)), hz: 2400 - 1200 * w, q: 1.4, gain: 0.5, grain: 0.0012 });
-    // Kiesel, die das Blatt streift (eigener Strom, so dass sie nichts am Cut verschieben)
+    // Pebbles the blade scrapes past (own stream, so they shift nothing in the cut)
     if (p.stones > 0) {
       const r3 = rng(seed + 2);
       grains(s, r3, { start: t0, seconds: p.cut, count: Math.round(p.stones * 14), hz: 3800, q: 4, gain: 1.2, grain: 0.002 });
     }
-    // Die Erde wird ausgeworfen und landet auf dem Haufen nach einer kurzen Pause (eigener Strom)
+    // The soil is tossed and lands on the heap after a short pause (own stream)
     if (p.toss) {
       const b = Math.round(land * RATE), lp = new LowPass(), r2 = rng(seed + 1);
       for (let i = 0; i < 0.3 * RATE && b + i < s.length; i++) {
@@ -66,7 +66,7 @@ export const dig = defineSound({
       }
       grains(s, r2, { start: land, seconds: 0.45 - 0.2 * w, count: Math.round(55 - 35 * w), hz: 1400 - 700 * w, q: 1, gain: 0.7, grain: 0.0015 + 0.003 * w, shape: "front" });
     }
-    // Der Schwung ist Stille vor dem Aufschlag; der letzte Rest klingt mit einem hochgestossenen Cosinus aus
+    // The swing is silence before the landing; the last 20 ms fade out with a raised cosine
     const ende = Math.min(s.length, Math.round(0.02 * RATE));
     for (let i = 0; i < ende; i++) s[s.length - 1 - i] *= 0.5 - 0.5 * Math.cos((Math.PI * i) / ende);
     return s;

@@ -7,7 +7,7 @@ Done this cycle:
 - New task #781 (raised-bed model, after wateringCan, depends on #777). #780 closed (wrong board count in the brief).
 
 Next:
-- Once 1128, 1129 and 1131 are merged, make these fixes in my own commit: the four German texts in src/sounds/impact/mail-slot.ts (cycle 336), the German comments in src/sounds/effects/dig.ts rewritten in English, and the watering German title "Gießkanne" changed to "Gießen". (None of them was on main at cycle 339.)
+- Done in my own commit (cycle 339, after the merges): mail-slot German texts (Schlitzes, hineingeschnippt, Stapel, Aufkommen), dig comments in English, watering title "Gießen". Spectrograms unchanged (0.00 %).
 - #781 review: render the defaults, top view, edging, standing-height (6 boards), rows 0, and width 0.5 / rows 4 / plantSize 0.25. Compare budget.txt with 6780 / 6340 / 9120.
 - #775 rework review: render the defaults, `{"can":false}`, head-gardener and allotment enlarged with sheet-draw.mjs. Up idle/walk must show the X straps, down water must show the apron, can false must have no blue pixels, and the legs must be workwear green.
 - #778 review: probe the defaults and strokes 3 / pull 0.5 with sound-probe.mjs, and the three grounds with centroid.mjs (soil ~4.2k, gravel ~5.5k, leaves ~7.4k).

@@ -13,7 +13,7 @@ const NACH = 0.3; // after the pour, for the last drops
 
 export const watering = defineSound({
   id: "watering", category: "effects",
-  title: { de: "Gießkanne", en: "Watering" },
+  title: { de: "Gießen", en: "Watering" },
   description: {
     de: "Eine Gießkanne gießt durch die Brause auf ein Beet: das Wasser schwappt in der Kanne, die Tropfen prasseln auf die Erde, dann fallen die letzten Tropfen, für Gärten, Höfe, Gewächshäuser und „gegossen“ in Spielen und Apps.",
     en: "A watering can pours through its rose onto a bed: the water sloshes in the can, the drops patter onto the soil, then the last drops fall, for gardens, farms, greenhouses and \"watered\" feedback in games and apps.",
