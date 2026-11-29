@@ -620,7 +620,7 @@ sift, where the queued grind inserts), knitting after sanding.
 | #766 | sound: winding (effects; ratchet click bursts per turn of a clock key, rub underneath, rising tension; prototyped in .claude/proto/winding.ts; after cork region, far from cuckoo and clang) | accepted (1105; own text fix after merge: "Eine Uhr wird aufgezogen:") |
 | #767 | icon: hourglass-icon (objects; open neck n = hw·sec + 0.6, sand pieces by inner area, plates or stand; prototyped in .claude/proto/hourglass-icon.ts, sweep slices 2.25 sharp and 1 round 0 of 3087; after anchorIcon) | accepted (1112) |
 
-### Depth 34: post office (estimate 6)
+### Depth 34: post office (estimate 7)
 
 | Task | What | State |
 |---|---|---|
@@ -628,6 +628,8 @@ sift, where the queued grind inserts), knitting after sanding.
 | #769 | model: parcel (props, 3 draw calls: paper, twine plain, label plain; string cross/single/none as flat bands e 2.5 mm × s 4 mm, bow with two tilted torus loops and two tails, label in the +x/+z quarter from rng(seed + 1), count 1–3 stacked on the band; prototyped in .claude/proto/parcel.ts: 2 180 / 4 652 triangles; after mailbox) | accepted (cycle 327) |
 | #770 | sprite: postman (characters; peaked cap or bare head, uniform jacket, satchel toggle, deliver animation with the letter rising to the chest; written on the clockmaker brief pattern; after clockmaker) | accepted (1125) |
 | #771 | icon: postage (objects; half-round perforation bites rb = hw + 0.7, spacing 2·√((rb+hw)² − hw²) + 0.9, picture mountains/heart/none in a box m = rb + hw + CLEAR, tilt ±15 via turn(); prototyped in .claude/proto/postage.ts, four sweep slices 0 of 756; after hourglassIcon) | open |
+| #772 | sprite: envelope (items 16×16; back view, flap 0.4–0.8 of the height with unbroken `line` edges, folds, seal; open: flap flat, flap up with letter top, letter risen; prototyped in .claude/proto/envelope.ts; after hourglass) | open |
+| #773 | sound: mail-slot (impact ≤ 3.2 s; tick, hinge squeak, slide per letter, clack hz 1500/950 with spring, landing on rng(seed + 1) inside the clack ring; prototyped in .claude/proto/letterbox.ts, clack 17 dB above the slide at the defaults; after stamp) | open |
 
 ## Next (lead, level D, not cut yet)
 

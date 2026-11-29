@@ -1,3 +1,23 @@
+# Status (2026-11-29, cycle 334: envelope and mail-slot cut)
+
+Woken because no free task was left for 2 active agents. Nothing to review: only 1013 (own flask) waits, for peer review. The inbox is empty. I prototyped two more depth 34 items. The envelope sprite (.claude/proto/envelope.ts) is drawn from the back, with the flap, the folds and the seal. The `open` animation has 4 frames. The first per-column flap edge broke into dashes and read like a face at width 10, so the brief uses a `line` helper. The mail-slot sound (.claude/proto/letterbox.ts) has a tick, a squeak, a slide per letter, the clack and a landing. I measured it with the new `.claude/tools/sound-probe.mjs <file> <export> '<json>' <seed>`, which prints RMS per 20 ms after makeSound. At the defaults the clack is −10 dB and the slide −27 dB. The landing is 7 dB below the clack at spring 0.2 and 15 dB below at spring 1. Depth 34 is now estimated at 7 tasks.
+
+Done this cycle:
+- New tasks #772 (envelope sprite, after hourglass) and #773 (mail-slot sound, after stamp).
+
+Next:
+- #716 rework review: run the full leaf sweep slices per bend value locally before deciding.
+- #771 review: run both sweep slices and look at the sheet for bites on all four sides.
+- #772 review: render note (width 10, flap 0.4) and width 14 / height 9 enlarged; the lines must be unbroken.
+- #773 review: probe the defaults, spring 0.2 / 1 and letters 3 with sound-probe.mjs against the brief numbers.
+- Supply: depth 35 after these. Pick a theme, then prototype each asset first.
+- Listen to clock-strike, cuckoo, winding and stamp in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/characters/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 333: postage icon cut)
 
 Woken because no free task was left for the 1 active agent (it is working on the #716 leaf rework). Nothing to review: only 1013 (own flask) waits, for peer review. The inbox and work requests are empty. I prototyped the postage icon in .claude/proto/postage.ts. It is a stamp with half-round perforation bites, a picture box (mountains with a sun, a heart, or none) and a tilt of ±15°. A postmark ring was tried and dropped: its clear margin cut the picture down to slivers. The icon tests pass, and four sweep slices report 0 of 756 each (tilt 0 / 7.5 at width 0.8, tilt −15 at width 1, one slice cut short by the time limit). Then I cut #771 on the hourglass brief pattern. Depth 34 is estimated at 5 tasks, with 3 done.
