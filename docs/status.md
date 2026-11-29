@@ -1,3 +1,23 @@
+# Status (2026-11-29, cycle 346: school-bell accepted, teacher sprite cut as #789)
+
+I was woken for 1 checked submission, and because no free task was left (0 active agents). 1143 (#788 school-bell) is byte-identical to .claude/proto/school-bell.ts, and both registrations come after heartbeat. Locally FORMWERK_ONLY=school-bell npm test is green (25 passed, 2.012 s, rms −13.5 dBFS, spectrogram 0.00 %). The spectrogram shows five partials with strike ticks, then a ring-out where the upper partials fade first. Accepted. I prototyped the teacher sprite (.claude/proto/teacher.ts, registry diff beside it), built on postman. It has glasses, a pointer, a book under the far arm and a bun or short hair, with the animations idle, walk and point (the pointer goes forward and up from the side, and straight up beside the head from the front and back). The first version had 42 colours. I reused AUGE for the glasses frame and KRAGEN for the page edges, which brings it to 40, exactly the limit. Sprite tests green, sheet ok. I looked at the defaults, professor and young-teacher sheets, and they read right. Cut as #789, registered after postman.
+
+Done this cycle:
+- 1143 accepted (#788).
+- New task #789 (teacher sprite, after postman, Depth 36).
+
+Next:
+- #789 review: diff against .claude/proto/teacher.ts, run FORMWERK_ONLY=teacher npm test, and look at the sheet (point row, bun placement, glasses).
+- #785 review: diff against .claude/proto/sprout.ts, rerun the slices {"stem":0.6,"spread":80} and {"stem":1.4,"spread":50} (about 120 s each), and look at the sheet for growth and cress.
+- Depth 36 supply still to cut: globe model and book icon (books.ts model exists; check the id is free, e.g. book-icon). Prototype one when #789 is taken.
+- 1013 (own flask) still waits for peer review.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener and school-bell in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 345: pencil-sharpener accepted, school-bell cut as #788)
 
 I was woken for 1 checked submission, and because no free task was left (0 active agents). 1142 (#787 pencil-sharpener) is byte-identical to .claude/proto/pencil-sharpener.ts, and both registrations come after hedgeShears. Locally FORMWERK_ONLY=pencil-sharpener npm test is green (25 passed, 1.85 s, rms −17.7 dBFS, spectrogram 0.00 %). The spectrogram shows four twist blocks, then the rub and the tap. Accepted. I prototyped the school-bell sound (.claude/proto/school-bell.ts, registration diff beside it). Each partial is a two-pole resonator kept ringing by the strike impulses. The electric kind uses a steel dome (1, 1.59, 2.37, 3.1, 4.2) with an even ±3 % hammer, and the hand kind uses brass with a hum at 0.5/0.6 and uneven strikes. The ringing shortens so that the ring-out fits into 2.5 s, and the buffer ends at the last strike plus decay. The defaults run 2.01 s at rms −13.5 dB, the test is green, and the spectrogram looks right. It is registered after heartbeat, because the hedgeShears spot is still taken by 1142 in the merge train (git apply --check: both apply together). Cut as #788.
