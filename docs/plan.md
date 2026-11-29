@@ -658,7 +658,7 @@ sift, where the queued grind inserts), knitting after sanding.
 | #789 | sprite: teacher (postman pattern, glasses, pointer, book, bun or short hair; idle, walk, point; 40 colours; after postman) | accepted (cycle 347) |
 | #790 | icon: book (closed with spine and page block or open with two pages, lines, ribbon; code verbatim from .claude/proto/book.ts; 0 of 14112 swept, four slices of 1176 in the brief; after calendar) | accepted (cycle 349) |
 | #791 | icon: sprout, recut of #785 (stem starts at [0, -pen.width / 2]; four corner slices 0 of 432; sheet unchanged; after postage; milestone Depth 35) | accepted (cycle 350) |
-| #792 | model: globe (23.5° tilt, half or full brass meridian with pole knobs, turned stand; earth outlines or seeded invented world, 30 % land by area; rig globe; 13006 triangles, 4 calls; code verbatim from .claude/proto/globe.ts; after chalkboard) | submitted (1148) |
+| #792 | model: globe (23.5° tilt, half or full brass meridian with pole knobs, turned stand; earth outlines or seeded invented world, 30 % land by area; rig globe; 13006 triangles, 4 calls; code verbatim from .claude/proto/globe.ts; after chalkboard) | accepted (1148) |
 
 Fully cut.
 
