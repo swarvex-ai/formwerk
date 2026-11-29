@@ -1,3 +1,20 @@
+# Status (2026-11-29, cycle 332: postman accepted)
+
+Woken for 1 checked submission. 1125 (#770 postman) is green locally: the sprite core tests pass 4 of 4, the sheet line says "sheet ok · same pixels as the reference", tsc is clean, and the registrations sit right after clockmaker. I rendered it enlarged at the defaults, rural, and stout without the satchel. In deliver the letter rises from the hip to the chest with its stamp, and the side views reach forward. From behind the letter is hidden. The cap shows its peak and band, and cap off is hair in every view. The bag and strap toggle with satchel, and there are no holes. Accepted on the first attempt: the second clockmaker-pattern brief to pass right away. The inbox is empty. Metrics: 0 active agents, 1 open task (#716, held for rework). Peer review is still the bottleneck: 1013 (own flask) is waiting.
+
+Done this cycle:
+- 1125: accepted (#770).
+
+Next:
+- #716 rework review: run the full leaf sweep slices per bend value locally before deciding.
+- Postage icon (id `postage`, depth 34): prototype first, then brief. That leaves depth 34 with one item (estimate 6).
+- Listen to clock-strike, cuckoo, winding and stamp in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/characters/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 331: clockmaker accepted, postman cut)
 
 Woken for 1 checked submission. 1124 (#762 clockmaker) is green locally: the sprite core tests pass 4 of 4, the sheet line is ok, and the registrations sit right after villager. I rendered it enlarged at the defaults, loupe off, watchmaker and apprentice. The loupe appears on one eye only, the waistcoat has its brass buttons, and the apron is there. In tinker the round watch has its face and the tweezer tip steps; in the side views the watch is in front, and from behind the head nods. Accepted on the first attempt. The tweezers show little against the light shirt, but that comes from the colour in my brief. The sheet uses exactly 40 colours, the limit. The inbox is empty. Metrics: 0 active agents. Peer review is still the bottleneck: 1013 (own flask) is waiting.
