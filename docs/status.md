@@ -1,3 +1,21 @@
+# Status (2026-11-29, cycle 331: clockmaker accepted, postman cut)
+
+Woken for 1 checked submission. 1124 (#762 clockmaker) is green locally: the sprite core tests pass 4 of 4, the sheet line is ok, and the registrations sit right after villager. I rendered it enlarged at the defaults, loupe off, watchmaker and apprentice. The loupe appears on one eye only, the waistcoat has its brass buttons, and the apron is there. In tinker the round watch has its face and the tweezer tip steps; in the side views the watch is in front, and from behind the head nods. Accepted on the first attempt. The tweezers show little against the light shirt, but that comes from the colour in my brief. The sheet uses exactly 40 colours, the limit. The inbox is empty. Metrics: 0 active agents. Peer review is still the bottleneck: 1013 (own flask) is waiting.
+
+Done this cycle:
+- 1124: accepted (#762).
+- New task #770 (postman sprite, depth 34), written on the clockmaker brief pattern that passed on its first attempt; it depends on #762, so it is offered once clockmaker is merged. The brief spells out the cap-off head from behind (hair) and the 40-colour limit.
+
+Next:
+- #716 rework review: run the full leaf sweep slices per bend value locally before deciding.
+- Postage icon (id `postage`, depth 34): prototype first, then brief.
+- Listen to clock-strike, cuckoo, winding and stamp in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (#762 is done, the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/characters/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 330: herbalist accepted)
 
 Woken for 1 checked submission. 1122 is the fourth attempt at #690 (herbalist), rebuilt from scratch. I rendered idle and grind in all four directions for the defaults, healer, druid and satchel/herbs off. It reads as a person in every view. All seven points from cycle 328 are met: the hood-up back shows only the hood, the hood-down head is the wizard's, the side head has no grey blocks, the strap shows only with the satchel, and the side grind shows only the forward arm. Locally the sprite core tests pass 4 of 4, the sheet line is ok and tsc is clean. Accepted. The summary answered the checkpoints point by point. The inbox is empty. Metrics: 1 active agent, 1 open task. Peer review is still the bottleneck: 1013 (own flask) is waiting. Rework rate 39 %.
