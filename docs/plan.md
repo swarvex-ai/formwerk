@@ -644,8 +644,16 @@ sift, where the queued grind inserts), knitting after sanding.
 | #781 | model: raised-bed (props, 3 draw calls, ≤ 16000 triangles; ceil(H/0.15 − 0.05) level-grain boards, four posts inside the corners, stone soil 4 cm below the rim, rows of 5-leaf rosettes on both faces; prototyped in .claude/proto/raised-bed.ts: 6780 triangles, densest 14300; after wateringCan, depends on #777; #780 closed for a wrong board count) | accepted (1136) |
 | #782 | model: plant-pot (props, 4 draw calls, ≤ 12000 triangles; turned terracotta pot with rim band and saucer, soil disc, 4–7 stems with opposite leaf pairs at quarter-turning nodes, plant clamped to 3·(h + R), flowers as three 5-petal florets per stem tip from rng(seed + 1); prototyped in .claude/proto/plant-pot.ts: 1632 triangles, geranium 5134; after lantern) | accepted (1137) |
 | #783 | sound: hedge-shears (effects ≤ 2.4 s; per cut a 2.6 kHz scrape and 4.5 kHz leaf rustle, twig cracks from rng(seed + 1 + k), clack 1.9 kHz with two ring partials and a 170 Hz bumper knock; prototyped in .claude/proto/hedge-shears.ts: 1.29 s, RMS −23.0 dB; after horn) | accepted (1138) |
-| #784 | icon: leaf (objects; recut of #716: code given verbatim from .claude/proto/leaf.ts, bend 0–0.15, solid tip and base cut where the blade is pen·1.15 + 1.25 wide, midrib clearance pen/2 + inkRadius + 1.1 from outline and cut edges, dropped below 0.3 of the length; six sweep slices of 504 each, all 0; after tag) | open |
+| #784 | icon: leaf (objects; recut of #716: code given verbatim from .claude/proto/leaf.ts, bend 0–0.15, solid tip and base cut where the blade is pen·1.15 + 1.25 wide, midrib clearance pen/2 + inkRadius + 1.1 from outline and cut edges, dropped below 0.3 of the length; six sweep slices of 504 each, all 0; after tag) | accepted (1140) |
 | #785 | icon: sprout (objects; code given verbatim from .claude/proto/sprout.ts: two pointed seed leaves at ±spread from the stem tip with solid tips and bases, a leaf narrower than pen·1.15 + 2.45 solid, solid soil mound as dot; eight sweep slices of 432 all 0; after postage, depends on #771) | open |
+
+### Depth 36: school (estimate 7)
+
+| Task | What | State |
+|---|---|---|
+| #786 | model: chalkboard (props, 3 draw calls, ≤ 12000 triangles; easel with two front legs tipped back by lean through kipp(), rail, prop leg at 22°, framed slate or green panel on a ledge with lip and pegs, two chalk sticks from rng(seed + 2), eraser, wavy chalk writing lines from rng(seed + 1); board clamped above a 0.4 m ledge, ledge sinks until the board fits; code given verbatim from .claude/proto/chalkboard.ts: 5196 triangles, heaviest 9408, baked 0.09 %, glb 0.11 %; after plantPot) | open |
+
+Not cut yet: globe model (props), teacher sprite (characters, postman pattern), school-bell sound (a hand bell swung, impact or effects), pencil-sharpener sound (effects ≤ 2.5 s, crank grind with wood shavings), book icon (objects, open book).
 
 ## Next (lead, level D, not cut yet)
 
