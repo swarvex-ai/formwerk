@@ -631,15 +631,16 @@ sift, where the queued grind inserts), knitting after sanding.
 | #772 | sprite: envelope (items 16×16; back view, flap 0.4–0.8 of the height with unbroken `line` edges, folds, seal; open: flap flat, flap up with letter top, letter risen; prototyped in .claude/proto/envelope.ts; after hourglass) | accepted (1127, pixel-identical to the prototype) |
 | #773 | sound: mail-slot (impact ≤ 3.2 s; tick, hinge squeak, slide per letter, clack hz 1500/950 with spring, landing on rng(seed + 1) inside the clack ring; prototyped in .claude/proto/letterbox.ts, clack 17 dB above the slide at the defaults; after stamp) | accepted (1128; German wording fix by the lead after the merge) |
 
-### Depth 35: garden (estimate 7)
+### Depth 35: garden (estimate 8)
 
 | Task | What | State |
 |---|---|---|
 | #774 | sound: dig (effects ≤ 2.4 s; boot step thump + 1150 Hz tick, cut band 1900→800 Hz × (1 − 0.45·wetness), crunch grains, stones from rng(seed + 2), toss landing after 0.4 s from rng(seed + 1); prototyped in .claude/proto/dig.ts: step −9, cut −14 to −17, landing −11 dB; after snip) | accepted (1129) |
-| #775 | sprite: gardener (characters 24×32 on the postman pattern; straw hat, bib apron, can; water animation stages [1, 2, 2, 1] with drops in all four views; workwear ramp shared by apron and trousers, boots and eyes from it: 36 colours; prototyped in .claude/proto/gardener.ts; after postman) | open |
-| #776 | sound: watering (effects ≤ 2.4 s; rose patter grains 1100/2600 Hz under a spray bed, open-spout stream 650 Hz, slosh bubbles from rng(seed + 1), three last drops from rng(seed + 2); prototyped in .claude/proto/watering.ts: 1.70 s, RMS −19.9 dB; after pour) | open |
+| #775 | sprite: gardener (characters 24×32 on the postman pattern; straw hat, bib apron, can; water animation stages [1, 2, 2, 1] with drops in all four views; workwear ramp shared by apron and trousers, boots and eyes from it: 36 colours; prototyped in .claude/proto/gardener.ts; after postman) | rework (1130: up idle/walk shows the front bib, down water drops the apron, drops without can, legs in the boot ramp) |
+| #776 | sound: watering (effects ≤ 2.4 s; rose patter grains 1100/2600 Hz under a spray bed, open-spout stream 650 Hz, slosh bubbles from rng(seed + 1), three last drops from rng(seed + 2); prototyped in .claude/proto/watering.ts: 1.70 s, RMS −19.9 dB; after pour) | accepted (1131) |
 | #777 | model: watering-can (props, 2 draw calls, ≤ 2500 triangles; turned body with heel and shoulder, collar with dark disc, tapered spout from z = r − 0.02 at spoutAngle, strut, rose bell or open lip, back D loop or top bow; prototyped in .claude/proto/watering-can.ts: 1768 triangles; after parcel) | open |
 | #778 | sound: rake (effects ≤ 2.2 s; per stroke a knock, a band scrape low-passed per ground, crumbs, tine clicks from rng(seed + 1 + k); prototyped in .claude/proto/rake.ts: 1.03 s, RMS −17.6 dB; after dig, depends on #774) | waits for #774 |
+| #779 | sound: reel-mower (ambience loop ≤ 10 s; blade passes at speed/(2π·0.11)·5·blades per second as a 3800 Hz snick and a 2900 Hz ring, grass band per pass, wheel rumble 180 Hz, push surges from rng(seed + 1), twigs from rng(seed + 2); prototyped in .claude/proto/reel-mower.ts: 6 s, RMS −22.7 dB; after stream) | open |
 | – | icon: sprout | prototype first (acute leaf joints) |
 
 ## Next (lead, level D, not cut yet)
