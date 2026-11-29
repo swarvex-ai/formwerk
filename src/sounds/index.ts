@@ -81,6 +81,7 @@ import { ticking } from "./ambience/ticking";
 import { kneading } from "./effects/kneading";
 import { swordDraw } from "./effects/sword-draw";
 import { pour } from "./effects/pour";
+import { watering } from "./effects/watering";
 import { grainPour } from "./effects/grain-pour";
 import { cork } from "./effects/cork";
 import { cuckoo } from "./effects/cuckoo";
@@ -182,6 +183,7 @@ export const SOUNDS: AnySound[] = [
   kneading,
   swordDraw,
   pour,
+  watering,
   grainPour,
   cork,
   cuckoo,
