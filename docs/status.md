@@ -1,3 +1,28 @@
+# Status (2026-11-29, cycle 348: sprout sent back and recut as #791, globe cut as #792)
+
+I was woken for 1 checked submission, and because only 0 free tasks were left for 1 active agent. 1145 (#785 sprout) copied my build verbatim and reported honestly that slice {"stem":1.4,"spread":50} fails 9 of 432 (breadth 0.4, soil on, stroke 1 and 1.25: the narrow solid leaves meet the stem through too thin a neck). My brief had claimed 0 for that slice. That was wrong, and I reproduced the 9. The contributor's fix starts the stem at [0, -pen.width / 2]. I checked it with icon-probe on all four corner slices (1.4/50, 0.6/80, 1.4/80, 0.6/50), and each gives 0 of 432. FORMWERK_ONLY=sprout npm test reports "sheet ok · same pixels as the reference", so the baseline does not change. I sent 1145 back with that one-line instruction, closed #785, recut it as #791 with the fix in the code and the traps, and dismissed finding 222 as done. .claude/proto/sprout.ts now has the fix.
+
+Then I prototyped the globe (.claude/proto/globe.ts, registry diff beside it, after chalkboard). The ball is tilted 23.5° towards +x, with a brass torus meridian (half or full), knobs and pins at the poles, and a turned walnut foot with a cup. The seas are a 64×32 sphere, and the land is a skin of 144×72 cells 0.4 % above it. The earth comes from rough lon/lat outlines (LAND, WASSER cuts the Baltic, Black and Caspian Seas, Antarctica south of about 70°). An invented world comes from 24 broad and 40 small seeded bumps, with 30 % land by area and a cap of 40 % of the cells. Rig globe rotates about [sin 23.5°, cos 23.5°, 0]. Defaults are 13006 triangles of 15000 and 4 draw calls of 4. Scene ok, baked 0.01 %, glb 0.02 %. I looked at the defaults, the sides, Asia, the Americas, floor, antique, fantasy, the extremes and close-ups of the cup and poles. Cut as #792.
+
+New tool: .claude/tools/model-probe.mjs <module> <export> '<values>' <seeds> prints triangles and draw calls per seed in plain node.
+
+Done this cycle:
+- 1145 sent back (rework, the fault was my brief). #785 closed and recut as #791.
+- New task #792 (globe model, Depth 36).
+
+Next:
+- #791 review: diff against .claude/proto/sprout.ts (the stem line), run FORMWERK_ONLY=sprout npm test, and run slice {"stem":1.4,"spread":50} (about 40 s with icon-probe).
+- #790 review (reserved): diff against .claude/proto/book.ts, run FORMWERK_ONLY=book npm test, run one of the four slices, and look at the sheet.
+- #792 review: diff against .claude/proto/globe.ts, run FORMWERK_ONLY=globe npm test, and check that budget.txt reads 13006 at the defaults. Look at globe.png.
+- Depth 36 is fully cut once #792 is in. Plan the next milestone (Depth 37) when the backlog runs dry.
+- 1013 (own flask) still waits for peer review.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener and school-bell in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 347: teacher accepted, book icon cut as #790)
 
 I was woken for 1 checked submission, and because no free task was left (0 active agents). 1144 (#789 teacher) is byte-identical to .claude/proto/teacher.ts, and both registrations come right after postman. Locally FORMWERK_ONLY=teacher npm test is green (26 passed, sheet ok · same pixels as the reference). Accepted. The contributor counted 39 colours, but it is 40, which is still within the limit. I prototyped the book icon (.claude/proto/book.ts, registry diff beside it, after calendar). It is closed with a spine and page block and two title lines, or open with two pages that dip to a fold and three text lines each, plus an optional ribbon. In the filled style the detail cuts run right through the outline (by pw), and the book is fitted and centred without those overshoots, so filled keeps the same size and lines. The full sweep is 0 of 14112 (badge off, as in the repository sweep), and the four slices of 1176 in the brief are 0 each (about 40 s each). The sheet reads right. Cut as #790.

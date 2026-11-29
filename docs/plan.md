@@ -645,7 +645,7 @@ sift, where the queued grind inserts), knitting after sanding.
 | #782 | model: plant-pot (props, 4 draw calls, ≤ 12000 triangles; turned terracotta pot with rim band and saucer, soil disc, 4–7 stems with opposite leaf pairs at quarter-turning nodes, plant clamped to 3·(h + R), flowers as three 5-petal florets per stem tip from rng(seed + 1); prototyped in .claude/proto/plant-pot.ts: 1632 triangles, geranium 5134; after lantern) | accepted (1137) |
 | #783 | sound: hedge-shears (effects ≤ 2.4 s; per cut a 2.6 kHz scrape and 4.5 kHz leaf rustle, twig cracks from rng(seed + 1 + k), clack 1.9 kHz with two ring partials and a 170 Hz bumper knock; prototyped in .claude/proto/hedge-shears.ts: 1.29 s, RMS −23.0 dB; after horn) | accepted (1138) |
 | #784 | icon: leaf (objects; recut of #716: code given verbatim from .claude/proto/leaf.ts, bend 0–0.15, solid tip and base cut where the blade is pen·1.15 + 1.25 wide, midrib clearance pen/2 + inkRadius + 1.1 from outline and cut edges, dropped below 0.3 of the length; six sweep slices of 504 each, all 0; after tag) | accepted (1140) |
-| #785 | icon: sprout (objects; code given verbatim from .claude/proto/sprout.ts: two pointed seed leaves at ±spread from the stem tip with solid tips and bases, a leaf narrower than pen·1.15 + 2.45 solid, solid soil mound as dot; eight sweep slices of 432 all 0; after postage, depends on #771) | open |
+| #785 | icon: sprout (objects; code given verbatim from .claude/proto/sprout.ts: two pointed seed leaves at ±spread from the stem tip with solid tips and bases, a leaf narrower than pen·1.15 + 2.45 solid, solid soil mound as dot; eight sweep slices of 432 claimed 0, but 1.4/50 failed 9 of 432) | closed (cycle 348): 1145 sent back, recut as #791 |
 
 ### Depth 36: school (estimate 7)
 
@@ -656,7 +656,9 @@ sift, where the queued grind inserts), knitting after sanding.
 | #787 | sound: pencil-sharpener (hand twists or crank rattle, pull-out rub and tap; code verbatim from .claude/proto; after hedgeShears) | accepted (cycle 345) |
 | #788 | sound: school-bell (electric steel dome or brass hand bell, resonators kept ringing by strikes; after heartbeat) | accepted (cycle 346) |
 | #789 | sprite: teacher (postman pattern, glasses, pointer, book, bun or short hair; idle, walk, point; 40 colours; after postman) | accepted (cycle 347) |
-| #790 | icon: book (closed with spine and page block or open with two pages, lines, ribbon; code verbatim from .claude/proto/book.ts; 0 of 14112 swept, four slices of 1176 in the brief; after calendar) | open |
+| #790 | icon: book (closed with spine and page block or open with two pages, lines, ribbon; code verbatim from .claude/proto/book.ts; 0 of 14112 swept, four slices of 1176 in the brief; after calendar) | reserved |
+| #791 | icon: sprout, recut of #785 (stem starts at [0, -pen.width / 2]; four corner slices 0 of 432; sheet unchanged; after postage; milestone Depth 35) | open |
+| #792 | model: globe (23.5° tilt, half or full brass meridian with pole knobs, turned stand; earth outlines or seeded invented world, 30 % land by area; rig globe; 13006 triangles, 4 calls; code verbatim from .claude/proto/globe.ts; after chalkboard) | open |
 
 Not cut yet: globe model (props).
 
