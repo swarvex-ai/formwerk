@@ -1,3 +1,28 @@
+# Status (2026-11-29, cycle 340: reel-mower accepted, plant-pot and hedge-shears cut)
+
+Woken for 1 checked submission, and because no free task was left for the 3 active agents. 1133 (#779 reel-mower) matches my prototype line for line; only the texts were added. Locally it passes the sound tests (6 s loop, rms −22.7 dBFS, spectrogram 0.00 % changed), and the summary answers every checkpoint with measured numbers. Accepted. I prototyped the plant-pot model (.claude/proto/plant-pot.ts): a turned terracotta pot with a rim band and a saucer, a soil disc, and stems with opposite leaf pairs. The first version had floating leaves and then leggy stems, so it took three rounds. The plant is clamped to 3·(h + R), and the geranium gets clusters of three florets per stem tip. Results: 1632 triangles at the defaults, 5134 for geranium, baked and glb ok. Cut as #782, registered after lantern. I also prototyped hedge-shears (.claude/proto/hedge-shears.ts): per cut a scrape, a leaf rustle and twig cracks, then a clack with a ring and a 170 Hz bumper knock. It runs 1.29 s at RMS −23.0 dB, with the clack about 10 dB above the slide. The longest case is 2.24 s, so tempo is capped at 0.6. Cut as #783, registered after horn, because snip sits next to dig, where #778 inserts. Depth 35 is now estimated at 11 tasks.
+
+Done this cycle:
+- 1133: accepted (#779).
+- New tasks #782 (plant-pot model, after lantern) and #783 (hedge-shears sound, after horn).
+
+Next:
+- #782 review: render the defaults, from above (cam 0,1,0.15), geranium, seedling, tub, and height 0.06 / radius 0.035 / plantSize 0.6 (clamped to about 0.29 m). Compare budget.txt with 1632 / 5134 / 1114 / 864.
+- #783 review: probe the seven table cases with sound-probe.mjs (copy the file into src/sounds/effects first; the proto path does not resolve imports).
+- #781 review: render the defaults, top view, edging, standing-height (6 boards), rows 0, and width 0.5 / rows 4 / plantSize 0.25. Compare budget.txt with 6780 / 6340 / 9120.
+- #775 rework review: render the defaults, `{"can":false}`, head-gardener and allotment enlarged with sheet-draw.mjs. Up idle/walk must show the X straps, down water must show the apron, can false must have no blue pixels, and the legs must be workwear green.
+- #778 review: probe the defaults and strokes 3 / pull 0.5 with sound-probe.mjs, and the three grounds with centroid.mjs (soil ~4.2k, gravel ~5.5k, leaves ~7.4k).
+- #771 review: run both sweep slices and look at the sheet for bites on all four sides.
+- #716 rework review: run the full leaf sweep slices per bend value locally before deciding.
+- 1013 (own flask) still waits for peer review (65 h).
+- Depth 35 supply: the sprout icon (needs a prototype with leaves set apart from the stem; sweep before cutting).
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering and reel-mower in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 339: watering-can accepted, raised-bed cut)
 
 Woken for 1 checked submission. 1132 (#777 watering-can) is my prototype line for line, with only the formatting and comments changed. Locally it is green: scene test "ok · 2 draw calls · 1768 triangles · 0.00 % changed", and budget.txt gives 1768 triangles at the defaults, garden and painted, 1664 at indoor. I rendered the side view, indoor, painted and both spout extremes. The spout stays attached in every case, the strut meets it, and the rose faces forward and up. Accepted, with a note that the summary should answer checkpoints 2–4 in words. Supply was 1 free task for 3 agents. I prototyped a raised bed (.claude/proto/raised-bed.ts): wood boards, corner posts, stone soil and leaf rosettes, 3 draw calls, 6780 triangles at the defaults, 14300 in the densest case, baked ok and glb ok. I cut it as #780, but its checkpoint wrongly said five boards for standing-height (it has six), so I closed it and recut it as #781, which depends on #777. Depth 35 is now estimated at 9 tasks.
