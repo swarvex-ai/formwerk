@@ -92,6 +92,7 @@ import { waves } from "./ambience/waves";
 import { shipBell } from "./effects/ship-bell";
 import { horn } from "./effects/horn";
 import { hedgeShears } from "./effects/hedge-shears";
+import { pencilSharpener } from "./effects/pencil-sharpener";
 import { reel } from "./effects/reel";
 import { writing } from "./effects/writing";
 import { winding } from "./effects/winding";
@@ -197,6 +198,7 @@ export const SOUNDS: AnySound[] = [
   shipBell,
   horn,
   hedgeShears,
+  pencilSharpener,
   reel,
   writing,
   winding,
