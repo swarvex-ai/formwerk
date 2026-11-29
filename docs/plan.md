@@ -669,7 +669,9 @@ Fully cut.
 | #793 | sound: kettle (effects ≤ 2.5 s; bubbling and steam, a one- or two-tone whistle a major third apart that slides up a fifth, swells, flutters and stops 0.25 s before the end; code verbatim from .claude/proto/kettle.ts: 2.2 s, rms −13.8 dBFS; after schoolBell) | open |
 | #794 | icon: cutlery (fork-knife, fork-spoon or knife-spoon side by side; 3 or 4 stroke tines spaced pen + 1.1 into a U, knife with a straight back into the handle, round tip and tapered foot, oval spoon bowl; code verbatim from .claude/proto/cutlery.ts; 0 of 6048 swept, three slices of 288 in the brief; after bread) | open |
 
-Not cut yet: stove model (furniture or props), kettle model (props; id clash with the sound: use `teakettle` or check), one sprite (not a cook: too close to the baker).
+| #795 | model: teakettle (props, 2 draw calls; dome/drum/round body, straight spout or swan neck, whistle cap with tab, side-to-side bow or back handle; code verbatim from .claude/proto/teakettle.ts: 3072 triangles at the defaults, 3680 heaviest; after cauldron) | open |
+
+Not cut yet: stove model (furniture or props), one sprite (not a cook: too close to the baker).
 
 ## Next (lead, level D, not cut yet)
 

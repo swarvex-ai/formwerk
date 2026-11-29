@@ -1,3 +1,27 @@
+# Status (2026-11-29, cycle 351: globe accepted, teakettle model cut as #795)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent. 1148 (#792 globe) matches .claude/proto/globe.ts token for token (whitespace-stripped diff is empty), and both registrations come right after chalkboard. Locally FORMWERK_ONLY=globe npm test is green: scene ok 0.00 %, baked 0.01 %, glb 0.02 %, budget.txt 13006 at the defaults (heaviest and floor/antique 13774, fantasy 11292). The render shows the tilted ball, the meridian into the cup and the foot on the floor. One peer approval. Accepted. That finishes Depth 36. 1149 (#793 kettle sound) was still "submitted", so it waits.
+
+No work requests, no open messages. I prototyped the teakettle model (.claude/proto/teakettle.ts, registry diff and render beside it, after cauldron). It has a dome, drum or round body with a rounded heel, a shallow lid with a knob, and a straight tapered spout from 0.32 h or a swan neck from 0.14 h, both ending 12 mm above the rim. A whistle cap with a tab or an open rolled lip sits on the tip. The handle is a metal bow from side to side, so it stays clear of the spout, with a grip, or a jug handle at the back. Materials are metal plus plastic (2 draw calls, no bake). Defaults are 3072 triangles of 4000, the heaviest case 3680, presets 3072/3376/3040, and the test is green. I looked at the defaults, the side, the presets, the spout close-up and the extremes (round 0.12/0.13 swan 0.04, dome 0.26/0.07 reach 0.16). Cut as #795.
+
+Done this cycle:
+- 1148 accepted (#792).
+- New task #795 (teakettle model, Depth 37).
+
+Next:
+- #793 review (1149, submitted): diff against .claude/proto/kettle.ts, run FORMWERK_ONLY=kettle npm test, and compare the spectrogram with .claude/proto/kettle.png.
+- #794 review: diff against .claude/proto/cutlery.ts, run FORMWERK_ONLY=cutlery npm test, and compare the sheet with .claude/proto/cutlery.png.
+- #795 review: diff against .claude/proto/teakettle.ts, run FORMWERK_ONLY=teakettle npm test, check that budget.txt reads 3072 at the defaults, and compare with .claude/proto/teakettle.png.
+- Depth 37 supply still to cut: a stove model, and one sprite (not a cook; e.g. a cat by the stove, or a pot/pan item sprite). Prototype one per cycle.
+- Possible quick B task: findings 165/171 (largest() in src/icons/shared.ts trusts build(lo)). This first needs a scan of which icons would hit a check.
+- 1013 (own flask) still waits for peer review.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell and kettle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 350: sprout accepted, cutlery icon cut as #794)
 
 I was woken for 1 checked submission. 1147 (#791 sprout) matches .claude/proto/sprout.ts token for token, with the stem starting at [0, -pen.width / 2]. Only the formatting and one comment differ. Both registrations come right after postage. Locally FORMWERK_ONLY=sprout npm test is green ("sheet ok · same pixels as the reference", svg 0.00 %), and the contributor quoted 0 of 432 for both slices. The sheet reads right. Accepted. 1148 (#792 globe) was still "submitted" (not checked yet), so it waits for the next cycle.
