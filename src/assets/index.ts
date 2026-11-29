@@ -68,6 +68,7 @@ import { toolbox } from "./props/toolbox";
 import { torch } from "./props/torch";
 import { banner } from "./props/banner";
 import { lantern } from "./props/lantern";
+import { plantPot } from "./props/plant-pot";
 import { ladder } from "./props/ladder";
 import { peel } from "./props/peel";
 import { dryingRack } from "./props/drying-rack";
@@ -161,6 +162,7 @@ export const ASSETS: AnyAsset[] = [
   torch,
   banner,
   lantern,
+  plantPot,
   ladder,
   peel,
   dryingRack,
