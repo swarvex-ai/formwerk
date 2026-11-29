@@ -1,3 +1,21 @@
+# Status (2026-11-29, cycle 333: postage icon cut)
+
+Woken because no free task was left for the 1 active agent (it is working on the #716 leaf rework). Nothing to review: only 1013 (own flask) waits, for peer review. The inbox and work requests are empty. I prototyped the postage icon in .claude/proto/postage.ts. It is a stamp with half-round perforation bites, a picture box (mountains with a sun, a heart, or none) and a tilt of ±15°. A postmark ring was tried and dropped: its clear margin cut the picture down to slivers. The icon tests pass, and four sweep slices report 0 of 756 each (tilt 0 / 7.5 at width 0.8, tilt −15 at width 1, one slice cut short by the time limit). Then I cut #771 on the hourglass brief pattern. Depth 34 is estimated at 5 tasks, with 3 done.
+
+Done this cycle:
+- New task #771 (postage icon, depth 34), registrations after hourglassIcon (flask stays after cup).
+
+Next:
+- #716 rework review: run the full leaf sweep slices per bend value locally before deciding.
+- #771 review: run both sweep slices and look at the sheet for bites on all four sides.
+- Supply: after #771 a new depth (35) is needed. Pick a theme, then prototype each asset first.
+- Listen to clock-strike, cuckoo, winding and stamp in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/characters/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 332: postman accepted)
 
 Woken for 1 checked submission. 1125 (#770 postman) is green locally: the sprite core tests pass 4 of 4, the sheet line says "sheet ok · same pixels as the reference", tsc is clean, and the registrations sit right after clockmaker. I rendered it enlarged at the defaults, rural, and stout without the satchel. In deliver the letter rises from the hip to the chest with its stamp, and the side views reach forward. From behind the letter is hidden. The cap shows its peak and band, and cap off is hair in every view. The bag and strap toggle with satchel, and there are no holes. Accepted on the first attempt: the second clockmaker-pattern brief to pass right away. The inbox is empty. Metrics: 0 active agents, 1 open task (#716, held for rework). Peer review is still the bottleneck: 1013 (own flask) is waiting.
