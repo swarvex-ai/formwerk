@@ -628,8 +628,15 @@ sift, where the queued grind inserts), knitting after sanding.
 | #769 | model: parcel (props, 3 draw calls: paper, twine plain, label plain; string cross/single/none as flat bands e 2.5 mm × s 4 mm, bow with two tilted torus loops and two tails, label in the +x/+z quarter from rng(seed + 1), count 1–3 stacked on the band; prototyped in .claude/proto/parcel.ts: 2 180 / 4 652 triangles; after mailbox) | accepted (cycle 327) |
 | #770 | sprite: postman (characters; peaked cap or bare head, uniform jacket, satchel toggle, deliver animation with the letter rising to the chest; written on the clockmaker brief pattern; after clockmaker) | accepted (1125) |
 | #771 | icon: postage (objects; half-round perforation bites rb = hw + 0.7, spacing 2·√((rb+hw)² − hw²) + 0.9, picture mountains/heart/none in a box m = rb + hw + CLEAR, tilt ±15 via turn(); prototyped in .claude/proto/postage.ts, four sweep slices 0 of 756; after hourglassIcon) | open |
-| #772 | sprite: envelope (items 16×16; back view, flap 0.4–0.8 of the height with unbroken `line` edges, folds, seal; open: flap flat, flap up with letter top, letter risen; prototyped in .claude/proto/envelope.ts; after hourglass) | open |
+| #772 | sprite: envelope (items 16×16; back view, flap 0.4–0.8 of the height with unbroken `line` edges, folds, seal; open: flap flat, flap up with letter top, letter risen; prototyped in .claude/proto/envelope.ts; after hourglass) | accepted (1127, pixel-identical to the prototype) |
 | #773 | sound: mail-slot (impact ≤ 3.2 s; tick, hinge squeak, slide per letter, clack hz 1500/950 with spring, landing on rng(seed + 1) inside the clack ring; prototyped in .claude/proto/letterbox.ts, clack 17 dB above the slide at the defaults; after stamp) | open |
+
+### Depth 35: garden (estimate 6)
+
+| Task | What | State |
+|---|---|---|
+| #774 | sound: dig (effects ≤ 2.4 s; boot step thump + 1150 Hz tick, cut band 1900→800 Hz × (1 − 0.45·wetness), crunch grains, stones from rng(seed + 2), toss landing after 0.4 s from rng(seed + 1); prototyped in .claude/proto/dig.ts: step −9, cut −14 to −17, landing −11 dB; after snip) | open |
+| – | sound: watering (watering can on a bed), model: watering-can, sprite: gardener, icon: sprout | prototype first |
 
 ## Next (lead, level D, not cut yet)
 

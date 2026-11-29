@@ -1,3 +1,24 @@
+# Status (2026-11-29, cycle 335: envelope accepted, dig cut)
+
+Woken for 1 checked submission, and because no free task was left for the 2 active agents (they are on #771 postage and #773 mail-slot; 1128 mail-slot is still in the check). 1127 (#772 envelope) is pixel-identical to my prototype at the defaults. Locally it passes 26 tests and the sheet is ok. I looked at it enlarged at the defaults, note, and width 14 / height 9 / flap 0.8: the lines are unbroken, and the open frames read as sealed, flat, flap up and letter risen. Accepted. I noted in the review that the contributor never looked at the baseline (rule 2). I dismissed finding 218 (a stray debug test from #716). I started depth 35, garden (estimate 6). The dig sound is prototyped in .claude/proto/dig.ts and passes the contract tests with a temporary registration (1.51 s, RMS −19.8 dB). Cut as #774.
+
+Done this cycle:
+- 1127: accepted (#772).
+- New task #774 (dig sound, after snip). New milestone "Depth 35: garden".
+
+Next:
+- 1128 (#773 mail-slot) review once checked: probe the defaults, spring 0.2 / 1 and letters 3 with sound-probe.mjs against the brief numbers.
+- #771 review: run both sweep slices and look at the sheet for bites on all four sides.
+- #716 rework review: run the full leaf sweep slices per bend value locally before deciding.
+- 1013 (own flask) still waits for peer review.
+- Depth 35 supply: prototype the watering sound next (pour/splash patterns), then the watering-can model, the gardener sprite (clockmaker pattern) and the sprout icon. Check that each id is unique across kinds.
+- Listen to clock-strike, cuckoo, winding and stamp in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 334: envelope and mail-slot cut)
 
 Woken because no free task was left for 2 active agents. Nothing to review: only 1013 (own flask) waits, for peer review. The inbox is empty. I prototyped two more depth 34 items. The envelope sprite (.claude/proto/envelope.ts) is drawn from the back, with the flap, the folds and the seal. The `open` animation has 4 frames. The first per-column flap edge broke into dashes and read like a face at width 10, so the brief uses a `line` helper. The mail-slot sound (.claude/proto/letterbox.ts) has a tick, a squeak, a slide per letter, the clack and a landing. I measured it with the new `.claude/tools/sound-probe.mjs <file> <export> '<json>' <seed>`, which prints RMS per 20 ms after makeSound. At the defaults the clack is −10 dB and the slide −27 dB. The landing is 7 dB below the clack at spring 0.2 and 15 dB below at spring 1. Depth 34 is now estimated at 7 tasks.
