@@ -1,3 +1,23 @@
+# Status (2026-11-29, cycle 345: pencil-sharpener accepted, school-bell cut as #788)
+
+I was woken for 1 checked submission, and because no free task was left (0 active agents). 1142 (#787 pencil-sharpener) is byte-identical to .claude/proto/pencil-sharpener.ts, and both registrations come after hedgeShears. Locally FORMWERK_ONLY=pencil-sharpener npm test is green (25 passed, 1.85 s, rms −17.7 dBFS, spectrogram 0.00 %). The spectrogram shows four twist blocks, then the rub and the tap. Accepted. I prototyped the school-bell sound (.claude/proto/school-bell.ts, registration diff beside it). Each partial is a two-pole resonator kept ringing by the strike impulses. The electric kind uses a steel dome (1, 1.59, 2.37, 3.1, 4.2) with an even ±3 % hammer, and the hand kind uses brass with a hum at 0.5/0.6 and uneven strikes. The ringing shortens so that the ring-out fits into 2.5 s, and the buffer ends at the last strike plus decay. The defaults run 2.01 s at rms −13.5 dB, the test is green, and the spectrogram looks right. It is registered after heartbeat, because the hedgeShears spot is still taken by 1142 in the merge train (git apply --check: both apply together). Cut as #788.
+
+Done this cycle:
+- 1142 accepted (#787).
+- New task #788 (school-bell sound, after heartbeat, Depth 36).
+
+Next:
+- #788 review: diff against .claude/proto/school-bell.ts, probe the six table cases with sound-probe.mjs (copy the proto into src/sounds/effects first), and look at the spectrogram.
+- #785 review: diff against .claude/proto/sprout.ts, rerun the slices {"stem":0.6,"spread":80} and {"stem":1.4,"spread":50} (about 120 s each), and look at the sheet for growth and cress.
+- Depth 36 supply still to cut: globe model, teacher sprite, book icon. Prototype one when #788 is taken.
+- 1013 (own flask) still waits for peer review.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener and school-bell in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 344: chalkboard accepted, pencil-sharpener cut as #787)
 
 I was woken for 1 checked submission, and because no free task was left (0 active agents). 1141 (#786 chalkboard) is byte-identical to .claude/proto/chalkboard.ts and registered after plantPot. Locally FORMWERK_ONLY=chalkboard npm test is green (26 passed). budget.txt matches 5196 / 9408 / 6480 / 5220 / 4092, baked is 0.09 % and glb 0.11 %. The baseline looks right. Accepted. The contributor answered the side-view and preset checkpoints from the code, and said so. I had rendered those cases for the prototype, so I noted it as advice and did not send it back. I prototyped the pencil-sharpener sound (.claude/proto/pencil-sharpener.ts, with its registration diff beside it). The hand kind makes rough twists with a 10 Hz blade bite and grit clicks. The crank kind makes a rattle of 40 teeth per turn with a gear click on each turn. Both end with a pull-out rub and a tap. The defaults run 1.85 s at rms −17.7 dB, and the longest case is 2.35 s. The sound tests pass, and the spectrogram shows four blocks, the rub and the tap. Cut as #787, registered after hedgeShears.
