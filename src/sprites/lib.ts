@@ -4,6 +4,7 @@
 import type { Values } from "../core/params";
 import { makeSheet, type Sprite } from "./define";
 import { villager as villagerSprite } from "./characters/villager";
+import { clockmaker as clockmakerSprite } from "./characters/clockmaker";
 import { carpenter as carpenterSprite } from "./characters/carpenter";
 import { weaver as weaverSprite } from "./characters/weaver";
 import { merchant as merchantSprite } from "./characters/merchant";
@@ -74,6 +75,7 @@ type Input<S extends Sprite<any>> = Partial<Values<S["params"]>> & { preset?: Ex
 const bogen = <S extends Sprite<any>>(s: S) => (values: Input<S> = {}, seed = 1) => makeSheet(s, values, seed);
 
 export const villager = bogen(villagerSprite);
+export const clockmaker = bogen(clockmakerSprite);
 export const carpenter = bogen(carpenterSprite);
 export const weaver = bogen(weaverSprite);
 export const merchant = bogen(merchantSprite);
