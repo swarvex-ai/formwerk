@@ -91,6 +91,7 @@ import { blowOut } from "./effects/blow-out";
 import { waves } from "./ambience/waves";
 import { shipBell } from "./effects/ship-bell";
 import { horn } from "./effects/horn";
+import { hedgeShears } from "./effects/hedge-shears";
 import { reel } from "./effects/reel";
 import { writing } from "./effects/writing";
 import { winding } from "./effects/winding";
@@ -195,6 +196,7 @@ export const SOUNDS: AnySound[] = [
   waves,
   shipBell,
   horn,
+  hedgeShears,
   reel,
   writing,
   winding,
