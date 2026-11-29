@@ -3,6 +3,7 @@
 import type { AnySprite } from "./define";
 import { villager } from "./characters/villager";
 import { clockmaker } from "./characters/clockmaker";
+import { postman } from "./characters/postman";
 import { carpenter } from "./characters/carpenter";
 import { weaver } from "./characters/weaver";
 import { merchant } from "./characters/merchant";
@@ -66,6 +67,7 @@ import { moth } from "./creatures/moth";
 export const SPRITES: AnySprite[] = [
   villager,
   clockmaker,
+  postman,
   carpenter,
   weaver,
   merchant,
