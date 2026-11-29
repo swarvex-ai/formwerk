@@ -95,6 +95,7 @@ import { winding } from "./effects/winding";
 import { sanding } from "./effects/sanding";
 import { knitting } from "./effects/knitting";
 import { snip } from "./effects/snip";
+import { dig } from "./effects/dig";
 import { rollingPin } from "./effects/rolling-pin";
 import { bellows } from "./effects/bellows";
 import { quench } from "./ambience/quench";
@@ -195,6 +196,7 @@ export const SOUNDS: AnySound[] = [
   sanding,
   knitting,
   snip,
+  dig,
   rollingPin,
   bellows,
   quench,
