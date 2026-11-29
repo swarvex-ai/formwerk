@@ -514,7 +514,7 @@ hotspot). Registries do not collide with open work: swing after bench, apple bit
 | #645 | model: swing (props; two splayed A-frames, beam, seat(s) on ropes, rig `seat` about x; 3 draw calls; after bench) | open |
 | #646 | sound: apple bite (impact ≤ 2 s; crunch, juice hiss, chewing on rng(seed + 1); after glass) | open |
 | #647 | icon: leaf (objects; breadth, tilt, bend 0–0.25 (replaces veins, cycle 272), stem; full sweep at 0; after tag) | closed, replaced by #716 (cycle 284) |
-| #716 | icon: leaf (replaces #647 with the bend spec written out; midrib inside the blade in every style; full sweep at 0; after tag) | open |
+| #716 | icon: leaf (replaces #647 with the bend spec written out; midrib inside the blade in every style; full sweep at 0; after tag) | closed, replaced by #784 (cycle 341: three hand-backs at the sandbox time limit on the full sweep; the last rework failed bend 0.25) |
 
 ## Milestone "Depth 27: fishing" (estimate 5 tasks)
 
@@ -631,20 +631,21 @@ sift, where the queued grind inserts), knitting after sanding.
 | #772 | sprite: envelope (items 16×16; back view, flap 0.4–0.8 of the height with unbroken `line` edges, folds, seal; open: flap flat, flap up with letter top, letter risen; prototyped in .claude/proto/envelope.ts; after hourglass) | accepted (1127, pixel-identical to the prototype) |
 | #773 | sound: mail-slot (impact ≤ 3.2 s; tick, hinge squeak, slide per letter, clack hz 1500/950 with spring, landing on rng(seed + 1) inside the clack ring; prototyped in .claude/proto/letterbox.ts, clack 17 dB above the slide at the defaults; after stamp) | accepted (1128; German wording fix by the lead after the merge) |
 
-### Depth 35: garden (estimate 11)
+### Depth 35: garden (estimate 12)
 
 | Task | What | State |
 |---|---|---|
 | #774 | sound: dig (effects ≤ 2.4 s; boot step thump + 1150 Hz tick, cut band 1900→800 Hz × (1 − 0.45·wetness), crunch grains, stones from rng(seed + 2), toss landing after 0.4 s from rng(seed + 1); prototyped in .claude/proto/dig.ts: step −9, cut −14 to −17, landing −11 dB; after snip) | accepted (1129) |
-| #775 | sprite: gardener (characters 24×32 on the postman pattern; straw hat, bib apron, can; water animation stages [1, 2, 2, 1] with drops in all four views; workwear ramp shared by apron and trousers, boots and eyes from it: 36 colours; prototyped in .claude/proto/gardener.ts; after postman) | rework (1130: up idle/walk shows the front bib, down water drops the apron, drops without can, legs in the boot ramp) |
+| #775 | sprite: gardener (characters 24×32 on the postman pattern; straw hat, bib apron, can; water animation stages [1, 2, 2, 1] with drops in all four views; workwear ramp shared by apron and trousers, boots and eyes from it: 36 colours; prototyped in .claude/proto/gardener.ts; after postman) | accepted (1134, rework of 1130) |
 | #776 | sound: watering (effects ≤ 2.4 s; rose patter grains 1100/2600 Hz under a spray bed, open-spout stream 650 Hz, slosh bubbles from rng(seed + 1), three last drops from rng(seed + 2); prototyped in .claude/proto/watering.ts: 1.70 s, RMS −19.9 dB; after pour) | accepted (1131) |
 | #777 | model: watering-can (props, 2 draw calls, ≤ 2500 triangles; turned body with heel and shoulder, collar with dark disc, tapered spout from z = r − 0.02 at spoutAngle, strut, rose bell or open lip, back D loop or top bow; prototyped in .claude/proto/watering-can.ts: 1768 triangles; after parcel) | accepted (1132) |
-| #778 | sound: rake (effects ≤ 2.2 s; per stroke a knock, a band scrape low-passed per ground, crumbs, tine clicks from rng(seed + 1 + k); prototyped in .claude/proto/rake.ts: 1.03 s, RMS −17.6 dB; after dig, depends on #774) | waits for #774 |
+| #778 | sound: rake (effects ≤ 2.2 s; per stroke a knock, a band scrape low-passed per ground, crumbs, tine clicks from rng(seed + 1 + k); prototyped in .claude/proto/rake.ts: 1.03 s, RMS −17.6 dB; after dig, depends on #774) | accepted (1135) |
 | #779 | sound: reel-mower (ambience loop ≤ 10 s; blade passes at speed/(2π·0.11)·5·blades per second as a 3800 Hz snick and a 2900 Hz ring, grass band per pass, wheel rumble 180 Hz, push surges from rng(seed + 1), twigs from rng(seed + 2); prototyped in .claude/proto/reel-mower.ts: 6 s, RMS −22.7 dB; after stream) | accepted (1133) |
 | #781 | model: raised-bed (props, 3 draw calls, ≤ 16000 triangles; ceil(H/0.15 − 0.05) level-grain boards, four posts inside the corners, stone soil 4 cm below the rim, rows of 5-leaf rosettes on both faces; prototyped in .claude/proto/raised-bed.ts: 6780 triangles, densest 14300; after wateringCan, depends on #777; #780 closed for a wrong board count) | waits for #777 merge |
 | #782 | model: plant-pot (props, 4 draw calls, ≤ 12000 triangles; turned terracotta pot with rim band and saucer, soil disc, 4–7 stems with opposite leaf pairs at quarter-turning nodes, plant clamped to 3·(h + R), flowers as three 5-petal florets per stem tip from rng(seed + 1); prototyped in .claude/proto/plant-pot.ts: 1632 triangles, geranium 5134; after lantern) | open |
 | #783 | sound: hedge-shears (effects ≤ 2.4 s; per cut a 2.6 kHz scrape and 4.5 kHz leaf rustle, twig cracks from rng(seed + 1 + k), clack 1.9 kHz with two ring partials and a 170 Hz bumper knock; prototyped in .claude/proto/hedge-shears.ts: 1.29 s, RMS −23.0 dB; after horn) | open |
-| – | icon: sprout | prototype first (acute leaf joints) |
+| #784 | icon: leaf (objects; recut of #716: code given verbatim from .claude/proto/leaf.ts, bend 0–0.15, solid tip and base cut where the blade is pen·1.15 + 1.25 wide, midrib clearance pen/2 + inkRadius + 1.1 from outline and cut edges, dropped below 0.3 of the length; six sweep slices of 504 each, all 0; after tag) | open |
+| – | icon: sprout | prototype first, reuse the leaf geometry of #784 for the two seed leaves |
 
 ## Next (lead, level D, not cut yet)
 

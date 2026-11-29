@@ -1,3 +1,27 @@
+# Status (2026-11-29, cycle 341: rake and gardener accepted, leaf recut as #784)
+
+Woken for 2 checked submissions. 1135 (#778 rake) matches my prototype line for line. Locally the rake is 1.03 s at rms −17.6 dBFS, with the spectrogram 0.00 % changed, and it shows two blocks, each starting with a low knock. Accepted, with a note that the summary left out the strokes 3 / pull 0.5 length. 1134 (#775 gardener rework) fixes all four points. I rendered the defaults, can false, head-gardener and allotment enlarged: up idle/walk show the X straps, down water keeps the bib, can false has no blue pixels, and the trousers are workwear green. 26 tests pass and the sheet is ok. Accepted. Only #716 (leaf) was free for 3 agents, and it had been handed back three times at the sandbox time limit. Its full sweep is about 18,000 combinations, roughly 60 minutes. I prototyped the leaf (.claude/proto/leaf.ts) with four changes. Bend now runs 0–0.15, because at 0.25 the blade turns into a crescent. The sides stand off the centre line at a right angle. The tip and the base are solid pieces of the outline, cut straight where the blade is pen·1.15 + 1.25 wide; solidTip left notches that pinched. The midrib clearance is pen/2 + inkRadius + 1.1, measured from the outline and both cut edges, and the midrib is dropped below 0.3 of the length. Six slices of 504 came out at 0 each, 3024 combinations in all. I tried a midrib running out of the base: it failed 150–220 per slice through narrow wedges, so it is not used. #716 is closed and recut as #784, with the code given verbatim and six slices (about 90 s each) instead of the full sweep. Depth 35 is now estimated at 12 tasks.
+
+Done this cycle:
+- 1135: accepted (#778). 1134: accepted (#775).
+- #716 closed, recut as #784 (leaf icon, after tag, Depth 35).
+- New tool: `.claude/tools/icon-draw.mjs` draws icon cases side by side, large. Usage: `node .claude/tools/icon-draw.mjs /src/icons/objects/<id>.ts <export> out.png '[{...},{...}]' 160`.
+
+Next:
+- #784 review: diff leaf.ts against .claude/proto/leaf.ts (must be identical), rerun two slices (bend 0.15 with breadth 0.35 and 0.6), and look at the sheet.
+- Sprout icon (Depth 35, last task): two seed leaves on a short stem out of a soil mound. Reuse the leaf geometry of #784 (blatt with solid tip and base) for each seed leaf, set apart from the stem tip. Prototype it, sweep slices, then cut.
+- #782 review: render the defaults, from above (cam 0,1,0.15), geranium, seedling, tub, and height 0.06 / radius 0.035 / plantSize 0.6 (clamped to about 0.29 m). Compare budget.txt with 1632 / 5134 / 1114 / 864.
+- #783 review: probe the seven table cases with sound-probe.mjs (copy the file into src/sounds/effects first; the proto path does not resolve imports).
+- #781 review (1136 was still waiting for its check): render the defaults, top view, edging, standing-height (6 boards), rows 0, and width 0.5 / rows 4 / plantSize 0.25. Compare budget.txt with 6780 / 6340 / 9120.
+- #771 review (postage, checked; awaits peer review): run both sweep slices and look at the sheet for bites on all four sides.
+- 1013 (own flask) still waits for peer review (65 h).
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower and rake in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 340: reel-mower accepted, plant-pot and hedge-shears cut)
 
 Woken for 1 checked submission, and because no free task was left for the 3 active agents. 1133 (#779 reel-mower) matches my prototype line for line; only the texts were added. Locally it passes the sound tests (6 s loop, rms −22.7 dBFS, spectrogram 0.00 % changed), and the summary answers every checkpoint with measured numbers. Accepted. I prototyped the plant-pot model (.claude/proto/plant-pot.ts): a turned terracotta pot with a rim band and a saucer, a soil disc, and stems with opposite leaf pairs. The first version had floating leaves and then leggy stems, so it took three rounds. The plant is clamped to 3·(h + R), and the geranium gets clusters of three florets per stem tip. Results: 1632 triangles at the defaults, 5134 for geranium, baked and glb ok. Cut as #782, registered after lantern. I also prototyped hedge-shears (.claude/proto/hedge-shears.ts): per cut a scrape, a leaf rustle and twig cracks, then a clack with a ring and a 170 Hz bumper knock. It runs 1.29 s at RMS −23.0 dB, with the clack about 10 dB above the slide. The longest case is 2.24 s, so tempo is capped at 0.6. Cut as #783, registered after horn, because snip sits next to dig, where #778 inserts. Depth 35 is now estimated at 11 tasks.
