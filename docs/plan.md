@@ -657,8 +657,8 @@ sift, where the queued grind inserts), knitting after sanding.
 | #788 | sound: school-bell (electric steel dome or brass hand bell, resonators kept ringing by strikes; after heartbeat) | accepted (cycle 346) |
 | #789 | sprite: teacher (postman pattern, glasses, pointer, book, bun or short hair; idle, walk, point; 40 colours; after postman) | accepted (cycle 347) |
 | #790 | icon: book (closed with spine and page block or open with two pages, lines, ribbon; code verbatim from .claude/proto/book.ts; 0 of 14112 swept, four slices of 1176 in the brief; after calendar) | accepted (cycle 349) |
-| #791 | icon: sprout, recut of #785 (stem starts at [0, -pen.width / 2]; four corner slices 0 of 432; sheet unchanged; after postage; milestone Depth 35) | open |
-| #792 | model: globe (23.5° tilt, half or full brass meridian with pole knobs, turned stand; earth outlines or seeded invented world, 30 % land by area; rig globe; 13006 triangles, 4 calls; code verbatim from .claude/proto/globe.ts; after chalkboard) | open |
+| #791 | icon: sprout, recut of #785 (stem starts at [0, -pen.width / 2]; four corner slices 0 of 432; sheet unchanged; after postage; milestone Depth 35) | accepted (cycle 350) |
+| #792 | model: globe (23.5° tilt, half or full brass meridian with pole knobs, turned stand; earth outlines or seeded invented world, 30 % land by area; rig globe; 13006 triangles, 4 calls; code verbatim from .claude/proto/globe.ts; after chalkboard) | submitted (1148) |
 
 Fully cut.
 
@@ -667,8 +667,9 @@ Fully cut.
 | Task | What | State |
 |---|---|---|
 | #793 | sound: kettle (effects ≤ 2.5 s; bubbling and steam, a one- or two-tone whistle a major third apart that slides up a fifth, swells, flutters and stops 0.25 s before the end; code verbatim from .claude/proto/kettle.ts: 2.2 s, rms −13.8 dBFS; after schoolBell) | open |
+| #794 | icon: cutlery (fork-knife, fork-spoon or knife-spoon side by side; 3 or 4 stroke tines spaced pen + 1.1 into a U, knife with a straight back into the handle, round tip and tapered foot, oval spoon bowl; code verbatim from .claude/proto/cutlery.ts; 0 of 6048 swept, three slices of 288 in the brief; after bread) | open |
 
-Not cut yet: stove model (furniture or props), kettle model (props; id clash with the sound: use `teakettle` or check), cook sprite, cutlery icon.
+Not cut yet: stove model (furniture or props), kettle model (props; id clash with the sound: use `teakettle` or check), one sprite (not a cook: too close to the baker).
 
 ## Next (lead, level D, not cut yet)
 

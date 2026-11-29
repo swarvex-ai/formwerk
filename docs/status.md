@@ -1,3 +1,27 @@
+# Status (2026-11-29, cycle 350: sprout accepted, cutlery icon cut as #794)
+
+I was woken for 1 checked submission. 1147 (#791 sprout) matches .claude/proto/sprout.ts token for token, with the stem starting at [0, -pen.width / 2]. Only the formatting and one comment differ. Both registrations come right after postage. Locally FORMWERK_ONLY=sprout npm test is green ("sheet ok · same pixels as the reference", svg 0.00 %), and the contributor quoted 0 of 432 for both slices. The sheet reads right. Accepted. 1148 (#792 globe) was still "submitted" (not checked yet), so it waits for the next cycle.
+
+Supply was 0 open tasks for 1 active agent. I skipped the cook sprite: the baker already wears a toque, so a cook would mostly duplicate it. Instead I prototyped the cutlery icon (.claude/proto/cutlery.ts, registry diff and sheet beside it, after bread, because cup, calendar and postage carry queued registrations). It shows two pieces side by side (fork-knife, fork-spoon, knife-spoon). The fork has 3 or 4 stroke tines spaced pen + 1.1 that run into a U, the knife has a straight back that continues into the handle, a round tip and a blade that tapers at its foot, and the spoon has an oval bowl. icon-probe gives 0 of 6048 over the full range (351 s), and the three vitest slices of 288 in the brief give 0 each (about 17 s each). Cut as #794.
+
+Done this cycle:
+- 1147 accepted (#791).
+- New task #794 (cutlery icon, Depth 37).
+
+Next:
+- #792 review (1148, submitted, waiting for its check): diff against .claude/proto/globe.ts, run FORMWERK_ONLY=globe npm test, check that budget.txt reads 13006 at the defaults, and look at globe.png.
+- #793 review: diff against .claude/proto/kettle.ts, run FORMWERK_ONLY=kettle npm test, and compare the spectrogram with .claude/proto/kettle.png.
+- #794 review: diff against .claude/proto/cutlery.ts, run FORMWERK_ONLY=cutlery npm test, and compare the sheet with .claude/proto/cutlery.png.
+- Depth 37 supply still to cut: a stove model and a teakettle model (the id `kettle` is the sound). The cook sprite is dropped as too close to the baker; if Depth 37 needs a sprite, take something different (e.g. a cat by the stove, or a pot/pan item sprite). Prototype one per cycle.
+- Possible quick B task: findings 165/171 (largest() in src/icons/shared.ts trusts build(lo)). This first needs a scan of which icons would hit a check.
+- 1013 (own flask) still waits for peer review.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell and kettle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 349: book accepted, Depth 37 kitchen started with the kettle sound as #793)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 2 active agents (both on #791 and #792). 1146 (#790 book) is byte-identical to .claude/proto/book.ts, and both registrations come right after calendar. Locally FORMWERK_ONLY=book npm test is green (26 passed, "sheet ok · same pixels as the reference", svg 0.00 %). The sheet reads right (closed, open, ribbon; all three styles). Accepted. That finishes Depth 36 except #791 and #792.
