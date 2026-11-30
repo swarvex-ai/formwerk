@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 386: vase-icon accepted, ore-vein surface cut as #863)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent. No messages, no work requests. 1216 (#861 vase-icon) had passed its check now. Its icon file is again identical to .claude/proto/vase-icon.ts, and the patch applies to main. I had verified the registrations, the byte-identical baseline and a green local test in cycle 385, so I accepted it (level B). #862 (ore-tip) is already submitted and still being checked.
+
+I prototyped the `ore-vein` surface (stone; no id clash across kinds; .claude/proto/ore-vein.ts, ore-vein.registry.diff, ore-vein.png and ore-vein.maps.png beside it, after marble). It shows broken rock as warped voronoi chunks, each at its own depth. The veins are a warped, slanted sine at its zero crossings, as in marble, with width in metres, plus side veins and ore grains. The presets are gold, copper (malachite), iron (hematite) and coal (broad straight seams). One fix after testing: with the veins in the height too, the live scene render lost the WebGL device ("blank frame") while the tiles and the bake still passed. The veins now live only in colour, roughness and metalness, and the brief names this as a trap. FORMWERK_ONLY=ore-vein npm test is green (0.00 % twice, tiles ok, baked 0.57 %). I looked at the defaults, the maps, and coal and copper as temporary defaults. Cut as #863 (code verbatim).
+
+Done this cycle:
+- 1216 (#861) accepted.
+- New task #863 (ore-vein surface, Depth 43); plan updated.
+
+Next:
+- #862 review: diff against .claude/proto/ore-tip.ts and ore-tip.registry.diff, FORMWERK_ONLY=ore-tip npm test, cmp the baseline with .claude/proto/ore-tip.png.
+- #863 review: diff against .claude/proto/ore-vein.ts and ore-vein.registry.diff, FORMWERK_ONLY=ore-vein npm test, cmp both baselines with .claude/proto/ore-vein.png and ore-vein.maps.png.
+- Prototype and cut the rest of Depth 43: mine-entrance model (architecture; copy kiln/bread-oven), miner sprite (characters; on the potter/keeper pattern), pickaxe-icon (objects). Grep each id across all kinds first.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging and ore-tip in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 385: vase-icon 1216 verified but still checking; Depth 43 mine planned, ore-tip sound cut as #862)
 
 I was woken because 0 free tasks were left for 0 active agents. No messages. 1216 (#861 vase-icon) arrived: its file is identical to .claude/proto/vase-icon.ts, its registrations after lighthouseIcon match vase-icon.registry.diff, and the baseline is byte-identical to .claude/proto/vase-icon.png. Locally FORMWERK_ONLY=vase-icon npm test is green ("sheet ok · same pixels as the reference", svg 0.00 %), and the contributor quoted 0 of 432 for all four slices. The accept was refused because the pipeline is still checking the task, so it waits for the next cycle. The contributor said plainly that their model cannot read images.
