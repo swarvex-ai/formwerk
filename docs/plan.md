@@ -682,9 +682,16 @@ All 6 of Depth 37 are cut.
 | #799 | model: suitcase (props, 3 draw calls; upright case of two shells with a seam rim, handle between brass rings, two latches, 0–2 straps swept round front, top and back with buckles, optional corner caps, four studs; code verbatim from .claude/proto/suitcase.ts: 7804 triangles at the defaults and heaviest; after parcel) | merged |
 | #800 | sound: steam-whistle (effects ≤ 2.5 s; 1–3 bells as a chord 1/1.19 or 1/1.26/1.5, 1–3 blasts sharing 0.8–2.25 s with 0.12 s gaps, 3.2 kHz hiss before and after, note rises 2.5 semitones in 0.14 s and sags 0.8 at the end; code verbatim from .claude/proto/steam-whistle.ts: 1.83 s, rms −10.6 dBFS; after schoolBell) | merged |
 | #801 | icon: ticket (objects; length 14–21.5, height 0.5–0.7 of the length, notches at the ends, at the tear-off line or in the corners, 0–3 dashes, lines or none; code verbatim from .claude/proto/ticket.ts, swept in parts with 0 failures; after postage) | merged |
-| #802 | sprite: conductor (characters, postman pattern; long coat with two button rows, cap, moustache, watch chain; signal animation with whistle, 5 × 5 paddle or flag; 29–36 colours; code verbatim from .claude/proto/conductor.ts; after teacher) | open |
+| #802 | sprite: conductor (characters, postman pattern; long coat with two button rows, cap, moustache, watch chain; signal animation with whistle, 5 × 5 paddle or flag; 29–36 colours; code verbatim from .claude/proto/conductor.ts; after teacher) | merged |
+| #803 | model: rail-track (architecture, 3 draw calls; flat-bottom rails swept as grid strips on tie plates, wood or concrete sleepers half a bay from the ends, ballast 1:1.5, gauge 0.6–1.676 m, curve 0–45° with radius ≥ 3 sleeper lengths; code verbatim from .claude/proto/rail-track.ts: 1302 triangles, heaviest 9778; after pier) | accepted |
 
-Still to prototype: rail track (architecture model).
+### Depth 39: station details (estimate 6)
+
+| Task | What | State |
+|---|---|---|
+| #804 | model: buffer-stop (architecture, 4 draw calls; short straight track at the rail track sizes, red headstock facing −x at 0.4–1.1 m above the rail top, two, centre or no turned buffers, rail frame or crosswise sleeper stack; code verbatim from .claude/proto/buffer-stop.ts: 3216 triangles, heaviest 12372; after forge) | open |
+
+Still to prototype: platform piece, signal, passenger sprite, station sound, train icon.
 
 ## Next (lead, level D, not cut yet)
 
