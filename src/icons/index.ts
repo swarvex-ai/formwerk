@@ -58,6 +58,7 @@ import { anchorIcon } from "./objects/anchor-icon";
 import { hourglassIcon } from "./objects/hourglass-icon";
 import { postage } from "./objects/postage";
 import { ticket } from "./objects/ticket";
+import { train } from "./objects/train";
 import { sprout } from "./objects/sprout";
 import { upload } from "./actions/upload";
 import { share } from "./actions/share";
@@ -123,6 +124,7 @@ export const ICONS: AnyIcon[] = [
   hourglassIcon,
   postage,
   ticket,
+  train,
   sprout,
   upload,
   share,
