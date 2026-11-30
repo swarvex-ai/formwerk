@@ -60,6 +60,7 @@ import { stir } from "./effects/stir";
 import { engine } from "./effects/engine";
 import { heartbeat } from "./effects/heartbeat";
 import { schoolBell } from "./effects/school-bell";
+import { kettle } from "./effects/kettle";
 import { rain } from "./ambience/rain";
 import { fire } from "./ambience/fire";
 import { sizzle } from "./ambience/sizzle";
@@ -157,6 +158,7 @@ export const SOUNDS: AnySound[] = [
   engine,
   heartbeat,
   schoolBell,
+  kettle,
   effort,
   pain,
   creature,
