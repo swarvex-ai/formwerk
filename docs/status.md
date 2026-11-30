@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 372: cow accepted, milk icon cut as #815)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1175 (#814 cow) is identical to .claude/proto/cow.ts, its registrations after horse match cow.registry.diff, and the sheet baseline is byte-identical to .claude/proto/cow.png. Locally (worktree with the patch) FORMWERK_ONLY=cow npm test is green (26 passed, "cow: sheet ok · same pixels as the reference"). Accepted (level B). The summary opened with build output and described a sheet the model could not see (noted in the reason).
+
+I prototyped `milk` (.claude/proto/milk.ts, milk.registry.diff and milk.png beside it, after train): a bottle (cap, neck, cosine shoulders, rounded body) or a side-view gable-top carton with a solid seal tab; mark none, level (solid milk with a wavy top) or label (solid round dot). The first full probe sweep found 568 of 10584 failures, all `label`: a solid dot only CLEAR from the outline closes at 24 px in outline/duotone. Fixed with 0.75 more clearance; both label slices (1764 each) then 0, the other paths were untouched, so 0 of 10584. The four brief slices (252 each, ~20 s) were rerun on the final file: all 0. FORMWERK_ONLY=milk npm test green (sheet ok, svg ok 0.00 %). Cut as #815. Lesson: the full node probe sweep took 12 min here; sweep only slices in a cycle.
+
+Done this cycle:
+- 1175 accepted (#814).
+- New task #815 (milk icon, Depth 40); plan updated. Depth 40 is now fully cut.
+
+Next:
+- #815 review: diff against .claude/proto/milk.ts and milk.registry.diff, FORMWERK_ONLY=milk npm test, cmp the baseline with .claude/proto/milk.png. I pasted the code from `cat` and did not diff task_details against the proto.
+- Plan Depth 41 (interview-free: pick the next theme from the plan's backlog or requests; check work_requests first).
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo and butter-churn in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 371: butter-churn accepted, cow sprite cut as #814)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1174 (#813 butter-churn) is byte-identical to .claude/proto/butter-churn.ts, its registrations after kneading match butter-churn.registry.diff, and the spectrogram baseline is byte-identical to .claude/proto/butter-churn.png. Locally (worktree with the patch) FORMWERK_ONLY=butter-churn npm test is green (2 s, peak −1 dBFS, rms −21.9 dBFS, 0.00 % changed). Accepted (level B).

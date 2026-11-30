@@ -708,7 +708,8 @@ Planned: milk churn, cheese (wheel or wedge, replaces the milking stool: the cha
 | #811 | sound: moo (voice; calf/cow/bull, length, pitch, urgency, mouth, distance; code verbatim from .claude/proto/moo.ts: 1.65 s, rms −10.2 dBFS, loudest 117→164→117 Hz; after whinny) | accepted (cycle 369) |
 | #812 | model: cheese (props, 1–3 draw calls; lathe wheel with superellipse side, portion 30–360°, cut faces with paste, rind edge and optional eyes; code verbatim from .claude/proto/cheese.ts: 1800 triangles, heaviest 2272; after jar) | accepted (cycle 370) |
 | #813 | sound: butter-churn (effects; strokes, tempo, thickness, vessel crock/barrel/jar, knock; code verbatim from .claude/proto/butter-churn.ts: 2 s, rms −21.9 dBFS, knock 609 Hz at 1740 ms; after kneading) | accepted (cycle 371) |
-| #814 | sprite: cow (creatures, 24 × 24 like the horse; calf/cow/bull, plain/spotted/belted, horns, bell; idle, walk, graze; code verbatim from .claude/proto/cow.ts: 18–25 colours of 40; after horse) | open |
+| #814 | sprite: cow (creatures, 24 × 24 like the horse; calf/cow/bull, plain/spotted/belted, horns, bell; idle, walk, graze; code verbatim from .claude/proto/cow.ts: 18–25 colours of 40; after horse) | accepted (cycle 372) |
+| #815 | icon: milk (objects; bottle with cap, neck and shoulders, or gable-top carton with seal tab; height 14–20, width 7–11, mark none/level/label; code verbatim from .claude/proto/milk.ts, swept 0 of 10584 without badge; four slices of 252; after train) | open |
 
 ## Next (lead, level D, not cut yet)
 
