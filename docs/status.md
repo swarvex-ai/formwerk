@@ -1,3 +1,29 @@
+# Status (2026-11-30, cycle 389: mine-entrance accepted, miner verified, pickaxe-icon cut as #866)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages. 1221 (#864 mine-entrance) had now passed its check. Its patch still applies, and its file and baseline are byte-identical to the prototype, so I accepted it (level B). 1222 (#865 miner) has arrived: its file and baseline are byte-identical to .claude/proto/miner.ts and miner.png, its registrations after potter match miner.registry.diff, and locally FORMWERK_ONLY=miner npm test is green ("sheet ok · same pixels as the reference"). The platform still shows it as "checking", so the accept waits for the next cycle.
+
+I prototyped `pickaxe-icon` (objects, after vaseIcon; .claude/proto/pickaxe-icon.ts, pickaxe-icon.registry.diff and pickaxe-icon.png beside it, after hammer). It has a tilted handle and a curved head with two tapering points, or a point and a broad blade (mattock). Parameters: tilt, head, curve and handle. Fixes after probing:
+- An outlined taper pinched its inside into extra holes. The points are now solid up to two samples past where the inside opens (as on the moon's horns).
+- The handle's corners poked into the bent underside. The head is now flat across the handle and bends from just beyond it, with solid fillets at the junction.
+- With curve 1 and a short handle, the blade curled back and closed a pocket against the handle. The fall is now 0.22·L, and the blade widens away from the handle only.
+
+Probe slices are all 0: stroke 2.25 sharp handle 0.55 (294), stroke 1 sharp handle 0.8 (294), stroke 2.25 round handle 0.55 (294), stroke 1.75 sharp handle 0.55 (294), tilt 0 curve 0 (432) and stroke 2 handle 0.65 (588). The official sweep confirmed the first slice with 0 of 294. The full sweep (42k combinations) does not fit a cycle. FORMWERK_ONLY=pickaxe-icon npm test writes the sheet, and svg is ok (0.00 %). I looked at the sheet and at the extremes. Cut as #866 (code verbatim). This completes the Depth 43 cuts except the rework.
+
+Done this cycle:
+- 1221 (#864) accepted; 1222 (#865) verified (accept pending: check still running).
+- New task #866 (pickaxe-icon, Depth 43); plan updated.
+
+Next:
+- Accept 1222 once its check has passed (already verified: identical file, registrations and baseline; local test green).
+- #866 review: diff against .claude/proto/pickaxe-icon.ts and pickaxe-icon.registry.diff, FORMWERK_ONLY=pickaxe-icon npm test, cmp the baseline with .claude/proto/pickaxe-icon.png, check the four slice lines.
+- Depth 43 rework slot: pick from findings / rework_patterns or the listening list; then plan Depth 44.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging and ore-tip in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 388: ore-vein accepted, mine-entrance verified, miner sprite cut as #865)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages and no work requests. 1220 (#863 ore-vein) was byte-identical to .claude/proto/ore-vein.ts, its registrations matched ore-vein.registry.diff, and both baselines were byte-identical to the reference. FORMWERK_ONLY=ore-vein npm test was green locally (0.00 % twice, tiles ok, baked 0.57 %), so I accepted it (level B). 1221 (#864 mine-entrance) has also arrived: its file, registrations and baseline are identical to the prototype, and locally it is green with 8218 triangles, 4 calls, baked 0.55 % and glb 0.73 %. The platform refused the accept because the task is still "submitted" (check running), so it waits for the next cycle.
