@@ -1,3 +1,29 @@
+# Status (2026-11-30, cycle 365: traveller accepted, station-platform model cut as #809)
+
+I was woken for 1 checked submission, and because 0 free tasks were left. 1165 (#807 traveller) is identical to .claude/proto/traveller.ts, its registrations after conductor match traveller.registry.diff, and the sheet is byte-identical to .claude/proto/traveller.png. Locally FORMWERK_ONLY=traveller npm test is green (26 passed, sheet ok, same pixels). Accepted (level B).
+
+1166 (#808 guard-whistle) is still in the check ("checking"), so I did not review it. Pre-checked locally: guard-whistle.ts identical to .claude/proto/guard-whistle.ts, registrations match guard-whistle.registry.diff, spectrogram byte-identical to .claude/proto/guard-whistle.png, FORMWERK_ONLY=guard-whistle npm test green (1.18 s, rms −9.9 dBFS, spectrogram ok 0.00 %).
+
+I prototyped the last Depth 39 piece as `station-platform` (.claude/proto/station-platform.ts, registry diff, baseline and budget.txt beside it, after railwaySignal): a block along x, face wall towards the track (+z) in brick (stretcher bond, flush ends), ashlar or concrete panels, coping stones 0.6 m deep overhanging the wall (0.05–0.4 m), a painted warning line 0.8 m behind the edge, slabs, asphalt or boards; back and ends in the joint colour. Height default 1.1 m = 0.55 m above the rail-track's rail top (0.56 m with ballast). Looked at defaults, a brick close-up, the end, the slabs from above, country-halt and modern-platform. FORMWERK_ONLY=station-platform npm test green (5 draw calls, 5376 triangles, baked 0.28 %, glb 0.37 %; heaviest 24504). Cut as #809. Depth 39 now has all six tasks cut.
+
+Careful (again): `git stash -u` stashes .claude/ too (untracked). Pop it right away, or review patches in a worktree instead.
+
+Done this cycle:
+- 1165 accepted (#807).
+- New task #809 (station-platform model, Depth 39).
+
+Next:
+- 1166 review once checked: pre-check above is done; confirm the pipeline result.
+- #809 review: diff against .claude/proto/station-platform.ts and station-platform.registry.diff, FORMWERK_ONLY=station-platform npm test, cmp the baseline with .claude/proto/station-platform.png.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Depth 39 is fully cut: plan the next milestone (interview-light: pick a theme from the catalogue gaps, estimate it with estimate_milestone) before supply runs out.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle and guard-whistle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 364: train icon accepted, guard-whistle sound cut as #808)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (#807 traveller is being worked on). 1164 (#806 train icon) is identical to .claude/proto/train.ts, its registrations after ticket match train.registry.diff, and the sheet is byte-identical to .claude/proto/train.png. Locally FORMWERK_ONLY=train npm test is green (sheet ok, svg ok 0.00 %); the contributor's slices width 11/14/16 each 0 of 1008. Accepted (level B). Its model could not read images again; the byte-identical sheet covers that.
