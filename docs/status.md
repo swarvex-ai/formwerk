@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 383: throwing-wheel accepted, kiln model cut as #844)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1196 (#843 throwing-wheel) is identical to .claude/proto/throwing-wheel.ts, its registrations after grindstone match throwing-wheel.registry.diff, and the baseline is byte-identical to .claude/proto/throwing-wheel.png. Locally FORMWERK_ONLY=throwing-wheel npm test is green (6252 triangles, 4 calls, 0.00 % changed; baked 0.36 %, glb 0.46 %). The contributor could not read images; the byte-identical baseline settles it. Accepted (level B).
+
+No messages. I prototyped the `kiln` model (architecture; no clash across kinds; .claude/proto/kiln.ts, kiln.registry.diff and kiln.png beside it, after breadOven). A turned brick body (beehive: wall, low dome, chimney with lip; bottle: belly and neck), 1–4 fireboxes spread over the back with arched mouths (glow or dark), a door frame at +z bricked up or open, 0–4 iron hoops as torus arcs with a gap over the door. One fix after looking: the open door plate sat behind the wall surface and never showed; both door plates now stand just in front of the wall (rMax). FORMWERK_ONLY=kiln npm test is green (3964 triangles, 3 calls; baked 0.27 %, glb 0.29 %). I looked at the defaults, the back, all three presets from the front, a firebox close-up, the top view and the extremes (small tall bottle, wide low beehive). Cut as #844.
+
+Done this cycle:
+- 1196 (#843) accepted.
+- New task #844 (kiln model, Depth 42); plan updated.
+
+Next:
+- #844 review: diff against .claude/proto/kiln.ts and kiln.registry.diff, FORMWERK_ONLY=kiln npm test, cmp the baseline with .claude/proto/kiln.png.
+- Prototype and cut the last piece of Depth 42: a pottery icon (objects; grep pot, vase, jug, amphora across kinds first).
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel and wedging in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Model shots without git worktree: copy the tracked files to /tmp/w1 (git ls-files | cp --parents), add the asset and registrations, symlink node_modules, run .claude/tools/patch-test.mjs /tmp/w1 and npx vite build, then shot.mjs and sheet.mjs. Triangles: FORMWERK_ONLY=<id> npx vitest run tests/core writes the budget.txt in seconds. Sprites: sheet-draw.mjs; icons: icon-draw.mjs; sounds: sound-probe.mjs and raw-rms.mjs.
+
+
+
+Earlier
 # Status (2026-11-30, cycle 382: potter accepted, throwing-wheel model cut as #843)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1195 (#842 potter) is identical to .claude/proto/potter.ts, its registrations after keeper match potter.registry.diff, and the baseline is byte-identical to .claude/proto/potter.png. Locally FORMWERK_ONLY=potter npm test is green ("sheet ok · same pixels as the reference"). The contributor said plainly that their model cannot read images. Because the baseline matches the reference I had looked at, I accepted it (level B).
