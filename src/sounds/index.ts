@@ -78,6 +78,7 @@ import { stream } from "./ambience/stream";
 import { reelMower } from "./ambience/reel-mower";
 import { millstone } from "./ambience/millstone";
 import { spinning } from "./ambience/spinning";
+import { pottersWheel } from "./ambience/potters-wheel";
 import { drip } from "./ambience/drip";
 import { bubbling } from "./ambience/bubbling";
 import { saw } from "./effects/saw";
@@ -192,6 +193,7 @@ export const SOUNDS: AnySound[] = [
   reelMower,
   millstone,
   spinning,
+  pottersWheel,
   drip,
   bubbling,
   saw,
