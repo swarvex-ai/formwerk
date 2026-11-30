@@ -20,6 +20,7 @@ import { battlement as battlementAsset } from "./assets/architecture/battlement"
 import { bridge as bridgeAsset } from "./assets/architecture/bridge";
 import { pier as pierAsset } from "./assets/architecture/pier";
 import { railTrack as railTrackAsset } from "./assets/architecture/rail-track";
+import { railwaySignal as railwaySignalAsset } from "./assets/architecture/railway-signal";
 import { waterWheel as waterWheelAsset } from "./assets/architecture/water-wheel";
 import { fireplace as fireplaceAsset } from "./assets/architecture/fireplace";
 import { forge as forgeAsset } from "./assets/architecture/forge";
@@ -171,6 +172,7 @@ export const battlement = bauer(battlementAsset);
 export const bridge = bauer(bridgeAsset);
 export const pier = bauer(pierAsset);
 export const railTrack = bauer(railTrackAsset);
+export const railwaySignal = bauer(railwaySignalAsset);
 export const waterWheel = bauer(waterWheelAsset);
 export const fireplace = bauer(fireplaceAsset);
 export const forge = bauer(forgeAsset);
