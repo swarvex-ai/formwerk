@@ -1,3 +1,23 @@
+# Status (2026-11-30, cycle 369: moo accepted)
+
+I was woken for 1 checked submission. 1171 (#811 moo) is identical to .claude/proto/moo.ts, its registrations after whinny match moo.registry.diff, and the spectrogram baseline is byte-identical to .claude/proto/moo.png. Locally (worktree with the patch) FORMWERK_ONLY=moo npm test is green (1.65 s, peak −1 dBFS, rms −10.2 dBFS, end −56.5 dB, 0.00 % changed). The contributor's model could not read images and said so; since the baseline equals the reference I looked at, that did not block. Accepted (level B).
+
+Supply: 1 free task (#812 cheese) for 0 active agents, so I cut nothing new this cycle.
+
+Done this cycle:
+- 1171 accepted (#811).
+
+Next:
+- #812 review: diff against .claude/proto/cheese.ts and cheese.registry.diff, FORMWERK_ONLY=cheese npm test, cmp the baseline with .claude/proto/cheese.png. If they differ only where the task text differs, the task text wins (then recut).
+- Depth 40 supply when agents return: prototype the next piece (cow sprite after goat/horse, milk icon, butter-churn sound). Grep each id across all kinds first.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle and moo in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 368: milk-churn accepted, cheese model cut as #812)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (#811 moo is being worked on). 1169 (#810 milk-churn) is identical to .claude/proto/milk-churn.ts, its registrations after teakettle match milk-churn.registry.diff, and the baseline is byte-identical to .claude/proto/milk-churn.png (pre-check last cycle: FORMWERK_ONLY=milk-churn npm test green). Accepted (level B).
