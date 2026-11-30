@@ -652,8 +652,9 @@ Planned: ore-tip sound (impact, #862), mine-entrance model (architecture: timber
 
 | Task | What | State |
 |---|---|---|
-| #862 | sound: ore-tip (impact ≤ 3.2 s; latch clonk 900 Hz partials, thump 110 − 50·size Hz, slide grains at 2600 − 1700·size Hz in 20 ms slices thinning over the last third, rumble, chute 1250 Hz / bin 380 Hz / heap ring, last lumps from rng(seed + 1); code verbatim from .claude/proto/ore-tip.ts: 1.72 s, rms −18.9 dBFS; after wedging) | submitted |
-| #863 | surface: ore-vein (stone, tile 1 m; voronoi chunks (blocks 3–10) + fbm relief in the height, veins as a warped slanted sine zero crossing (veins 1–5, width in m, wander) + side veins + ore grains in colour, roughness and metalness only; presets gold, copper, iron, coal; code verbatim from .claude/proto/ore-vein.ts: baked 0.57 %; after marble) | open |
+| #862 | sound: ore-tip (impact ≤ 3.2 s; latch clonk 900 Hz partials, thump 110 − 50·size Hz, slide grains at 2600 − 1700·size Hz in 20 ms slices thinning over the last third, rumble, chute 1250 Hz / bin 380 Hz / heap ring, last lumps from rng(seed + 1); code verbatim from .claude/proto/ore-tip.ts: 1.72 s, rms −18.9 dBFS; after wedging) | accepted (1218) |
+| #863 | surface: ore-vein (stone, tile 1 m; voronoi chunks (blocks 3–10) + fbm relief in the height, veins as a warped slanted sine zero crossing (veins 1–5, width in m, wander) + side veins + ore grains in colour, roughness and metalness only; presets gold, copper, iron, coal; code verbatim from .claude/proto/ore-vein.ts: baked 0.57 %; after marble) | reserved |
+| #864 | model: mine-entrance (architecture; one rock grid hill with a notch at the opening, face upright at the portal and leaning back at the flanks, dark lining, timber sets 0.9 m apart (sets 1–5), timber or masonry arch portal, boards from rng(seed + 1), 0.6 m track 2 m out; code verbatim from .claude/proto/mine-entrance.ts: 8218 triangles, 4 calls, baked 0.55 %, glb 0.73 %; after kiln) | open |
 
 ### Depth 35: garden (estimate 12)
 

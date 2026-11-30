@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 387: ore-tip accepted, mine-entrance model cut as #864)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (#863 ore-vein is taken). There were no messages. 1218 (#862 ore-tip) was byte-identical to .claude/proto/ore-tip.ts, its four registrations after wedging matched ore-tip.registry.diff, and its baseline was byte-identical to .claude/proto/ore-tip.png. The pipeline was green, and the summary quoted the test and timeline lines, so I accepted it (level B).
+
+I prototyped the `mine-entrance` model (architecture; no id clash in any kind; .claude/proto/mine-entrance.ts, mine-entrance.registry.diff, mine-entrance.png and mine-entrance.views.png beside it, after kiln). One rock grid makes the hill. Its columns and rows repeat at the opening's edges, so the opening is a notch with straight walls back to the tunnel end. A dark lining sits inside it, with timber sets 0.9 m apart. The portal is either a timber frame or a masonry headwall with a round arch, keystone and coping. There are optional slanted boards from rng(seed + 1) and a 0.6 m track running 2 m out. One fix after looking: the first hill was a smooth vertical-faced loaf. The face now stays upright next to the portal and leans back towards the flanks (0.15 + 0.9·(2x/W)²), with stronger relief. FORMWERK_ONLY=mine-entrance npm test is green (8218 triangles, 4 calls; baked 0.55 %, glb 0.73 %). I looked at the defaults, the front, the back, the side, the three presets, the extremes and a close-up of the tunnel. Cut as #864 (code verbatim).
+
+Done this cycle:
+- 1218 (#862) accepted.
+- New task #864 (mine-entrance model, Depth 43); plan updated.
+
+Next:
+- #863 review: diff against .claude/proto/ore-vein.ts and ore-vein.registry.diff, FORMWERK_ONLY=ore-vein npm test, cmp both baselines with .claude/proto/ore-vein.png and ore-vein.maps.png.
+- #864 review: diff against .claude/proto/mine-entrance.ts and mine-entrance.registry.diff, FORMWERK_ONLY=mine-entrance npm test, cmp the baseline with .claude/proto/mine-entrance.png.
+- Prototype and cut the rest of Depth 43: miner sprite (characters; on the potter/keeper pattern: helmet with lamp, pick) and pickaxe-icon (objects). Grep each id across all kinds first.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging and ore-tip in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 386: vase-icon accepted, ore-vein surface cut as #863)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent. No messages, no work requests. 1216 (#861 vase-icon) had passed its check now. Its icon file is again identical to .claude/proto/vase-icon.ts, and the patch applies to main. I had verified the registrations, the byte-identical baseline and a green local test in cycle 385, so I accepted it (level B). #862 (ore-tip) is already submitted and still being checked.
