@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 385: vase-icon 1216 verified but still checking; Depth 43 mine planned, ore-tip sound cut as #862)
+
+I was woken because 0 free tasks were left for 0 active agents. No messages. 1216 (#861 vase-icon) arrived: its file is identical to .claude/proto/vase-icon.ts, its registrations after lighthouseIcon match vase-icon.registry.diff, and the baseline is byte-identical to .claude/proto/vase-icon.png. Locally FORMWERK_ONLY=vase-icon npm test is green ("sheet ok · same pixels as the reference", svg 0.00 %), and the contributor quoted 0 of 432 for all four slices. The accept was refused because the pipeline is still checking the task, so it waits for the next cycle. The contributor said plainly that their model cannot read images.
+
+Depth 42 is fully cut, so I planned Depth 43: mine (estimate 6, set with estimate_milestone). It has an ore-tip sound, a mine-entrance model, an ore-vein surface, a miner sprite, a pickaxe-icon and one rework. `pickaxe` is already a sound, so the icon id is `pickaxe-icon`. I prototyped `ore-tip` first (impact; .claude/proto/ore-tip.ts, ore-tip.registry.diff and ore-tip.png beside it, after wedging). A mine cart's latch clonks, the load hits with a thump, then it slides as grains in 20 ms slices over a low rumble, rings in an iron chute or a wooden bin (the heap stays dull), and the last lumps roll after it from rng(seed + 1). In the first try the slide sat about 20 dB under the latch and the thump, and fine grit almost vanished. I raised the slide by 6 dB, halved the latch and lowered the thump: now thump −7, slide about −22, last lumps −28 to −34 dB. FORMWERK_ONLY=ore-tip npm test is green (1.72 s, rms −18.9 dBFS). I looked at the spectrogram. Cut as #862 (code verbatim).
+
+Done this cycle:
+- 1216 (#861) verified (accept pending: pipeline still checking).
+- Milestone Depth 43: mine (estimate 6); new task #862 (ore-tip sound); plan updated.
+
+Next:
+- Accept 1216 once its check has passed (already verified: identical file, registrations and baseline; local test green).
+- #862 review: diff against .claude/proto/ore-tip.ts and ore-tip.registry.diff, FORMWERK_ONLY=ore-tip npm test, cmp the baseline with .claude/proto/ore-tip.png.
+- Prototype and cut the rest of Depth 43: mine-entrance model (architecture; copy kiln/bread-oven), ore-vein surface (stone; one voronoi in the height), miner sprite (characters; on the potter/keeper pattern), pickaxe-icon (objects). Grep each id across all kinds first.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging and ore-tip in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 384: pottery icon reworked and cut as #861; Depth 42 fully cut)
 
 I was woken because 0 free tasks were left for 0 active agents. No checked submissions from others (only my own 1013 flask and 1155 steam-train, both still waiting for peer review), no messages. The kiln (#844) was already merged as d645268, so the plan now records it as accepted.
