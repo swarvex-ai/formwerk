@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 357: ticket icon cut as #801)
+
+I was woken because 0 free tasks were left for 0 active agents. Nothing to review: the only pending submissions are my own 1013 (flask) and 1155 (steam-train), both waiting for peer review. The merge train has caught up: globe, book, kettle, cutlery, teakettle, stove, cookware, suitcase (#799) and steam-whistle (#800) are on main (50e1627), so no info message to the visionary is needed.
+
+No work requests, no open messages. I prototyped the ticket icon (.claude/proto/ticket.ts, registry diff and sheet beside it, after postage). A landscape ticket with half-round notches at the ends, at the tear-off line or quarter circles in the corners; 0–3 dashes on the tear-off line and two text lines (one when low). Two traps on the way: a dash of zero length gives NaN ink boxes with sharp corners (ink 0 %), and a dash only 1.25 from the edge closes at 24 px; the dashes now keep 1.5 from the edges and are at least pen + 1.5 long, else left out. The star print failed at sharp corners and was dropped. Node probe with badge off: 0 of 4536 (by notch and by height for corners); vitest slices {"notch":…,"length":14} 0 of 216 each. FORMWERK_ONLY=ticket npm test green (sheet ok, svg 0.00 %). Cut as #801 with the three slices.
+
+Done this cycle:
+- New task #801 (ticket icon, Depth 38).
+
+Next:
+- #801 review: diff against .claude/proto/ticket.ts, run FORMWERK_ONLY=ticket npm test, cmp the sheet with .claude/proto/ticket.png, and one sweep slice.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts; check whether the ticket registration after postage changes that if it is approved.
+- Depth 38 supply: rail track (architecture), conductor sprite (postman pattern). Grep each id across all kinds first. Then the Depth 38 estimate (6) is reached; plan Depth 39.
+- Possible quick B task: findings 165/171 (largest() in src/icons/shared.ts trusts build(lo)). The ticket prototype showed it: when nothing fits, centre(build(lo)) is returned unchecked.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train and steam-whistle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-30, cycle 356: cookware accepted, steam-whistle sound cut as #800)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent. 1154 (#797 cookware) matches .claude/proto/cookware.ts token for token, both registrations come right after candle, and the sheet is byte-identical to .claude/proto/cookware.png. Locally FORMWERK_ONLY=cookware npm test is green (26 passed, sheet ok). No peer review yet; accepted on my own check (level B). 1155 (#798 steam-train, my own) is identical to the prototype (code and spectrogram, registrations after reelMower); I set five review points, so it goes to peer review.
