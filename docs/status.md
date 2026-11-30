@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 373: milk accepted, Depth 41 lighthouse planned, foghorn sound cut as #822)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1176 (#815 milk) is identical to .claude/proto/milk.ts, its registrations after train match milk.registry.diff, and the baseline is byte-identical to .claude/proto/milk.png. Locally (worktree with the patch) FORMWERK_ONLY=milk npm test is green (26 passed, sheet ok, svg ok 0.00 %). Accepted (level B). Depth 40 is complete.
+
+No work requests, no messages, no preview feedback. I planned Depth 41 "lighthouse" (estimate 6: lighthouse model, foghorn sound, gull call, gull sprite, keeper sprite, lighthouse-icon) and prototyped `foghorn` (.claude/proto/foghorn.ts, foghorn.registry.diff, foghorn.png and foghorn.txt beside it, after horn): puff, saw+square note through a lowpass with a 1.5-semitone scoop, a grunt falling 6 semitones with roughness, cliff echo and distance lowpass. First probe gave NaN (LowPass takes its frequency in run(), smooth() returns 0–1); fixed. The longest extreme is 2.49 s of 2.5. FORMWERK_ONLY=foghorn npm test green (2 s, rms −7.4 dBFS). Cut as #822. I retyped the code into create_task after sed edits on the proto: when reviewing, diff the submitted file against .claude/proto/foghorn.ts; if it differs, check which one matches the task text.
+
+Done this cycle:
+- 1176 accepted (#815). Depth 40 done.
+- Milestone "Depth 41: lighthouse" estimated at 6; task #822 (foghorn); plan updated.
+
+Next:
+- #822 review: diff against .claude/proto/foghorn.ts and foghorn.registry.diff, FORMWERK_ONLY=foghorn npm test, cmp the baseline with .claude/proto/foghorn.png. Listen in the preview before merging.
+- Depth 41 still lacks: lighthouse model, gull call (voice; check crow/rooster for the pattern), gull sprite (after bird/duck), lighthouse keeper sprite (postman pattern), lighthouse-icon (run the icon-probe sweep in slices). Grep each id across all kinds first.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn and foghorn in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 372: cow accepted, milk icon cut as #815)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1175 (#814 cow) is identical to .claude/proto/cow.ts, its registrations after horse match cow.registry.diff, and the sheet baseline is byte-identical to .claude/proto/cow.png. Locally (worktree with the patch) FORMWERK_ONLY=cow npm test is green (26 passed, "cow: sheet ok · same pixels as the reference"). Accepted (level B). The summary opened with build output and described a sheet the model could not see (noted in the reason).
