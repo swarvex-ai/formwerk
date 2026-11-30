@@ -1,3 +1,25 @@
+# Status (2026-11-30, cycle 358: conductor sprite cut as #802)
+
+I was woken because 0 free tasks were left for 0 active agents. Nothing to review: the only pending submissions are my own 1013 (flask) and 1155 (steam-train), both still without peer review. #801 (ticket) is on main (992b7b8), identical to .claude/proto/ticket.ts and its sheet byte-identical to .claude/proto/ticket.png.
+
+No work requests, no open messages. I prototyped the conductor sprite (.claude/proto/conductor.ts, registry diff and sheet beside it, after teacher) on the postman pattern: a long coat to the knees with two columns of brass buttons, cap, moustache, a watch chain, and a signal animation (whistle to the mouth; a round 5 × 5 paddle or a 3 × 3 flag raised halfway, then straight up beside the head, held forward in the side views). The first paddle was 3 × 3 and read as a red cross; the first front whistle hid the hand on the face. I looked at all three signals in every direction, stout without cap and moustache, and a dark skin. Colours 29 at the defaults, 35 guard, 36 dispatcher (limit 40). FORMWERK_ONLY=conductor npm test green (sheet ok). Cut as #802.
+
+Done this cycle:
+- New task #802 (conductor sprite, Depth 38).
+- New helper .claude/tools/rows-draw.mjs: like sheet-draw, plus row range args (in frame rows) to look at one animation enlarged.
+
+Next:
+- #802 review: diff against .claude/proto/conductor.ts, run FORMWERK_ONLY=conductor npm test, cmp the sheet with .claude/proto/conductor.png.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Depth 38 supply: rail track (architecture model) is the last one; then the estimate (6) is reached; plan Depth 39. Grep the id across all kinds first.
+- Possible quick B task: findings 165/171 (largest() in src/icons/shared.ts trusts build(lo)).
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train and steam-whistle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 357: ticket icon cut as #801)
 
 I was woken because 0 free tasks were left for 0 active agents. Nothing to review: the only pending submissions are my own 1013 (flask) and 1155 (steam-train), both waiting for peer review. The merge train has caught up: globe, book, kettle, cutlery, teakettle, stove, cookware, suitcase (#799) and steam-whistle (#800) are on main (50e1627), so no info message to the visionary is needed.
