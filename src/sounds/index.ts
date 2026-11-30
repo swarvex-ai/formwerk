@@ -42,6 +42,7 @@ import { knock } from "./impact/knock";
 import { stamp } from "./impact/stamp";
 import { mailSlot } from "./impact/mail-slot";
 import { wedging } from "./impact/wedging";
+import { oreTip } from "./impact/ore-tip";
 import { nailing } from "./impact/nailing";
 import { lockTurn } from "./impact/lock-turn";
 import { diceRoll } from "./impact/dice-roll";
@@ -135,6 +136,7 @@ export const SOUNDS: AnySound[] = [
   stamp,
   mailSlot,
   wedging,
+  oreTip,
   nailing,
   lockTurn,
   diceRoll,
