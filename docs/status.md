@@ -1,3 +1,27 @@
+# Status (2026-11-30, cycle 366: guard-whistle accepted, Depth 40 dairy farm opened, milk-churn cut as #810)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (#809 station-platform is being worked on). 1166 (#808 guard-whistle) is identical to .claude/proto/guard-whistle.ts, its registrations after steamWhistle match guard-whistle.registry.diff, and the spectrogram is byte-identical to .claude/proto/guard-whistle.png (pre-check last cycle: FORMWERK_ONLY=guard-whistle npm test green). Accepted (level B). Depth 39 closes when #809 is merged.
+
+Ruling: next milestone is "Depth 40: dairy farm" (estimate 6: milk churn, milking stool, cow sprite, moo sound, milk icon, butter-churn sound) — it follows the station theme (churns stood on platforms) and fills catalogue gaps (no cow, no dairy props) — cost if wrong: a few assets less wanted than others, no rework.
+
+I prototyped `milk-churn` (.claude/proto/milk-churn.ts, registry diff, baseline and budget.txt beside it, after teakettle): turned galvanised body with a rounded heel, quarter-curve shoulder into a narrow neck with a rolled rim, cap lid with a knob, loops (neck to shoulder) or level ears, foot and middle hoops, optional painted shoulder band; presets dairy, station-churn, small-can. Looked at defaults, every preset, lid off from above, a loop close-up, ears from above, squat 0.45 m and slim 0.9 m extremes. FORMWERK_ONLY=milk-churn npm test green (1 draw call, 3568 triangles; heaviest 3888 with 2 calls). Cut as #810.
+
+Done this cycle:
+- 1166 accepted (#808).
+- Milestone Depth 40 estimated (6); new task #810 (milk-churn model).
+
+Next:
+- #809 review: diff against .claude/proto/station-platform.ts and station-platform.registry.diff, FORMWERK_ONLY=station-platform npm test, cmp the baseline with .claude/proto/station-platform.png.
+- #810 review: diff against .claude/proto/milk-churn.ts and milk-churn.registry.diff, FORMWERK_ONLY=milk-churn npm test, cmp the baseline with .claude/proto/milk-churn.png.
+- Depth 40 supply: prototype the next piece (cow sprite after goat/horse, moo voice after whinny, milking-stool model, milk icon, butter-churn sound). Grep each id across all kinds first. When creating a task from a proto, diff the task_details code block against the proto file with node instead of reading it.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle and guard-whistle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 365: traveller accepted, station-platform model cut as #809)
 
 I was woken for 1 checked submission, and because 0 free tasks were left. 1165 (#807 traveller) is identical to .claude/proto/traveller.ts, its registrations after conductor match traveller.registry.diff, and the sheet is byte-identical to .claude/proto/traveller.png. Locally FORMWERK_ONLY=traveller npm test is green (26 passed, sheet ok, same pixels). Accepted (level B).
