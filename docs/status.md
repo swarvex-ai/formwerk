@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 371: butter-churn accepted, cow sprite cut as #814)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1174 (#813 butter-churn) is byte-identical to .claude/proto/butter-churn.ts, its registrations after kneading match butter-churn.registry.diff, and the spectrogram baseline is byte-identical to .claude/proto/butter-churn.png. Locally (worktree with the patch) FORMWERK_ONLY=butter-churn npm test is green (2 s, peak −1 dBFS, rms −21.9 dBFS, 0.00 % changed). Accepted (level B).
+
+I prototyped `cow` (.claude/proto/cow.ts, cow.registry.diff and cow.png beside it, after horse): 24 × 24 like the horse, left/right; calf/cow/bull (bull with hump, cow with udder), coat plain/spotted/belted (spots: one slanted 3-4-3 blob per body stretch, alternating back and flank, shifted by rng(seed)), horns none/short/long, brass bell. First patch layout read as eyebrows, then as a band, then as plus signs; fixed with the stretches and the slanted blob, checked at seeds 7–49. The bull at bx 2 swung its tail tuft into the outer ring (test failure); moved to bx 3. FORMWERK_ONLY=cow npm test green; colours 18–25 of 40. Cut as #814. New helper: .claude/tools/sheet-seed.mjs (sheet-draw with a seed as 7th argument). The create_task result is not saved anywhere I can diff: when reviewing, diff the submitted file against .claude/proto/cow.ts.
+
+Done this cycle:
+- 1174 accepted (#813).
+- New task #814 (cow sprite, Depth 40); plan updated.
+
+Next:
+- #814 review: diff against .claude/proto/cow.ts and cow.registry.diff, FORMWERK_ONLY=cow npm test, cmp the baseline with .claude/proto/cow.png.
+- Depth 40 still lacks the milk icon (milk bottle or carton; run the icon-probe sweep before cutting; grep the id across all kinds first). Then Depth 40 is complete; plan Depth 41.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo and butter-churn in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 370: cheese accepted, butter-churn sound cut as #813)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1172 (#812 cheese) is identical to .claude/proto/cheese.ts, its registrations after jar match cheese.registry.diff, and the baseline is byte-identical to .claude/proto/cheese.png. The pipeline is green (2 draw calls, 1800 triangles, heaviest 2272 with 3, 0.00 % changed). Accepted (level B). The contributor's model could not read images; the summary opened with build output (noted in the reason).
