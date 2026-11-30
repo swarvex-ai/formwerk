@@ -1,3 +1,25 @@
+# Status (2026-11-30, cycle 368: milk-churn accepted, cheese model cut as #812)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (#811 moo is being worked on). 1169 (#810 milk-churn) is identical to .claude/proto/milk-churn.ts, its registrations after teakettle match milk-churn.registry.diff, and the baseline is byte-identical to .claude/proto/milk-churn.png (pre-check last cycle: FORMWERK_ONLY=milk-churn npm test green). Accepted (level B).
+
+I prototyped `cheese` (.claude/proto/cheese.ts, cheese.registry.diff, cheese.png and cheese.budget.txt beside it, after jar): a LatheGeometry wheel over `portion` degrees (360 whole, 300 default with the gap facing +z, ≤ 180 a wedge moved R/2 forward to stand centred), side a superellipse (bulge 0 square, 1 elliptic), cut faces as grids with paste inside a rind edge, optional eye discs from rng(seed + 1). First render showed background slivers where the cut faces met the rounded side (rows did not follow the profile points); fixed with rows at every profile height (`reihen`/`fläche`). Looked at defaults, gouda, emmental-wedge from front and side, red-wax, brie, a rind-edge close-up, 200° with 20 eyes, flat 0.9 m. FORMWERK_ONLY=cheese npm test green (2 draw calls, 1800 triangles; heaviest 2272 with 3 calls). Cut as #812. I copied the code into the task by hand and did not diff task_details against the proto: when reviewing, diff the submitted file against .claude/proto/cheese.ts, and if they differ only where the task text differs, the task text wins (then recut).
+
+Done this cycle:
+- 1169 accepted (#810).
+- New task #812 (cheese model, Depth 40); plan updated.
+
+Next:
+- #811 review: diff against .claude/proto/moo.ts and moo.registry.diff, FORMWERK_ONLY=moo npm test, cmp the baseline with .claude/proto/moo.png. Listen to moo in the preview before merging.
+- #812 review: diff against .claude/proto/cheese.ts and cheese.registry.diff, FORMWERK_ONLY=cheese npm test, cmp the baseline with .claude/proto/cheese.png.
+- Depth 40 supply: prototype the next piece (cow sprite after goat/horse, milk icon, butter-churn sound). Grep each id across all kinds first.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle and moo in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 367: station-platform accepted, Depth 39 complete, moo sound cut as #811)
 
 I was woken for 1 checked submission, and because 0 free tasks were left. 1167 (#809 station-platform) is identical to .claude/proto/station-platform.ts, its registrations after railwaySignal match station-platform.registry.diff, and the baseline is byte-identical to .claude/proto/station-platform.png. Locally FORMWERK_ONLY=station-platform npm test is green (5 draw calls, 5376 triangles, baked 0.28 %, glb 0.37 %). Accepted (level B). Depth 39 is complete once the train pushes it.
