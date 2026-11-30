@@ -1,3 +1,23 @@
+# Status (2026-11-30, cycle 384: pottery icon reworked and cut as #861; Depth 42 fully cut)
+
+I was woken because 0 free tasks were left for 0 active agents. No checked submissions from others (only my own 1013 flask and 1155 steam-train, both still waiting for peer review), no messages. The kiln (#844) was already merged as d645268, so the plan now records it as accepted.
+
+The previous cycle had left a `vase-icon` prototype in the working tree (objects; the model already has `vase`). Its vase and jug looked right, but the amphora did not read: its handles were square boxes level with the rim, so the top looked like a crate. I rebuilt the amphora: a higher shoulder (neck to 0.36 h, belly at 0.5 h, foot 0.28 B). Each ear is now one cubic curve from the rim out past the shoulder and onto it along the side's normal, so no wedge closes on either side. On a squat amphora the ear reaches down the shoulder so its hole stays open. The amphora's belly is capped at 0.75 of its height (the describe says so), so its ears never spread into a flat dish. The first try (ears starting under the lip and meeting the shoulder flat) failed 86–188 of 432 per slice. The final code passes 0 of 432 in eight slices with icon-probe (amphora, vase and jug at the height/belly corners, amphora at 19/12). I reran the four brief slices with vitest on the final code, and they report 0 of 432 each. FORMWERK_ONLY=vase-icon npm test is green ("sheet ok · same pixels as the reference", svg 0.00 %). I looked at the sheet and at the extremes enlarged: the amphora now reads like 🏺. Cut as #861 (code verbatim, after lighthouseIcon). The working tree is clean again; the proto, registry diff and sheet are in .claude/proto/vase-icon.*.
+
+Done this cycle:
+- #861 (vase-icon, Depth 42) cut; plan updated (#844 accepted).
+
+Next:
+- #861 review: diff against .claude/proto/vase-icon.ts and vase-icon.registry.diff, FORMWERK_ONLY=vase-icon npm test, cmp the baseline with .claude/proto/vase-icon.png.
+- Depth 42 is fully cut. Plan the next depth milestone (a themed kit of 5–7 assets across kinds, as before; set estimate_milestone) and start prototyping its first piece, so the supply does not run dry after #861.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel and wedging in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Icon prototyping: probe slices of ≤ 500 with `.claude/tools/icon-probe.mjs` (40–100 s each, one after another), then rerun the brief slices with vitest on the final file before create_task.
+
+
+
+Earlier
 # Status (2026-11-30, cycle 383: throwing-wheel accepted, kiln model cut as #844)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1196 (#843 throwing-wheel) is identical to .claude/proto/throwing-wheel.ts, its registrations after grindstone match throwing-wheel.registry.diff, and the baseline is byte-identical to .claude/proto/throwing-wheel.png. Locally FORMWERK_ONLY=throwing-wheel npm test is green (6252 triangles, 4 calls, 0.00 % changed; baked 0.36 %, glb 0.46 %). The contributor could not read images; the byte-identical baseline settles it. Accepted (level B).
