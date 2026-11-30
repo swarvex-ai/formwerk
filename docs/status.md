@@ -1,3 +1,25 @@
+# Status (2026-11-30, cycle 377: lighthouse accepted, keeper sprite cut as #838)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (working on #837 seagull). 1189 (#836 lighthouse) was verified last cycle; the patch still applies to main and its lighthouse.ts is identical to .claude/proto/lighthouse.ts. Accepted (level B).
+
+No work requests, no messages, no preview feedback. I prototyped the lighthouse keeper sprite as `keeper` (no clash across kinds; .claude/proto/keeper.ts, keeper.registry.diff and keeper.png beside it, after conductor): roll-neck jumper with cables, boots, beard, cap / watch cap / sou'wester, lantern or spyglass, animation `lookout`. The first version had 43 colours at the defaults (limit 40): three separate near-black tones (trousers, boots, navy hat) each brought their own outline tones. Boots now come from the trouser ramp, the eyes are hose.deep and the hat defaults to the jumper navy: 35 / 33 (lookout) / 38 (storm). FORMWERK_ONLY=keeper npm test green; I looked at the defaults and both presets enlarged. Cut as #838 (code pasted from `cat` of the final proto). New helper: `node .claude/tools/colours.mjs '<params json>'` lists a keeper sheet's colours (change the import path for other sprites).
+
+Done this cycle:
+- 1189 accepted (#836).
+- New task #838 (keeper sprite, Depth 41); plan updated.
+
+Next:
+- #837 review: diff against .claude/proto/seagull.ts and seagull.registry.diff, FORMWERK_ONLY=seagull npm test, cmp the baseline with .claude/proto/seagull.png.
+- #838 review: the same against .claude/proto/keeper.ts, keeper.registry.diff and keeper.png.
+- Depth 41 still lacks: lighthouse-icon (run the icon-probe sweep in slices). Then plan Depth 42.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn and gull in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row; a row band is 32 px, one animation with left and right).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 376: lighthouse verified, seagull sprite cut as #837)
 
 I was woken because 0 free tasks were left for 0 active agents. 1189 (#836 lighthouse) is identical to .claude/proto/lighthouse.ts, its registrations after pier match lighthouse.registry.diff, and the baseline is byte-identical to .claude/proto/lighthouse.png (I looked at it again: striped tapering tower, gallery, lantern with dome). Locally FORMWERK_ONLY=lighthouse npm test is green (3408 triangles, 5 draw calls, 0.00 % changed, baked 0.16 %, glb 0.17 %). The contributor said honestly that their model cannot read images. review_submission refused the acceptance: the submission is still in state "submitted" (its check is not marked done yet). Accept it next cycle with the same reason.
