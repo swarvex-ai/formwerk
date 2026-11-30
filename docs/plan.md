@@ -670,7 +670,7 @@ Fully cut.
 | #794 | icon: cutlery (fork-knife, fork-spoon or knife-spoon side by side; 3 or 4 stroke tines spaced pen + 1.1 into a U, knife with a straight back into the handle, round tip and tapered foot, oval spoon bowl; code verbatim from .claude/proto/cutlery.ts; 0 of 6048 swept, three slices of 288 in the brief; after bread) | accepted (1150) |
 | #795 | model: teakettle (props, 2 draw calls; dome/drum/round body, straight spout or swan neck, whistle cap with tab, side-to-side bow or back handle; code verbatim from .claude/proto/teakettle.ts: 3072 triangles at the defaults, 3680 heaviest; after cauldron) | accepted (1151) |
 | #796 | model: stove (furniture, 4 draw calls; enamel body, cast hob with 1–4 raised cooking rings clear of the pipe collar, fire and ash doors, drop-down oven door (rig ovenDoor 0–90°, rail above its swing), legs or plinth, stovepipe 0–1.5 m; code verbatim from .claude/proto/stove.ts: 9128 triangles at the defaults, 11072 heaviest; after desk) | accepted (1152) |
-| #797 | sprite: cookware (items, 16 × 16; pan, saucepan or stockpot, stew, fried egg or lid; idle plus a 4-frame simmer with steam wisps, a bubble, spitting fat or a lifting lid; code verbatim from .claude/proto/cookware.ts; after candle) | open |
+| #797 | sprite: cookware (items, 16 × 16; pan, saucepan or stockpot, stew, fried egg or lid; idle plus a 4-frame simmer with steam wisps, a bubble, spitting fat or a lifting lid; code verbatim from .claude/proto/cookware.ts; after candle) | accepted (1154) |
 
 All 6 of Depth 37 are cut.
 
@@ -680,6 +680,7 @@ All 6 of Depth 37 are cut.
 |---|---|---|
 | #798 | sound: steam-train (ambience loop ≤ 10 s; 4 exhaust beats per wheel turn at speed/(π·wheel), 650 Hz puff + 2400 Hz hiss, length min(0.5/rate, 0.12)·(0.4 + 0.6·effort); bogie ta-tak every 18/v s, 2.5/v apart, or welded singing 1150 Hz; rumble 110 Hz; code verbatim from .claude/proto/steam-train.ts: 8 s, rms −19.5 dBFS; after reelMower) | open |
 | #799 | model: suitcase (props, 3 draw calls; upright case of two shells with a seam rim, handle between brass rings, two latches, 0–2 straps swept round front, top and back with buckles, optional corner caps, four studs; code verbatim from .claude/proto/suitcase.ts: 7804 triangles at the defaults and heaviest; after parcel) | open |
+| #800 | sound: steam-whistle (effects ≤ 2.5 s; 1–3 bells as a chord 1/1.19 or 1/1.26/1.5, 1–3 blasts sharing 0.8–2.25 s with 0.12 s gaps, 3.2 kHz hiss before and after, note rises 2.5 semitones in 0.14 s and sags 0.8 at the end; code verbatim from .claude/proto/steam-whistle.ts: 1.83 s, rms −10.6 dBFS; after schoolBell) | open |
 
 Still to prototype: rail track (architecture model), conductor sprite, a train or ticket icon, a whistle sound.
 

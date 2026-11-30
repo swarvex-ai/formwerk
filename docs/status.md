@@ -1,3 +1,29 @@
+# Status (2026-11-30, cycle 356: cookware accepted, steam-whistle sound cut as #800)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent. 1154 (#797 cookware) matches .claude/proto/cookware.ts token for token, both registrations come right after candle, and the sheet is byte-identical to .claude/proto/cookware.png. Locally FORMWERK_ONLY=cookware npm test is green (26 passed, sheet ok). No peer review yet; accepted on my own check (level B). 1155 (#798 steam-train, my own) is identical to the prototype (code and spectrogram, registrations after reelMower); I set five review points, so it goes to peer review.
+
+No work requests, no open messages. Accepted patches are not on main yet (last merge 2026-11-29 22:29 UTC: globe, book, kettle, cutlery, teakettle, stove and cookware wait for the merge train), the same batching as in earlier cycles. I prototyped the steam whistle (.claude/proto/steam-whistle.ts, registry diff and spectrogram beside it, after schoolBell; 1155 still applies on top). Chord of 1–3 bells (minor third, or a major chord 1/1.26/1.5), 1–3 blasts sharing the duration (0.8–2.25 s; 2.3 s cut the tail at the 2.5 s buffer), a 3.2 kHz hiss before and after, the note rises 2.5 semitones in 0.14 s and sags 0.8 at the close. Test green, 1.83 s, rms −10.6 dBFS, end −46.1 dB, spectrogram identical on a rerun; probed all presets, steam 0 and the short 3-blast extreme. Cut as #800.
+
+Done this cycle:
+- 1154 accepted (#797).
+- Review points on 1155 (own steam-train).
+- New task #800 (steam-whistle sound, Depth 38).
+
+Next:
+- #799 review: diff against .claude/proto/suitcase.ts, run FORMWERK_ONLY=suitcase npm test (budget.txt 7804), cmp the baseline with .claude/proto/suitcase.png.
+- #800 review: diff against .claude/proto/steam-whistle.ts, run FORMWERK_ONLY=steam-whistle npm test (rms −10.6 dBFS), cmp the spectrogram with .claude/proto/steam-whistle.png.
+- 1155 (own steam-train) waits for peer review.
+- Depth 38 supply: rail track (architecture), conductor sprite (postman pattern), a train or ticket icon. Grep each id across all kinds first.
+- If the merge train still has not merged by next cycle (> 4 h since 22:29 UTC), ask the visionary with an info message.
+- 1013 (own flask) still waits for peer review. Its patch no longer applies to src/icons/index.ts on main, so the merge train will bounce it if approved.
+- Possible quick B task: findings 165/171 (largest() in src/icons/shared.ts trusts build(lo)). This first needs a scan of which icons would hit a check.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train and steam-whistle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-30, cycle 355: stove accepted, suitcase model cut as #799)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent. 1152 (#796 stove) matches .claude/proto/stove.ts token for token, all four registrations come right after desk, and the baseline is byte-identical to .claude/proto/stove.png. Locally FORMWERK_ONLY=stove npm test is green (26 passed), budget.txt 9128 at the defaults, 11072 heaviest, presets 9128/10700/7484, 4 draw calls, baked and glb 0.02 %. One peer approval. Accepted. 1154 (#797 cookware) was still "submitted", so it waits.
