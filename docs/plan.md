@@ -690,9 +690,11 @@ All 6 of Depth 37 are cut.
 | Task | What | State |
 |---|---|---|
 | #804 | model: buffer-stop (architecture, 4 draw calls; short straight track at the rail track sizes, red headstock facing −x at 0.4–1.1 m above the rail top, two, centre or no turned buffers, rail frame or crosswise sleeper stack; code verbatim from .claude/proto/buffer-stop.ts: 3216 triangles, heaviest 12372; after forge) | accepted (1162) |
-| #805 | model: railway-signal (architecture, 4–6 draw calls; lattice, timber or tube post 3–8 m, red home arm rising 45° (rig arm) with spectacle and lamp, optional yellow fishtail distant arm (rig distant), ladder; code verbatim from .claude/proto/railway-signal.ts: 2188 triangles, heaviest 3480; after railTrack) | open |
+| #805 | model: railway-signal (architecture, 4–6 draw calls; lattice, timber or tube post 3–8 m, red home arm rising 45° (rig arm) with spectacle and lamp, optional yellow fishtail distant arm (rig distant), ladder; code verbatim from .claude/proto/railway-signal.ts: 2188 triangles, heaviest 3480; after railTrack) | accepted (1163) |
+| #806 | icon: train (objects; front view, rounded body, solid windscreen one or split, two headlights, slanted rails; params width, roof, windows, track; code verbatim from .claude/proto/train.ts, sweep 0 of 7056; after ticket) | submitted (1164) |
+| #807 | sprite: traveller (characters; long coat, bowler/cloche/none, suitcase/carpet bag/none, scarf; idle, walk, wave; code verbatim from .claude/proto/traveller.ts, colours 35/36 of 40; after conductor) | open |
 
-Still to prototype: platform piece, signal, passenger sprite, station sound, train icon.
+Still to prototype: platform piece, station sound.
 
 ## Next (lead, level D, not cut yet)
 

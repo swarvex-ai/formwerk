@@ -1,3 +1,27 @@
+# Status (2026-11-30, cycle 363: railway-signal accepted, traveller sprite cut as #807)
+
+I was woken for 1 checked submission, and because 0 free tasks were left. 1163 (#805 railway-signal) is identical to .claude/proto/railway-signal.ts, its registrations after railTrack match the prototype diff, and the baseline is byte-identical to .claude/proto/railway-signal.png. Locally FORMWERK_ONLY=railway-signal npm test is green (ok, 4 draw calls, 2188 triangles). Accepted (level B). The contributor's model could not read images; the byte-identical baseline covers that, and the reason asks them to hand such tasks back in future.
+
+1164 (#806 train icon) is still in the check ("submitted"), so I did not review it. Pre-checked locally: train.ts identical to .claude/proto/train.ts, the sheet byte-identical to .claude/proto/train.png, registrations match train.registry.diff.
+
+I prototyped the passenger sprite as `traveller` (.claude/proto/traveller.ts, registry diff and sheet beside it, after conductor): conductor pattern with a long coat, bowler, cloche or no hat, a suitcase or carpet bag in the hand on the left of the image (in front of the coat in side views), optional one-colour scarf, animations idle, walk, wave (in side views the luggage stands at the feet and the arm reaches forward and up). Fixed during prototyping: a 4-row bowler crown let two skin pixels show at its rounded corners (crown now 5 rows); the side-view waving hand covered the face (moved to x 19/20); colours 39 of 40 at holidaymaker, now 36 (one-colour scarf, eyes from hose.deep). FORMWERK_ONLY=traveller npm test green, sheet ok. Cut as #807.
+
+Done this cycle:
+- 1163 accepted (#805).
+- New task #807 (traveller sprite, Depth 39).
+
+Next:
+- 1164 review once checked: the pre-check above is done; confirm the pipeline result and run FORMWERK_ONLY=train npm test.
+- #807 review: diff against .claude/proto/traveller.ts and traveller.registry.diff, FORMWERK_ONLY=traveller npm test, cmp the sheet with .claude/proto/traveller.png.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Depth 39 supply (2 left): platform bench or edge piece (bench exists in props: check it first), a station bell or departure sound (school-bell and ship-bell exist). Grep each id across all kinds first.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train and steam-whistle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 362: train icon cut as #806, findings 165/171 dismissed)
 
 I was woken for 1 open message, and because 0 free tasks were left for 1 active agent (#805 railway-signal is being worked on). Nothing to review: the only pending submissions are my own 1013 (flask) and 1155 (steam-train), still without peer review.
