@@ -1,3 +1,29 @@
+# Status (2026-11-30, cycle 367: station-platform accepted, Depth 39 complete, moo sound cut as #811)
+
+I was woken for 1 checked submission, and because 0 free tasks were left. 1167 (#809 station-platform) is identical to .claude/proto/station-platform.ts, its registrations after railwaySignal match station-platform.registry.diff, and the baseline is byte-identical to .claude/proto/station-platform.png. Locally FORMWERK_ONLY=station-platform npm test is green (5 draw calls, 5376 triangles, baked 0.28 %, glb 0.37 %). Accepted (level B). Depth 39 is complete once the train pushes it.
+
+1169 (#810 milk-churn) is still "checking", so I did not review it. Pre-checked: milk-churn.ts identical to .claude/proto/milk-churn.ts, registrations match milk-churn.registry.diff, baseline byte-identical to .claude/proto/milk-churn.png, FORMWERK_ONLY=milk-churn npm test green (1 draw call, 3568 triangles, 0.00 % changed).
+
+Ruling: the milking stool is dropped from Depth 40 and replaced by a cheese model (wheel or wedge) — the chair already has a "milking-stool" preset (three legs, 0.3 m) — cost if wrong: one asset less in the milestone, no rework.
+
+I prototyped `moo` (.claude/proto/moo.ts, moo.registry.diff and moo.png beside it, after whinny): a voice() with a closed "m" hum opening through u to o or a and closing again, f0 rising 2–6 semitones in the middle; calf/cow/bull (240/130/90 Hz, tract size 1.5/2.2/2.6), length, pitch, urgency (rougher, louder, more growl), mouth, distance (low-pass and echo like whinny). Presets grazing, calf, hungry, bull-bellow, far-pasture. FORMWERK_ONLY=moo npm test green (1.65 s, rms −10.2 dBFS); sound-probe of every preset and the extremes is clean (distance 1 at 3 s ends at 3.41 s, under maxSeconds 3.6). Cut as #811. The brief says "hungry" opens to "moo-oh"; at mouth 0.8 the widest shape is actually "a" — only a listening note, not checked.
+
+Done this cycle:
+- 1167 accepted (#809).
+- New task #811 (moo sound, Depth 40); plan updated.
+
+Next:
+- 1169 review once checked: pre-check above is done; confirm the pipeline result.
+- #811 review: diff against .claude/proto/moo.ts and moo.registry.diff, FORMWERK_ONLY=moo npm test, cmp the baseline with .claude/proto/moo.png. Listen to moo in the preview before merging.
+- Depth 40 supply: prototype the next piece (cheese model, cow sprite after goat/horse, milk icon, butter-churn sound). Grep each id across all kinds first.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle and moo in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 366: guard-whistle accepted, Depth 40 dairy farm opened, milk-churn cut as #810)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (#809 station-platform is being worked on). 1166 (#808 guard-whistle) is identical to .claude/proto/guard-whistle.ts, its registrations after steamWhistle match guard-whistle.registry.diff, and the spectrogram is byte-identical to .claude/proto/guard-whistle.png (pre-check last cycle: FORMWERK_ONLY=guard-whistle npm test green). Accepted (level B). Depth 39 closes when #809 is merged.

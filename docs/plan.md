@@ -694,17 +694,18 @@ All 6 of Depth 37 are cut.
 | #806 | icon: train (objects; front view, rounded body, solid windscreen one or split, two headlights, slanted rails; params width, roof, windows, track; code verbatim from .claude/proto/train.ts, sweep 0 of 7056; after ticket) | accepted (1164) |
 | #807 | sprite: traveller (characters; long coat, bowler/cloche/none, suitcase/carpet bag/none, scarf; idle, walk, wave; code verbatim from .claude/proto/traveller.ts, colours 35/36 of 40; after conductor) | accepted (1165) |
 | #808 | sound: guard-whistle (effects; pea whistle, sine with weak octave, trill flutter, breath, one to three blasts; presets guard, referee, police; code verbatim from .claude/proto/guard-whistle.ts, 1.18 s; after steamWhistle) | accepted (1166) |
-| #809 | model: station-platform (architecture, 4–5 draw calls; brick/ashlar/concrete face wall, overhanging coping, warning line, slabs/asphalt/boards; code verbatim from .claude/proto/station-platform.ts: 5376 triangles, heaviest 24504; after railwaySignal) | open |
+| #809 | model: station-platform (architecture, 4–5 draw calls; brick/ashlar/concrete face wall, overhanging coping, warning line, slabs/asphalt/boards; code verbatim from .claude/proto/station-platform.ts: 5376 triangles, heaviest 24504; after railwaySignal) | accepted (1167) |
 
-All six tasks cut; the milestone closes when #809 is merged.
+All six tasks accepted; the milestone closes when the merge train has pushed #809.
 
 ### Depth 40: dairy farm (estimate 6)
 
-Planned: milk churn, milking stool, cow sprite, moo sound, milk icon, butter-churn sound. Grep each id across all kinds before cutting.
+Planned: milk churn, cheese (wheel or wedge, replaces the milking stool: the chair already has a milking-stool preset), cow sprite, moo sound, milk icon, butter-churn sound. Grep each id across all kinds before cutting.
 
 | Task | What | State |
 |---|---|---|
 | #810 | model: milk-churn (props, 1–2 draw calls; turned body with heel, quarter-curve shoulder, neck with rolled rim, cap lid with knob, loops or ears, foot and middle hoops, optional paint band; code verbatim from .claude/proto/milk-churn.ts: 3568 triangles, heaviest 3888; after teakettle) | open |
+| #811 | sound: moo (voice; calf/cow/bull, length, pitch, urgency, mouth, distance; code verbatim from .claude/proto/moo.ts: 1.65 s, rms −10.2 dBFS, loudest 117→164→117 Hz; after whinny) | open |
 
 ## Next (lead, level D, not cut yet)
 
