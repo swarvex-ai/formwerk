@@ -66,6 +66,7 @@ import { wolf } from "./creatures/wolf";
 import { dog } from "./creatures/dog";
 import { deer } from "./creatures/deer";
 import { horse } from "./creatures/horse";
+import { cow } from "./creatures/cow";
 import { duck } from "./creatures/duck";
 import { snail } from "./creatures/snail";
 import { moth } from "./creatures/moth";
@@ -110,6 +111,7 @@ export const SPRITES: AnySprite[] = [
   dog,
   deer,
   horse,
+  cow,
   duck,
   snail,
   moth,
