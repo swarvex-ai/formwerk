@@ -31,6 +31,7 @@ import { sofa } from "./furniture/sofa";
 import { wardrobe } from "./furniture/wardrobe";
 import { longcaseClock } from "./furniture/longcase-clock";
 import { desk } from "./furniture/desk";
+import { stove } from "./furniture/stove";
 import { door } from "./architecture/door";
 import { windowAsset } from "./architecture/window";
 import { bush } from "./nature/bush";
@@ -111,6 +112,7 @@ export const ASSETS: AnyAsset[] = [
   wardrobe,
   longcaseClock,
   desk,
+  stove,
   stairs,
   fence,
   hitchingPost,
