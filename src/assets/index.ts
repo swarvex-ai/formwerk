@@ -99,6 +99,7 @@ import { scales } from "./props/scales";
 import { grindstone } from "./props/grindstone";
 import { cauldron } from "./props/cauldron";
 import { teakettle } from "./props/teakettle";
+import { milkChurn } from "./props/milk-churn";
 import { scarecrow } from "./props/scarecrow";
 import { coffin } from "./props/coffin";
 import { sack } from "./props/sack";
@@ -202,6 +203,7 @@ export const ASSETS: AnyAsset[] = [
   grindstone,
   cauldron,
   teakettle,
+  milkChurn,
   scarecrow,
   coffin,
   sack,
