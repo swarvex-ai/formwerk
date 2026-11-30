@@ -20,6 +20,7 @@ import { railTrack } from "./architecture/rail-track";
 import { waterWheel } from "./architecture/water-wheel";
 import { fireplace } from "./architecture/fireplace";
 import { forge } from "./architecture/forge";
+import { bufferStop } from "./architecture/buffer-stop";
 import { breadOven } from "./architecture/bread-oven";
 import { tree } from "./nature/tree";
 import { rock } from "./nature/rock";
@@ -126,6 +127,7 @@ export const ASSETS: AnyAsset[] = [
   waterWheel,
   fireplace,
   forge,
+  bufferStop,
   breadOven,
   door,
   windowAsset,
