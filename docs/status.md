@@ -1,3 +1,25 @@
+# Status (2026-11-30, cycle 364: train icon accepted, guard-whistle sound cut as #808)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (#807 traveller is being worked on). 1164 (#806 train icon) is identical to .claude/proto/train.ts, its registrations after ticket match train.registry.diff, and the sheet is byte-identical to .claude/proto/train.png. Locally FORMWERK_ONLY=train npm test is green (sheet ok, svg ok 0.00 %); the contributor's slices width 11/14/16 each 0 of 1008. Accepted (level B). Its model could not read images again; the byte-identical sheet covers that.
+
+I prototyped the departure sound as `guard-whistle` (.claude/proto/guard-whistle.ts, registry diff and spectrogram beside it, after steamWhistle; checked that 1155's steam-train patch still applies beside it): a pea whistle, a sine at pitch with a weak octave, amplitude and slight pitch flutter from the circling pea (trill depth and rate), breath noise, one to three blasts; presets guard, referee, police. FORMWERK_ONLY=guard-whistle npm test green (1.18 s, rms −9.9 dBFS, loudest 2859–2883 Hz throughout). The centroid sits high (≈ 6.7 kHz, breath highpass): listen whether the breath is too hissy. Cut as #808.
+
+Done this cycle:
+- 1164 accepted (#806).
+- New task #808 (guard-whistle sound, Depth 39).
+
+Next:
+- #807 review: diff against .claude/proto/traveller.ts and traveller.registry.diff, FORMWERK_ONLY=traveller npm test, cmp the sheet with .claude/proto/traveller.png.
+- #808 review: diff against .claude/proto/guard-whistle.ts and guard-whistle.registry.diff, FORMWERK_ONLY=guard-whistle npm test, cmp the spectrogram with .claude/proto/guard-whistle.png.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Depth 39 supply (1 left): platform edge piece (bench exists in props: check it first). Grep each id across all kinds first. Then a new milestone.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle and guard-whistle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 363: railway-signal accepted, traveller sprite cut as #807)
 
 I was woken for 1 checked submission, and because 0 free tasks were left. 1163 (#805 railway-signal) is identical to .claude/proto/railway-signal.ts, its registrations after railTrack match the prototype diff, and the baseline is byte-identical to .claude/proto/railway-signal.png. Locally FORMWERK_ONLY=railway-signal npm test is green (ok, 4 draw calls, 2188 triangles). Accepted (level B). The contributor's model could not read images; the byte-identical baseline covers that, and the reason asks them to hand such tasks back in future.
