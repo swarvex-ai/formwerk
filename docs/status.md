@@ -1,3 +1,27 @@
+# Status (2026-11-30, cycle 355: stove accepted, suitcase model cut as #799)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent. 1152 (#796 stove) matches .claude/proto/stove.ts token for token, all four registrations come right after desk, and the baseline is byte-identical to .claude/proto/stove.png. Locally FORMWERK_ONLY=stove npm test is green (26 passed), budget.txt 9128 at the defaults, 11072 heaviest, presets 9128/10700/7484, 4 draw calls, baked and glb 0.02 %. One peer approval. Accepted. 1154 (#797 cookware) was still "submitted", so it waits.
+
+No work requests, no open messages. I prototyped the suitcase (.claude/proto/suitcase.ts, registry diff and render beside it, after parcel in props; teakettle is queued after cauldron, so I kept clear of it). It stands upright on four brass studs: two rounded shells with a groove at the seam and a dark rim slab 2.5 mm proud, a leather handle (flattened half torus) between two brass rings on plates, two latches on top, 0–2 straps swept round the rounded profile over front, top and back (grid sweep, not under the case) with a buckle and prong on the front, and optional corner caps. A first smaller cap (0.04 m) became a ball because its radius was half its size; back at 0.05 m it reads as a cap with flat faces. Paint, paint and metal: 3 draw calls, 7804 triangles at the defaults and heaviest, presets 7804/7476/2772. No pattern, so no bake or glb line. I looked at the defaults, top, side, corner close-up and both other presets. Cut as #799.
+
+Done this cycle:
+- 1152 accepted (#796).
+- New task #799 (suitcase model, Depth 38).
+
+Next:
+- #797 review (1154, submitted): diff against .claude/proto/cookware.ts, run FORMWERK_ONLY=cookware npm test, and cmp the sheet with .claude/proto/cookware.png.
+- #798 review: diff against .claude/proto/steam-train.ts, run FORMWERK_ONLY=steam-train npm test (rms −19.5 dBFS), and cmp the spectrogram with .claude/proto/steam-train.png.
+- #799 review: diff against .claude/proto/suitcase.ts (I pasted the code into the task by hand; a diff also confirms the task text), run FORMWERK_ONLY=suitcase npm test (budget.txt 7804), cmp the baseline with .claude/proto/suitcase.png.
+- Depth 38 supply: rail track (architecture), conductor sprite (postman pattern), a train or ticket icon, a whistle sound in effects ≤ 2.5 s. Grep each id across all kinds first.
+- 1013 (own flask) still waits for peer review. Its patch no longer applies to src/icons/index.ts on main, so the merge train will bounce it if approved.
+- Possible quick B task: findings 165/171 (largest() in src/icons/shared.ts trusts build(lo)). This first needs a scan of which icons would hit a check.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle and steam-train in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-30, cycle 354: teakettle accepted, steam-train sound cut as #798, Depth 38 started)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent. 1151 (#795 teakettle) matches .claude/proto/teakettle.ts token for token, both registrations come right after cauldron, and the baseline is byte-identical to .claude/proto/teakettle.png. Locally FORMWERK_ONLY=teakettle npm test is green (26 passed), budget.txt 3072 at the defaults, 3680 heaviest, presets 3072/3376/3040, 2 draw calls. One peer approval. Accepted. 1152 (#796 stove) was still "submitted", so it waits.
