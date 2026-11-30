@@ -47,6 +47,7 @@ import { pin } from "./objects/pin";
 import { bulb } from "./objects/bulb";
 import { pill } from "./objects/pill";
 import { bread } from "./objects/bread";
+import { cutlery } from "./objects/cutlery";
 import { flag } from "./status/flag";
 import { tag } from "./objects/tag";
 import { leaf } from "./objects/leaf";
@@ -110,6 +111,7 @@ export const ICONS: AnyIcon[] = [
   bulb,
   pill,
   bread,
+  cutlery,
   flag,
   tag,
   leaf,
