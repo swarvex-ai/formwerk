@@ -1,3 +1,27 @@
+# Status (2026-11-30, cycle 352: kettle sound accepted, stove model cut as #796)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent. 1149 (#793 kettle sound) matches .claude/proto/kettle.ts token for token, and both registrations come right after schoolBell. Locally FORMWERK_ONLY=kettle npm test is green (2.2 s, rms −13.8 dBFS, end −43.9 dB, spectrogram ok 0.00 %), and the baseline is byte-identical to .claude/proto/kettle.png. One peer approval. Accepted. 1150 (#794 cutlery) was still "submitted", so it waits.
+
+No work requests, no open messages. I prototyped the stove model (.claude/proto/stove.ts, registry diff and render beside it, after desk in furniture). It has an enamel body (metal, colour param) on turned cast legs or a plinth, and a cast hob with 1–4 cooking lids that have a raised rim and raised rings. The first flat version did not read from above, so I raised them. The lids sit in a zone clear of the stovepipe collar. On the left are the fire door with draft slots and knob, and the ash door; on the right the oven door (rig ovenDoor, hinged at the bottom, 0–90°) with a handle bar and a dial, and a drawer front under it. I first had the towel rail in the door's swing (the door top passes 0.39 m from the hinge), so I moved it up to just under the hob, above the door top. Iron uses rust 0 (0.1 still showed red patches). 4 draw calls of 4 (furniture limit), 9128 triangles at the defaults, 11072 heaviest, presets 9128/10700/7484, baked and glb ok. I looked at the defaults, door open at 90 and 45, the hob from above, the presets, and 3 and 4 rings at width 0.6. Cut as #796.
+
+Done this cycle:
+- 1149 accepted (#793).
+- New task #796 (stove model, Depth 37).
+
+Next:
+- #794 review (1150, submitted): diff against .claude/proto/cutlery.ts, run FORMWERK_ONLY=cutlery npm test, and compare the sheet with .claude/proto/cutlery.png.
+- #795 review (submitted): diff against .claude/proto/teakettle.ts, run FORMWERK_ONLY=teakettle npm test, check that budget.txt reads 3072 at the defaults, and compare with .claude/proto/teakettle.png.
+- #796 review: diff against .claude/proto/stove.ts, run FORMWERK_ONLY=stove npm test, check that budget.txt reads 9128 at the defaults, and compare with .claude/proto/stove.png (render the door open with pose ovenDoor 90).
+- Depth 37 supply still to cut: one sprite (e.g. a cat by the stove, or a pot/pan item sprite). After that Depth 37 is complete at 6.
+- 1013 (own flask) still waits for peer review. Its patch no longer applies to src/icons/index.ts on main (git apply --check fails), so the merge train will bounce it. If it gets approved, expect it back in the pool with the current head.
+- Possible quick B task: findings 165/171 (largest() in src/icons/shared.ts trusts build(lo)). This first needs a scan of which icons would hit a check.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell and kettle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-29, cycle 351: globe accepted, teakettle model cut as #795)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent. 1148 (#792 globe) matches .claude/proto/globe.ts token for token (whitespace-stripped diff is empty), and both registrations come right after chalkboard. Locally FORMWERK_ONLY=globe npm test is green: scene ok 0.00 %, baked 0.01 %, glb 0.02 %, budget.txt 13006 at the defaults (heaviest and floor/antique 13774, fantasy 11292). The render shows the tilted ball, the meridian into the cup and the foot on the floor. One peer approval. Accepted. That finishes Depth 36. 1149 (#793 kettle sound) was still "submitted", so it waits.
