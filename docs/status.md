@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 375: gull accepted, lighthouse model cut as #836)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1183 (#835 gull) is identical to .claude/proto/gull.ts, its registrations after crow match gull.registry.diff, and the spectrogram baseline is byte-identical to .claude/proto/gull.png. Locally (worktree with the patch) FORMWERK_ONLY=gull npm test is green (1.573 s, rms −12 dBFS, 0.00 % changed). Accepted (level B).
+
+No work requests, no messages, no preview feedback. I prototyped `lighthouse` (.claude/proto/lighthouse.ts, lighthouse.registry.diff, lighthouse.png and lighthouse.budget.txt beside it, after pier) and looked at the defaults, all presets, the lantern close up (lens at 0° and 90°) and the 30 m / 1.5 m / taper 0.45 extreme. Two fixes after looking: an opaque plastic glazing hid the light (removed; astragals and a middle bar only), and the lantern base wall as a lathe rendered as a smooth black bowl (now a CylinderGeometry with crisp caps). FORMWERK_ONLY=lighthouse npm test green: 3408 triangles, 5 draw calls, baked 0.16 %, glb 0.17 %. Cut as #836 (code pasted from `cat` of the final proto; budget 4500/5).
+
+Done this cycle:
+- 1183 accepted (#835).
+- New task #836 (lighthouse model, Depth 41); plan updated.
+
+Next:
+- #836 review: diff against .claude/proto/lighthouse.ts and lighthouse.registry.diff, FORMWERK_ONLY=lighthouse npm test, compare the baseline with .claude/proto/lighthouse.png (a model baseline may differ by a few pixels; check "0.00 % changed" against the proto image instead of cmp).
+- Depth 41 still lacks: gull sprite (after bird/duck; the id cannot be `gull`, use `seagull`), lighthouse keeper sprite (postman pattern), lighthouse-icon (run the icon-probe sweep in slices). Grep each id across all kinds first.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn and gull in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 374: foghorn accepted, gull call cut as #835)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1179 (#822 foghorn) is identical to .claude/proto/foghorn.ts, its registrations after horn match foghorn.registry.diff, and the spectrogram baseline is byte-identical to .claude/proto/foghorn.png. Locally (worktree with the patch) FORMWERK_ONLY=foghorn npm test is green (1.999 s, rms −7.4 dBFS, 0.00 % changed). Accepted (level B); the summary answered all five checkpoints with quoted lines.
