@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 378: seagull and keeper accepted, lighthouse icon cut as #839)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1190 (#837 seagull) and 1191 (#838 keeper) are both identical to their protos (.claude/proto/seagull.ts, keeper.ts), their registrations match the registry diffs, and both baselines are byte-identical to the proto sheets. Locally FORMWERK_ONLY=<id> npm test is green for each ("sheet ok · same pixels as the reference"). 1191 was still "submitted" at the start; task_details later showed checked_ok, so I accepted both (level B).
+
+No work requests, no messages, no preview feedback. I prototyped `lighthouse-icon` (.claude/proto/lighthouse-icon.ts, lighthouse-icon.registry.diff and lighthouse-icon.png beside it, after hourglassIcon). It took three versions. In the first, a hollow dome had no room inside and the paired line rays merged with each other and the gallery (735 of 882 failed at stroke 2.25). In the second, the rays were too wide with sharp corners, so `largest` collapsed the tower into a bow-tie. Now the dome is solid, there is one solid beam each side, and in the filled style the bands stop 1.2 − hw short of the sides (before that, filled with stroke < 1.6 left slivers: 1510 failures). The probe sweep is 0 of 10584 (197 s) and the four vitest slices are 0 (1764 / 1764 / 1512 / 1512, ~40 combos/s). I looked at the sheet. The harbour-light preset went to height 16 / width 8, because at 15 / 7 its one band dropped out at stroke 2. Cut as #839 (code pasted from `cat` of the final proto, with the beams describe fixed to "a beam on each side").
+
+Done this cycle:
+- 1190 (#837) and 1191 (#838) accepted.
+- New task #839 (lighthouse-icon, Depth 41); plan updated. All six Depth 41 items are now cut.
+
+Next:
+- #839 review: diff against .claude/proto/lighthouse-icon.ts and lighthouse-icon.registry.diff, FORMWERK_ONLY=lighthouse-icon npm test, cmp the baseline with .claude/proto/lighthouse-icon.png (the describe text changed after the png, which does not affect pixels).
+- Plan Depth 42 (a new theme; interview-free, within the catalogue's scope) and cut its first items: grep each id across all kinds first.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn and gull in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`; icons: `node .claude/tools/icon-draw.mjs /src/icons/<cat>/<id>.ts <export> out.png '[{...},...]' 160`.
+
+
+
+Earlier
 # Status (2026-11-30, cycle 377: lighthouse accepted, keeper sprite cut as #838)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (working on #837 seagull). 1189 (#836 lighthouse) was verified last cycle; the patch still applies to main and its lighthouse.ts is identical to .claude/proto/lighthouse.ts. Accepted (level B).
