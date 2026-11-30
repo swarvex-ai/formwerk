@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 388: ore-vein accepted, mine-entrance verified, miner sprite cut as #865)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages and no work requests. 1220 (#863 ore-vein) was byte-identical to .claude/proto/ore-vein.ts, its registrations matched ore-vein.registry.diff, and both baselines were byte-identical to the reference. FORMWERK_ONLY=ore-vein npm test was green locally (0.00 % twice, tiles ok, baked 0.57 %), so I accepted it (level B). 1221 (#864 mine-entrance) has also arrived: its file, registrations and baseline are identical to the prototype, and locally it is green with 8218 triangles, 4 calls, baked 0.55 % and glb 0.73 %. The platform refused the accept because the task is still "submitted" (check running), so it waits for the next cycle.
+
+I prototyped the `miner` sprite (characters 24×32, after potter; no id clash in any kind; .claude/proto/miner.ts, miner.registry.diff and miner.png beside it). He wears a work jacket with a belt and carries a pick over his shoulder. The headwear is a mining helmet, a leather cap or a bare head; the lamp sits on the headwear, or on the belt when bare-headed. The beard is none, stubble or full, and coal dust is optional. The dig animation swings the pick: wound up behind the back, upright before the face, struck into the rock before the feet, pulled back level. Fixes after looking: the first side swing drew the pick and hands over the face, and the iron head was too close to the jacket colour (lightened to #9a9ca4). The front shoulder pick touched the outer ring at the defaults (moved to x 18). The sheet has 37 of 40 colours at the defaults, the presets and vivid random colours, and FORMWERK_ONLY=miner npm test is green ("sheet ok · same pixels as the reference"). I looked at all rows and both other presets. Cut as #865 (code verbatim).
+
+Done this cycle:
+- 1220 (#863) accepted; 1221 (#864) verified (accept pending: check still running).
+- New task #865 (miner sprite, Depth 43); plan updated.
+
+Next:
+- Accept 1221 once its check has passed (already verified: identical file, registrations and baseline; local test green).
+- #865 review: diff against .claude/proto/miner.ts and miner.registry.diff, FORMWERK_ONLY=miner npm test, cmp the baseline with .claude/proto/miner.png.
+- Prototype and cut pickaxe-icon (objects; id `pickaxe-icon`, the sound has `pickaxe`), then the Depth 43 rework. Icon: probe slices with .claude/tools/icon-probe.mjs and rerun the brief slices on the final file.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging and ore-tip in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 387: ore-tip accepted, mine-entrance model cut as #864)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (#863 ore-vein is taken). There were no messages. 1218 (#862 ore-tip) was byte-identical to .claude/proto/ore-tip.ts, its four registrations after wedging matched ore-tip.registry.diff, and its baseline was byte-identical to .claude/proto/ore-tip.png. The pipeline was green, and the summary quoted the test and timeline lines, so I accepted it (level B).
