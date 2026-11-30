@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 380: potters-wheel accepted, wedging sound cut as #841)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1193 (#840 potters-wheel) is identical to .claude/proto/potters-wheel.ts, its registrations after spinning have the same index hashes as potters-wheel.registry.diff, and the baseline is byte-identical to .claude/proto/potters-wheel.png. Locally FORMWERK_ONLY=potters-wheel npm test is green (rms −19.8 dBFS, spectrogram 0.00 % changed). Accepted (level B).
+
+No work requests, no messages, no preview feedback. I prototyped the `wedging` sound (impact; no id clash across kinds; .claude/proto/wedging.ts, wedging.registry.diff and wedging.png beside it, after mailSlot). It has a wire cut (a rising hiss with an 880 Hz twang), 1–5 heavy wet slams (body pitch falls with the weight) and a lift squelch after every slam but the last. Two fixes after probing: the squelch sat about 35 dB under the slams (grain gain 0.45 → 2.5, now about 10 dB under), and the wire was 19 dB under (raised by about 4 dB). The contract has no "kg" unit, so the label says "Gewicht (kg)" (like heartbeat's "Puls (Schläge/min)"). FORMWERK_ONLY=wedging npm test is green (2.32 s, rms −19.6 dBFS). I looked at the spectrogram: wire band, twang lines, three slam blocks, squelch ticks. Cut as #841 (code pasted from `cat` of the final proto).
+
+Done this cycle:
+- 1193 (#840) accepted.
+- New task #841 (wedging sound, Depth 42); plan updated.
+
+Next:
+- #841 review: diff against .claude/proto/wedging.ts and wedging.registry.diff, FORMWERK_ONLY=wedging npm test, cmp the baseline with .claude/proto/wedging.png.
+- Prototype and cut the rest of Depth 42 (see plan): wheel model (id not `potters-wheel`, e.g. `throwing-wheel`), kiln, potter sprite, pottery icon. Grep each id across all kinds first.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel and wedging in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`; icons: `node .claude/tools/icon-draw.mjs /src/icons/<cat>/<id>.ts <export> out.png '[{...},...]' 160`; sounds: `.claude/tools/sound-probe.mjs` and `raw-rms.mjs` (copy the proto into src/sounds first).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 379: lighthouse icon accepted, Depth 42 pottery opened with #840)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1192 (#839 lighthouse-icon) is identical to .claude/proto/lighthouse-icon.ts, its registrations after hourglassIcon match lighthouse-icon.registry.diff, the baseline is byte-identical to .claude/proto/lighthouse-icon.png, and locally FORMWERK_ONLY=lighthouse-icon npm test is green (sheet ok, svg ok 0.00 %). Accepted (level B). Depth 41 is complete.

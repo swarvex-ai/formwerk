@@ -633,11 +633,12 @@ All six accepted.
 
 ### Depth 42: pottery (estimate 6)
 
-Planned: potters-wheel sound (ambience loop), potters-wheel model (id clash: the model needs another id, e.g. `throwing-wheel`), kiln model (architecture), potter sprite (characters, postman pattern), clay slap or wedging sound (effects), pottery icon (objects; grep `pot`, `vase`, `jug` across kinds). Grep each id across all kinds before cutting.
+Planned: potters-wheel sound (ambience loop), potters-wheel model (id clash: the model needs another id, e.g. `throwing-wheel`), kiln model (architecture), potter sprite (characters, postman pattern), wedging sound (impact, #841), pottery icon (objects; grep `pot`, `vase`, `jug` across kinds). Grep each id across all kinds before cutting.
 
 | Task | What | State |
 |---|---|---|
-| #840 | sound: potters-wheel (ambience loop ≤ 12 s; drive kick/electric, speed 60–240 rpm, hands, wobble, wetness, seconds; whole even number of turns per loop, kick every two turns, hands band 1.3/2.2 kHz swelling per turn, squelch grains from rng(seed + 1); code verbatim from .claude/proto/potters-wheel.ts: 8 s, rms −19.8 dBFS; after spinning) | open |
+| #840 | sound: potters-wheel (ambience loop ≤ 12 s; drive kick/electric, speed 60–240 rpm, hands, wobble, wetness, seconds; whole even number of turns per loop, kick every two turns, hands band 1.3/2.2 kHz swelling per turn, squelch grains from rng(seed + 1); code verbatim from .claude/proto/potters-wheel.ts: 8 s, rms −19.8 dBFS; after spinning) | accepted (1193) |
+| #841 | sound: wedging (impact ≤ 4 s; wire hiss 1700→3100 Hz with an 880 Hz twang, 1–5 slams with thud, body 110 − 8·kg Hz and wet smack, lift squelch from rng(seed + 1 + k) except after the last; code verbatim from .claude/proto/wedging.ts: 2.32 s, rms −19.6 dBFS; after mailSlot) | open |
 | #772 | sprite: envelope (items 16×16; back view, flap 0.4–0.8 of the height with unbroken `line` edges, folds, seal; open: flap flat, flap up with letter top, letter risen; prototyped in .claude/proto/envelope.ts; after hourglass) | accepted (1127, pixel-identical to the prototype) |
 | #773 | sound: mail-slot (impact ≤ 3.2 s; tick, hinge squeak, slide per letter, clack hz 1500/950 with spring, landing on rng(seed + 1) inside the clack ring; prototyped in .claude/proto/letterbox.ts, clack 17 dB above the slide at the defaults; after stamp) | accepted (1128; German wording fix by the lead after the merge) |
 
