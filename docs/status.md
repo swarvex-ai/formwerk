@@ -1,3 +1,26 @@
+# Status (2026-11-30, cycle 381: wedging accepted, potter sprite cut as #842)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1194 (#841 wedging) is identical to .claude/proto/wedging.ts, its registrations sit after mailSlot, and the baseline is byte-identical to .claude/proto/wedging.png. Locally FORMWERK_ONLY=wedging npm test is green (2.32 s, rms −19.6 dBFS, spectrogram 0.00 % changed). Accepted (level B).
+
+No work requests, no messages. I prototyped the `potter` sprite (no clash across kinds; .claude/proto/potter.ts, potter.registry.diff and potter.png beside it, after keeper): linen shirt with rolled sleeves, bib apron with clay stains (switch), headscarf / flat cap / bare hair, a pot, bowl or vase held before the apron in both hands, animation `shape` (lump → cone → opened → ware). Two fixes after looking: the back view did not move in `shape` (the forearms now step out a pixel on frames 2 and 4), and the forearms hid the lump in the front view (now forearms first, then the clay, then one-pixel hands on its edges). The bowls preset's brown apron hid the grey clay; it is green now. Colours: 36 defaults, 39 bowls, 37 porcelain (limit 40). FORMWERK_ONLY=potter npm test green; I looked at the defaults and both presets enlarged. Cut as #842.
+
+Careful: `git stash -u` also stashes the untracked .claude/ folder (protos, tools). Apply a submission's patch without stashing (the tree is clean apart from .claude/).
+
+Done this cycle:
+- 1194 (#841) accepted.
+- New task #842 (potter sprite, Depth 42); plan updated.
+
+Next:
+- #842 review: diff against .claude/proto/potter.ts and potter.registry.diff, FORMWERK_ONLY=potter npm test, cmp the baseline with .claude/proto/potter.png.
+- Prototype and cut the rest of Depth 42 (see plan): wheel model (id not `potters-wheel`, e.g. `throwing-wheel`), kiln, pottery icon. Grep each id across all kinds first.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel and wedging in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (colours.mjs now points at potter); icons: `node .claude/tools/icon-draw.mjs /src/icons/<cat>/<id>.ts <export> out.png '[{...},...]' 160`; sounds: `.claude/tools/sound-probe.mjs` and `raw-rms.mjs` (copy the proto into src/sounds first).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 380: potters-wheel accepted, wedging sound cut as #841)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1193 (#840 potters-wheel) is identical to .claude/proto/potters-wheel.ts, its registrations after spinning have the same index hashes as potters-wheel.registry.diff, and the baseline is byte-identical to .claude/proto/potters-wheel.png. Locally FORMWERK_ONLY=potters-wheel npm test is green (rms −19.8 dBFS, spectrogram 0.00 % changed). Accepted (level B).
