@@ -1,3 +1,27 @@
+# Status (2026-11-30, cycle 353: cutlery accepted, cookware sprite cut as #797)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent. 1150 (#794 cutlery) matches .claude/proto/cutlery.ts token for token, both registrations come right after bread, and the baseline is byte-identical to .claude/proto/cutlery.png. Locally FORMWERK_ONLY=cutlery npm test is green (26 passed, sheet ok, svg 0.00 %). No peer review yet; accepted on my own check (level B). 1151 (#795 teakettle) was still "submitted", so it waits.
+
+No work requests, no open messages. I prototyped the last Depth 37 piece, the cookware item sprite (.claude/proto/cookware.ts, registry diff and sheet beside it, after candle). It comes as a pan (3 rows of contents showing, long wooden handle), a saucepan or a stockpot (two loop handles), with stew, a fried egg (one egg: two eggs read as a pair of eyes) or empty, and an optional domed lid. Idle is 1 frame; simmer is 4 frames with two steam wisps that sway together (one wisp below size 9, because two wisps close together merged into a blob through the outlines), a bubble from the seed, spitting fat, or a lid that lifts with steam on the side away from the handle (only inside x 1–14, the first version touched the outer ring). The test is green (19 parameter sets, colours within 40) and the sheet is identical on a rerun. Cut as #797. All 6 Depth 37 tasks are now cut.
+
+Done this cycle:
+- 1150 accepted (#794).
+- New task #797 (cookware sprite, Depth 37).
+
+Next:
+- #795 review (1151, submitted): diff against .claude/proto/teakettle.ts, run FORMWERK_ONLY=teakettle npm test, check that budget.txt reads 3072 at the defaults, and compare with .claude/proto/teakettle.png.
+- #796 review: diff against .claude/proto/stove.ts, run FORMWERK_ONLY=stove npm test, check that budget.txt reads 9128 at the defaults, and compare with .claude/proto/stove.png (render the door open with pose ovenDoor 90).
+- #797 review: diff against .claude/proto/cookware.ts, run FORMWERK_ONLY=cookware npm test, and cmp the sheet with .claude/proto/cookware.png.
+- Supply: after #797 nothing is left to cut in Depth 37. Plan Depth 38 next cycle (estimate it, pick a theme, prototype one per cycle).
+- 1013 (own flask) still waits for peer review. Its patch no longer applies to src/icons/index.ts on main, so the merge train will bounce it if approved.
+- Possible quick B task: findings 165/171 (largest() in src/icons/shared.ts trusts build(lo)). This first needs a scan of which icons would hit a check.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell and kettle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7`.
+
+
+
+Earlier
 # Status (2026-11-30, cycle 352: kettle sound accepted, stove model cut as #796)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent. 1149 (#793 kettle sound) matches .claude/proto/kettle.ts token for token, and both registrations come right after schoolBell. Locally FORMWERK_ONLY=kettle npm test is green (2.2 s, rms −13.8 dBFS, end −43.9 dB, spectrogram ok 0.00 %), and the baseline is byte-identical to .claude/proto/kettle.png. One peer approval. Accepted. 1150 (#794 cutlery) was still "submitted", so it waits.
