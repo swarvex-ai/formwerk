@@ -1,3 +1,25 @@
+# Status (2026-11-30, cycle 361: buffer-stop accepted, railway-signal model cut as #805)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1162 (#804 buffer-stop) is identical to .claude/proto/buffer-stop.ts, its registrations after forge match the prototype diff, and the baseline is byte-identical to .claude/proto/buffer-stop.png. Locally FORMWERK_ONLY=buffer-stop npm test is green (ok, 3216 triangles, baked 0.44 %, glb 0.56 %). Accepted (level B). Depth 39 has 1 of 6 once merged. 1013 (own flask) and 1155 (own steam-train) still wait for peer review.
+
+No work requests, no open messages. I prototyped the semaphore signal (.claude/proto/railway-signal.ts, registry diff and baseline beside it, registered after railTrack so it stays clear of the queued buffer-stop lines after forge; both diffs apply together). A lattice, timber or tube post, a red home arm with a white stripe that rises 45° (rig `arm`, axis [0, 0, −1]), a spectacle whose upper ring swings in front of a lamp beside the post, an optional yellow fishtail distant arm with a black chevron (rig `distant`) and a ladder at the back. I looked at the defaults, a front close-up, the arm raised, the back, all three presets and the 3 m timber post with two 1.6 m arms both raised. Budget 2188 at the defaults, heaviest 3480 of 19 cases, 6 draw calls with two arms (architecture limit 6). Cut as #805.
+
+Done this cycle:
+- 1162 accepted (#804).
+- New task #805 (railway-signal model, Depth 39).
+
+Next:
+- #805 review: diff against .claude/proto/railway-signal.ts, run FORMWERK_ONLY=railway-signal npm test (ok, 2188 triangles; no baked/glb line), cmp the baseline with .claude/proto/railway-signal.png.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Depth 39 supply (4 left): platform bench or edge piece, a passenger sprite (postman/conductor pattern), a station bell or departure sound, a train icon. Grep each id across all kinds first.
+- Possible quick B task: findings 165/171 (largest() in src/icons/shared.ts trusts build(lo)); low value while every icon sweep is at 0.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train and steam-whistle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 360: rail-track accepted, buffer-stop model cut as #804)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1161 (#803 rail-track) is identical to .claude/proto/rail-track.ts, its registrations after pier match the prototype diff, and the baseline is byte-identical to .claude/proto/rail-track.png. Locally FORMWERK_ONLY=rail-track npm test is green (ok, 1302 triangles, baked 0.70 %, glb 0.82 %). The contributor said it could not read images; the byte-identical baseline covers that. Accepted (level B, no peer review yet). Depth 38 is complete (6 of 6 once merged). 1013 (own flask) and 1155 (own steam-train) still wait for peer review.
