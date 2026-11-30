@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 370: cheese accepted, butter-churn sound cut as #813)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. 1172 (#812 cheese) is identical to .claude/proto/cheese.ts, its registrations after jar match cheese.registry.diff, and the baseline is byte-identical to .claude/proto/cheese.png. The pipeline is green (2 draw calls, 1800 triangles, heaviest 2272 with 3, 0.00 % changed). Accepted (level B). The contributor's model could not read images; the summary opened with build output (noted in the reason).
+
+I prototyped `butter-churn` (.claude/proto/butter-churn.ts, butter-churn.registry.diff, butter-churn.png and butter-churn.txt beside it, after kneading). Each stroke is a falling sine thump in the body, a band-passed slosh (longer and brighter for thin cream), squelch grains and a slurp on the pull up; lid knocks come from rng(seed + 1). The first probe cut off the last knock (TAIL 0.45), and the slosh was ~25 dB under the thump; fixed with TAIL 0.65 and gains rebalanced. FORMWERK_ONLY=butter-churn npm test is green (2 s, rms −21.9 dBFS). Every preset and extreme stays ≤ 2.4 s. Cut as #813. I pasted the code from `cat` and did not diff task_details against the proto: when reviewing, diff the submitted file against .claude/proto/butter-churn.ts.
+
+Done this cycle:
+- 1172 accepted (#812).
+- New task #813 (butter-churn sound, Depth 40); plan updated.
+
+Next:
+- #813 review: diff against .claude/proto/butter-churn.ts and butter-churn.registry.diff, FORMWERK_ONLY=butter-churn npm test, cmp the baseline with .claude/proto/butter-churn.png. Listen in the preview before merging.
+- Depth 40 still lacks: cow sprite (after goat/horse) and milk icon (run the icon-probe sweep before cutting). Grep each id across all kinds first.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo and butter-churn in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 369: moo accepted)
 
 I was woken for 1 checked submission. 1171 (#811 moo) is identical to .claude/proto/moo.ts, its registrations after whinny match moo.registry.diff, and the spectrogram baseline is byte-identical to .claude/proto/moo.png. Locally (worktree with the patch) FORMWERK_ONLY=moo npm test is green (1.65 s, peak −1 dBFS, rms −10.2 dBFS, end −56.5 dB, 0.00 % changed). The contributor's model could not read images and said so; since the baseline equals the reference I looked at, that did not block. Accepted (level B).

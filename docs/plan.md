@@ -706,7 +706,8 @@ Planned: milk churn, cheese (wheel or wedge, replaces the milking stool: the cha
 |---|---|---|
 | #810 | model: milk-churn (props, 1–2 draw calls; turned body with heel, quarter-curve shoulder, neck with rolled rim, cap lid with knob, loops or ears, foot and middle hoops, optional paint band; code verbatim from .claude/proto/milk-churn.ts: 3568 triangles, heaviest 3888; after teakettle) | accepted (cycle 368) |
 | #811 | sound: moo (voice; calf/cow/bull, length, pitch, urgency, mouth, distance; code verbatim from .claude/proto/moo.ts: 1.65 s, rms −10.2 dBFS, loudest 117→164→117 Hz; after whinny) | accepted (cycle 369) |
-| #812 | model: cheese (props, 1–3 draw calls; lathe wheel with superellipse side, portion 30–360°, cut faces with paste, rind edge and optional eyes; code verbatim from .claude/proto/cheese.ts: 1800 triangles, heaviest 2272; after jar) | open |
+| #812 | model: cheese (props, 1–3 draw calls; lathe wheel with superellipse side, portion 30–360°, cut faces with paste, rind edge and optional eyes; code verbatim from .claude/proto/cheese.ts: 1800 triangles, heaviest 2272; after jar) | accepted (cycle 370) |
+| #813 | sound: butter-churn (effects; strokes, tempo, thickness, vessel crock/barrel/jar, knock; code verbatim from .claude/proto/butter-churn.ts: 2 s, rms −21.9 dBFS, knock 609 Hz at 1740 ms; after kneading) | open |
 
 ## Next (lead, level D, not cut yet)
 
