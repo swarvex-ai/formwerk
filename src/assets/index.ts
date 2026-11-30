@@ -16,6 +16,7 @@ import { column } from "./architecture/column";
 import { battlement } from "./architecture/battlement";
 import { bridge } from "./architecture/bridge";
 import { pier } from "./architecture/pier";
+import { railTrack } from "./architecture/rail-track";
 import { waterWheel } from "./architecture/water-wheel";
 import { fireplace } from "./architecture/fireplace";
 import { forge } from "./architecture/forge";
@@ -121,6 +122,7 @@ export const ASSETS: AnyAsset[] = [
   battlement,
   bridge,
   pier,
+  railTrack,
   waterWheel,
   fireplace,
   forge,
