@@ -627,7 +627,17 @@ sift, where the queued grind inserts), knitting after sanding.
 | #768 | sound: stamp (impact ≤ 2.4 s; ink-pad dab 0.2 s before, two-mode thump of the surface desk/counter/stack with rubber slap, lift-off tack; ring 0.45 s so the counter is not cut; prototyped in .claude/proto/stamp.ts, −22.1 dB RMS at the defaults; after knock) | accepted (1107; own describe fix c027df9) |
 | #769 | model: parcel (props, 3 draw calls: paper, twine plain, label plain; string cross/single/none as flat bands e 2.5 mm × s 4 mm, bow with two tilted torus loops and two tails, label in the +x/+z quarter from rng(seed + 1), count 1–3 stacked on the band; prototyped in .claude/proto/parcel.ts: 2 180 / 4 652 triangles; after mailbox) | accepted (cycle 327) |
 | #770 | sprite: postman (characters; peaked cap or bare head, uniform jacket, satchel toggle, deliver animation with the letter rising to the chest; written on the clockmaker brief pattern; after clockmaker) | accepted (1125) |
-| #771 | icon: postage (objects; half-round perforation bites rb = hw + 0.7, spacing 2·√((rb+hw)² − hw²) + 0.9, picture mountains/heart/none in a box m = rb + hw + CLEAR, tilt ±15 via turn(); prototyped in .claude/proto/postage.ts, four sweep slices 0 of 756; after hourglassIcon) | open |
+| #771 | icon: postage (objects; half-round perforation bites rb = hw + 0.7, spacing 2·√((rb+hw)² − hw²) + 0.9, picture mountains/heart/none in a box m = rb + hw + CLEAR, tilt ±15 via turn(); prototyped in .claude/proto/postage.ts, four sweep slices 0 of 756; after hourglassIcon) | accepted (1192, cycle 379) |
+
+All six accepted.
+
+### Depth 42: pottery (estimate 6)
+
+Planned: potters-wheel sound (ambience loop), potters-wheel model (id clash: the model needs another id, e.g. `throwing-wheel`), kiln model (architecture), potter sprite (characters, postman pattern), clay slap or wedging sound (effects), pottery icon (objects; grep `pot`, `vase`, `jug` across kinds). Grep each id across all kinds before cutting.
+
+| Task | What | State |
+|---|---|---|
+| #840 | sound: potters-wheel (ambience loop ≤ 12 s; drive kick/electric, speed 60–240 rpm, hands, wobble, wetness, seconds; whole even number of turns per loop, kick every two turns, hands band 1.3/2.2 kHz swelling per turn, squelch grains from rng(seed + 1); code verbatim from .claude/proto/potters-wheel.ts: 8 s, rms −19.8 dBFS; after spinning) | open |
 | #772 | sprite: envelope (items 16×16; back view, flap 0.4–0.8 of the height with unbroken `line` edges, folds, seal; open: flap flat, flap up with letter top, letter risen; prototyped in .claude/proto/envelope.ts; after hourglass) | accepted (1127, pixel-identical to the prototype) |
 | #773 | sound: mail-slot (impact ≤ 3.2 s; tick, hinge squeak, slide per letter, clack hz 1500/950 with spring, landing on rng(seed + 1) inside the clack ring; prototyped in .claude/proto/letterbox.ts, clack 17 dB above the slide at the defaults; after stamp) | accepted (1128; German wording fix by the lead after the merge) |
 
