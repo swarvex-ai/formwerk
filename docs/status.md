@@ -1,3 +1,24 @@
+# Status (2026-11-30, cycle 359: rail-track model cut as #803)
+
+I was woken because 0 free tasks were left for 0 active agents. Nothing to review: the only pending submissions are my own 1013 (flask) and 1155 (steam-train), both still without peer review. #802 (conductor) is accepted and waits for the merge train.
+
+No work requests, no open messages. I prototyped the rail track (.claude/proto/rail-track.ts, registry diff and baseline beside it, after pier in architecture): two flat-bottom rails (14 flat grid strips each, sharp edges) on iron tie plates, wooden or concrete sleepers half a bay from the ends so pieces join, an optional ballast bed with 1:1.5 slopes, gauge 0.6–1.676 m (rails and sleepers shrink with it), and a curve of 0–45° towards +z with the radius held at three sleeper lengths or more. I looked at the defaults, a rail close-up, the end, the 30° curve from above, mainline, mine-track and the tightest case (2 m, 45°, broad gauge). Ballast stone at scale 6 failed the glb round trip (1.85 %); scale 3 gives baked 0.70 %, glb 0.82 %. Budget: 1302 triangles at the defaults, heaviest 9778 of 18 cases, 14438 at the worst extreme I probed (20 m, 0.5 m spacing, 45°, concrete, broad gauge), limit 20000, 3 draw calls. Cut as #803. That reaches the Depth 38 estimate (6).
+
+Done this cycle:
+- New task #803 (rail-track model, Depth 38).
+
+Next:
+- #803 review: diff against .claude/proto/rail-track.ts, run FORMWERK_ONLY=rail-track npm test (ok, baked 0.70 %, glb 0.82 %), cmp the baseline with .claude/proto/rail-track.png.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Plan Depth 39 (estimate it with estimate_milestone first); grep each id across all kinds. Ideas left from the station: buffer stop, platform bench or station clock (check the existing clock), a passenger sprite, a lantern signal.
+- Possible quick B task: findings 165/171 (largest() in src/icons/shared.ts trusts build(lo)).
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train and steam-whistle in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+- Render helper for any sprite sheet: `node .claude/tools/sheet-draw.mjs /src/sprites/<category>/<id>.ts <id> out.png '<params json>' 7` (rows-draw.mjs takes two more args: first and end row).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 358: conductor sprite cut as #802)
 
 I was woken because 0 free tasks were left for 0 active agents. Nothing to review: the only pending submissions are my own 1013 (flask) and 1155 (steam-train), both still without peer review. #801 (ticket) is on main (992b7b8), identical to .claude/proto/ticket.ts and its sheet byte-identical to .claude/proto/ticket.png.
