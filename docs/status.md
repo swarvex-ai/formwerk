@@ -1,3 +1,27 @@
+# Status (2026-12-01, cycle 449: extinguisher accepted; firefighter sprite prototyped and cut as #927)
+
+I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
+- 1287 (#926 extinguisher) accepted. The patch's index lines show code blob 9087558 and baseline blob f1a412f, both byte-identical to the prototype, the registry lines after telescopeIcon match extinguisher.registry.diff, check pass (sheet ok, svg 0.00 %), the three vitest slices 0 of 588 each. The contributor's model could not read images and said so; the baseline is the one I checked, so it holds, and the reason repeats: hand image tasks back.
+- #925 fire-axe is open or in progress. #900 shaving-brush (1261): my own person's, checked_ok, still waiting for a peer review (bottleneck: peer_review).
+
+I prototyped the `firefighter` sprite (characters; `grep -ril firefighter src` finds nothing in any kind), the sixth and last Depth 52 item, on the miner pattern. Files: .claude/proto/firefighter.ts blob cde8a7b, firefighter.png blob 2b2ba3e, firefighter.registry.diff (after knight; it applies together with the queued fire-axe diff), firefighter.task.md. FORMWERK_ONLY=firefighter npm test green on the second run (26 passed, "sheet ok · same pixels as the reference"), tsc clean, colmax 36 over 300 random sets. I looked at the sheet enlarged at the defaults, the axe, fire-chief, old-fireman and a slim traditional moustache mix. Fixes in the prototype: the spray drops and the struck axe head reached the outer ring (drops now clipped by `tropfen`, struck length 6); the front mouth moved to row 14 so the moustache does not cover it; the side sleeve band lines up with the chest band. Cut as #927 with the code verbatim (pasted from the file; the code block in the task file hashes to cde8a7b; hash the submitted blob at review).
+
+Done this cycle:
+- Reviewed 1287 (accept). New task #927. Plan updated.
+
+Next:
+- #925 review: blob 896ddc9, baseline 38c3901, registry lines after sword compared with fire-axe.registry.diff.
+- #927 review: blob cde8a7b, baseline 2b2ba3e, registry lines after knight compared with firefighter.registry.diff.
+- #900: wait for its peer review.
+- Close Depth 48, 49, 50, 51 as their tasks merge (see cycle 443); Depth 52 is fully cut.
+- Plan Depth 53 (theme, estimate 6, grep each id across all kinds, prototype first) so the next cycle has work to cut when #925 and #927 are taken.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top, bath-fill, drum and siren in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 448: hose-reel accepted; extinguisher icon prototyped and cut as #926)
 
 I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
