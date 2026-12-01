@@ -60,6 +60,7 @@ import { hourglassIcon } from "./objects/hourglass-icon";
 import { lighthouseIcon } from "./objects/lighthouse-icon";
 import { vaseIcon } from "./objects/vase-icon";
 import { typeSort } from "./objects/type-sort";
+import { boot } from "./objects/boot";
 import { pickaxeIcon } from "./objects/pickaxe-icon";
 import { postage } from "./objects/postage";
 import { ticket } from "./objects/ticket";
@@ -133,6 +134,7 @@ export const ICONS: AnyIcon[] = [
   lighthouseIcon,
   vaseIcon,
   typeSort,
+  boot,
   pickaxeIcon,
   postage,
   ticket,
