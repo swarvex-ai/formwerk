@@ -36,6 +36,7 @@ import { basket } from "./objects/basket";
 import { shirt } from "./objects/shirt";
 import { chart } from "./objects/chart";
 import { sliders } from "./objects/sliders";
+import { puzzle } from "./objects/puzzle";
 import { folder } from "./objects/folder";
 import { fish } from "./objects/fish";
 import { calendar } from "./objects/calendar";
@@ -112,6 +113,7 @@ export const ICONS: AnyIcon[] = [
   shirt,
   chart,
   sliders,
+  puzzle,
   folder,
   fish,
   calendar,
