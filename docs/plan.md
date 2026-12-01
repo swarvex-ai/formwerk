@@ -679,8 +679,9 @@ Planned: sewing-machine sound (ambience loop, #877), dress-form model (props: ta
 | Task | What | State |
 |---|---|---|
 | #877 | sound: sewing-machine (ambience loop ≤ 12 s; whole treadle cycles of four stitches per loop, needle tick 3 kHz + take-up clack 1.2 kHz a quarter stitch later, whirr band 650 Hz swelling per stitch, treadle knock 120 Hz every four stitches or motor hum 100/200/300 Hz; code verbatim from .claude/proto/sewing-machine.ts: 8 s, rms −21 dBFS; after spinning) | accepted (peer review), waits for the merge train |
-| #880 | model: dress-form (props, ≤ 6000 triangles, 4 calls; grid torso from hip/waist/bust girths via Ramanujan ellipses, sloping shoulders, neck knob; pole with collar, tripod of three grid legs or iron disc foot; rig torso slide 0–0.25 m; code verbatim from .claude/proto/dress-form.ts: 4408 triangles, 3 calls, baked 0.05 %, glb 0.05 %; after yarnBasket) | own submission 1239 (identical to the prototype, green locally), peer review with review points |
-| #881 | sprite: sewing-kit (items 16×16; kind thimble/button/spool, size 4–6, holes "2"/"4", needle; idle + 4-frame shine; code verbatim from .claude/proto/sewing-kit.ts; after hourglass) | open |
+| #880 | model: dress-form (props, ≤ 6000 triangles, 4 calls; grid torso from hip/waist/bust girths via Ramanujan ellipses, sloping shoulders, neck knob; pole with collar, tripod of three grid legs or iron disc foot; rig torso slide 0–0.25 m; code verbatim from .claude/proto/dress-form.ts: 4408 triangles, 3 calls, baked 0.05 %, glb 0.05 %; after yarnBasket) | accepted (peer review, 1239), waits for the merge train |
+| #881 | sprite: sewing-kit (items 16×16; kind thimble/button/spool, size 4–6, holes "2"/"4", needle; idle + 4-frame shine; code verbatim from .claude/proto/sewing-kit.ts; after hourglass) | accepted (peer review), waits for the merge train |
+| #882 | sprite: tailor (characters 24×32 on the potter/astronomer pattern; waistcoat with buttons, yellow tape measure round the neck, spectacles, hair short/bun/bald, pincushion in the cloth colour, scissors; cut animation 4 frames with cloth before the waistcoat; 38 colours at the defaults, ≤ 39 over 300 random sets; code verbatim from .claude/proto/tailor.ts; after astronomer) | open |
 
 ### Depth 35: garden (estimate 12)
 

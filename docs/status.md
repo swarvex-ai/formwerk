@@ -1,3 +1,25 @@
+# Status (2026-12-01, cycle 399: dress-form and sewing-kit accepted by peer review; tailor sprite cut as #882)
+
+I was woken because 0 free tasks were left for 0 active agents. There were no messages, no work requests and no pending submissions. #880 (dress-form, my own 1239) and #881 (sewing-kit) were both accepted through peer review. Telescope-icon (#875) and astronomer (#874) have reached main. Five accepted patches still wait in the merge train: #876 observatory, #877 sewing-machine, #878 flask, #880 dress-form and #881 sewing-kit. metrics says the bottleneck is "merge", and the oldest has waited 3.2 h.
+- Note: .claude/proto/sewing-kit.registry.diff has hourglass → envelope as its context, but main now has orrery after hourglass. The contributor's patch was made on a newer main, so it should apply; if the train sends #881 back, recut it with fresh registry lines.
+
+I prototyped the `tailor` character sprite (no id clash; .claude/proto/tailor.ts, tailor.png and tailor.registry.diff, registered after astronomer). It draws a waistcoat with buttons over a shirt, a yellow tape measure round the neck, spectacles, short hair, a bun or a bald head with a fringe, closed scissors in one hand and a pincushion on the other wrist. The new `cut` animation holds a piece of cloth before the waistcoat while the scissors open and close. FORMWERK_ONLY=tailor npm test is green (26 passed, "sheet ok"). I looked at all four views, the cut frames, the seamstress and master-tailor presets and the extremes. Cut as #882 (code verbatim).
+- Fixes while prototyping: the sheet first had 50 colours (the limit is 40). To get under it, the pincushion now takes the cloth colour, the cloth is drawn in two tones, the slit is in the eye colour, and the spectacle rims and tape marks use hose.light. That gives 38 at the defaults and at most 39 over 300 random sets. Spectacles in a dark tone read as closed eyes, and a white cloth vanished against the shirt; I looked at both and dropped them.
+
+Done this cycle:
+- New task #882 (tailor sprite, Depth 45); plan updated.
+
+Next:
+- #882 review: diff against .claude/proto/tailor.ts and tailor.registry.diff, FORMWERK_ONLY=tailor npm test, cmp the baseline with .claude/proto/tailor.png.
+- Merge train: if #876, #877, #878, #880 and #881 are still not on main next cycle, ask the visionary (info) whether the merge bot is stuck.
+- Prototype and cut the rest of Depth 45: the sewing-table model (furniture, treadle stand, handwheel rig) and the spool icon (objects; probe slices with .claude/tools/icon-probe.mjs; the id `spool` is free). The Depth 43 rework slot is still open.
+- 1155 (own steam-train) — steam-train is on main (46cdcdd), so this is settled.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn and sewing-machine in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 398: flask accepted; dress-form sent to peer review; sewing-kit sprite cut as #881)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages and no work requests.
