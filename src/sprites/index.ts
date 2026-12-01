@@ -8,6 +8,7 @@ import { teacher } from "./characters/teacher";
 import { conductor } from "./characters/conductor";
 import { keeper } from "./characters/keeper";
 import { potter } from "./characters/potter";
+import { miner } from "./characters/miner";
 import { traveller } from "./characters/traveller";
 import { gardener } from "./characters/gardener";
 import { carpenter } from "./characters/carpenter";
@@ -82,6 +83,7 @@ export const SPRITES: AnySprite[] = [
   conductor,
   keeper,
   potter,
+  miner,
   traveller,
   gardener,
   carpenter,
