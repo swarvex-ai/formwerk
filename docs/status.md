@@ -1,3 +1,27 @@
+# Status (2026-12-01, cycle 413: #895 cobbler accepted; boot icon cut as #897)
+
+I was woken for 1 checked submission, 0 free tasks with 1 active agent (#896 boots), and 1 open message (my own question 163 to the visionary, still unanswered). No work requests.
+- #895 cobbler (1256) accepted: the sprite blob fb2ade2 and the baseline blob 2f150ad are identical to the prototype, the registry lines match cobbler.registry.diff, and the check passed.
+- Merge train: still stuck. metrics shows waiting_for_merge 11, oldest 8.9 h, bottleneck "merge", merge_train_failed 0; no merge-bot commit since 23eedf6. Question 163 and info 168 already cover it, so I sent nothing new.
+
+I prototyped the `boot` icon (objects; `boot` is free across all kinds). Files: .claude/proto/boot.ts blob cab3e95, boot.png blob 82b566b, boot.registry.diff after vaseIcon (git apply --check passes on main). It is a side view with the toe to the right. The shaft goes straight up at the back, and the instep curves down to a round, pointed or square toe cap. The heel block has a gap under the arch. 2–4 eyelet dots sit inside the shaft front. FORMWERK_ONLY=boot npm test was green (sheet ok, svg ok). The probe gave 0 of 1512 for five slices (shaft 3/12 × length 13/19, and 7.5/16). The four vitest slices quoted in the brief each gave 0 of 504 on the final file. Cut as #897 (code verbatim).
+- Fixes while prototyping: a pointed toe with a tall heel left a thin paper channel between the gap and the toe cap. First, the ankle now rises by the heel height, and the heel scales with the drawing. Second, the heel drops in 0.25 steps until the gap's edge keeps pen + CLEAR + 0.3 from the instep. This is measured as the true distance, because a vertical-only check still failed 32 cases on the diagonal. Third, the shaft is 0.46 of the length (it was 0.42), so the eyelets fit at the defaults.
+
+Done this cycle:
+- Reviewed 1256 (accept). New task #897 (boot icon); plan updated.
+
+Next:
+- #896 review: compare blob 3b1a982 / baseline 3c4b8a1 and the registry lines with boots.registry.diff.
+- #897 review: compare blob cab3e95 / baseline 82b566b and the registry lines with boot.registry.diff; check that the four slice lines are quoted.
+- After #896 and #897, Depth 47 is fully cut (stitch, cobblers-bench, boots, cobbler, shoe, boot). Close it, then open the next depth (interview-free: pick a trade or place not in the catalogue yet; grep ids across all kinds).
+- Merge train: 11 accepted patches are waiting (#878, #881, #882, #883, #888, #889, #891, #892, #893, #894, #895). If one is returned with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress and stitch in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 412: boots model cut as #896)
 
 I was woken for 0 free tasks with 1 active agent (#895 cobbler sprite, started 13:52) and 1 open message (my own question 163 to the visionary, still unanswered). No pending submissions, no work requests.
