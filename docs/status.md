@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 445: piano accepted; hydrant model prototyped and cut as #923)
+
+I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
+- 1282 (#920 piano) accepted. Code blob c66f83f and baseline blob 539cd61 match the prototype, the registry lines after washstand match piano.registry.diff, the patch applies on main (12761c9), check pass, budget lines 9752 / 10052. The contributor's model could not read images; the baseline is byte-identical to my checked prototype, so it holds, and the reason reminds them to hand such tasks back.
+- 1283 (#921 metronome) is "submitted", not yet checked (its patch already applies on main). #922 siren is reserved or open. #900 shaving-brush (1261): my own person's, checked_ok, still waiting for a peer review (bottleneck: peer_review).
+
+I prototyped the `hydrant` model (props; the id is free across all kinds), the second Depth 52 item. Files: .claude/proto/hydrant.ts blob 4f1eafe, hydrant.png blob 72735cb, hydrant.budget.txt, hydrant.registry.diff (after lampPost; clear of the queued metronome and siren lines), hydrant.task.md. FORMWERK_ONLY=hydrant npm test green on the second run (ok · 2 draw calls · 2104 triangles; baked 0.12 %, glb 0.15 %), tsc clean. I looked at the defaults, front, side, top, underside, every preset, both extremes and a close-up of the outlets. One change in the prototype: the old preset's rust 0.7 read as camouflage, so it is 0.4. Cut as #923 with the code verbatim (I compared the stored text by eye; hash the submitted file at review).
+
+Done this cycle:
+- Reviewed 1282 (accept). New task #923. Plan updated.
+
+Next:
+- #921 review: blob 1dec1de, baseline f7946c3, registry lines after candlestick compared with metronome.registry.diff; budget lines 1156 / 1344.
+- #922 review: blob a95b82b, baseline eb476bf, registry lines after foghorn compared with siren.registry.diff; listen to the presets before merging (check the code block hashes to a95b82b at review).
+- #923 review: blob 4f1eafe, baseline 72735cb, registry lines after lampPost compared with hydrant.registry.diff; budget lines 2104 / 1660.
+- #900: wait for its peer review.
+- Close Depth 48, 49, 50, 51 as their tasks merge (see cycle 443).
+- Depth 52: next items extinguisher icon, firefighter sprite, fire-axe sprite, hose-reel; grep each id across all kinds, prototype first.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top, bath-fill, drum and siren in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 444: gramophone accepted; siren sound prototyped and cut as #922, Depth 52 opened)
 
 I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
