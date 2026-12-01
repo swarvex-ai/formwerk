@@ -669,7 +669,15 @@ Planned: dome-turn sound (ambience loop, #867), telescope model (props: brass re
 | #873 | sprite: orrery (items 16×16, grounded; sun ball r 2.5 on a 1-px rod over a stepped foot or tripod; planets blue (moon) / red inside / green outside on dark metal arms, far half behind the sun; idle 8 frames; code verbatim from .claude/proto/orrery.ts; after hourglass) | accepted (1233) |
 | #874 | sprite: astronomer (characters 24×32; long coat with belt and button strip, hat / scholar's cap / none, spectacles, beard none/short/long, brass stars; brass spyglass under the arm or hanging, observe 4 frames raising it 20°/30°/40°/30° from the side; 33 of 40 colours; code verbatim from .claude/proto/astronomer.ts; after wizard) | accepted (1234) |
 | #875 | icon: telescope-icon (objects; tube tilted 15–45° widening by aperture 0–1, solid dew shield, eyepiece stub; tripod (neck + 3 legs), pillar with foot, or none = spyglass with two drawtubes; 4 sweep slices of 420 at 0; code verbatim from .claude/proto/telescope-icon.ts; after milk, clear of the queued pickaxe lines) | open |
-| #876 | model: observatory (architecture, 6 draw calls, ≤ 9000 triangles; round tower R 2–5 m on a stone plinth, rendered or rubble stone, door in a stone surround with step; dome shell 8 cm with slit from the front rim over the crown, shutter strip sliding back by `shutter` 0–1 (a parameter: movable parts cannot nest), dark skirt ring, telescope on a pier inside aimed at `altitude`; rig dome about [0, 1, 0] 0–360; code verbatim from .claude/proto/observatory.ts: 4600 triangles; after lighthouse) | open |
+| #876 | model: observatory (architecture, 6 draw calls, ≤ 9000 triangles; round tower R 2–5 m on a stone plinth, rendered or rubble stone, door in a stone surround with step; dome shell 8 cm with slit from the front rim over the crown, shutter strip sliding back by `shutter` 0–1 (a parameter: movable parts cannot nest), dark skirt ring, telescope on a pier inside aimed at `altitude`; rig dome about [0, 1, 0] 0–360; code verbatim from .claude/proto/observatory.ts: 4600 triangles; after lighthouse) | accepted (1236) |
+
+### Depth 45: tailor (estimate 6)
+
+Planned: sewing-machine sound (ambience loop, #877), dress-form model (props: tailor's dummy on a stand, adjustable torso), sewing table model (furniture: treadle sewing machine on a cast-iron stand, handwheel as moving part; id `sewing-table`, the sound takes `sewing-machine`), tailor sprite (characters on the potter/miner pattern: tape measure round the neck, pincushion, scissors), spool icon (objects: thread spool with needle), plus one item sprite (button or thimble). Grep each id across all kinds before cutting.
+
+| Task | What | State |
+|---|---|---|
+| #877 | sound: sewing-machine (ambience loop ≤ 12 s; whole treadle cycles of four stitches per loop, needle tick 3 kHz + take-up clack 1.2 kHz a quarter stitch later, whirr band 650 Hz swelling per stitch, treadle knock 120 Hz every four stitches or motor hum 100/200/300 Hz; code verbatim from .claude/proto/sewing-machine.ts: 8 s, rms −21 dBFS; after spinning) | open |
 
 ### Depth 35: garden (estimate 12)
 

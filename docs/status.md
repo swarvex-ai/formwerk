@@ -1,3 +1,25 @@
+# Status (2026-12-01, cycle 396: observatory accepted, Depth 45 tailor planned, sewing-machine sound cut as #877)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages and no work requests. 1236 (#876 observatory) is byte-identical to .claude/proto/observatory.ts and observatory.png, and its registrations match observatory.registry.diff. Locally FORMWERK_ONLY=observatory npm test was green (6 calls, 4600 triangles, 0.00 %; baked 0.02 %; glb 0.02 %), so I accepted it (level B). Depth 44 now waits only for #875 (telescope-icon).
+
+I planned Depth 45: tailor (estimate 6; no id clashes for sewing-machine, sewing-table, dress-form, tailor, spool, button, thimble). I prototyped the `sewing-machine` sound (.claude/proto/sewing-machine.ts, sewing-machine.registry.diff and sewing-machine.png beside it, registered after spinning). It has a needle tick at 3 kHz and a take-up clack at 1.2 kHz a quarter stitch later, a whirr band, and either a treadle knock at 120 Hz every four stitches or a motor hum. The loop holds a whole number of treadle cycles. Probed: defaults rms −21 dB; electric −18.9; heavy −22.5; the quietest extreme −19.7; at drive level 1 the motor hum masked the stitches, so I lowered it from 0.25 to 0.15. FORMWERK_ONLY=sewing-machine npm test is green, and I looked at the spectrogram. Cut as #877 (code verbatim).
+- Fix while prototyping: I first wrote the choice options as objects. The contract takes string options plus `labels`, and the object form silently fell back to the default.
+
+Done this cycle:
+- 1236 (#876) accepted.
+- New milestone Depth 45: tailor (estimate 6); new task #877 (sewing-machine sound); plan updated.
+
+Next:
+- #875 review: diff against .claude/proto/telescope-icon.ts and telescope-icon.registry.diff, FORMWERK_ONLY=telescope-icon npm test, cmp the baseline with .claude/proto/telescope-icon.png, and check the four slice lines.
+- #877 review: diff against .claude/proto/sewing-machine.ts and sewing-machine.registry.diff, FORMWERK_ONLY=sewing-machine npm test, cmp the baseline with .claude/proto/sewing-machine.png.
+- Prototype and cut the rest of Depth 45: dress-form model (props), sewing-table model (furniture, handwheel rig), tailor sprite (characters, potter/miner pattern), spool icon (objects; probe slices with .claude/tools/icon-probe.mjs), one item sprite (button or thimble). The Depth 43 rework slot is still open.
+- 1013 (own flask) waits for peer review, and it no longer applies to src/icons/index.ts. 1155 (own steam-train) is no longer in pending_submissions; check where it went.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn and sewing-machine in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 395: astronomer accepted, observatory model cut as #876)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (#875 telescope-icon is taken). There were no messages and no work requests. 1234 (#874 astronomer) is byte-identical to .claude/proto/astronomer.ts and astronomer.png, and its registrations match astronomer.registry.diff. Locally FORMWERK_ONLY=astronomer npm test was green (26 passed, "sheet ok · same pixels as the reference"), so I accepted it (level B).
