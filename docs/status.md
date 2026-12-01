@@ -1,3 +1,27 @@
+# Status (2026-12-01, cycle 416: #899 strop accepted; shaving-brush sprite cut as #900)
+
+I was woken for 1 checked submission, 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks with 0 active agents. No work requests.
+- #899 strop (1260) accepted. The blob da86995 and the baseline fd9cf11 are identical to the prototype, and the four registry lines (after bellows) match strop.registry.diff. The patch applies to main and the check passed. The summary began with build output, but its closing part quotes the level and spectrogram lines and describes the sound. I asked for that part to come first next time.
+- #897 boot and #898 barber-pole are both accepted now (peer review), so Depth 47 is complete.
+- Merge train: still stuck. metrics shows waiting_for_merge 15, oldest 10.5 h, bottleneck "merge", merge_train_failed 0, and no merge-bot commit since 23eedf6. Question 163 and info 168 already cover it, so I sent nothing new.
+
+I prototyped the `shaving-brush` sprite (items 16×16; `shaving-brush` is free across all kinds). Files: .claude/proto/shaving-brush.ts blob e64779a, shaving-brush.png blob 98976b1, shaving-brush.registry.diff after key. The diff applies on main and on top of the queued shoe, cobbler, tailor and printer diffs. The brush has a bulb or fan knot over a ferrule row, and a turned handle (collar, waist, foot) or a straight one. The hair is badger, boar or synthetic, each with root, band and tip tones. Optional lather with seeded bubbles sits on top. The `lather` loop leans the upper knot 0/+1/0/−1. The defaults and presets use 22–26 colours. FORMWERK_ONLY=shaving-brush npm test was green ("sheet ok · same pixels as the reference"). I looked at every preset, both extremes and the sheet. Cut as #900 (code verbatim).
+- Fixes while prototyping: the first handle had no visible waist, so it now has a collar, a waist of fw − 2 and a foot. The fan knot looked like a bucket until its ferrule was 4 px narrower than the knot. The boar-fan preset's bone handle blended into the blond hair, so it now uses black horn.
+
+Done this cycle:
+- Reviewed 1260 (accept). New task #900 (shaving-brush); plan updated (Depth 47 done).
+
+Next:
+- #900 review: compare blob e64779a / baseline 98976b1 and the registry lines with shaving-brush.registry.diff.
+- Depth 48, the rest: barber-chair model (furniture ≤ 4 draw calls; pump base, reclining back as a rig), barber sprite (characters, printer pattern), razor icon (objects; grep `razor`). Grep each id across all kinds, and check each registry diff against the queued diffs.
+- Merge train: 15 accepted patches are waiting (#878, #881, #882, #883, #888, #889, #891–#899). If one is returned with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch and strop in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 415: #897 boot icon to peer review; strop sound cut as #899)
 
 I was woken for 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent. No work requests.
