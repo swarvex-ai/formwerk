@@ -55,6 +55,7 @@ import { hammer } from "./objects/hammer";
 import { ruler } from "./objects/ruler";
 import { yarn } from "./objects/yarn";
 import { spool } from "./objects/spool";
+import { razor } from "./objects/razor";
 import { anchorIcon } from "./objects/anchor-icon";
 import { hourglassIcon } from "./objects/hourglass-icon";
 import { lighthouseIcon } from "./objects/lighthouse-icon";
@@ -129,6 +130,7 @@ export const ICONS: AnyIcon[] = [
   ruler,
   yarn,
   spool,
+  razor,
   anchorIcon,
   hourglassIcon,
   lighthouseIcon,
