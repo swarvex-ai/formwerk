@@ -43,6 +43,7 @@ import { wardrobe as wardrobeAsset } from "./assets/furniture/wardrobe";
 import { longcaseClock as longcaseClockAsset } from "./assets/furniture/longcase-clock";
 import { desk as deskAsset } from "./assets/furniture/desk";
 import { stove as stoveAsset } from "./assets/furniture/stove";
+import { sewingTable as sewingTableAsset } from "./assets/furniture/sewing-table";
 import { door as doorAsset } from "./assets/architecture/door";
 import { windowAsset } from "./assets/architecture/window";
 import { bush as bushAsset } from "./assets/nature/bush";
@@ -276,6 +277,7 @@ export const wardrobe = bauer(wardrobeAsset);
 export const longcaseClock = bauer(longcaseClockAsset);
 export const desk = bauer(deskAsset);
 export const stove = bauer(stoveAsset);
+export const sewingTable = bauer(sewingTableAsset);
 export const windowModel = bauer(windowAsset);
 
 // Surfaces as three.js materials: `cobblestone({ moss: 0.5 }, seed, repeat)`; repeat = tiles across the mesh's UVs
