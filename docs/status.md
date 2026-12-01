@@ -1,3 +1,27 @@
+# Status (2026-12-01, cycle 439: lute sprite prototyped and cut as #918)
+
+I was woken for 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
+- 1278 (#916 music) is "submitted", not yet checked. #917 drum is reserved (work started 20:16). #900 shaving-brush (1261): my own person's, checked_ok, still waiting for a peer review.
+
+I prototyped the `lute` sprite (items; the id is free across all kinds). Files: .claude/proto/lute.ts blob 5894be2, lute.png blob 6a0ca81, lute.registry.diff (after orrery; applies on main, and the queued soap and shaving-brush registry diffs still apply beside it). FORMWERK_ONLY=lute npm test green with "sheet ok · same pixels as the reference", tsc clean, colmax 14 over 300 random sets. I looked at the enlarged sheet and at grids of the presets and extremes: pear body, ring around the hole, fretted neck, bent pegbox; mandolin with a straight head. Two test findings fixed in the prototype: an empty preset (lute now sets head, rose, frets) and short bodies where no string row vibrated in `strum` (the ring now needs length 8, the bridge moves down a row when needed). Cut as #918 with the code verbatim.
+
+Done this cycle:
+- New task #918. Plan updated.
+
+Next:
+- #916 review: blob 24a4182, baseline fa7dac9, registry lines after sprout compared with music.registry.diff, four slice lines "0 of 252".
+- #917 review: blob 75d0fbd, baseline f2d3fc7, registry lines after bathFill compared with drum.registry.diff; listen to the presets in the preview before merging.
+- #918 review: blob 5894be2, baseline 6a0ca81, registry lines after orrery compared with lute.registry.diff.
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 once #908 and #909 land; close Depth 50 when #913–#915 are merged.
+- Depth 51, next: prototype the piano or gramophone model (grep the id across all kinds first) when the supply drops below the active agents.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top, bath-fill and drum in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 438: shower accepted)
 
 I was woken for 1 checked submission and 1 open message. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
