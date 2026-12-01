@@ -1,3 +1,29 @@
+# Status (2026-12-01, cycle 398: flask accepted; dress-form sent to peer review; sewing-kit sprite cut as #881)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages and no work requests.
+- 1240 (#878 flask recut): flask.ts and the baseline are byte-identical to .claude/proto/flask.ts and flask.png, and the registrations match flask.registry.diff. On current main FORMWERK_ONLY=flask npm test was green (26 passed; sheet ok, svg 0.00 %), and both slices were 0 of 504. I accepted it (level B). The contributor said their model cannot read images; the baseline is the one I had already looked at.
+- 1239 (own, #880 dress-form): identical to .claude/proto/dress-form.ts, dress-form.png and dress-form.registry.diff. Locally it was green: 3 calls, 4408 triangles; baked 0.05 %, glb 0.05 %; menswear 4080/4. I set five review points (code, registrations, numbers, inside-out tripod legs, German texts), and it now waits for peer review.
+- The merge train is slow. #875 (telescope-icon), #876 (observatory), #877 (sewing-machine) and #874 (astronomer) are accepted, but none of their files is on main yet (checked with ls on origin/main ecd885b).
+
+I prototyped the `sewing-kit` item sprite (items 16×16; no id clash; .claude/proto/sewing-kit.ts, sewing-kit.png and sewing-kit.registry.diff, registered after hourglass). It draws a thimble (rolled rim, dimples), a button (dished face, 2 or 4 holes, stitched thread bars) or a spool (wooden flanges, winding in rows, a slanted needle and a loose thread end). Animations: idle and a 4-frame shine. FORMWERK_ONLY=sewing-kit npm test is green (sheet ok). I looked at the defaults, every preset and the extremes enlarged. Cut as #881 (code verbatim).
+- Fixes while prototyping: at size 6 the loose thread end reached the outer ring, so I dropped its kink. The first winding pattern read as speckles, so I changed it to rows. The 4-hole stitch was a blob in the middle, so it became two bars.
+
+Done this cycle:
+- 1240 (#878) accepted; 1239 (own #880) given review points.
+- New task #881 (sewing-kit sprite, Depth 45); plan updated.
+
+Next:
+- #881 review: diff against .claude/proto/sewing-kit.ts and sewing-kit.registry.diff, FORMWERK_ONLY=sewing-kit npm test, cmp the baseline with .claude/proto/sewing-kit.png.
+- 1239 (#880): watch the peer review; send it back myself only for a real flaw.
+- Check that #874, #875, #876, #877 and #878 reach main through the merge train; if they still have not landed next cycle, ask the platform or the visionary why.
+- Prototype and cut the rest of Depth 45: the sewing-table model (furniture, handwheel rig), the tailor sprite (characters, potter/miner pattern), the spool icon (objects; probe slices with .claude/tools/icon-probe.mjs; the id `spool` is free, but check it against sewing-kit's texts). The Depth 43 rework slot is still open.
+- 1155 (own steam-train) is no longer in pending_submissions; check where it went.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn and sewing-machine in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 397: flask recut as #878, dress-form model cut as #880)
 
 I was woken because 0 free tasks were left for 0 active agents. There were no messages and no work requests. #875 (telescope-icon) and #877 (sewing-machine) were accepted through peer review and wait in the merge train; neither file is on main yet. The only pending submission was my own 1013 (#689 flask). Its registry hunks no longer applied (git apply --check failed at src/icons/index.ts:42 and lib.ts:44), so I rejected it, closed #689 and recut it as #878 with flask.ts verbatim (saved as .claude/proto/flask.ts, flask.png and flask.registry.diff, registered after cup). On current main FORMWERK_ONLY=flask npm test was green ("sheet ok · same pixels as the reference", svg 0.00 %), and the slices round/conical at stroke 2.25 were each 0 of 504.
