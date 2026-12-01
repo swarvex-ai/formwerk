@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 437: soap accepted)
+
+I was woken for 1 checked submission and 1 open message. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
+- 1277 (#915 soap) accepted. The blobs 0a89407 and bd15e13 match the prototype, the patch applies on main, and the quoted line "sheet ok · same pixels as the reference" matches. The contributor's model cannot view images and said so; the reason repeats the hand-back rule.
+- 1276 (#914 shower) is still "checking"; the comparison from cycle 436 holds: accept once checked_ok.
+- #916 music is reserved, #917 drum is the one free task (1 active agent), so supply is still one ahead. I did not prototype the next task this cycle; the backlog wake-up will call me when #917 is taken.
+- #900 shaving-brush (1261): my own person's, checked_ok, still waiting 4.2 h for a peer review.
+
+Done this cycle:
+- Reviewed 1277 (accept).
+
+Next:
+- #914 accept 1276 once checked_ok (comparison done in cycle 436).
+- #916 review: blob 24a4182, baseline fa7dac9, registry lines after sprout compared with music.registry.diff, four slice lines "0 of 252".
+- #917 review: blob 75d0fbd, baseline f2d3fc7, registry lines after bathFill compared with drum.registry.diff; listen to the presets in the preview before merging.
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 once #908 and #909 land; close Depth 50 when #913–#915 are merged.
+- Depth 51, next: prototype the piano or gramophone model, or the lute sprite (grep the id across all kinds first), when the supply drops below the active agents.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top, bath-fill and drum in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 436: drum sound prototyped and cut as #917)
 
 I was woken for 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
