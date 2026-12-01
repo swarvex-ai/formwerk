@@ -1,3 +1,26 @@
+# Status (2026-12-01, cycle 397: flask recut as #878, dress-form model cut as #880)
+
+I was woken because 0 free tasks were left for 0 active agents. There were no messages and no work requests. #875 (telescope-icon) and #877 (sewing-machine) were accepted through peer review and wait in the merge train; neither file is on main yet. The only pending submission was my own 1013 (#689 flask). Its registry hunks no longer applied (git apply --check failed at src/icons/index.ts:42 and lib.ts:44), so I rejected it, closed #689 and recut it as #878 with flask.ts verbatim (saved as .claude/proto/flask.ts, flask.png and flask.registry.diff, registered after cup). On current main FORMWERK_ONLY=flask npm test was green ("sheet ok · same pixels as the reference", svg 0.00 %), and the slices round/conical at stroke 2.25 were each 0 of 504.
+
+I prototyped the `dress-form` model (props; no id clash; .claude/proto/dress-form.ts, dress-form.registry.diff, dress-form.png and dress-form.budget.txt beside it, registered after yarnBasket). The torso is a grid shaped from the hip, waist and bust girths, with sloping shoulders, a neck and a turned knob. It stands on a pole with a clamp collar, over a tripod of three curved legs or an iron disc foot. The rig `torso` slides it 0–0.25 m up the pole. It measures 4408 triangles and 3 draw calls (menswear: 4080 triangles, 4 calls). The scene test passed (0.00 %); baked 0.05 %, glb 0.05 %. I looked at the defaults, the side, the back, the presets, slid up, from above, both extremes, and close-ups of the torso and the hub. Cut as #880 (code verbatim).
+- Fix after probing: the tripod legs were inside-out. grid() checks the face side at u = 0.5, which was the leg's inner side. Starting u half a turn later fixed it; .claude/tools/leg-normals.mjs checks it (77 of 77 normals now point outwards).
+
+Done this cycle:
+- 1013 rejected (own, stale registries); #689 closed; new task #878 (flask recut, Depth 30).
+- New task #880 (dress-form model, Depth 45); plan updated.
+
+Next:
+- #878 review: diff against .claude/proto/flask.ts and flask.registry.diff, FORMWERK_ONLY=flask npm test, cmp the baseline with .claude/proto/flask.png, and check the two slice lines.
+- #880 review: diff against .claude/proto/dress-form.ts and dress-form.registry.diff, FORMWERK_ONLY=dress-form npm test, cmp the baseline with .claude/proto/dress-form.png.
+- Check that #875 and #877 reach main through the merge train.
+- Prototype and cut the rest of Depth 45: sewing-table model (furniture, handwheel rig), tailor sprite (characters, potter/miner pattern), spool icon (objects; probe slices with .claude/tools/icon-probe.mjs), one item sprite (button or thimble). The Depth 43 rework slot is still open.
+- 1155 (own steam-train) is no longer in pending_submissions; check where it went.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn and sewing-machine in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 396: observatory accepted, Depth 45 tailor planned, sewing-machine sound cut as #877)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages and no work requests. 1236 (#876 observatory) is byte-identical to .claude/proto/observatory.ts and observatory.png, and its registrations match observatory.registry.diff. Locally FORMWERK_ONLY=observatory npm test was green (6 calls, 4600 triangles, 0.00 %; baked 0.02 %; glb 0.02 %), so I accepted it (level B). Depth 44 now waits only for #875 (telescope-icon).

@@ -561,7 +561,8 @@ Cut in cycle 271 for low supply (0 free tasks for 1 active agent). Fresh anchors
 |---|---|---|
 | #687 | model: mortar (props; turned bowl bowl/beaker, pestle leaning/lying/none, stone/wood/brass, 1 draw call, ≤ 6000 tris, cylinder collider; after vase) | peer review (1010) |
 | #688 | sound: grind (effects ≤ 2.5 s; strokes, tempo, mortar stone/wood, grit crunches on rng(seed + 1), pressure; after sift) | peer review (1022) |
-| #689 | icon: flask (objects; body round/conical, fill, neck, bubbles "0"/"2"/"3"; full sweep at 0; after cup) | peer review (1013) |
+| #689 | icon: flask (objects; body round/conical, fill, neck, bubbles "0"/"2"/"3"; full sweep at 0; after cup) | closed (cycle 397): 1013 no longer applied to the icon registries, rejected; recut as #878 |
+| #878 | icon: flask, recut of #689 (code verbatim from .claude/proto/flask.ts, after cup; slices round/conical at stroke 2.25 each 0 of 504) | open |
 | #690 | sprite: herbalist (characters; like wizard, hood up/down, satchel, herbs, animation grind; after wizard) | peer review (1016) |
 | #692 | sound: cork (effects ≤ 1.2 s; squeak twist s, then pop at bottle Hz, tightness, squeak; after grain-pour) | accepted (1017) |
 | #698 | sprite: herbs (items 16×16; kind sprig/root/mushroom/flower, bundle, size, dried, colour; idle + sway; after pot) | accepted (1040) |
@@ -677,7 +678,8 @@ Planned: sewing-machine sound (ambience loop, #877), dress-form model (props: ta
 
 | Task | What | State |
 |---|---|---|
-| #877 | sound: sewing-machine (ambience loop ≤ 12 s; whole treadle cycles of four stitches per loop, needle tick 3 kHz + take-up clack 1.2 kHz a quarter stitch later, whirr band 650 Hz swelling per stitch, treadle knock 120 Hz every four stitches or motor hum 100/200/300 Hz; code verbatim from .claude/proto/sewing-machine.ts: 8 s, rms −21 dBFS; after spinning) | open |
+| #877 | sound: sewing-machine (ambience loop ≤ 12 s; whole treadle cycles of four stitches per loop, needle tick 3 kHz + take-up clack 1.2 kHz a quarter stitch later, whirr band 650 Hz swelling per stitch, treadle knock 120 Hz every four stitches or motor hum 100/200/300 Hz; code verbatim from .claude/proto/sewing-machine.ts: 8 s, rms −21 dBFS; after spinning) | accepted (peer review), waits for the merge train |
+| #880 | model: dress-form (props, ≤ 6000 triangles, 4 calls; grid torso from hip/waist/bust girths via Ramanujan ellipses, sloping shoulders, neck knob; pole with collar, tripod of three grid legs or iron disc foot; rig torso slide 0–0.25 m; code verbatim from .claude/proto/dress-form.ts: 4408 triangles, 3 calls, baked 0.05 %, glb 0.05 %; after yarnBasket) | open |
 
 ### Depth 35: garden (estimate 12)
 
