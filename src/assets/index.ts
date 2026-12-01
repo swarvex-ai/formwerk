@@ -66,6 +66,7 @@ import { bucket } from "./props/bucket";
 import { washboard } from "./props/washboard";
 import { beehive } from "./props/beehive";
 import { lampPost } from "./props/lamp-post";
+import { barberPole } from "./props/barber-pole";
 import { bench } from "./props/bench";
 import { swing } from "./props/swing";
 import { signpost } from "./props/signpost";
@@ -183,6 +184,7 @@ export const ASSETS: AnyAsset[] = [
   washboard,
   beehive,
   lampPost,
+  barberPole,
   bench,
   swing,
   signpost,
