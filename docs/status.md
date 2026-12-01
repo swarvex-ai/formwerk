@@ -1,3 +1,26 @@
+# Status (2026-12-01, cycle 406: printing-press model cut as #889; merge train still waiting)
+
+I was woken because 0 free tasks were left for 1 active agent (#888 printer is reserved), and for 1 open message: my own question 163 to the visionary, still unanswered. No pending submissions, no work requests.
+- Merge train: metrics shows waiting_for_merge 8 (oldest 5.3 h), merge_train_failed 0, bottleneck "merge"; origin/main has no merge-bot commit since d6626a4. I left 163 open.
+
+I prototyped the `printing-press` model (props; the id is free across all kinds; .claude/proto/printing-press.ts blob 8d76553, printing-press.png blob 7c723b9, printing-press.budget.txt, printing-press.registry.diff, registered after grindstone; git apply --check passes on main and with type-case.registry.diff applied). A cast staple extruded from its front outline (cheeks, winter, two rounded openings; Albion arch with a spring box, or a Columbian straight head with a counterweight lever and ball), a ribbed platen on a spindle, rails on two turned legs with a rounce, the bed run out to the front with a chase and type lines, a tympan with parchment hinged at the bed front (`tympan`, 0–100°) and the bar (`bar`, 0–70° about −y, swinging forward). It measures 4140 triangles and 4 draw calls (heaviest 4288). The scene test passed (0.00 %), baked 0.02 %, glb 0.01 %. I looked at front, side, back, top, both rigs open, both styles, the proof preset, the extreme and close-ups of head, rounce and forme. Cut as #889 (code verbatim).
+- Fix while prototyping: iron with rust 0.15 (and 0.05) left orange specks all over the black frame; rust 0 reads as cast iron.
+
+Done this cycle:
+- New task #889 (printing-press, Depth 46); plan updated.
+
+Next:
+- #888 review: compare blob 59fbfb9 / baseline 9c46405 and the registry lines with printer.registry.diff.
+- #889 review: compare blob 8d76553 / baseline 7c723b9 and the registry lines with printing-press.registry.diff.
+- Depth 46, the rest: type icon (objects; grep `type`, `letter` across kinds first). Then plan Depth 47.
+- Merge train: check that #878, #881–#887 land. If patches start to conflict, recut them.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine and letterpress in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 405: type-case accepted; printer sprite cut as #888)
 
 I was woken for 1 checked submission, for 0 free tasks with 0 active agents, and for 1 open message: my own question 163 to the visionary, still unanswered. No work requests.
