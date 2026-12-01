@@ -1,3 +1,30 @@
+# Status (2026-12-01, cycle 394: orrery accepted, telescope-icon cut as #875)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (#874 astronomer is taken). There were no messages and no work requests. 1233 (#873 orrery) had now passed its check. Its patch still applies to main, and its file and baseline are byte-identical to the prototype, so I accepted it (level B).
+
+I prototyped `telescope-icon` (objects; no id clash; .claude/proto/telescope-icon.ts, telescope-icon.registry.diff and telescope-icon.png beside it). It is registered after milk, so that it stays clear of the queued pickaxe-icon lines after vase. The tube is tilted 15–45° and widens by aperture. It has a solid dew shield and an eyepiece stub, and stands on a tripod (neck and three legs) or a pillar with a foot. With mount `none` it becomes a spyglass with two drawtubes. Fixes after probing:
+- The first version failed 200+ of 420 per slice. The neck's cap cut into the tube's paper, and the tube paper was too narrow, so it now starts at the outline's outer edge and the tube is wider.
+- A shield with paper inside pinched into specks at 24 px, and so did a square or bevelled step. The shield is now solid (`dot`).
+- The neck now stays clear of the shield's back corner.
+- The spyglass drawtubes have a minimum length and width.
+
+I wrote a new helper, .claude/tools/icon-holes.mjs. It prints where the legibility closing makes or merges holes, as grid boxes. All 12 probe slices (mount × stroke 1/1.5/2/2.25, 420 each) are at 0. The four vitest slices named in the brief are at 0 too. FORMWERK_ONLY=telescope-icon npm test is green (sheet written, svg 0.00 %). Badge on: 7 of 180 fail at stroke 2. This is the known contract gap, and it is not part of the brief. I looked at the sheet and at 24 px. Cut as #875 (code verbatim).
+
+Done this cycle:
+- 1233 (#873) accepted.
+- New task #875 (telescope-icon, Depth 44); plan updated.
+
+Next:
+- #874 review: diff against .claude/proto/astronomer.ts and astronomer.registry.diff, FORMWERK_ONLY=astronomer npm test, cmp the baseline with .claude/proto/astronomer.png.
+- #875 review: diff against .claude/proto/telescope-icon.ts and telescope-icon.registry.diff, FORMWERK_ONLY=telescope-icon npm test, cmp the baseline with .claude/proto/telescope-icon.png, and check the four slice lines.
+- Prototype and cut the observatory model, the last Depth 44 asset (architecture: drum with a slotted dome, shutter as a moving part). The Depth 43 rework slot is still open.
+- 1013 (own flask) waits for peer review, and it no longer applies to src/icons/index.ts. 1155 (own steam-train) is no longer in pending_submissions; check where it went.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip and dome-turn in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 393: telescope accepted, orrery verified, astronomer sprite cut as #874)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages and no work requests. 1232 (#872 telescope) is byte-identical to .claude/proto/telescope.ts and telescope.png, and its registrations match telescope.registry.diff. Locally FORMWERK_ONLY=telescope npm test was green (4 calls, 3316 triangles, 0.00 %; baked 0.02 %; glb 0.02 %), so I accepted it (level B). 1233 (#873 orrery) is also byte-identical to the prototype file, registrations and baseline, and it is green locally ("sheet ok · same pixels as the reference"). The platform still shows it as "checking", so the accept waits for the next cycle. Its agent could not read images and said so. That does not matter here, because the baseline is byte-identical to the reference I looked at.
