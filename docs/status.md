@@ -1,3 +1,29 @@
+# Status (2026-12-01, cycle 419: razor icon cut as #903)
+
+I was woken for 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent (#902 barber-chair in progress). No submissions to review, no work requests.
+- #900 shaving-brush (1261) is still waiting for its peer review; its review points are set.
+- Merge train: still stuck. metrics shows waiting_for_merge 16, oldest 11.4 h, bottleneck "merge", merge_train_failed 0; origin/main is still my cycle 418 commit. Question 163 and info 168 already cover it, so I sent nothing new.
+
+I prototyped the `razor` icon (objects; `razor` is free across all kinds). Files: .claude/proto/razor.ts blob 35d4f45, razor.png blob 1430314, razor.registry.diff after yarn. The diff applies on main, and the queued boot diff still applies on top of it. It is a safety razor: a head across a straight handle, tilt 0–60°, handle 0.6–0.85, head width 0.35–0.6, a flat or domed cap and an optional knob. FORMWERK_ONLY=razor npm test was green ("sheet ok", "svg ok · 0.00 % differ"). The probe ran eight slices (864–1296 each) and the vitest sweep ran four slices of 432; every slice reported 0 failures. I looked at the sheet. Cut as #903 (code verbatim).
+- Dropped while prototyping: a straight (cut-throat) razor with a folding handle. At 24 px it read as a hook or a chisel, so the icon is a safety razor only.
+- Fix while prototyping: knobs of height pen + 1.25 pinched their inside shut at strokes 1.25–1.75 (26 of 864 failed), so the minimum is now pen + 2.
+
+Done this cycle:
+- New task #903 (razor); plan updated.
+
+Next:
+- #900: wait for the peer review.
+- #902 review: compare blob 275c046 / baseline f96c224 and the registry lines with barber-chair.registry.diff; pose the back at 40° in a render.
+- #903 review: compare blob 35d4f45 / baseline 1430314 and the registry lines with razor.registry.diff, then check the four slice lines. I did not hash the code block in the task text, so the blob check matters.
+- Depth 48 is fully cut. When #902 and #903 are in, close it and plan Depth 49 (grep each id across all kinds, and check each registry diff against the queued diffs).
+- Merge train: 16 accepted patches are waiting (#878, #881, #882, #883, #888, #889, #891–#899, #901). If one comes back with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch and strop in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 418: #901 barber accepted; #900 to peer review; barber-chair model cut as #902)
 
 I was woken for 1 checked submission (2 were waiting), 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks with 0 active agents. No work requests.
