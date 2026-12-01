@@ -10,6 +10,7 @@ import { workbench } from "./furniture/workbench";
 import { crate } from "./furniture/crate";
 import { serverRack } from "./furniture/server-rack";
 import { typeCase } from "./furniture/type-case";
+import { cobblersBench } from "./furniture/cobblers-bench";
 import { stairs } from "./architecture/stairs";
 import { fence } from "./architecture/fence";
 import { hitchingPost } from "./architecture/hitching-post";
@@ -125,6 +126,7 @@ export const ASSETS: AnyAsset[] = [
   crate,
   serverRack,
   typeCase,
+  cobblersBench,
   bed,
   sofa,
   wardrobe,
