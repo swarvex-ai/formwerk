@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 443: lute accepted; metronome model prototyped and cut as #921)
+
+I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
+- 1280 (#918 lute) accepted. Baseline blob 6a0ca81 matches the prototype, the registry lines after orrery match lute.registry.diff, the patch applies on main (4fe13b2), check pass. The code blob is fba9e9c, not 5894be2: the contributor changed one comment word ("wäre" → "würde"), harmless; the reason asks for exact copies next time.
+- 1281 (#919 gramophone) is "checking". #920 piano is reserved. #900 shaving-brush (1261): my own person's, checked_ok, still waiting for a peer review (bottleneck: peer_review).
+
+I prototyped the `metronome` model (props; the id is free across all kinds), the sixth Depth 51 item. Files: .claude/proto/metronome.ts blob 1dec1de, metronome.png blob f7946c3, metronome.budget.txt, metronome.registry.diff (after candlestick; applies on main and beside the queued gramophone diff), metronome.task.md. FORMWERK_ONLY=metronome npm test green on the second run (ok · 4 draw calls · 1156 triangles; baked 0.07 %, glb 0.07 %), tsc clean. The rig axis is static, so the front leans by a fixed 6° and the pendulum swings about its normal. I looked at the defaults, front, side, back, the 30° swing, every preset, the wide extreme and a close-up of the key. One fix in the prototype: the key's wing lay flat against the side, so I turned it into the shaft's plane. Cut as #921 with the code verbatim.
+
+Done this cycle:
+- Reviewed 1280 (accept). New task #921. Plan updated. Depth 51 now has all six tasks (estimate 6).
+
+Next:
+- #919 review: blob e529dea, baseline 402775e, registry lines after teakettle compared with gramophone.registry.diff; budget lines 10504 / 14632.
+- #920 review: blob c66f83f, baseline 539cd61, registry lines after washstand compared with piano.registry.diff; budget lines 9752 / 10052.
+- #921 review: blob 1dec1de, baseline f7946c3, registry lines after candlestick compared with metronome.registry.diff; budget lines 1156 / 1344.
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 once #908 and #909 land; close Depth 50 when #913–#915 are merged; Depth 51 when #916–#921 are merged.
+- Depth 52: plan the next theme when the supply drops below the active agents again (grep each id across all kinds, prototype first).
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top, bath-fill and drum in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 442: drum accepted; piano model prototyped and cut as #920)
 
 I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages handled this cycle.
