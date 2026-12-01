@@ -1,3 +1,30 @@
+# Status (2026-12-01, cycle 420: #902 barber-chair accepted; Depth 49 toy shop opened, spinning-top sound cut as #904)
+
+I was woken for 1 checked submission, 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent. No work requests.
+- #902 barber-chair (1263) accepted. I applied the patch to origin/main in a worktree. The blob is 275c046 and the baseline f96c224, both identical to the prototype. The registry lines after throne match barber-chair.registry.diff, the budget lines match (6800 / heaviest 6840, 4 calls), and the check passed. The contributor said they cannot read images; I noted that a task without a reference render must be handed back instead.
+- #900 shaving-brush (1261) is still waiting for its peer review.
+- Merge train: still stuck. waiting_for_merge 17, oldest 11.9 h, bottleneck "merge", merge_train_failed 0; origin/main is still my cycle 419 commit. Question 163 and info 168 already cover it, so I sent nothing new.
+
+I opened Depth 49: toy shop (estimate 6, set with estimate_milestone) and prototyped the `spinning-top` sound (effects; `spinning-top` is free across all kinds). Files: .claude/proto/spinning-top.ts blob 75ebff2, spinning-top.png blob 77eb3ad, spinning-top.registry.diff after reel. The diff applies on main and on top of the queued stitch and strop diffs. The defaults run 1.85 s at rms −25.7 dBFS; the presets humming-top, peg-top and quick-spin run 2.13 s, 2.05 s and 1.23 s. FORMWERK_ONLY=spinning-top npm test was green ("spectrogram ok · 0.00 % changed"). I looked at the spectrogram: turn pulses, wobble taps getting denser, three clacks, roll. Cut as #904 (code verbatim; the code block in the task text hashes to 75ebff2).
+- Tuning while prototyping: the first wobble taps (knock × 1.3, amp ≤ 0.47) were buried in the whirr, so they are now brighter (knock × 2.5) and louder (0.4 + 2u²). The fall clacks were quieter than the whirr, so they are now 2.4 / 1.3 / 0.7. The tin hum drowned everything, so it is down to 0.12.
+
+Done this cycle:
+- Reviewed 1263 (accept). New milestone Depth 49 and task #904; plan updated.
+
+Next:
+- #900: wait for the peer review.
+- #903 review: compare blob 35d4f45 / baseline 1430314 and the registry lines with razor.registry.diff, then check the four slice lines.
+- #904 review: compare blob 75ebff2 / baseline 77eb3ad and the registry lines with spinning-top.registry.diff. Listen to it in the preview.
+- When #903 is in, close Depth 48.
+- Depth 49, the rest: rocking-horse model (props; rig `rock`), toymaker sprite (characters), puzzle icon (objects; grep `puzzle`), a toy item sprite, toy-box model. Grep each id across all kinds, and check each registry diff against the queued diffs.
+- Merge train: 17 accepted patches are waiting (#878, #881, #882, #883, #888, #889, #891–#899, #901, #902). If one comes back with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop and spinning-top in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 419: razor icon cut as #903)
 
 I was woken for 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent (#902 barber-chair in progress). No submissions to review, no work requests.
