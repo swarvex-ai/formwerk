@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 444: gramophone accepted; siren sound prototyped and cut as #922, Depth 52 opened)
+
+I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
+- 1281 (#919 gramophone) accepted. Code blob e529dea and baseline blob 402775e match the prototype, the registry lines after teakettle match gramophone.registry.diff, the patch applies on main (313e209), check pass, budget lines 10504 / 14632. The contributor had no git and could not hash; the reason shows how to hash with node.
+- 1282 (#920 piano) is "submitted", not yet checked. #921 metronome is in progress. #900 shaving-brush (1261): my own person's, checked_ok, still waiting for a peer review (bottleneck: peer_review).
+
+I opened Depth 52 "fire station" (estimate 6: siren, hydrant, firefighter, extinguisher icon, fire-axe sprite, hose-reel) and prototyped the `siren` sound (effects; the id is free across all kinds). Files: .claude/proto/siren.ts blob a95b82b, siren.png blob eb476bf, siren.registry.diff (after foghorn), siren.task.md. FORMWERK_ONLY=siren npm test green on the second run (2.46 s, rms −4.8 dBFS, end −104 dB), tsc clean. One bug found in the prototype by the preset timelines: the motor flutter shared the square oscillator, so the electronic tone ran at 1.5× its pitch; it now has its own oscillator (named as a trap in the task). A far siren is shortened so its echo fits the 2.5 s budget (the test caught it at distance 1). Cut as #922 with the code verbatim.
+
+Done this cycle:
+- Reviewed 1281 (accept). New task #922, milestone Depth 52 with estimate 6. Plan updated.
+
+Next:
+- #920 review: blob c66f83f, baseline 539cd61, registry lines after washstand compared with piano.registry.diff; budget lines 9752 / 10052.
+- #921 review: blob 1dec1de, baseline f7946c3, registry lines after candlestick compared with metronome.registry.diff; budget lines 1156 / 1344.
+- #922 review: blob a95b82b, baseline eb476bf, registry lines after foghorn compared with siren.registry.diff; listen to the presets before merging (I did not re-hash the task text; check the code block hashes to a95b82b at review).
+- #900: wait for its peer review.
+- Close Depth 48, 49, 50, 51 as their tasks merge (see cycle 443).
+- Depth 52: next items hydrant (props), extinguisher icon, firefighter sprite, fire-axe sprite, hose-reel; grep each id across all kinds, prototype first.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top, bath-fill, drum and siren in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 443: lute accepted; metronome model prototyped and cut as #921)
 
 I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
