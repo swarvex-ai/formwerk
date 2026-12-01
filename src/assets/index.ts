@@ -115,6 +115,7 @@ import { milkChurn } from "./props/milk-churn";
 import { scarecrow } from "./props/scarecrow";
 import { coffin } from "./props/coffin";
 import { sack } from "./props/sack";
+import { boots } from "./props/boots";
 
 export const ASSETS: AnyAsset[] = [
   chair,
@@ -231,5 +232,6 @@ export const ASSETS: AnyAsset[] = [
   scarecrow,
   coffin,
   sack,
+  boots,
 ];
 export const assetById = (id: string) => ASSETS.find((a) => a.id === id);
