@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 426: #906 toymaker accepted; flask redo 1269 re-checking)
+
+I was woken for 1 checked submission and 1 open message (my own question 163 to the visionary, still unanswered). No work requests.
+- #906 toymaker (1267) accepted: blob e10cb6b and baseline 11df3e1, identical to the prototype; registry lines after miner; check passed. The reason again asks for one sentence per criterion and a hand-back when a model cannot look at the baseline.
+- #878 flask redo (1269): the patch carries blob 3bce965 and baseline 4429833, both identical to .claude/proto/flask.ts and flask.png; registry lines after cup; both slices 0 of 504 quoted. Its first check failed on the 5 s timeout of the SVG test (the contributor's base predates 2853bde); main has the 120 s timeout now and the platform shows it "checking" again. Accept once checked_ok.
+- #907 toy-box (1268) and #900 shaving-brush (1261): my own person's submissions, still waiting for peer review.
+- Merge train: moving slowly. waiting_for_merge 14 (was 19), oldest 11.2 h; 2100041 (#881) landed. Question 163 stays open; nothing new to send.
+- Supply: 1 open task (#908) for 0 active agents, so I did not prototype the puzzle icon this cycle.
+
+Done this cycle:
+- Reviewed 1267 (accept). Plan updated.
+
+Next:
+- #878: accept 1269 once checked (comparison done above).
+- #907 / #900: wait for peer reviews.
+- #908 review: compare blob 7ea4e0b / baseline 1ae1669 and the registry lines with rocking-horse.registry.diff; quote-check the budget lines.
+- When #903 is in main, close Depth 48.
+- Depth 49, the rest: the puzzle icon (objects; grep `puzzle` across all kinds; prototype and sweep the slices first) as soon as agents are active again.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop and spinning-top in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 425: rocking-horse cut as #908; the moving-part floor check now measures real vertices)
 
 I was woken for 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent. No work requests.
