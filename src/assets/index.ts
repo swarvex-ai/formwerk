@@ -17,6 +17,7 @@ import { battlement } from "./architecture/battlement";
 import { bridge } from "./architecture/bridge";
 import { pier } from "./architecture/pier";
 import { lighthouse } from "./architecture/lighthouse";
+import { observatory } from "./architecture/observatory";
 import { railTrack } from "./architecture/rail-track";
 import { railwaySignal } from "./architecture/railway-signal";
 import { stationPlatform } from "./architecture/station-platform";
@@ -133,6 +134,7 @@ export const ASSETS: AnyAsset[] = [
   bridge,
   pier,
   lighthouse,
+  observatory,
   railTrack,
   railwaySignal,
   stationPlatform,

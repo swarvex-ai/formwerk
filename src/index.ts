@@ -20,6 +20,7 @@ import { battlement as battlementAsset } from "./assets/architecture/battlement"
 import { bridge as bridgeAsset } from "./assets/architecture/bridge";
 import { pier as pierAsset } from "./assets/architecture/pier";
 import { lighthouse as lighthouseAsset } from "./assets/architecture/lighthouse";
+import { observatory as observatoryAsset } from "./assets/architecture/observatory";
 import { railTrack as railTrackAsset } from "./assets/architecture/rail-track";
 import { railwaySignal as railwaySignalAsset } from "./assets/architecture/railway-signal";
 import { stationPlatform as stationPlatformAsset } from "./assets/architecture/station-platform";
@@ -181,6 +182,7 @@ export const battlement = bauer(battlementAsset);
 export const bridge = bauer(bridgeAsset);
 export const pier = bauer(pierAsset);
 export const lighthouse = bauer(lighthouseAsset);
+export const observatory = bauer(observatoryAsset);
 export const railTrack = bauer(railTrackAsset);
 export const railwaySignal = bauer(railwaySignalAsset);
 export const stationPlatform = bauer(stationPlatformAsset);
