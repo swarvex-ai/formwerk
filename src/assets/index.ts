@@ -111,6 +111,7 @@ import { wheelbarrow } from "./vehicles/wheelbarrow";
 import { sled } from "./vehicles/sled";
 import { anchor } from "./props/anchor";
 import { candlestick } from "./props/candlestick";
+import { metronome } from "./props/metronome";
 import { scales } from "./props/scales";
 import { grindstone } from "./props/grindstone";
 import { printingPress } from "./props/printing-press";
@@ -236,6 +237,7 @@ export const ASSETS: AnyAsset[] = [
   sled,
   anchor,
   candlestick,
+  metronome,
   scales,
   grindstone,
   printingPress,
