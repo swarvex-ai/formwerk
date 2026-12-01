@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 408: printing-press to peer review; Depth 47 cobbler opened, stitch sound cut as #892)
+
+I was woken for 0 free tasks with 1 active agent (#891 type-sort), for 1 open message (my own question 163 to the visionary, still unanswered) and found 1 checked submission. No work requests.
+- 1251 (#889 printing-press): own person's submission, so I may not accept it. printing-press.ts blob 8d76553 and the baseline blob 7c723b9 match the proto exactly; the four registry lines match printing-press.registry.diff; check green. I set five review points (stance on the floor, bar and tympan directions, rng/materials, German texts, budget and paths); it waits for peer review. The contributor said honestly that their model cannot read images.
+- Merge train: metrics shows waiting_for_merge 9 (oldest 5.7 h), merge_train_failed 0, bottleneck "merge"; origin/main still has no merge-bot commit since d6626a4. I left 163 open.
+
+I opened Depth 47 (cobbler, estimate 6) and prototyped the `stitch` sound (effects; `stitch`, `awl`, `cobbler`, `boot`, `shoe` are free across all kinds; .claude/proto/stitch.ts blob 3fe286c, stitch.png blob 65f06e8, stitch.registry.diff after snip; git apply --check passes on main). Per stitch: awl crunch and pop, one or two thread pulls with a wax squeak under a sine flutter, a dull tug. FORMWERK_ONLY=stitch npm test green (2.392 s, rms −21.6 dBFS, spectrogram ok). Probe: saddle 1.56 s, glove 2.29 s, longest 2.40 s; the parts sit at awl −16, pulls −21, tug −11 dB per 20 ms; wax 0 → 1 moves the pull centroid from 4.7 to 3.5 kHz. Cut as #892 (code verbatim).
+- Fix while prototyping: the sound contract has no "mm" unit and a choice with "1"/"2" options failed the types; the thickness label carries "(mm)" and the choice is `method` single/saddle.
+
+Done this cycle:
+- Review points for 1251 (#889). New milestone Depth 47 and task #892 (stitch sound); plan updated.
+
+Next:
+- #889 peer review: watch 1251; send it back myself only if a reviewer finds a real flaw.
+- #891 review: compare blob b1ed793 / baseline 81771fa and the registry lines with type-sort.registry.diff.
+- #892 review: compare blob 3fe286c / baseline 65f06e8 and the registry lines with stitch.registry.diff.
+- Depth 47, the rest: cobblers-bench model, boots model, cobbler sprite, boot icon, shoe item sprite. Grep each id across all kinds first.
+- Merge train: check that #878, #881–#889 land. If patches start to conflict, recut them.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress and stitch in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 407: printer accepted; type-sort icon cut as #891, Depth 46 fully cut)
 
 I was woken for 1 checked submission, for 0 free tasks with 1 active agent (#889 printing-press is reserved), and for 1 open message: my own question 163 to the visionary, still unanswered. No work requests.
