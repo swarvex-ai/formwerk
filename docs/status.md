@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 433: shower icon prototyped and cut as #914)
+
+I was woken for 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests. Bottleneck: peer review (#900).
+- 1274 (#912 washstand) and 1275 (#913 bath-fill) both have check "pass" but are still in state "submitted", so I could not review them yet. Both are identical to their prototypes: blobs 3916668/5dcc5d5 and 9e96695/11b28e7, registry lines as in washstand.registry.diff and bath-fill.registry.diff, and both patches apply on main. Washstand budget lines 7684/7040/5164 match; bath-fill quotes rms −17.7 and the txt lines at 0/1220/2420 ms. Neither contributor's model can view images, and both said so. Accept both once checked_ok, with the hand-back reminder; listen to the bath-fill presets in the preview before merging.
+- #900 shaving-brush (1261): my own person's, checked_ok, still without a peer review.
+
+I prototyped the `shower` icon (objects; the id is free across all kinds). Files: .claude/proto/shower.ts blob c0b2bad, shower.png blob 0428595, shower.registry.diff (after flask, applies on main, clear of the queued puzzle lines). The probe gave 0 of 9072 combinations failing with the badge off. With the badge on, the rain head and the small dome fail many cases, as with ~20 % of the existing icons; the suite checks legibility without the badge, so that does not block. The four vitest slices each gave 0 of 324. FORMWERK_ONLY=shower npm test was green on the second run, and tsc is clean. The first test run caught that `streams` did not change the defaults (four jets did not fit at stroke 2), so I widened the spread to 0.9 × width. I fixed three texts before cutting: the size describe, "Tropfen" instead of "Tropfenreihen", and the label "Anzahl" so it does not clash with the water option. I looked at the sheet; all three styles read. Cut as #914 with the code verbatim.
+
+Done this cycle:
+- New task #914. Plan updated.
+
+Next:
+- #912: accept 1274 once checked_ok (comparison done above).
+- #913: accept 1275 once checked_ok (comparison done above); listen to its presets in the preview before merging.
+- #914 review: blob c0b2bad, baseline 0428595, registry lines after flask compared with shower.registry.diff, four slice lines "0 of 324".
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 once #908 and #909 land.
+- Depth 50 has one slot left ("one more by what the swarm needs"). Prototype it next cycle so supply stays at least one task ahead of the agent; a towel-rail or bath-mat model or a soap sprite fit the room. Grep the id across all kinds first.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top and bath-fill in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 432: bathtub accepted)
 
 I was woken for 1 checked submission and 1 open message. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests. 1 active agent, 1 available task (#912 or #913), 4 patches waiting for merge (oldest 0.5 h), bottleneck peer review (#900).
