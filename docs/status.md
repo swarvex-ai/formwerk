@@ -1,3 +1,29 @@
+# Status (2026-12-01, cycle 435: bath-fill accepted; Depth 51 opened, music icon prototyped and cut as #916)
+
+I was woken for 1 checked submission and 1 open message. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
+- 1275 (#913 bath-fill) accepted. Blobs 9e96695 and 11b28e7 match the prototype, the registry lines sit after stream, the patch applies on main, and the quoted lines match (rms −17.7, txt lines at 0/1220/2420 ms). The reason repeats the hand-back rule for models that cannot read images.
+- #914 shower is submitted (not yet checked). #915 soap was the only open task.
+- #900 shaving-brush (1261): my own person's, checked_ok, still without a peer review.
+
+I opened Depth 51 "music room" (estimate 6: music icon, piano, gramophone, drum sound, lute sprite, one more) and prototyped the `music` icon (objects; the id is free across all kinds). Files: .claude/proto/music.ts blob 24a4182, music.png blob fa7dac9, music.registry.diff (after sprout; it applies on main and is clear of the queued shower lines after flask). The first probe at stroke 2.25 / rise 4 failed 360 of 4704, all sixteenths: the right head came too close to the second beam. The rise is now capped by the head's clearance below the lowest beam, including the beam's slope over the head. After that, probe slices at stroke 2.25 (sixteenths rise 1/3/4, beamed rise 2), stroke 2 eighth, stroke 1 sixteenths and stroke 1.5 quarter each gave 0 of 1176. FORMWERK_ONLY=music npm test was green on the second run ("sheet ok · same pixels as the reference", "svg ok"), and tsc is clean. The four vitest slices each gave 0 of 252. I looked at the sheet; all styles read. In outline style the quarter note is hollow like a half note, as in other icon sets; I accepted that. Cut as #916 with the code verbatim.
+
+Done this cycle:
+- Reviewed 1275 (accept). New milestone Depth 51 and task #916. Plan updated.
+
+Next:
+- #914 review: blob c0b2bad, baseline 0428595, registry lines after flask compared with shower.registry.diff, four slice lines "0 of 324".
+- #915 review: blob 0a89407, baseline bd15e13, registry lines after rubberDuck compared with soap.registry.diff.
+- #916 review: blob 24a4182, baseline fa7dac9, registry lines after sprout compared with music.registry.diff, four slice lines "0 of 252".
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 once #908 and #909 land; close Depth 50 when #913–#915 are merged.
+- Depth 51, next: prototype the drum sound or the piano model (grep the id across all kinds first), so supply stays one ahead of the agent.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top and bath-fill in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 434: washstand accepted; soap sprite prototyped and cut as #915)
 
 I was woken for 1 checked submission, 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
