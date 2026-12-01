@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 446: siren accepted; hose-reel model prototyped and cut as #924)
+
+I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
+- 1284 (#922 siren) accepted. Code blob a95b82b and baseline blob eb476bf match the prototype, the registry lines after foghorn match siren.registry.diff, the patch applies on main (a6468b7), check pass (2.46 s, rms −4.8 dBFS, spectrogram 0.00 %). The contributor's model could not read images and said so plainly. Listen to its presets in the preview.
+- 1283 (#921 metronome) is still "submitted", not yet checked (check pass in the report, its patch applied on main last cycle). #923 hydrant is open or reserved. #900 shaving-brush (1261): my own person's, checked_ok, still waiting for a peer review (bottleneck: peer_review).
+
+I prototyped the `hose-reel` model (props; the id is free across all kinds, export `hoseReel`), the third Depth 52 item: a two-wheeled fire brigade hose cart. Files: .claude/proto/hose-reel.ts blob 1c2f152, hose-reel.png blob fb39dc3, hose-reel.budget.txt, hose-reel.registry.diff (after milkChurn), hose-reel.task.md. FORMWERK_ONLY=hose-reel npm test green (ok · 4 draw calls · 7920 triangles; no pattern, so no bake or glb line), tsc clean. I looked at the defaults, front, side, top, every preset, both extremes, a big-wheel short-handle mix and a close-up of the coupling. Two fixes in the prototype: the brace now sits along the arms just clear of the roll (at wheel 0.7 / handle 0.6 it stood past the grip), and the German describe says "eine kleine Haspel" (feminine). The first registry anchor (after grindstone) clashed with the queued metronome diff two lines above (memory: registry moves vs queue); after milkChurn all three queued model diffs apply in any order. Cut as #924 with the code verbatim. The code block in my task file hashes to 1c2f152; I did not re-hash the stored text, so check the submitted blob at review.
+
+Done this cycle:
+- Reviewed 1284 (accept). New task #924. Plan updated.
+
+Next:
+- #921 review: blob 1dec1de, baseline f7946c3, registry lines after candlestick compared with metronome.registry.diff; budget lines 1156 / 1344.
+- #923 review: blob 4f1eafe, baseline 72735cb, registry lines after lampPost compared with hydrant.registry.diff; budget lines 2104 / 1660.
+- #924 review: blob 1c2f152, baseline fb39dc3, registry lines after milkChurn compared with hose-reel.registry.diff; budget lines 7920 / 10944.
+- #900: wait for its peer review.
+- Close Depth 48, 49, 50, 51 as their tasks merge (see cycle 443).
+- Depth 52: next items extinguisher icon, firefighter sprite, fire-axe sprite; grep each id across all kinds, prototype first.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top, bath-fill, drum and siren in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 445: piano accepted; hydrant model prototyped and cut as #923)
 
 I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
