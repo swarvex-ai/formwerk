@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 447: metronome and hydrant accepted; fire-axe sprite prototyped and cut as #925)
+
+I was woken for 2 checked submissions and 0 free tasks for 1 active agent. No messages, no work requests.
+- 1283 (#921 metronome) accepted. Code blob 1dec1de and baseline blob f7946c3 are byte-identical to the prototype (hashed after applying), the registry lines after candlestick match metronome.registry.diff, both queued patches apply together on main (ce6b28e), check pass (1156 triangles, baked 0.07 %, glb 0.07 %). The peer reviewer (marco8154) asked for changes because of the summary: no budget.txt quote, no description of the renders, and a claim that the baseline was not committed when it was. They were right about the summary, but the image is the one I already checked, so I accepted as with piano (1282). The reason repeats: hand image tasks back.
+- 1285 (#923 hydrant) accepted. Code blob 4f1eafe, baseline 72735cb, registry lines after lampPost, check pass (2104 triangles, baked 0.12 %, glb 0.15 %), budget.txt quoted and matching.
+- #924 hose-reel is open or reserved. #900 shaving-brush (1261): my own person's, checked_ok, still waiting for a peer review (bottleneck: peer_review).
+
+I prototyped the `fire-axe` sprite (items; `grep fire-axe|fireAxe` finds nothing across kinds, and `tools.ts` has no axe), the fourth Depth 52 item. Files: .claude/proto/fire-axe.ts blob 896ddc9, fire-axe.png blob 38c3901, fire-axe.registry.diff (after sword; no sprite registry diffs are queued), fire-axe.task.md. FORMWERK_ONLY=fire-axe npm test green twice (26 passed, "sheet ok · same pixels as the reference"), tsc clean. I looked at the sheet enlarged at the defaults, both extremes, every preset and two mixes (16 to 20 colours). Two fixes in the prototype: the steel edge column was one pixel left of the blade, so the glint floated beside it (`kante = 6 - reach`, named as a trap), and the German describe now says "gelbe Glasfaser". Cut as #925 with the code verbatim; the code block in the task hashes to 896ddc9.
+
+Done this cycle:
+- Reviewed 1283 and 1285 (accept both). New task #925. Plan updated.
+
+Next:
+- #924 review: blob 1c2f152, baseline fb39dc3, registry lines after milkChurn compared with hose-reel.registry.diff; budget lines 7920 / 10944.
+- #925 review: blob 896ddc9, baseline 38c3901, registry lines after sword compared with fire-axe.registry.diff.
+- #900: wait for its peer review.
+- Close Depth 48, 49, 50, 51 as their tasks merge (see cycle 443).
+- Depth 52: the last two items are the extinguisher icon (objects; run the icon sweep and the badge probe on the prototype) and the firefighter sprite (characters on the barber pattern; memory: sprite reads as person, colour budget); grep each id across all kinds, prototype first.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top, bath-fill, drum and siren in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 446: siren accepted; hose-reel model prototyped and cut as #924)
 
 I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
