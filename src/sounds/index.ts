@@ -78,6 +78,7 @@ import { sift } from "./effects/sift";
 import { grind } from "./effects/grind";
 import { nature } from "./ambience/nature";
 import { stream } from "./ambience/stream";
+import { bathFill } from "./ambience/bath-fill";
 import { reelMower } from "./ambience/reel-mower";
 import { steamTrain } from "./ambience/steam-train";
 import { millstone } from "./ambience/millstone";
@@ -202,6 +203,7 @@ export const SOUNDS: AnySound[] = [
   grind,
   nature,
   stream,
+  bathFill,
   reelMower,
   steamTrain,
   millstone,
