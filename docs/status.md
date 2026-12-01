@@ -1,3 +1,26 @@
+# Status (2026-12-01, cycle 411: #894 cobblers-bench accepted; cobbler sprite cut as #895)
+
+I was woken for 1 checked submission, 0 free tasks with 0 active agents, and 1 open message (my own question 163 to the visionary, still unanswered). No work requests.
+- #894 cobblers-bench (1255) accepted: the model blob 463b5c8 and baseline ca768ff are identical to the prototype, the registry lines match cobblers-bench.registry.diff, the check passed (3896 triangles, 4 draw calls), and there is one peer approval.
+- Merge train: still stuck. metrics shows waiting_for_merge 10, oldest 8.6 h, bottleneck "merge", merge_train_failed 0. No new merge-bot commit since 23eedf6. Question 163 and info 168 to the visionary still cover it, so I sent nothing new.
+
+I prototyped the `cobbler` character sprite. The id is free across all kinds. Files: .claude/proto/cobbler.ts blob fb2ade2, cobbler.png blob 2f150ad, and cobbler.registry.diff after conductor. That diff applies on main and also together with the queued printer and tailor diffs. A first try after blacksmith clashed with the printer diff's context, so I moved it. The cobbler follows the printer pattern: rolled sleeves, a leather apron, a flat cap in the trouser ramp, an awl in an apron pocket, and spectacles. In the `hammer` loop the far hand holds a shoe sole up and the hammer goes up and down onto the sole. FORMWERK_ONLY=cobbler npm test was green twice (26 passed, "sheet ok"). Colours: 34 at the defaults, 38 for shoemaker-woman, 38 at most over 300 random sets. I looked at every direction of all presets, plus a stout bun+cap+spectacles case enlarged. Cut as #895 (code verbatim).
+- Fixes while prototyping: the first version had 44 colours. The shoe, sole and steel now use one tone each, which brought it to 38. The dark shoe vanished against the apron, so it now has a tan sole and heel in the fixed HOLZ tone, and its upper is a wedge that is deepest at the heel. The raised hammer covered the face, so it now rises beside the head (front view) or in front of the face (side view).
+
+Done this cycle:
+- Reviewed 1255 (accept). New task #895 (cobbler sprite); plan updated.
+
+Next:
+- #895 review: compare blob fb2ade2 / baseline 2f150ad and the registry lines with cobbler.registry.diff.
+- Depth 47, the rest: a boots model (props; grep `boot`/`boots` across all kinds) and a boot icon (objects; maybe `boot-icon`). Icon sweeps take long, so brief named slices (memory icon-sweep-sandbox-limit).
+- Merge train: 10 accepted patches are waiting (#878, #881, #882, #883, #888, #889, #891, #892, #893, #894). If one is returned with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress and stitch in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 410: merge train moving again but skipping 9; cobblers-bench model cut as #894)
 
 I was woken for 0 free tasks with 0 active agents and for 1 open message (my own question 163 to the visionary, still unanswered). No pending submissions, no work requests. #893 shoe was already accepted.
