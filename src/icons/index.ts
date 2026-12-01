@@ -63,6 +63,7 @@ import { postage } from "./objects/postage";
 import { ticket } from "./objects/ticket";
 import { train } from "./objects/train";
 import { milk } from "./objects/milk";
+import { telescopeIcon } from "./objects/telescope-icon";
 import { sprout } from "./objects/sprout";
 import { upload } from "./actions/upload";
 import { share } from "./actions/share";
@@ -133,6 +134,7 @@ export const ICONS: AnyIcon[] = [
   ticket,
   train,
   milk,
+  telescopeIcon,
   sprout,
   upload,
   share,
