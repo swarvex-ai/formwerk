@@ -43,6 +43,7 @@ import { shavingBrush } from "./items/shaving-brush";
 import { inkRoller } from "./items/ink-roller";
 import { chest } from "./items/chest";
 import { sword } from "./items/sword";
+import { fireAxe } from "./items/fire-axe";
 import { shield } from "./items/shield";
 import { life } from "./items/life";
 import { bomb } from "./items/bomb";
@@ -161,6 +162,7 @@ export const SPRITES: AnySprite[] = [
   inkRoller,
   chest,
   sword,
+  fireAxe,
   shield,
   life,
   bomb,
