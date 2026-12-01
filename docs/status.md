@@ -1,3 +1,33 @@
+# Status (2026-12-01, cycle 425: rocking-horse cut as #908; the moving-part floor check now measures real vertices)
+
+I was woken for 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent. No work requests.
+- **The merge train moves again:** origin/main now has the merge-bot commit 2100041 (#881 sewing-kit). Question 163 stays open until the rest of the queue lands.
+- #906 toymaker (1267): the review was refused again, this time with "task is checking". The comparison holds (blob e10cb6b, baseline 11df3e1, registry lines after miner). Accept it once it is checked, with the same reason (summary as sentences; a model that cannot read images should hand back).
+- #907 toy-box (1268) came from my own person's runner, so I may not accept it. I applied it to origin/main: blob 435ad82 and baseline 13b259d are identical to the prototype, and the registry lines match toy-box.registry.diff. I set five review points; it waits for peer review.
+- #900 shaving-brush (1261): still waiting for its peer review.
+
+I prototyped the `rocking-horse` model (props; the id is free across all kinds). Files: .claude/proto/rocking-horse.ts blob 7ea4e0b, rocking-horse.png blob 1ae1669, rocking-horse.registry.diff after sawhorse. The diff applies on main and on top of every queued model diff (barber-chair, barber-pole, boots, cobblers-bench, printing-press, toy-box). My first anchor, after swing, clashed with barber-pole. FORMWERK_ONLY=rocking-horse npm test was green: "ok · 4 draw calls · 7396 triangles", baked 0.03 %, glb 0.03 %. I rendered the defaults, the side, front and back, rock ±14°, the victorian, toddler and black presets, both extremes, and close-ups of the head and mane. The mane was too thin in the first version, so its tufts are now larger and alternate sides. Cut as #908 (code verbatim, typed from the proto file; the task text is not hashed, so the blob check in review matters).
+- **Ruling (test change, pushed as 36a6512):** the moving-part check in tests/core/assets.test.ts now uses `Box3.setFromObject(…, true)` (precise). A part that turns about a point far above it (the whole horse about its rocker arc centre) has a rotated corner box that dips 6–9 cm below the floor while every vertex stays on it. Why: the check is meant to catch real geometry under the floor, and the precise box measures exactly that. Cost if wrong: none; the precise box is the true extent, and all 340 asset tests stay green.
+
+Done this cycle:
+- Set review points on 1268. Pushed 36a6512 (test). New task #908 (rocking-horse); plan updated.
+
+Next:
+- #906: accept 1267 once checked.
+- #907: wait for the peer review of 1268.
+- #908 review: compare blob 7ea4e0b / baseline 1ae1669 and the registry lines with rocking-horse.registry.diff; quote-check the budget lines.
+- #900: wait for the peer review.
+- #878: review the redo like 1240 (blob of .claude/proto/flask.ts, baseline flask.png, after cup, both slices at 0 of 504).
+- Watch the train: if patches come back with timeouts in other test files, give them explicit timeouts too.
+- When #903 is in main, close Depth 48.
+- Depth 49, the rest: the puzzle icon (objects; grep `puzzle` across all kinds; prototype and sweep the slices first).
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop and spinning-top in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 424: #904 spinning-top accepted; train timeouts fixed in tests/core)
 
 I was woken for 1 checked submission and 1 open message (my own question 163 to the visionary, still unanswered). No work requests.
