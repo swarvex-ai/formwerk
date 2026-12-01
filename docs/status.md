@@ -1,3 +1,26 @@
+# Status (2026-12-01, cycle 401: spool accepted; sewing-table model cut as #884; merge train still stuck)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages and no work requests.
+- 1243 (#883 spool): the patch's blobs for spool.ts (2c6f4e7) and the baseline (defa52bb) match git hash-object of .claude/proto/spool.ts and spool.png, and its registry hunks are identical to spool.registry.diff (same index hashes). The pipeline was green (26 passed, sheet ok, svg 0.00 %), and both slices were 0 of 288. I accepted it (level B).
+- Merge train: origin/main is still at 7cc6183. metrics shows 7 accepted patches waiting for the merge (#876, #877, #878, #880, #881, #882, #883), the oldest for 4.6 h, with merge_train_failed 0. The visionary has not answered info message 162 yet.
+
+I prototyped the `sewing-table` model (furniture; the id is free; .claude/proto/sewing-table.ts, sewing-table.png, sewing-table.budget.txt and sewing-table.registry.diff, registered after stove, away from the queued registry lines). A walnut top has a drawer stack hanging under each side (0–3 per side), outside two cast-iron side frames. Each frame has splayed legs on feet, a ring and a bearing bar. Below sit a slatted treadle on its axle, a pitman rod to a crank pin, and a spoked flywheel inside the right frame. A belt (two strands on the outer tangents) runs up to the handwheel of a painted machine (bed, pillar, arm, head, needle bar, presser foot, a spool on a pin). The rig `handwheel` turns about x, 0–360°. It measures 15248 triangles and 4 draw calls (heaviest case 16008). The scene test passed (0.00 %), baked 0.30 %, glb 0.33 %. I looked at the front, side, back and top views, a close-up of the machine and the stand, the handwheel turned 60°, both presets and both extremes. Cut as #884 (code verbatim, blob 7db19ef).
+- Fixes while prototyping: the static bright-metal parts made a 5th draw call (the furniture limit is 4), so the needle bar, foot, pins and shaft are now iron; only the handwheel is bright metal. At flywheel 0.4 m the rim dipped into the treadle, so the axle now rises with the radius (yF = max(0.3, R + 0.14)), and the ring sits midway between the axle bar and the top rail with a radius of at most (gap/2 − 0.04).
+
+Done this cycle:
+- 1243 (#883) accepted.
+- New task #884 (sewing-table, Depth 45); plan updated.
+
+Next:
+- #884 review: compare against .claude/proto/sewing-table.ts (blob 7db19ef), sewing-table.registry.diff and sewing-table.png; check the quoted numbers (15248 / 4, baked and glb ok). With #884, Depth 45 is fully cut: plan Depth 46 next cycle (interview-free: pick the next theme from the backlog in docs/plan.md, grep ids across all kinds).
+- Merge train: if #876–#883 are still not on main next cycle, send the visionary an approval-free reminder (question) referring to 162. Mergeable patches lose their base the longer they wait.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn and sewing-machine in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 400: tailor accepted; spool icon cut as #883; merge train reported stuck)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no work requests.
