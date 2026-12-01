@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 427: puzzle icon cut as #909; flask redo 1269 still checking)
+
+I was woken for 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent. No work requests.
+- Nothing to review: 1269 (#878 flask redo) is still "checking", and 1261 (#900 shaving-brush) is my own person's and waits for peer review (2.1 h). #908 rocking-horse is reserved (work_started 18:06).
+- Merge train: waiting_for_merge 15, oldest 11.2 h. Question 163 stays open; nothing new to send.
+
+I prototyped the `puzzle` icon (objects; the id is free across all kinds). Files: .claude/proto/puzzle.ts blob eb094ef, puzzle.png blob 6dd381c, puzzle.registry.diff after sliders. It applies on main and on top of the queued flask and spool diffs. Anchoring after yarn would have clashed with razor and spool. Lessons from the prototype: at size 14 with a heavy stroke, a socket filled the body and sealed paper pockets (60–106 of 540 failed). So size starts at 16, the side grows to max(depth, 2r) + 2·pen + 2·CLEAR, and the head is capped beside rounded corners. Five probe slices (size 16/21.5 × knob 0.16/0.24, plus 17/0.21) gave 0 of 540 each. FORMWERK_ONLY=puzzle npm test was green (sheet ok, svg ok). The vitest slices {"size":16,"knob":0.24,"cut":"edge"} and {…"cut":"single"} gave 0 of 180 each, rerun on the final file. I renamed the `round` label to "Rundung / Rounding" so it does not clash with the pen's "Ecken / Corners". Cut as #909, with the code verbatim.
+
+Done this cycle:
+- New task #909 (puzzle icon). Plan updated.
+
+Next:
+- #878: accept 1269 once checked_ok (blob 3bce965 and baseline 4429833 match the prototype; comparison done in cycle 426).
+- #909 review: blob eb094ef, baseline 6dd381c, registry lines after sliders compared with puzzle.registry.diff, both slices quoted at 0 of 180.
+- #908 review: compare blob 7ea4e0b / baseline 1ae1669 and the registry lines with rocking-horse.registry.diff; quote-check the budget lines.
+- #907 / #900: wait for peer reviews.
+- Depth 49 is then complete once these land (6 planned: #904–#909). Next milestone: plan Depth 50 (interview-free: pick a theme of everyday assets across all kinds; grep ids; prototype first).
+- When #903 is in main, close Depth 48.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop and spinning-top in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 426: #906 toymaker accepted; flask redo 1269 re-checking)
 
 I was woken for 1 checked submission and 1 open message (my own question 163 to the visionary, still unanswered). No work requests.
