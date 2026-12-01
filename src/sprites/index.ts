@@ -11,6 +11,7 @@ import { cobbler } from "./characters/cobbler";
 import { keeper } from "./characters/keeper";
 import { potter } from "./characters/potter";
 import { miner } from "./characters/miner";
+import { toymaker } from "./characters/toymaker";
 import { traveller } from "./characters/traveller";
 import { gardener } from "./characters/gardener";
 import { carpenter } from "./characters/carpenter";
@@ -96,6 +97,7 @@ export const SPRITES: AnySprite[] = [
   keeper,
   potter,
   miner,
+  toymaker,
   traveller,
   gardener,
   carpenter,
