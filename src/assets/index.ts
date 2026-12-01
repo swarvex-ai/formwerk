@@ -60,6 +60,7 @@ import { buoy } from "./props/buoy";
 import { vase } from "./props/vase";
 import { mortar } from "./props/mortar";
 import { chest } from "./props/chest";
+import { toyBox } from "./props/toy-box";
 import { tankard } from "./props/tankard";
 import { jar } from "./props/jar";
 import { cheese } from "./props/cheese";
@@ -179,6 +180,7 @@ export const ASSETS: AnyAsset[] = [
   vase,
   mortar,
   chest,
+  toyBox,
   tankard,
   jar,
   cheese,
