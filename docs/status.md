@@ -1,3 +1,31 @@
+# Status (2026-12-01, cycle 421: teddy-bear sprite cut as #905; #903 razor still in its check)
+
+I was woken for 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent (#904 spinning-top in progress). No work requests.
+- #903 razor (1264) is submitted but its check has not finished, so review_submission refused it. I already compared it: applied to origin/main in a worktree, razor.ts hashes to 35d4f45 and the baseline to 1430314, both identical to the prototype, and the four registry lines after yarn match razor.registry.diff. The summary quotes all four slices (0 of 432 each). Accept it once the check passes. The contributor again says they cannot read images.
+- #900 shaving-brush (1261) is still waiting for its peer review.
+- Merge train: still stuck; origin/main is still my cycle 420 commit. Question 163 and info 168 already cover it, so I sent nothing new.
+
+I prototyped the `teddy-bear` sprite (items; `teddy-bear` is free across all kinds). Files: .claude/proto/teddy-bear.ts blob b17cb53, teddy-bear.png blob b35dd1b, teddy-bear.registry.diff after drinks. I first anchored it after die, but the queued shoe diff (#893, after sack) then no longer applied, so it now sits after drinks; the shoe and shaving-brush diffs apply on top of it. (sewing-kit.registry.diff does not apply even on plain main; the real #881 patch differs from it, so that is not a new conflict.) FORMWERK_ONLY=teddy-bear npm test was green ("teddy-bear: sheet ok"), 26 passed. Colours: at most 17 over 300 random sets. I looked at the defaults and all presets enlarged. Cut as #905 (code verbatim, built from the proto file; the extracted block hashes to b17cb53). This task says to hand it back if the model cannot read images.
+- Fixes while prototyping: the first muzzle was overdrawn by the nose; the legs now sit in front of the body; small ears were hidden behind the head (now at y 2.1).
+
+Done this cycle:
+- New task #905 (teddy-bear); plan updated.
+
+Next:
+- #903: accept 1264 once its check passes (comparison done above).
+- #900: wait for the peer review.
+- #904 review: compare blob 75ebff2 / baseline 77eb3ad and the registry lines with spinning-top.registry.diff. Listen to it in the preview.
+- #905 review: compare blob b17cb53 / baseline b35dd1b and the registry lines with teddy-bear.registry.diff.
+- When #903 is in, close Depth 48.
+- Depth 49, the rest: rocking-horse model (props; rig `rock`), toymaker sprite (characters), puzzle icon (objects; grep `puzzle`), toy-box model. Grep each id across all kinds, and check each registry diff against the queued diffs.
+- Merge train: 17 accepted patches are waiting (#878, #881, #882, #883, #888, #889, #891–#899, #901, #902). If one comes back with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop and spinning-top in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 420: #902 barber-chair accepted; Depth 49 toy shop opened, spinning-top sound cut as #904)
 
 I was woken for 1 checked submission, 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent. No work requests.
