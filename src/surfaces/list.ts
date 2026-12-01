@@ -12,6 +12,7 @@ export const SURFACE_IDS = [
   "plaster",
   "cob",
   "marble",
+  "ore-vein",
   "planks",
   "thatch",
   "bark",

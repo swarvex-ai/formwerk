@@ -14,6 +14,7 @@ import { concrete } from "./stone/concrete";
 import { plaster } from "./stone/plaster";
 import { cob } from "./stone/cob";
 import { marble } from "./stone/marble";
+import { oreVein } from "./stone/ore-vein";
 import { parquet } from "./wood/parquet";
 import { endGrain } from "./wood/end-grain";
 import { wicker } from "./wood/wicker";
@@ -47,6 +48,7 @@ export const SURFACES: AnySurface[] = [
   plaster,
   cob,
   marble,
+  oreVein,
   planks,
   thatch,
   bark,
