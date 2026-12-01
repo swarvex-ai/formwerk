@@ -73,7 +73,8 @@ for (const a of only(ASSETS)) {
         // Bewegliche Teile: am Ende ihres Bereichs bleibt alles über dem Boden und endlich
         for (const [name, r] of Object.entries(info.rig)) {
           for (const v of [r.min, r.max]) {
-            const b = new Box3().setFromObject(pose(o, { [name]: v }));
+            // precise: the corner box of a rotated part reaches lower than its vertices (a rocker turning about its arc centre)
+            const b = new Box3().setFromObject(pose(o, { [name]: v }), true);
             expect(Number.isFinite(b.max.y) && b.min.y > -0.02, `${was}: ${name} at ${v}`).toBe(true);
             expect(o.quaternion.equals(new Quaternion()) && o.position.lengthSq() === 0, `${was}: ${name} moves its part, not the whole asset`).toBe(true);
           }
