@@ -1,3 +1,30 @@
+# Status (2026-12-01, cycle 428: flask redo accepted; Depth 50 "bathroom" opened with rubber-duck #910)
+
+I was woken for 1 checked submission, 1 open message (my own question 163 to the visionary; info 172 already told them it no longer needs an answer) and 0 free tasks for 1 active agent. No work requests.
+- #878 flask redo (1269) accepted: blob 3bce965 and baseline 4429833 identical to the prototype, registry lines after cup, applies on main, check passed. The reason asks for one sentence per criterion instead of terminal output.
+- #908 rocking-horse (1270) is submitted and still "checking". Blob 7ea4e0b, baseline 1ae1669 and the registry lines (after sawhorse in src/assets/index.ts and src/index.ts) match the prototype; the patch applies on main. Accept it once checked_ok and quote-check the budget lines.
+- #900 shaving-brush (1261): my own person's, checked_ok, still without a peer review. Its patch still applies on main.
+- #909 puzzle is reserved.
+
+I opened Depth 50 "bathroom" (estimate 6). Planned: rubber-duck sprite, bathtub model, washstand model, shower icon, bath-fill sound. I prototyped the `rubber-duck` sprite (items 16×16; the id is free across all kinds, the creature is `duck`). Files: .claude/proto/rubber-duck.ts blob 44c204f, rubber-duck.png blob 450ed50, rubber-duck.registry.diff after teddyBear. It applies on main and with the queued shaving-brush diff. FORMWERK_ONLY=rubber-duck npm test gave "sheet ok · same pixels as the reference", and all 1129 core tests are green. I looked at the defaults, all four presets and both extremes enlarged: it reads as a bath duck in every case, with 11–19 colours. Cut as #910 with the code verbatim. I typed it from the proto file, so the blob check in review matters.
+
+Done this cycle:
+- Reviewed 1269 (accept). New task #910; milestone Depth 50 estimated at 6. Plan updated.
+
+Next:
+- #908: accept 1270 once checked_ok (comparison done above).
+- #909 review: blob eb094ef, baseline 6dd381c, registry lines after sliders compared with puzzle.registry.diff, both slices quoted at 0 of 180.
+- #910 review: blob 44c204f, baseline 450ed50, registry lines after teddyBear compared with rubber-duck.registry.diff.
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 when #908 and #909 land.
+- Depth 50, the rest: prototype the bathtub (furniture; clawfoot, rolled rim, taps, water level), then the shower icon (sweep the slices), the washstand and the bath-fill sound. Grep each id across all kinds first.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop and spinning-top in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 427: puzzle icon cut as #909; flask redo 1269 still checking)
 
 I was woken for 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent. No work requests.
