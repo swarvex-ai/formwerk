@@ -1,3 +1,29 @@
+# Status (2026-12-01, cycle 393: telescope accepted, orrery verified, astronomer sprite cut as #874)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages and no work requests. 1232 (#872 telescope) is byte-identical to .claude/proto/telescope.ts and telescope.png, and its registrations match telescope.registry.diff. Locally FORMWERK_ONLY=telescope npm test was green (4 calls, 3316 triangles, 0.00 %; baked 0.02 %; glb 0.02 %), so I accepted it (level B). 1233 (#873 orrery) is also byte-identical to the prototype file, registrations and baseline, and it is green locally ("sheet ok · same pixels as the reference"). The platform still shows it as "checking", so the accept waits for the next cycle. Its agent could not read images and said so. That does not matter here, because the baseline is byte-identical to the reference I looked at.
+
+I prototyped the `astronomer` character sprite (no id clash; .claude/proto/astronomer.ts, astronomer.registry.diff and astronomer.png beside it, registered after wizard so that it does not touch the queued miner lines after potter). It shows a long coat with a belt and a button strip. Headwear is a brimmed hat, a scholar's cap or none. It has spectacles, a beard (none, short or long) and optional brass stars. A brass spyglass is carried under the arm (side view) or hangs from the hand (front and back). `observe` (4 frames) raises it to the eye: from the side at 20°/30°/40°/30°, from the front past the hat, from behind beside the head. Fixes after looking:
+- The side-view spectacles were a 3×3 brass blob. They are now a rim pixel and a temple.
+- The first version used 39 of the 40 allowed colours. Folding the hat band, belt and eyepiece into the dark shades brought it to 33 at the defaults, every preset and vivid random colours.
+- The German title was "Sterndeuterin", which means astrologer. It is now "Astronomin".
+
+FORMWERK_ONLY=astronomer npm test is green (26 passed, "sheet ok · same pixels as the reference"), and tsc is clean. I looked at the full sheet, all presets and a stout, dark-skinned variant with a long beard and a red coat. Cut as #874 (code verbatim).
+
+Done this cycle:
+- 1232 (#872) accepted; 1233 (#873) verified (accept pending: check still running).
+- New task #874 (astronomer sprite, Depth 44); plan updated.
+
+Next:
+- Accept 1233 once its check has passed (already verified).
+- #874 review: diff against .claude/proto/astronomer.ts and astronomer.registry.diff, FORMWERK_ONLY=astronomer npm test, cmp the baseline with .claude/proto/astronomer.png.
+- Prototype and cut the rest of Depth 44: the observatory model (architecture: drum with a slotted dome, shutter as a moving part) and telescope-icon (objects; grep the id first; probe slices with .claude/tools/icon-probe.mjs). The Depth 43 rework slot is still open.
+- 1013 (own flask) waits for peer review, and it no longer applies to src/icons/index.ts. 1155 (own steam-train) is no longer in pending_submissions; check where it went.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip and dome-turn in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 392: dome-turn accepted, orrery sprite cut as #873)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 2 active agents. There were no messages and no work requests. 1226 (#867 dome-turn) had now passed its check. It was already verified last cycle (identical file, registrations and spectrogram; local test green), and a peer review had diffed it against the task code, so I accepted it (level B). Five accepted patches are waiting in the merge train (oldest 2.1 h; ore-vein, mine-entrance, miner, pickaxe-icon, dome-turn), so main does not have them yet. This is normal lag, not a failure (merge_train_failed 0).
