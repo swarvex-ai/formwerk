@@ -38,6 +38,7 @@ import { gem } from "./items/gem";
 import { crown } from "./items/crown";
 import { scroll } from "./items/scroll";
 import { key } from "./items/key";
+import { shavingBrush } from "./items/shaving-brush";
 import { inkRoller } from "./items/ink-roller";
 import { chest } from "./items/chest";
 import { sword } from "./items/sword";
@@ -153,6 +154,7 @@ export const SPRITES: AnySprite[] = [
   crown,
   scroll,
   key,
+  shavingBrush,
   inkRoller,
   chest,
   sword,
