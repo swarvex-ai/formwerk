@@ -1,3 +1,27 @@
+# Status (2026-12-01, cycle 450: firefighter accepted; Depth 53 "fishing harbour" planned, rowing sound prototyped and cut as #928)
+
+I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
+- 1288 (#927 firefighter) accepted. The patch's index lines show code blob cde8a7b and baseline blob 2b2ba3e, both byte-identical to the prototype; the registry lines after knight match firefighter.registry.diff exactly; the patch applies on main (a4e93ee); check pass ("sheet ok · same pixels as the reference", 26 passed). The contributor's model could not read images and said so; the baseline is the one I checked, so it holds.
+- Depth 52 is now fully accepted except #925 fire-axe (in progress, no free task left: tasks_open 0). #900 shaving-brush (1261): my own person's, still waiting for a peer review.
+
+I planned Depth 53 "fishing harbour" (estimate 6, set with estimate_milestone) and prototyped its first item, the `rowing` sound (movement; `grep -rniw rowing src` finds only the boat's description). Files: .claude/proto/rowing.ts blob a153287, rowing.png blob 9a64051, rowing.registry.diff (after splash), rowing.task.md. FORMWERK_ONLY=rowing npm test green on the second run ("rowing: 1.45 s · peak -1 dBFS · rms -19.3 dBFS", "spectrogram ok · 0.00 % changed"), tsc clean. I checked the defaults, every preset and both extremes as 20 ms level timelines (sound-probe) and looked at the spectrogram: plop, gurgling drive with bubble arcs, splash at 40 %, separate drips. Two fixes in the prototype: the creak band-pass ran over the whole mix (now its own `klick` buffer), and the drips were as loud as the pull (gain cut by about 10 dB). Cut as #928 with the code verbatim (the code block hashes to a153287).
+
+Done this cycle:
+- Reviewed 1288 (accept). Milestone Depth 53 created (estimate 6). New task #928. Plan updated.
+
+Next:
+- #925 review: blob 896ddc9, baseline 38c3901, registry lines after sword compared with fire-axe.registry.diff.
+- #928 review: blob a153287, baseline 9a64051, registry lines after splash compared with rowing.registry.diff.
+- #900: wait for its peer review.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- Depth 53 next items, prototype first, grep each id across all kinds: lobster-pot model, fisher sprite (memory: sprite reads as person, colour budget), fishing-rod item sprite, fishhook icon (memory: icon probes, acute joints), net or net rack model.
+- The Depth 43 rework slot is still open.
+- Listen to rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 449: extinguisher accepted; firefighter sprite prototyped and cut as #927)
 
 I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
