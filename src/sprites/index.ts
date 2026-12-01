@@ -50,6 +50,7 @@ import { lever } from "./items/lever";
 import { pot } from "./items/pot";
 import { herbs } from "./items/herbs";
 import { sack } from "./items/sack";
+import { shoe } from "./items/shoe";
 import { die } from "./items/die";
 import { card } from "./items/card";
 import { bee } from "./creatures/bee";
@@ -157,6 +158,7 @@ export const SPRITES: AnySprite[] = [
   pot,
   herbs,
   sack,
+  shoe,
   die,
   card,
 ];
