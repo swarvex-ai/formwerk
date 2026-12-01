@@ -119,6 +119,7 @@ import { dig } from "./effects/dig";
 import { rake } from "./effects/rake";
 import { rollingPin } from "./effects/rolling-pin";
 import { bellows } from "./effects/bellows";
+import { strop } from "./effects/strop";
 import { quench } from "./ambience/quench";
 import { sleighBells } from "./movement/sleigh-bells";
 
@@ -241,6 +242,7 @@ export const SOUNDS: AnySound[] = [
   rake,
   rollingPin,
   bellows,
+  strop,
   quench,
   sleighBells,
 ];

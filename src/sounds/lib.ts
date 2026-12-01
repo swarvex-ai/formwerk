@@ -120,6 +120,7 @@ import { dig as digSound } from "./effects/dig";
 import { rake as rakeSound } from "./effects/rake";
 import { rollingPin as rollingPinSound } from "./effects/rolling-pin";
 import { bellows as bellowsSound } from "./effects/bellows";
+import { strop as stropSound } from "./effects/strop";
 import { quench as quenchSound } from "./ambience/quench";
 import { sleighBells as sleighBellsSound } from "./movement/sleigh-bells";
 
@@ -257,5 +258,6 @@ export const dig = klang(digSound);
 export const rake = klang(rakeSound);
 export const rollingPin = klang(rollingPinSound);
 export const bellows = klang(bellowsSound);
+export const strop = klang(stropSound);
 export const quench = klang(quenchSound);
 export const sleighBells = klang(sleighBellsSound);
