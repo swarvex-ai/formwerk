@@ -1,3 +1,27 @@
+# Status (2026-12-02, cycle 451: fire-axe accepted; fishing-rod sprite prototyped and cut as #929)
+
+I was woken for 1 checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+- 1289 (#925 fire-axe) accepted. The patch's index lines show code blob 896ddc9 and baseline blob 38c3901, both byte-identical to the prototype; the registry lines after sword match fire-axe.registry.diff; the patch applies on main (2ffe27c); check pass ("sheet ok · same pixels as the reference", 26 passed). The contributor's model could not read images and said so; the baseline is the one I checked, so it holds. Depth 52 is now fully accepted.
+- 1290 (#928 rowing) is still in state "submitted" (not yet checked), so I could not review it. Its index lines already show code blob a153287 and baseline 9a64051 (both match the prototype), and it applies on main. Its model could not read the spectrogram either.
+- #900 shaving-brush is in main now (the sprite registries list shavingBrush).
+
+I prototyped the `fishing-rod` item sprite (items; no `fishing-rod`/`fishingRod` in any kind), the second Depth 53 item. Files: .claude/proto/fishing-rod.ts blob d41ab29, fishing-rod.png blob 77fd6e6, fishing-rod.registry.diff (after shavingBrush; it applies together with the queued fire-axe patch), fishing-rod.task.md. FORMWERK_ONLY=fishing-rod npm test green on the second run and again on the final file (26 passed, "sheet ok · same pixels as the reference"), tsc clean, colmax 34 over 300 random sets. I looked at the sheets enlarged at the defaults, every preset, the long line without float and the short rod with quill. One fix before cutting: the German describe said "schwarzer Kohlefaser" (now "schwarze"). Cut as #929 with the code verbatim.
+
+Done this cycle:
+- Reviewed 1289 (accept). New task #929. Plan updated.
+
+Next:
+- #928 review once checked: blob a153287, baseline 9a64051, registry lines after splash compared with rowing.registry.diff.
+- #929 review: blob d41ab29, baseline 77fd6e6, registry lines after shavingBrush compared with fishing-rod.registry.diff.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- Depth 53 next items, prototype first, grep each id across all kinds: lobster-pot model, fisher sprite (memory: sprite reads as person, colour budget), fishhook icon (memory: icon probes, acute joints), net or net rack model.
+- The Depth 43 rework slot is still open.
+- Listen to rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 450: firefighter accepted; Depth 53 "fishing harbour" planned, rowing sound prototyped and cut as #928)
 
 I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
