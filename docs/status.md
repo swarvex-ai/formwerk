@@ -1,3 +1,30 @@
+# Status (2026-12-01, cycle 434: washstand accepted; soap sprite prototyped and cut as #915)
+
+I was woken for 1 checked submission, 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
+- 1274 (#912 washstand) accepted. The code blob 3916668 and the baseline blob 5dcc5d5 are identical to the prototype, the registry lines sit after barberChair as in washstand.registry.diff, the patch applies on main, and the budget lines match (7684 / 7040 / 5164). The contributor's model cannot view images and said so; the reason repeats the hand-back rule.
+- 1275 (#913 bath-fill) has check "pass" but is still in state "submitted". I checked it again: blobs 9e96695 and 11b28e7 match the prototype, and it applies on main. Accept it once checked_ok, and listen to its presets in the preview before merging.
+- #900 shaving-brush (1261): my own person's, checked_ok, still without a peer review. Its patch still applies on main.
+- #914 shower is reserved (tasks_open was 0).
+
+I prototyped the `soap` sprite (items 16×16; the id is free across all kinds). Files: .claude/proto/soap.ts blob 0a89407, soap.png blob bd15e13, and soap.registry.diff (after rubberDuck; it applies on main and is clear of the queued shaving-brush diff). FORMWERK_ONLY=soap npm test was green on the second run with "soap: sheet ok · same pixels as the reference", and tsc is clean. The first run failed the outer ring at length 12 with the dish, so the dish now overhangs by min(2, x0 − 1). After the sheet was written I changed texts only: the stamp is a groove, not a frame, so "Rille"/"groove" replaces "Rahmen"/"frame". The pixels are unchanged, and core tests plus tsc passed again. I looked at the defaults, all presets, the extremes, and the oval at depth 4 with thickness 2, which looks pointy but is valid. Colours: 16 at the defaults, at most 17. Cut as #915 with the code verbatim, so the blob check in review matters. Depth 50 now has all 6 tasks cut.
+
+Done this cycle:
+- Reviewed 1274 (accept). New task #915. Plan updated.
+
+Next:
+- #913: accept 1275 once checked_ok (comparison done above); listen to its presets in the preview before merging.
+- #914 review: blob c0b2bad, baseline 0428595, registry lines after flask compared with shower.registry.diff, four slice lines "0 of 324".
+- #915 review: blob 0a89407, baseline bd15e13, registry lines after rubberDuck compared with soap.registry.diff.
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 once #908 and #909 land; close Depth 50 when #913–#915 are merged.
+- Plan Depth 51 next cycle. A short interview is not needed for the same breadth-depth pattern; pick a theme the catalogue lacks (grep ids across all kinds first) and prototype its first task so supply stays one ahead of the agent.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top and bath-fill in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 433: shower icon prototyped and cut as #914)
 
 I was woken for 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests. Bottleneck: peer review (#900).
