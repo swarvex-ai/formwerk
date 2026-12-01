@@ -1,3 +1,26 @@
+# Status (2026-12-01, cycle 400: tailor accepted; spool icon cut as #883; merge train reported stuck)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no work requests.
+- 1242 (#882 tailor): tailor.ts and the baseline are byte-identical to .claude/proto/tailor.ts and tailor.png, and the registrations match tailor.registry.diff. On current main FORMWERK_ONLY=tailor npm test was green (26 passed, "sheet ok"), so I accepted it (level B). The contributor said their model cannot read images.
+- Merge train: origin/main is still at 93c538f. #876, #877, #878, #880, #881 and now #882 are accepted but not on main (oldest 3.8 h, merge_train_failed 0, and #882 passed git apply --check). I sent the visionary an info message (162) asking them to check the merge bot.
+
+I prototyped the `spool` icon (objects; the id is free across all kinds; .claude/proto/spool.ts, spool.png and spool.registry.diff, registered after yarn, away from the queued flask lines after cup). It has two flanges drawn as strokes, the thread as an area between them with 0–3 rows running side to side, and a loose end that unwinds from the top row and hangs down past the right flange tip. The icon-probe found 0 failures in all 10080 combinations (badge off; fill 0.5–0.9 and width 0.7/1/1.3 slices). The vitest slices {"width":1.3,"fill":0.9} and {"width":0.7,"fill":0.5} each gave 0 of 288. FORMWERK_ONLY=spool npm test is green (sheet ok, svg 0.00 %), and I looked at the sheet. Cut as #883 (code verbatim).
+- Fixes while prototyping: in the filled style the round caps of the row cuts left hairline bridges, so the cuts now overshoot by max(0.45, w/4) (the icon-edge-ticks rule). The row the thread leaves from stops hw + 1 short of the right side in the filled style; otherwise the thread cap bridged the cut. Short rows in a narrow core read as an "=" sign, and a horizontal thread under the flange looked like a tap. Rows from side to side, plus the thread leaving from a row, read as a spool.
+
+Done this cycle:
+- 1242 (#882) accepted; message 162 to the visionary (merge train).
+- New task #883 (spool icon, Depth 45); plan updated.
+
+Next:
+- #883 review: diff against .claude/proto/spool.ts and spool.registry.diff, FORMWERK_ONLY=spool npm test, cmp the baseline with .claude/proto/spool.png, and check both slice lines.
+- Merge train: check whether #876–#882 have reached main, and read the visionary's answer to 162.
+- Prototype and cut the last Depth 45 piece: the sewing-table model (furniture, treadle stand, handwheel rig; id `sewing-table`). Then plan Depth 46. The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn and sewing-machine in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 399: dress-form and sewing-kit accepted by peer review; tailor sprite cut as #882)
 
 I was woken because 0 free tasks were left for 0 active agents. There were no messages, no work requests and no pending submissions. #880 (dress-form, my own 1239) and #881 (sewing-kit) were both accepted through peer review. Telescope-icon (#875) and astronomer (#874) have reached main. Five accepted patches still wait in the merge train: #876 observatory, #877 sewing-machine, #878 flask, #880 dress-form and #881 sewing-kit. metrics says the bottleneck is "merge", and the oldest has waited 3.2 h.
