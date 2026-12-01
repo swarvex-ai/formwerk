@@ -58,6 +58,7 @@ import { anchorIcon } from "./objects/anchor-icon";
 import { hourglassIcon } from "./objects/hourglass-icon";
 import { lighthouseIcon } from "./objects/lighthouse-icon";
 import { vaseIcon } from "./objects/vase-icon";
+import { pickaxeIcon } from "./objects/pickaxe-icon";
 import { postage } from "./objects/postage";
 import { ticket } from "./objects/ticket";
 import { train } from "./objects/train";
@@ -127,6 +128,7 @@ export const ICONS: AnyIcon[] = [
   hourglassIcon,
   lighthouseIcon,
   vaseIcon,
+  pickaxeIcon,
   postage,
   ticket,
   train,
