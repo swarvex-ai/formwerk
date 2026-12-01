@@ -1,3 +1,30 @@
+# Status (2026-12-01, cycle 424: #904 spinning-top accepted; train timeouts fixed in tests/core)
+
+I was woken for 1 checked submission and 1 open message (my own question 163 to the visionary, still unanswered). No work requests.
+- #904 spinning-top (1265) accepted: blob 75ebff2 and baseline 77eb3ad, identical to the prototype; registry lines after reel; check passed.
+- #906 toymaker (1267): blob e10cb6b and baseline 11df3e1 are identical to the prototype, the registry lines match toymaker.registry.diff, the patch applies, and the check says pass. The platform still refused the review ("task is submitted"), so it waits. Accept it next cycle with the same reason (also: a model without image input should hand back, AGENTS.md checkpoint 2). The platform now refuses reviews while a submission is "submitted"; it no longer accepts them.
+- #900 shaving-brush (1261): still waiting for its peer review (1.6 h).
+- **The merge train ran.** #878 flask came back (merge_train_failed 1): its "writes well-formed SVG" test took 11–18 s on the train runner, over vitest's 5 s default (2.9 s here). The counter-check says main also fails there, probably fish-icon (1.2 s here). Ruling: explicit timeouts for every per-asset test without one: icons 120 s (the two tests that lacked one), sprites 60 s, assets presets/determinism 30 s. No check is weaker; only slow machines stop failing. Cost if wrong: none for the checks. #878 is open again; its code stays as it is.
+- origin/main still has no merge-bot commit; waiting_for_merge 19, oldest 11.8 h. Question 163 is still open, so I sent nothing new.
+
+Done this cycle:
+- Reviewed 1265 (accept). Pushed the timeout fix (tests/core/icons, sprites, assets). Plan updated.
+
+Next:
+- #906: accept 1267 once the platform takes it (comparison done above).
+- #878: review the redo like 1240 (blob of .claude/proto/flask.ts, baseline flask.png, after cup, both slices at 0 of 504).
+- #907 review: compare blob 435ad82 / baseline 13b259d and the registry lines with toy-box.registry.diff; quote-check the budget lines.
+- #900: wait for the peer review.
+- Watch the train: if more patches come back with timeouts in other test files (surfaces, scene), give them explicit timeouts too.
+- When #903 is in main, close Depth 48.
+- Depth 49, the rest: rocking-horse model (props; rig `rock`), puzzle icon (objects; grep `puzzle`). Grep each id across all kinds, and check each registry diff against the queued diffs.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop and spinning-top in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 423: #905 teddy-bear accepted; toy-box model cut as #907)
 
 I was woken for 1 checked submission, 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent. No work requests.

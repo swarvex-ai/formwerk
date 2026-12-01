@@ -98,10 +98,10 @@ for (const a of only(ASSETS)) {
       expect(p.halfExtents.every((x) => x > 0)).toBe(true);
       if (p.collider === "cylinder") expect(p.cylinder!.radius > 0 && p.cylinder!.height > 0).toBe(true);
       if (p.collider === "hull") expect(hullPoints(make(a)).length).toBeGreaterThanOrEqual(12);
-    });
+    }, 30_000);
     it("is deterministic: same values and seed, same geometry", () => {
       const w = random(a.params, rng(7));
       expect(pruefsumme(make(a, w, 3))).toBe(pruefsumme(make(a, w, 3)));
-    });
+    }, 30_000);
   });
 }

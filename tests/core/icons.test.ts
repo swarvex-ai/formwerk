@@ -82,7 +82,7 @@ for (const icon of only(ICONS)) {
         const p = icon.params[k], anders = extremes({ [k]: p }).map((w) => makeIcon(icon, { [k]: w[k] }).svg());
         expect(new Set([basis, ...anders]).size, `${k} changes the drawing`).toBeGreaterThan(1);
       }
-    });
+    }, 120_000);
     it("writes well-formed SVG in the text colour, the same for the same values", () => {
       for (const werte of faelle.slice(0, 40)) {
         const svg = makeIcon(icon, werte).svg(48);
@@ -93,6 +93,6 @@ for (const icon of only(ICONS)) {
         expect(svg).not.toMatch(/#[0-9a-f]{6}/i);
         expect(makeIcon(icon, werte).svg(48)).toBe(svg);
       }
-    });
+    }, 120_000); // slow icons (flask, fish-icon) took 11–18 s on the merge-train runner (task 878)
   });
 }

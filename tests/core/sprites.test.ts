@@ -64,7 +64,7 @@ for (const s of only(SPRITES)) {
           if (s.grounded && f.animation === "idle") expect(voll[f.h - 1], `${was} idle ${f.direction} ${f.frame}: feet on the bottom row`).toBe(true);
         }
       }
-    });
+    }, 60_000); // many sheets per sprite: the 5 s default can time out on the slow merge-train runner
     it("left is the mirror of right, and every animation with several frames moves", () => {
       const sheet = makeSheet(s);
       if (s.directions.includes("left") && s.directions.includes("right")) for (const f of sheet.frames.filter((x) => x.direction === "right")) {
@@ -77,13 +77,13 @@ for (const s of only(SPRITES)) {
         const bilder = sheet.frames.filter((f) => f.animation === a.name && f.direction === d).map((f) => pixel(sheet, f).join(";"));
         expect(new Set(bilder).size, `${a.name} ${d}: frames differ`).toBeGreaterThan(1);
       }
-    });
+    }, 60_000);
     it("is deterministic, and its Godot SpriteFrames and JSON name every frame", () => {
       const w = random(s.params, rng(7));
       expect(makeSheet(s, w, 3).image.data).toEqual(makeSheet(s, w, 3).image.data);
       const sheet = makeSheet(s), tres = godotSpriteFrames(sheet, `${s.id}.png`), json = sheetJson(sheet, `${s.id}.png`);
       expect(tres.match(/\[sub_resource type="AtlasTexture"/g)?.length).toBe(sheet.frames.length);
       expect(Object.values(json.animations).reduce((n, a) => n + a.frames.length, 0)).toBe(sheet.frames.length);
-    });
+    }, 60_000);
   });
 }
