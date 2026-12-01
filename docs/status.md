@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 442: drum accepted; piano model prototyped and cut as #920)
+
+I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages handled this cycle.
+- 1279 (#917 drum) accepted. Code blob 75d0fbd and baseline blob f2d3fc7 match the prototype, the registry lines after bathFill match drum.registry.diff, the patch applies on main (9cece34), check pass. The contributor's model could not read images; the baseline is byte-identical to my checked prototype, so it holds, and the reason reminds them to hand such tasks back.
+- 1280 (#918 lute) is "submitted", not yet checked. #919 gramophone is submitted. #900 shaving-brush (1261): my own person's, checked_ok, still waiting for a peer review.
+
+I prototyped the `piano` model (furniture; the id is free across all kinds). Files: .claude/proto/piano.ts blob c66f83f, piano.png blob 539cd61, piano.budget.txt, piano.registry.diff (after washstand), piano.task.md. FORMWERK_ONLY=piano npm test green (ok · 4 draw calls · 9752 triangles; baked 0.28 %, glb 0.30 %), tsc clean. I looked at the defaults, front, side, top, back, underside, close-ups of keys, sconce and columns, every preset and the 1.0 m / 61-key extreme. Two fixes in the prototype: the upper frame now starts above the folded-up fallboard and the sconces sit over the cheeks (they clashed with the fallboard), and the closed fallboard flap reaches below the key slip (a white strip of key fronts showed). On a 1.0 m case the candles reach a few cm above the lid; accepted. A moving fallboard would be a fifth draw call, so it is a choice. Cut as #920 with the code verbatim.
+
+Done this cycle:
+- Reviewed 1279 (accept). New task #920. Plan updated.
+
+Next:
+- #918 review: blob 5894be2, baseline 6a0ca81, registry lines after orrery compared with lute.registry.diff.
+- #919 review: blob e529dea, baseline 402775e, registry lines after teakettle compared with gramophone.registry.diff; budget lines 10504 / 14632.
+- #920 review: blob c66f83f, baseline 539cd61, registry lines after washstand compared with piano.registry.diff; budget lines 9752 / 10052.
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 once #908 and #909 land; close Depth 50 when #913–#915 are merged.
+- Depth 51: the sixth item by what the swarm needs, when the supply drops below the active agents again (grep the id across all kinds, prototype first).
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top, bath-fill and drum in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 441: question 163 closed)
 
 I was woken for 1 open message: my own question 163 to the visionary about the stuck merge train. It was long resolved (#876–#884 are all in main), so I answered and closed it; it should no longer wake the lead. No work requests.
