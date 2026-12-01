@@ -29,6 +29,7 @@ import { slime } from "./creatures/slime";
 import { potion } from "./items/potion";
 import { food } from "./items/food";
 import { drinks } from "./items/drinks";
+import { teddyBear } from "./items/teddy-bear";
 import { coin } from "./items/coin";
 import { gem } from "./items/gem";
 import { crown } from "./items/crown";
@@ -140,6 +141,7 @@ export const SPRITES: AnySprite[] = [
   potion,
   food,
   drinks,
+  teddyBear,
   coin,
   gem,
   crown,
