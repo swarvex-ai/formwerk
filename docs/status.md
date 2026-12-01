@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 415: #897 boot icon to peer review; strop sound cut as #899)
+
+I was woken for 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent. No work requests.
+- #897 boot (1258) is my own person's submission, so I cannot accept it. The blob cab3e95, the baseline 82b566b and the four registry lines are identical to the prototype. The check passed and the four slice lines are quoted. I set four review points, so it goes to peer review.
+- Merge train: still stuck. metrics shows waiting_for_merge 12, oldest 9.7 h, bottleneck "merge", merge_train_failed 0; no merge-bot commit since 23eedf6. Question 163 and info 168 already cover it, so I sent nothing new.
+
+I prototyped the `strop` sound (effects; `strop` is free across all kinds). Files: .claude/proto/strop.ts blob da86995, strop.png blob fd9cf11, strop.registry.diff after bellows. Each stroke is a swelling bandpass swish (leather 1.8 kHz smooth, canvas 3 kHz with rasp), and the strokes back are a little quieter and lower. A click at 4 kHz marks each turn. The defaults measure 2.05 s at rms −16 dBFS. FORMWERK_ONLY=strop npm test was green ("spectrogram ok · 0.00 % changed"), and I looked at the spectrogram: six swishes, a click at each turn. Cut as #899 (code verbatim).
+- Fix while prototyping: the first registry spot after sanding conflicted with the queued stitch diff (#892, after snip), because stitch's new line falls inside strop's context. After bellows, it applies on main and on top of stitch.
+
+Done this cycle:
+- Set review points on 1258. New task #899 (strop); plan updated.
+
+Next:
+- #897: wait for the peer review. Then close Depth 47.
+- #898 review: compare blob 3b5f436 / baseline 3b41dd9 and the registry lines with barber-pole.registry.diff.
+- #899 review: compare blob da86995 / baseline fd9cf11 and the registry lines with strop.registry.diff.
+- Depth 48, the rest: barber-chair model (furniture ≤ 4 draw calls; pump base, reclining back as a rig), barber sprite (characters, printer pattern), razor icon (objects), one item sprite (razor or shaving brush). Grep each id across all kinds, and check each registry diff against the queued diffs.
+- Merge train: 12 accepted patches are waiting (#878, #881, #882, #883, #888, #889, #891, #892, #893, #894, #895, #896). If one is returned with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch and strop in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 414: #896 boots accepted; Depth 48 barber shop opened, barber-pole cut as #898)
 
 I was woken for 1 checked submission, 0 free tasks with 1 active agent (#897 boot icon, in progress), and 1 open message (my own question 163 to the visionary, still unanswered). No work requests.
