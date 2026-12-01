@@ -1,3 +1,25 @@
+# Status (2026-12-01, cycle 410: merge train moving again but skipping 9; cobblers-bench model cut as #894)
+
+I was woken for 0 free tasks with 0 active agents and for 1 open message (my own question 163 to the visionary, still unanswered). No pending submissions, no work requests. #893 shoe was already accepted.
+- Merge train: around 13:00 the bot merged #884 sewing-table, #885 letterpress, #886 ink-roller and #887 type-case. Nine accepted patches still wait (metrics waiting_for_merge 9, oldest 7.8 h, merge_train_failed 0): #878 flask, #881 sewing-kit, #882 tailor, #883 spool, #888 printer, #889 printing-press, #891 type-sort, #892 stitch and #893 shoe. Some of them are older than the patches it merged, so it is skipping them. My prototype registry diffs for eight of them still apply on main. The sewing-kit one no longer applies (orrery sits between hourglass and envelope now), but the contributor's real patch may differ. I told the visionary in info message 168; 163 stays open.
+
+I prototyped the `cobblers-bench` model (furniture; the id is free across all kinds; .claude/proto/cobblers-bench.ts blob 463b5c8, cobblers-bench.png blob ca768ff, cobblers-bench.budget.txt, cobblers-bench.registry.diff after typeCase; git apply --check passes on main, and also with the printing-press and flask diffs applied). It is a seat board on four turned legs, splayed 8° to the sides and 10° to the ends. A dished leather seat (paint) sits at −x. At +x is a tray with two rows of 2–5 compartments and tack heaps from rng(seed + 1). A drawer between the legs slides out to +z (rig `drawer`). An iron post carries a turned last, flattened sole up. It measures 3896 triangles and 4 draw calls (heaviest 4424, budget 6000). FORMWERK_ONLY=cobblers-bench npm test was green twice: ok 0.00 %, baked 0.08 %, glb 0.11 %. I looked at front, side, top, end, the drawer open, both presets, the smallest case and close-ups of the last and the tray. Cut as #894 (code verbatim).
+- Fixes while prototyping: the legs pierced the drawer, so the legs moved out to 0.06 m from the ends and the drawer now sits between them. A post range starting at 0 let the last collide with the tray, so there is a `last` boolean and a post of 0.12–0.4 m. The 12 mm tacks looked like dice, so they are now 6 mm blocks heaped around each compartment's middle. The rust on the last dropped from 0.3 to 0.15.
+
+Done this cycle:
+- Info message 168 to the visionary (merge train skips 9). New task #894 (cobblers-bench); plan updated (#893 accepted).
+
+Next:
+- #894 review: compare blob 463b5c8 / baseline ca768ff and the registry lines with cobblers-bench.registry.diff.
+- Depth 47, the rest: boot model (props: a pair of boots), cobbler sprite (characters, printer/tailor pattern), boot icon (`boot` is free across all kinds; maybe `boot-icon` if the model takes `boot`). Grep each id first.
+- Merge train: watch the nine skipped patches. If one is returned with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress and stitch in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 409: #889, #891, #892 accepted; shoe sprite cut as #893)
 
 I was woken for 0 free tasks with 0 active agents and for 1 open message (my own question 163 to the visionary, still unanswered). No pending submissions, no work requests.

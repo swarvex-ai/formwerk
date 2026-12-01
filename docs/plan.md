@@ -700,12 +700,13 @@ Planned: letterpress sound (impact, #885), printing-press model (furniture or pr
 
 ### Depth 47: cobbler (estimate 6)
 
-Planned: stitch sound (effects, #892), cobblers-bench model (furniture: low bench with a seat, tool tray and last on a post), boots model (props: a pair of boots, shaft height, toe shape, laces), cobbler sprite (characters on the printer/tailor pattern: leather apron, awl and hammer, shoe on the lap), boot icon (objects; grep `boot` across kinds, it may need `boot-icon`), plus one item sprite (shoe). Grep each id across all kinds before cutting.
+Planned: stitch sound (effects, #892), cobblers-bench model (furniture, #894), boots model (props: a pair of boots, shaft height, toe shape, laces), cobbler sprite (characters on the printer/tailor pattern: leather apron, awl and hammer, shoe on the lap), boot icon (objects; grep `boot` across kinds, it may need `boot-icon`), plus one item sprite (shoe). Grep each id across all kinds before cutting.
 
 | Task | What | State |
 |---|---|---|
 | #892 | sound: stitch (effects ≤ 2.5 s; per stitch awl crunch at 2600 − 220·thickness Hz with a pop at 300 − 25·thickness Hz, one (single) or two (saddle) pulls with a friction band 900 → 1600 Hz and a wax squeak 1.1–1.35 kHz under a 35–60 Hz sine flutter, tug thump 150–170 Hz with creak grains from rng(seed + 1 + k); pull shrinks to fit 2.4 s; code verbatim from .claude/proto/stitch.ts blob 3fe286c, baseline blob 65f06e8: 2.39 s, rms −21.6 dBFS; after snip) | accepted |
-| #893 | sprite: shoe (items 16×16; a leather shoe or boot from the side, toe right: shaft 0–6 px with a pull tab, toe round / pointed (+1 px) / square, heel 1–3 px with a gap under the arch, cream laces and bow, toe-cap seam; `shine` 4 frames with a glint on the toe cap; presets oxford, work-boot, riding-boot; 14 colours at the defaults; code verbatim from .claude/proto/shoe.ts blob 779fe8d, baseline blob ab561b0; after sack) | open |
+| #893 | sprite: shoe (items 16×16; a leather shoe or boot from the side, toe right: shaft 0–6 px with a pull tab, toe round / pointed (+1 px) / square, heel 1–3 px with a gap under the arch, cream laces and bow, toe-cap seam; `shine` 4 frames with a glint on the toe cap; presets oxford, work-boot, riding-boot; 14 colours at the defaults; code verbatim from .claude/proto/shoe.ts blob 779fe8d, baseline blob ab561b0; after sack) | accepted |
+| #894 | model: cobblers-bench (furniture, 4 draw calls, budget 6000; seat board on four turned legs splayed 8°/10°, dished leather seat (paint) at −x, tray at +x with two rows of 2–5 compartments and tack heaps from rng(seed + 1), drawer between the legs sliding to +z, iron post with a turned last flattened sole-up; 3896 triangles, heaviest 4424; code verbatim from .claude/proto/cobblers-bench.ts blob 463b5c8, baseline blob ca768ff; after typeCase) | open |
 
 ### Depth 35: garden (estimate 12)
 
