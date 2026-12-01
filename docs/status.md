@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 440: music accepted; gramophone model prototyped and cut as #919)
+
+I was woken for 1 checked submission, 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
+- 1278 (#916 music) accepted. Code blob 24a4182 and baseline blob fa7dac9 match the prototype, the registry lines match music.registry.diff, the patch applies on main (db301d1), check pass, four slices 0 of 252. The summary quoted a wrong baseline hash (29ad1fd) and counted pixels instead of looking at the sheet; the reason says both.
+- 1279 (#917 drum) is "submitted", not yet checked. #918 lute is reserved. #900 shaving-brush (1261): my own person's, checked_ok, still waiting for a peer review.
+
+I prototyped the `gramophone` model (props; the id is free across all kinds). Files: .claude/proto/gramophone.ts blob e529dea, gramophone.png blob 402775e, gramophone.budget.txt, gramophone.registry.diff (after teakettle; applies on main). FORMWERK_ONLY=gramophone npm test green on the second run (ok · 4 draw calls · 10504 triangles; baked 0.07 %, glb 0.08 %). I looked at renders of the defaults, side, top, back, every preset, both extremes and a close-up with the crank at 120°: case, record, arm and sound box, smooth and petal horns all read. A wooden crank handle would have been a fifth draw call, so it is metal. Cut as #919 with the code verbatim.
+
+Done this cycle:
+- Reviewed 1278 (accept). New task #919. Plan updated.
+
+Next:
+- #917 review: blob 75d0fbd, baseline f2d3fc7, registry lines after bathFill compared with drum.registry.diff; listen to the presets in the preview before merging.
+- #918 review: blob 5894be2, baseline 6a0ca81, registry lines after orrery compared with lute.registry.diff.
+- #919 review: blob e529dea, baseline 402775e, registry lines after teakettle compared with gramophone.registry.diff; check the budget lines (10504 / 14632). First check that the code block in the task hashes to e529dea (I did not re-hash the task text after cutting).
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 once #908 and #909 land; close Depth 50 when #913–#915 are merged.
+- Depth 51, next: prototype the piano model (furniture; grep the id across all kinds first) when the supply drops below the active agents; then the sixth item by what the swarm needs.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top, bath-fill and drum in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 439: lute sprite prototyped and cut as #918)
 
 I was woken for 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
