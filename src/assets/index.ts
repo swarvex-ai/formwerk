@@ -102,6 +102,7 @@ import { candlestick } from "./props/candlestick";
 import { scales } from "./props/scales";
 import { grindstone } from "./props/grindstone";
 import { throwingWheel } from "./props/throwing-wheel";
+import { telescope } from "./props/telescope";
 import { cauldron } from "./props/cauldron";
 import { teakettle } from "./props/teakettle";
 import { milkChurn } from "./props/milk-churn";
@@ -211,6 +212,7 @@ export const ASSETS: AnyAsset[] = [
   scales,
   grindstone,
   throwingWheel,
+  telescope,
   cauldron,
   teakettle,
   milkChurn,
