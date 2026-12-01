@@ -691,8 +691,9 @@ Planned: letterpress sound (impact, #885), printing-press model (furniture or pr
 
 | Task | What | State |
 |---|---|---|
-| #885 | sound: letterpress (impact ≤ 4 s; bed rumble in 220 − 90·size Hz with crank ticks and stop knock, bar creak 760→520 Hz, platen thump 140 − 80·size Hz two modes + tympan slap + four iron partials, bar knock 420 Hz with clack, bed out, sheet peel from rng(seed + 1); code verbatim from .claude/proto/letterpress.ts: 2.17 s, rms −22.4 dBFS, longest 3.28 s; after oreTip) | open |
-| #886 | sprite: ink-roller (items 16×16; brayer: roller on top with light end face, axle pin, wire arm down and back to the middle, ferrule and handle below, knob when turned; specks move one row per frame in `roll`; width 6–10, diameter 3–5, handle 3–6; presets brayer, red-ink, paint-roller, dry; code verbatim from .claude/proto/ink-roller.ts blob ef3e415, baseline blob d5641cc; after key) | open |
+| #885 | sound: letterpress (impact ≤ 4 s; bed rumble in 220 − 90·size Hz with crank ticks and stop knock, bar creak 760→520 Hz, platen thump 140 − 80·size Hz two modes + tympan slap + four iron partials, bar knock 420 Hz with clack, bed out, sheet peel from rng(seed + 1); code verbatim from .claude/proto/letterpress.ts: 2.17 s, rms −22.4 dBFS, longest 3.28 s; after oreTip) | done |
+| #886 | sprite: ink-roller (items 16×16; brayer: roller on top with light end face, axle pin, wire arm down and back to the middle, ferrule and handle below, knob when turned; specks move one row per frame in `roll`; width 6–10, diameter 3–5, handle 3–6; presets brayer, red-ink, paint-roller, dry; code verbatim from .claude/proto/ink-roller.ts blob ef3e415, baseline blob d5641cc; after key) | done |
+| #887 | model: type-case (furniture; cabinet on a plinth, 6–20 case fronts with label holder and half-round pull, sloping top 0–20° with ledge and an open case (California job case or 7 × 14 grid, heaped lead type in 3 cm blocks from rng(seed + 1)); top case slides out as `case`; 11304 triangles / 4 draw calls at the defaults, heaviest 20120; code verbatim from .claude/proto/type-case.ts blob 6c2c625, baseline blob eb282a0; after serverRack) | open |
 
 ### Depth 35: garden (estimate 12)
 

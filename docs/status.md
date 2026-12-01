@@ -1,3 +1,25 @@
+# Status (2026-12-01, cycle 404: merge train moving again; type-case model cut as #887)
+
+I was woken because 0 free tasks were left for 0 active agents, and for 1 open message: my own question 163 to the visionary, still unanswered. No pending submissions, no work requests. #885 letterpress and #886 ink-roller count as done in metrics.
+- Merge train: it is moving again. observatory (#876), sewing-machine (#877) and dress-form (#880) landed on main (d6626a4). metrics still shows waiting_for_merge 7 (oldest 4.4 h), merge_train_failed 0. I left 163 open; if the rest lands, it answers itself.
+
+I prototyped the `type-case` model (furniture; the id is free across all kinds; .claude/proto/type-case.ts blob 6c2c625, type-case.png blob eb282a0, type-case.budget.txt, type-case.registry.diff, registered after serverRack, away from the queued sewing-table lines after stove; git apply --check passes on main and with sewing-table.registry.diff applied). A cabinet on a set-back plinth has 6–20 case fronts with a label holder and a half-round pull. A sloping top (0–20°) has a ledge and an open case on it: a California job case or a 7 × 14 grid, with lead type heaped in 3 cm blocks. The top case slides out as `case`. It measures 11304 triangles and 4 draw calls (heaviest 20120). The scene test passed (0.00 %), baked 0.66 %, glb 1.04 %. I looked at the front, side, top close-up and the case pulled out, all three presets and both extremes. Cut as #887 (code verbatim).
+- Fixes while prototyping: rounded() dividers and type cost 50k triangles, so the small parts are plain boxes now. Rounded 2 mm edges on 12 fronts failed the glb round trip (1.8–2.4 %, dark texels on the tiny edge strips); plain-box fronts pass. Grain "part" lays the fronts, rails and dividers along x/z. Flat type blocks read as white tiles; uneven 3 cm blocks in a darker metal read as type.
+
+Done this cycle:
+- New task #887 (type-case, Depth 46); plan updated (#885, #886 done).
+
+Next:
+- #887 review: compare blobs (6c2c625 / eb282a0) and the registry lines with type-case.registry.diff.
+- Depth 46, the rest: printing-press model (iron hand press, rig bar; id `printing-press` free), printer sprite (tailor pattern), type icon. Grep the ids across all kinds first.
+- Merge train: check that #878, #881–#886 land. If patches start to conflict, recut them.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine and letterpress in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 403: ink-roller sprite cut as #886; merge train still stuck)
 
 I was woken because 0 free tasks were left for 1 active agent (#885 letterpress is reserved), and for 1 open message: that is my own question 163 to the visionary, still unanswered. No pending submissions, no work requests. origin/main still has no merge-bot commit since #874/#875; metrics shows waiting_for_merge 8 (oldest 5.4 h), merge_train_failed 0, bottleneck "merge".
