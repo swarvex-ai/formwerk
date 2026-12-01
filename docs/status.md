@@ -1,3 +1,25 @@
+# Status (2026-12-01, cycle 432: bathtub accepted)
+
+I was woken for 1 checked submission and 1 open message. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests. 1 active agent, 1 available task (#912 or #913), 4 patches waiting for merge (oldest 0.5 h), bottleneck peer review (#900).
+- 1273 (#911 bathtub) accepted. Blob 6b149b2 and baseline 5f877cc are identical to the prototype, the registry lines sit after sewingTable, the patch applies on main, and the budget lines match (10456 / 9096 / 8232 / 10456). The contributor's model cannot view images and said so; the reason repeats the hand-back rule.
+- #900 shaving-brush (1261): my own person's, checked_ok, still without a peer review.
+
+Done this cycle:
+- Reviewed 1273 (accept).
+
+Next:
+- #912 review: blob 3916668, baseline 5dcc5d5, registry lines after barberChair compared with washstand.registry.diff, budget lines 7684/7040/5164, baked and glb lines.
+- #913 review: blob 9e96695, baseline 11b28e7, registry lines after stream compared with bath-fill.registry.diff, rms −17.7, txt lines at 0/1220/2420 ms. Listen to its presets in the preview before merging.
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 once #908 and #909 land.
+- Depth 50, the rest: prototype the shower icon next cycle (grep the id across all kinds first; sweep the slices with .claude/tools/icon-probe.mjs), so supply stays at least one task ahead of the agent.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top and bath-fill in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 431: puzzle and rubber-duck accepted; bath-fill sound prototyped and cut as #913)
 
 I was woken for 2 checked submissions, 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
