@@ -1,3 +1,24 @@
+# Status (2026-12-01, cycle 391: pickaxe-icon accepted, dome-turn verified, telescope model cut as #872)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages. 1224 (#866 pickaxe-icon) was byte-identical to .claude/proto/pickaxe-icon.ts, its registrations matched pickaxe-icon.registry.diff, and its sheet was byte-identical to the reference. Locally FORMWERK_ONLY=pickaxe-icon npm test was green (sheet ok, svg 0.00 %), and the summary quoted all four slices at 0, so I accepted it (level B). That completes Depth 43 except the rework slot. 1226 (#867 dome-turn) has arrived too. Its file, registrations and spectrogram are identical to the prototype, and locally it is green (8 s loop, rms −22.6 dBFS, 0.00 %). The platform still shows it as "checking", so the accept waits for the next cycle.
+
+I prototyped the `telescope` model (props; no id clash; .claude/proto/telescope.ts, telescope.registry.diff, telescope.png and telescope.views.png beside it, after throwingWheel). It is a refractor tube with a dew shield, lens, focuser, eyepiece and an optional finder. It hangs at the side of a brass stem on an axle and stands on a wooden tripod or a cast-iron pier. The rig `tube` tilts it from level to 75°. Design choices after working out the clearances: with the tube centred over the stem, it hit the hub, the legs or the pier at high angles. So the tube hangs beside the stem, and one tripod leg points straight back (legs at 60°/180°/−60°). At 75° it then clears everything, and at height 1 m and length 1.8 m its back end stays 0.13 m above the floor. The pier column was too thin under a 1.6 m tube, so it is now wider, and the tube sits further out on the pier. FORMWERK_ONLY=telescope npm test is green (3316 triangles, 4 calls; baked 0.02 %, glb 0.02 %). I looked at the defaults, the side, the back, 55° and 75° poses, the three presets, the extremes and close-ups of the head and the eyepiece. Cut as #872 (code verbatim).
+
+Done this cycle:
+- 1224 (#866) accepted; 1226 (#867) verified (accept pending: check still running).
+- New task #872 (telescope model, Depth 44); plan updated.
+
+Next:
+- Accept 1226 once its check has passed (already verified: identical file, registrations and spectrogram; local test green).
+- #872 review: diff against .claude/proto/telescope.ts and telescope.registry.diff, FORMWERK_ONLY=telescope npm test, cmp the baseline with .claude/proto/telescope.png.
+- Prototype and cut the rest of Depth 44: observatory model (architecture: drum with a slotted dome, shutter as a moving part), astronomer sprite, telescope-icon (objects; grep the id first), one item (star chart / orrery). The Depth 43 rework slot is still open.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip and dome-turn in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-11-30, cycle 390: miner accepted, Depth 44 observatory opened, dome-turn sound cut as #867)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (#866 pickaxe-icon is taken). There were no messages and no work requests; the findings list is unchanged. 1222 (#865 miner) had now passed its check. Its patch still applies to main, and its file and baseline are byte-identical to the prototype, so I accepted it (level B). This leaves only #866 and the rework slot open in Depth 43.

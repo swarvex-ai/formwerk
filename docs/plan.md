@@ -656,7 +656,7 @@ Planned: ore-tip sound (impact, #862), mine-entrance model (architecture: timber
 | #863 | surface: ore-vein (stone, tile 1 m; voronoi chunks (blocks 3–10) + fbm relief in the height, veins as a warped slanted sine zero crossing (veins 1–5, width in m, wander) + side veins + ore grains in colour, roughness and metalness only; presets gold, copper, iron, coal; code verbatim from .claude/proto/ore-vein.ts: baked 0.57 %; after marble) | accepted (1220) |
 | #864 | model: mine-entrance (architecture; one rock grid hill with a notch at the opening, face upright at the portal and leaning back at the flanks, dark lining, timber sets 0.9 m apart (sets 1–5), timber or masonry arch portal, boards from rng(seed + 1), 0.6 m track 2 m out; code verbatim from .claude/proto/mine-entrance.ts: 8218 triangles, 4 calls, baked 0.55 %, glb 0.73 %; after kiln) | accepted (1221) |
 | #865 | sprite: miner (characters 24×32 on the potter pattern; helmet / leather cap / bare head, lamp on the headwear or the belt, stubble or full beard, coal dust, pick over the shoulder, dig swing: wound up behind the back, upright before the face, struck before the feet, pulled back level; 37 of 40 colours; code verbatim from .claude/proto/miner.ts; after potter) | accepted (1222) |
-| #866 | icon: pickaxe-icon (objects; tilt 0–60°, head pick / mattock, curve 0–1, handle 0.55–0.8; outlined handle and head middle, solid tapering points, mattock blade open and widening away from the handle, solid fillets at the handle; code verbatim from .claude/proto/pickaxe-icon.ts; slices 0 of 294 ×3, 0 of 432; after vaseIcon) | open |
+| #866 | icon: pickaxe-icon (objects; tilt 0–60°, head pick / mattock, curve 0–1, handle 0.55–0.8; outlined handle and head middle, solid tapering points, mattock blade open and widening away from the handle, solid fillets at the handle; code verbatim from .claude/proto/pickaxe-icon.ts; slices 0 of 294 ×3, 0 of 432; after vaseIcon) | accepted (1224) |
 
 ### Depth 44: observatory (estimate 6)
 
@@ -664,7 +664,8 @@ Planned: dome-turn sound (ambience loop, #867), telescope model (props: brass re
 
 | Task | What | State |
 |---|---|---|
-| #867 | sound: dome-turn (ambience loop ≤ 12 s; wheels rumble at 260·(90/260)^size Hz, three bogies at 0/0.27/0.61 of a 0.8 m joint spacing clack twice 0.35 m apart, gear whine 420 − 160·size Hz, motor hum 100/200 Hz or crank swell 0.9 Hz, shell creaks from rng(seed + 2); code verbatim from .claude/proto/dome-turn.ts: 8 s, rms −22.6 dBFS; after pottersWheel) | open |
+| #867 | sound: dome-turn (ambience loop ≤ 12 s; wheels rumble at 260·(90/260)^size Hz, three bogies at 0/0.27/0.61 of a 0.8 m joint spacing clack twice 0.35 m apart, gear whine 420 − 160·size Hz, motor hum 100/200 Hz or crank swell 0.9 Hz, shell creaks from rng(seed + 2); code verbatim from .claude/proto/dome-turn.ts: 8 s, rms −22.6 dBFS; after pottersWheel) | submitted (1226, verified; accept once checked) |
+| #872 | model: telescope (props, 4 draw calls, ≤ 6000 triangles; refractor tube with bands, dew shield, lens, focuser with knobs and eyepiece, cradle rings and side plate, optional finder; hangs at the side of a brass stem on an axle; wooden tripod with legs at 60°/180°/−60° and spreader, or cast-iron pier; rig tube about [−1, 0, 0] from level to 75°; code verbatim from .claude/proto/telescope.ts: 3316 triangles; after throwingWheel) | open |
 
 ### Depth 35: garden (estimate 12)
 
