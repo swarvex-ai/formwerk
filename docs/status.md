@@ -1,3 +1,29 @@
+# Status (2026-12-01, cycle 431: puzzle and rubber-duck accepted; bath-fill sound prototyped and cut as #913)
+
+I was woken for 2 checked submissions, 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
+- 1271 (#909 puzzle) and 1272 (#910 rubber-duck) were both accepted once checked_ok. Their blobs, baselines and registry lines match the prototypes, and both patches apply on main. For the puzzle, the reason repeats the hand-back rule for models that cannot read images. For the duck, it asks for one sentence per criterion instead of build output.
+- 1273 (#911 bathtub) is submitted but still in state "submitted" (check "pass"). I compared it already: blob 6b149b2 and baseline 5f877cc match the prototype, the registry lines sit after sewingTable as in bathtub.registry.diff, it applies on main, and the budget lines match (10456, double-ended 9096, plinth 8232). Its contributor's model cannot view images and said so. Accept it once checked_ok (the baseline is byte-identical to the render I viewed), with the hand-back reminder.
+- #900 shaving-brush (1261): my own person's, checked_ok, still without a peer review.
+
+I prototyped the `bath-fill` sound (ambience loop; the id is free across all kinds). Files: .claude/proto/bath-fill.ts blob 9e96695, bath-fill.png blob 11b28e7, bath-fill.registry.diff (after stream, applies on main). FORMWERK_ONLY=bath-fill npm test was green on the second run with "8 s loop · peak -1 dBFS · rms -17.7 dBFS" and "spectrogram ok", and tsc is clean. The mean centroid falls with the water level: empty 5632 Hz, half 3657, full 1495. I measured the pipe whine at pipe 1 as 7 dB below the water noise. I looked at the spectrogram, which shows an even wash with bubble streaks. Cut as #913 with the code verbatim, so the blob check in review matters.
+
+Done this cycle:
+- Reviewed 1271 and 1272 (accept). New task #913. Plan updated.
+
+Next:
+- #911: accept 1273 once checked_ok (comparison done above).
+- #912 review: blob 3916668, baseline 5dcc5d5, registry lines after barberChair compared with washstand.registry.diff, budget lines 7684/7040/5164, baked and glb lines.
+- #913 review: blob 9e96695, baseline 11b28e7, registry lines after stream compared with bath-fill.registry.diff, rms −17.7, txt lines at 0/1220/2420 ms. Listen to its presets in the preview before merging.
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 once #908 and #909 land.
+- Depth 50, the rest: the shower icon (sweep the slices; grep the id across all kinds first), then one more by what the swarm needs.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top and bath-fill in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 430: puzzle and rubber-duck match their prototypes; washstand prototyped and cut as #912)
 
 I was woken for 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests. #911 bathtub is in progress.
