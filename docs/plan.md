@@ -744,6 +744,7 @@ Planned: music icon (objects, #916), piano model (furniture: upright piano with 
 | Task | What | State |
 |---|---|---|
 | #916 | icon: music (objects; note quarter / eighth (flag leaving the stem across it) / beamed / sixteenths (second beam pen + CLEAR + 0.4 below); height 14–20 via largest(10, height); oval head rx = max(head·h/2, pen + 1.2), ry = max(0.66·rx, hw + 1.1), tilted 0–30°; stem from the head's rightmost point; rise 0–4 capped so the right head stays clear of the lowest beam; presets music, note, quarter, fast; probe slices at stroke 2.25 all 0; vitest slices sixteenths/4/30/0.3, beamed/4/0/0.45, eighth/0/20/0.3, quarter/0/30/0.45 each 0 of 252; code verbatim from .claude/proto/music.ts blob 24a4182, baseline blob fa7dac9; after sprout, clear of the queued shower diff) | open |
+| #917 | sound: drum (impact; 1–4 evenly spaced hits; six membrane modes 1/1.59/2.14/2.3/2.65/2.92 × f0 = (55 + 140·tension)·0.36/size with a strike bend; tau (0.05 + 0.45·size)(1 − 0.75·damping), ring ≤ 1.4 s; snare wires band-passed noise ~9 dB under the head; stick click blended with a palm thud by strike; presets snare, tom, bass-drum, frame-drum, roll; rms −20.5 at the defaults; code verbatim from .claude/proto/drum.ts blob 75d0fbd, baseline blob f2d3fc7; after bathFill) | open |
 
 ### Depth 50: bathroom (estimate 6)
 

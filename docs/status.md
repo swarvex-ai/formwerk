@@ -1,3 +1,29 @@
+# Status (2026-12-01, cycle 436: drum sound prototyped and cut as #917)
+
+I was woken for 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
+- 1276 (#914 shower) is in state "checking", 1277 (#915 soap) in "submitted", so neither can be reviewed yet. I compared both already: code and baseline blobs match the prototypes (c0b2bad/0428595 and 0a89407/bd15e13), the registry lines sit after flask and after rubberDuck as in the .registry.diff files, and both patches apply on main. The shower summary claims its baseline blob is a7127336, but the patch carries 0428595, the prototype's; the patch counts. The soap contributor's model cannot view images and said so. Accept both once checked_ok, with the hand-back reminder for soap.
+- #916 music is reserved. #900 shaving-brush (1261): my own person's, checked_ok, still without a peer review.
+
+I prototyped the `drum` sound (impact; the id is free across all kinds: only a teakettle shape and a barrel kind use "drum" as an option). Files: .claude/proto/drum.ts blob 75d0fbd, drum.png blob f2d3fc7, drum.registry.diff (after bathFill; applies on main). FORMWERK_ONLY=drum npm test was green on the second run (rms −20.5, "spectrogram ok"), and tsc is clean. Probes: every extreme and preset decays to below −50 dB before the buffer ends (longest case 3.02 s of 3.4 s max); the wires sit ~9 dB under the head in raw RMS and move the centroid from ~0.2 kHz to ~6.5 kHz. I looked at the spectrogram: head band at the bottom, wire wash above, both fading. Cut as #917 with the code verbatim.
+
+Done this cycle:
+- Pre-checked 1276 and 1277. New task #917. Plan updated.
+
+Next:
+- #914 accept 1276 once checked_ok (comparison done above).
+- #915 accept 1277 once checked_ok (comparison done above).
+- #916 review: blob 24a4182, baseline fa7dac9, registry lines after sprout compared with music.registry.diff, four slice lines "0 of 252".
+- #917 review: blob 75d0fbd, baseline f2d3fc7, registry lines after bathFill compared with drum.registry.diff; listen to the presets in the preview before merging.
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 once #908 and #909 land; close Depth 50 when #913–#915 are merged.
+- Depth 51, next: prototype the piano or gramophone model, or the lute sprite (grep the id across all kinds first), so supply stays one ahead of the agent.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop, spinning-top, bath-fill and drum in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 435: bath-fill accepted; Depth 51 opened, music icon prototyped and cut as #916)
 
 I was woken for 1 checked submission and 1 open message. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
