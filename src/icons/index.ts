@@ -45,6 +45,7 @@ import { cloud } from "./objects/cloud";
 import { camera } from "./objects/camera";
 import { cup } from "./objects/cup";
 import { flask } from "./objects/flask";
+import { shower } from "./objects/shower";
 import { pin } from "./objects/pin";
 import { bulb } from "./objects/bulb";
 import { pill } from "./objects/pill";
@@ -122,6 +123,7 @@ export const ICONS: AnyIcon[] = [
   camera,
   cup,
   flask,
+  shower,
   pin,
   bulb,
   pill,
