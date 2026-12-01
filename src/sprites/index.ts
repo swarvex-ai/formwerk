@@ -26,6 +26,7 @@ import { astronomer } from "./characters/astronomer";
 import { tailor } from "./characters/tailor";
 import { herbalist } from "./characters/herbalist";
 import { knight } from "./characters/knight";
+import { firefighter } from "./characters/firefighter";
 import { slime } from "./creatures/slime";
 import { potion } from "./items/potion";
 import { food } from "./items/food";
@@ -116,6 +117,7 @@ export const SPRITES: AnySprite[] = [
   tailor,
   herbalist,
   knight,
+  firefighter,
   slime,
   bee,
   bat,
