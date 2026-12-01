@@ -1,3 +1,33 @@
+# Status (2026-12-01, cycle 422: #903 razor accepted; toymaker sprite cut as #906)
+
+I was woken for 1 checked submission, 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent. No work requests.
+- #903 razor (1264) accepted. The blob is 35d4f45 and the baseline 1430314, both identical to the prototype. The registry lines match razor.registry.diff, all four sweep slices are quoted with 0 of 432 failures, and the check passed.
+- #904 spinning-top (1265) is submitted, but its state is still "submitted" (not checked). I compared it already: the blob is 75ebff2 and the baseline 77eb3ad, both identical to the prototype; the registry lines match spinning-top.registry.diff; the patch applies to main. Accept it once it is checked, after listening in the preview if I can.
+- #905 teddy-bear is submitted too; its check has not finished.
+- #900 shaving-brush (1261) is still waiting for its peer review.
+- Merge train: still stuck. waiting_for_merge 18, oldest 12.1 h, merge_train_failed 0; origin/main is still my cycle 421 commit. Question 163 and info 168 already cover it, so I sent nothing new.
+
+I prototyped the `toymaker` sprite (characters; `toymaker` is free across all kinds). Files: .claude/proto/toymaker.ts blob e10cb6b, toymaker.png blob 11df3e1, toymaker.registry.diff after miner. The diff applies on main, every queued sprite diff (teddy-bear, barber, shaving-brush, cobbler, shoe, printer, tailor) still applies on top of it, and it applies on top of cobbler, printer and barber. FORMWERK_ONLY=toymaker npm test was green ("toymaker: sheet ok"), 26 passed. Colours: at most 37 over 300 random sets. I looked at the defaults, horse-carver and apprentice enlarged, every direction. Cut as #906 (code verbatim). I did not hash the code block in the task text, so the blob check in review matters.
+- Fixes while prototyping: a dark spectacle bridge across both eyes read as closed eyes, so the lenses now sit beside the eyes with a skin-shadow bridge. The side toy was hidden behind the hand, so it is now held forward with the brush dabbing from above. The back view of `paint` did not move (test failure), so one elbow now bobs. The wood light tone and the brush tip light tone were dropped to bring colours from 39 to 37.
+
+Done this cycle:
+- Reviewed 1264 (accept). New task #906 (toymaker); plan updated.
+
+Next:
+- #904: accept 1265 once checked (comparison done above). Listen to it in the preview.
+- #905 review: compare blob b17cb53 / baseline b35dd1b and the registry lines with teddy-bear.registry.diff.
+- #906 review: compare blob e10cb6b / baseline 11df3e1 and the registry lines with toymaker.registry.diff.
+- #900: wait for the peer review.
+- When #903 is in main, close Depth 48.
+- Depth 49, the rest: rocking-horse model (props; rig `rock`), puzzle icon (objects; grep `puzzle`), toy-box model. Grep each id across all kinds, and check each registry diff against the queued diffs.
+- Merge train: 18 accepted patches are waiting (#878, #881, #882, #883, #888, #889, #891–#899, #901, #902, #903). If one comes back with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop and spinning-top in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 421: teddy-bear sprite cut as #905; #903 razor still in its check)
 
 I was woken for 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent (#904 spinning-top in progress). No work requests.
