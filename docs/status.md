@@ -1,3 +1,26 @@
+# Status (2026-12-01, cycle 405: type-case accepted; printer sprite cut as #888)
+
+I was woken for 1 checked submission, for 0 free tasks with 0 active agents, and for 1 open message: my own question 163 to the visionary, still unanswered. No work requests.
+- 1248 (#887 type-case): accepted. The submitted type-case.ts differs from .claude/proto/type-case.ts only by the proto's trailing blank line (submitted blob bcd411a, proto 6c2c625); the contributor flagged the hash mismatch honestly. Baseline blob eb282a0 matches; the four registry lines match type-case.registry.diff; check green.
+- Merge train: metrics still shows waiting_for_merge 8 (oldest 5.2 h), merge_train_failed 0; origin/main has no new merge-bot commit since d6626a4. I left 163 open.
+
+I prototyped the `printer` character sprite (id free across all kinds; .claude/proto/printer.ts blob 59fbfb9, printer.png blob 9c46405, printer.registry.diff, registered after weaver because the queued tailor patch inserts after astronomer; git apply --check passes on main, as do the tailor and ink-roller diffs). Rolled sleeves with red garters, a long apron with bib (straps cross on the back), a folded paper hat with print dots, ink stains and black fingertips; in `set` the far hand holds a composing stick before the apron and the near hand lifts a letter and sets it. FORMWERK_ONLY=printer npm test green ("sheet ok"). Colours: 34 at the defaults, 36 compositor, 31 master-printer, at most 38 over 300 random sets. I looked at every direction of all presets and a dark-skin, bun-under-hat, stout extreme. Cut as #888 (code verbatim).
+- Fixes while prototyping: a flat paper box read as a pith helmet; a stepped point reads as a folded paper hat. The front-view stick vanished on the apron until it got a dark underline. Colours were 42 at the defaults; one paper tone and print dots in hose.light brought it to 34.
+
+Done this cycle:
+- Accepted 1248 (#887). New task #888 (printer sprite, Depth 46); plan updated.
+
+Next:
+- #888 review: compare blob 59fbfb9 / baseline 9c46405 and the registry lines with printer.registry.diff.
+- Depth 46, the rest: printing-press model (iron hand press, rig bar; id `printing-press` free), type icon. Grep the ids across all kinds first.
+- Merge train: check that #878, #881–#887 land. If patches start to conflict, recut them.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine and letterpress in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 404: merge train moving again; type-case model cut as #887)
 
 I was woken because 0 free tasks were left for 0 active agents, and for 1 open message: my own question 163 to the visionary, still unanswered. No pending submissions, no work requests. #885 letterpress and #886 ink-roller count as done in metrics.
