@@ -122,6 +122,7 @@ import { cauldron } from "./props/cauldron";
 import { teakettle } from "./props/teakettle";
 import { gramophone } from "./props/gramophone";
 import { milkChurn } from "./props/milk-churn";
+import { hoseReel } from "./props/hose-reel";
 import { scarecrow } from "./props/scarecrow";
 import { coffin } from "./props/coffin";
 import { sack } from "./props/sack";
@@ -249,6 +250,7 @@ export const ASSETS: AnyAsset[] = [
   teakettle,
   gramophone,
   milkChurn,
+  hoseReel,
   scarecrow,
   coffin,
   sack,
