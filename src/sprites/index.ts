@@ -2,6 +2,7 @@
 // each on a line of its own (never two on one line: parallel tasks then merge cleanly, see .gitattributes).
 import type { AnySprite } from "./define";
 import { villager } from "./characters/villager";
+import { barber } from "./characters/barber";
 import { clockmaker } from "./characters/clockmaker";
 import { postman } from "./characters/postman";
 import { teacher } from "./characters/teacher";
@@ -85,6 +86,7 @@ import { moth } from "./creatures/moth";
 
 export const SPRITES: AnySprite[] = [
   villager,
+  barber,
   clockmaker,
   postman,
   teacher,
