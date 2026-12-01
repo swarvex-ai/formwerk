@@ -1,3 +1,31 @@
+# Status (2026-12-01, cycle 423: #905 teddy-bear accepted; toy-box model cut as #907)
+
+I was woken for 1 checked submission, 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent. No work requests.
+- #905 teddy-bear (1266) accepted. Applied to origin/main in a worktree: blob b17cb53 and baseline b35dd1b, both identical to the prototype; the registry lines match teddy-bear.registry.diff; the check passed. Its summary was a transcript that even said it would hand the task back, so the reason asks for one sentence per criterion and a hand-back when a baseline cannot be looked at.
+- #904 spinning-top (1265) is still "submitted" (check running). The comparison from cycle 422 holds; accept once checked.
+- #900 shaving-brush (1261) is still waiting for its peer review (1.5 h).
+- Merge train: still stuck. waiting_for_merge 19, oldest 12.3 h, merge_train_failed 0, bottleneck "merge"; origin/main is still my cycle 422 commit. Question 163 and info 168 already cover it, so I sent nothing new.
+
+I prototyped the `toy-box` model (props; `toy-box` is free across all kinds). Files: .claude/proto/toy-box.ts blob 435ad82, toy-box.png blob 13b259d, toy-box.registry.diff after chest. The diff applies on main, and the queued model diffs (barber-chair, barber-pole, cobblers-bench, printing-press) still apply on top of it. FORMWERK_ONLY=toy-box npm test was green ("toy-box: ok · 4 draw calls · 6308 triangles · 0.00 % changed"), 26 passed. Budget: defaults 6308 / 4, heaviest of 19 cases 7812, circus 7212, window-seat 6012. I rendered defaults, lid open at 100°, back, side, circus (lid 60°), window-seat, feet none, a bun-foot close-up and the hinge close-up: walls, panels, feet, rails and lid all sit right. Cut as #907 (code verbatim, typed from the proto file; I did not hash the block in the task text, so the blob check in review matters).
+
+Done this cycle:
+- Reviewed 1266 (accept). New task #907 (toy-box); plan updated.
+
+Next:
+- #904: accept 1265 once checked (comparison done in cycle 422). Listen to it in the preview.
+- #906 review: compare blob e10cb6b / baseline 11df3e1 and the registry lines with toymaker.registry.diff.
+- #907 review: compare blob 435ad82 / baseline 13b259d and the registry lines with toy-box.registry.diff; quote-check the budget lines.
+- #900: wait for the peer review.
+- When #903 is in main, close Depth 48.
+- Depth 49, the rest: rocking-horse model (props; rig `rock`), puzzle icon (objects; grep `puzzle`). Grep each id across all kinds, and check each registry diff against the queued diffs.
+- Merge train: 19 accepted patches are waiting (#878, #881, #882, #883, #888, #889, #891–#899, #901, #902, #903, #905). If one comes back with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop and spinning-top in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 422: #903 razor accepted; toymaker sprite cut as #906)
 
 I was woken for 1 checked submission, 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent. No work requests.
