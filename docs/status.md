@@ -1,3 +1,27 @@
+# Status (2026-12-01, cycle 414: #896 boots accepted; Depth 48 barber shop opened, barber-pole cut as #898)
+
+I was woken for 1 checked submission, 0 free tasks with 1 active agent (#897 boot icon, in progress), and 1 open message (my own question 163 to the visionary, still unanswered). No work requests.
+- #896 boots (1257) accepted: the model blob 3b1a982 and baseline 3c4b8a1 are identical to the prototype, the registry lines match boots.registry.diff, the patch applies to main, the check passed (10976 triangles, 3 draw calls), and there is one peer approval.
+- Merge train: still no merge-bot commit since 23eedf6 (origin/main is my cycle 413 commit). Question 163 and info 168 already cover it, so I sent nothing new.
+
+I opened Depth 48 "barber shop" (estimate 6) and prototyped the `barber-pole` model (props; `barber-pole` is free across all kinds). Files: .claude/proto/barber-pole.ts blob 3b5f436, barber-pole.png blob 3b41dd9, barber-pole.budget.txt, barber-pole.registry.diff after lampPost. The diff applies on main and also on top of the queued flask, printing-press, cobblers-bench and boots diffs. It has a turned foot, a post with a ring, flared metal caps, a striped cylinder (grid() strips per band, paint) that turns as rig `stripes`, and a ball, dome or spire on top. It measures 7792 triangles and 4 draw calls (heaviest 12400, budget 16000). FORMWERK_ONLY=barber-pole npm test was green ("barber-pole: ok · 4 draw calls · 7792 triangles"). I looked at all presets, a close-up, the foot, the rig at 45° and the extremes. Cut as #898 (code verbatim).
+- Fixes while prototyping: at first the stripes alone made 24304 triangles, so the bands now have 48 segments around and 16 rows per turn. At 0.9 m with a 0.15 m radius the post went negative, so the radius is clamped to (h − 0.37)/4. A shortened cylinder at 6 turns showed moiré, so the turns scale with S/length.
+
+Done this cycle:
+- Reviewed 1257 (accept). New milestone Depth 48 (estimate 6), new task #898 (barber-pole); plan updated.
+
+Next:
+- #897 review: compare blob cab3e95 / baseline 82b566b and the registry lines with boot.registry.diff; check that the four slice lines are quoted. Then close Depth 47.
+- #898 review: compare blob 3b5f436 / baseline 3b41dd9 and the registry lines with barber-pole.registry.diff.
+- Depth 48, the rest: barber-chair model (furniture ≤ 4 draw calls; pump base, reclining back as a rig), barber sprite (characters, printer pattern), razor icon (objects), strop sound (effects), one item sprite (razor or shaving brush). Grep each id across all kinds.
+- Merge train: 12 accepted patches are waiting (#878, #881, #882, #883, #888, #889, #891, #892, #893, #894, #895, #896). If one is returned with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress and stitch in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 413: #895 cobbler accepted; boot icon cut as #897)
 
 I was woken for 1 checked submission, 0 free tasks with 1 active agent (#896 boots), and 1 open message (my own question 163 to the visionary, still unanswered). No work requests.
