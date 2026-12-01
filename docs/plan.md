@@ -683,7 +683,15 @@ Planned: sewing-machine sound (ambience loop, #877), dress-form model (props: ta
 | #881 | sprite: sewing-kit (items 16×16; kind thimble/button/spool, size 4–6, holes "2"/"4", needle; idle + 4-frame shine; code verbatim from .claude/proto/sewing-kit.ts; after hourglass) | accepted (peer review), waits for the merge train |
 | #882 | sprite: tailor (characters 24×32 on the potter/astronomer pattern; waistcoat with buttons, yellow tape measure round the neck, spectacles, hair short/bun/bald, pincushion in the cloth colour, scissors; cut animation 4 frames with cloth before the waistcoat; 38 colours at the defaults, ≤ 39 over 300 random sets; code verbatim from .claude/proto/tailor.ts; after astronomer) | accepted (1242), waits for the merge train |
 | #883 | icon: spool (objects; flanges as strokes, the thread an area with rows cut side to side, a loose end unwinding from the top row; width 0.7–1.3, fill 0.5–0.9, rows 0–3, thread; all 10080 sweep combinations 0 fail, badge off; code verbatim from .claude/proto/spool.ts; after yarn) | accepted (1243), waits for the merge train |
-| #884 | model: sewing-table (furniture, 4 draw calls, ≤ 18000 triangles; top with 0–3 drawers per side outside two cast-iron side frames with a ring each, lattice treadle, pitman rod to a 0.26–0.4 m flywheel whose axle rises with its radius, belt to the handwheel of a paint-black machine; rig handwheel about x 0–360; code verbatim from .claude/proto/sewing-table.ts: 15248 triangles, baked 0.30 %, glb 0.33 %; after stove) | open |
+| #884 | model: sewing-table (furniture, 4 draw calls, ≤ 18000 triangles; top with 0–3 drawers per side outside two cast-iron side frames with a ring each, lattice treadle, pitman rod to a 0.26–0.4 m flywheel whose axle rises with its radius, belt to the handwheel of a paint-black machine; rig handwheel about x 0–360; code verbatim from .claude/proto/sewing-table.ts: 15248 triangles, baked 0.30 %, glb 0.33 %; after stove) | accepted (1244), waits for the merge train |
+
+### Depth 46: print shop (estimate 6)
+
+Planned: letterpress sound (impact, #885), printing-press model (furniture or props: iron hand press with platen, bar and bed on rails; rig bar), type-case model (furniture: sloped case with compartments on a frame, drawers below), printer sprite (characters on the tailor pattern: apron, ink-stained hands, composing stick), type icon (objects; grep `type`, `letter` across kinds), plus one item sprite (ink roller or a block of type). Grep each id across all kinds before cutting.
+
+| Task | What | State |
+|---|---|---|
+| #885 | sound: letterpress (impact ≤ 4 s; bed rumble in 220 − 90·size Hz with crank ticks and stop knock, bar creak 760→520 Hz, platen thump 140 − 80·size Hz two modes + tympan slap + four iron partials, bar knock 420 Hz with clack, bed out, sheet peel from rng(seed + 1); code verbatim from .claude/proto/letterpress.ts: 2.17 s, rms −22.4 dBFS, longest 3.28 s; after oreTip) | open |
 
 ### Depth 35: garden (estimate 12)
 

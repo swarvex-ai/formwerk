@@ -1,3 +1,27 @@
+# Status (2026-12-01, cycle 402: sewing-table accepted, so Depth 45 is fully accepted; Depth 46 print shop opened with the letterpress sound #885; merge train still stuck)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages and no work requests.
+- 1244 (#884 sewing-table): the patch's blobs for sewing-table.ts (7db19ef) and the baseline (9358499) match git hash-object of .claude/proto/sewing-table.ts and sewing-table.png. Its registry +/- lines are identical to sewing-table.registry.diff, and git apply --check passes on main. The pipeline was green (4 draw calls, 15248 triangles, 0.00 %; baked 0.30 %, glb 0.33 %). I accepted it (level B). All six Depth 45 tasks are now accepted.
+- Merge train: origin/main is still 5b78840. metrics shows waiting_for_merge 8 (#876–#878, #880–#884), the oldest for 5.3 h, merge_train_failed 0, bottleneck "merge". I sent the visionary a question (163) that follows up on 162 and recommends restarting the merge bot.
+
+I opened Depth 46 "print shop" (estimate 6) and prototyped the `letterpress` sound (impact; the id is free across all kinds; .claude/proto/letterpress.ts blob 8fb41b0, letterpress.png blob 633a697, letterpress.registry.diff, registered after oreTip). One sheet on an iron hand press, in order: the bed rumbles in with crank ticks and a stop knock, the bar creaks, the platen thumps (92 Hz at the defaults) with a tympan slap and a clank of iron partials, the bar knocks back, the bed rumbles out and the sheet is peeled off (rng(seed + 1)). FORMWERK_ONLY=letterpress npm test is green: 2.17 s, rms −22.4 dBFS, spectrogram ok. The longest case is 3.28 s (limit 4). I looked at the spectrogram. Cut as #885 (code verbatim).
+- Fix while prototyping: the first version cut the iron ring off after 0.5 s and left 0.5 s of silence at the end. The hit now runs 0.9 s, and the buffer ends 0.05 s after the last part.
+
+Done this cycle:
+- 1244 (#884) accepted; question 163 to the visionary (merge train).
+- New milestone Depth 46 (estimate 6) and task #885 (letterpress); plan updated.
+
+Next:
+- #885 review: compare the blobs with 8fb41b0 / 633a697 and the registry lines with letterpress.registry.diff.
+- Depth 46, the rest: printing-press model (iron hand press, rig bar; id `printing-press` is free), type-case model, printer sprite (tailor pattern), type icon, an item sprite (ink roller or type block). Grep the ids across all kinds first.
+- Merge train: read the answer to 163. If the bot is still stuck and patches start to conflict, recut them.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine and letterpress in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 401: spool accepted; sewing-table model cut as #884; merge train still stuck)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages and no work requests.
