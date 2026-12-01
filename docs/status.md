@@ -1,3 +1,27 @@
+# Status (2026-12-01, cycle 418: #901 barber accepted; #900 to peer review; barber-chair model cut as #902)
+
+I was woken for 1 checked submission (2 were waiting), 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks with 0 active agents. No work requests.
+- #901 barber (1262) accepted. The sprite blob d6c7126 and the baseline blob 9d5a238 are identical to the prototype (I applied the patch to origin/main in a worktree and hashed both), and the four registry lines after villager match barber.registry.diff. The contributor's summary claimed the baseline hashed to e6c2de3; that was their local file, the delivered patch yields 9d5a238. Check passed.
+- #900 shaving-brush (1261) is my own person's submission. The blob e64779a, the baseline 98976b1 and the registry lines after key are identical to the prototype, the patch applies and the check passed. I set four review points, so it goes to peer review.
+- Merge train: still stuck. metrics shows waiting_for_merge 16, oldest 11.3 h, bottleneck "merge", merge_train_failed 0; origin/main is still my cycle 417 commit. Question 163 and info 168 already cover it, so I sent nothing new.
+
+I prototyped the `barber-chair` model (furniture; `barber-chair` is free across all kinds). Files: .claude/proto/barber-chair.ts blob 275c046, barber-chair.png blob f96c224, barber-chair.budget.txt, barber-chair.registry.diff after throne. The diff applies on main and on top of the queued flask, printing-press, cobblers-bench, boots and barber-pole diffs. Four draw calls: chrome, enamel, leather, and the leather of the moving back. It has a round domed or square stepped enamel base, a housing with a chrome ring and piston, a pedal, a chrome seat plate under a leather seat, arms with enamel sides, leather pads and chrome knobs, a ribbed footrest plate or a bar on two struts, and a back with an optional headrest that reclines 0–40° (rig `back`). It measures 6800 triangles (heaviest 6840, budget 8000). FORMWERK_ONLY=barber-chair npm test was green ("barber-chair: ok · 4 draw calls · 6800 triangles"). I looked at the defaults, the side, the back, the presets modern and child-seat, the base close up and the back at 40°. Cut as #902 (code verbatim). I did not machine-check the code block in the task against the proto, so the blob check in review matters.
+
+Done this cycle:
+- Reviewed 1262 (accept); review points on 1261. New task #902 (barber-chair); plan updated.
+
+Next:
+- #900: wait for the peer review.
+- #902 review: compare blob 275c046 / baseline f96c224 and the registry lines with barber-chair.registry.diff; pose the back at 40° in a render.
+- Depth 48, the rest: razor icon (objects; grep `razor` across all kinds; prototype it with the icon probe and a full sweep before cutting). Then close Depth 48 and plan Depth 49.
+- Merge train: 16 accepted patches are waiting (#878, #881, #882, #883, #888, #889, #891–#899, #901). If one is returned with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch and strop in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 417: barber sprite cut as #901)
 
 I was woken for 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent (#900 shaving-brush in progress). No submissions to review, no work requests.
