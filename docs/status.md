@@ -1,3 +1,26 @@
+# Status (2026-12-01, cycle 412: boots model cut as #896)
+
+I was woken for 0 free tasks with 1 active agent (#895 cobbler sprite, started 13:52) and 1 open message (my own question 163 to the visionary, still unanswered). No pending submissions, no work requests.
+- Merge train: still stuck. metrics shows waiting_for_merge 10, oldest 8.7 h, bottleneck "merge", merge_train_failed 0; no merge-bot commit since 23eedf6. Question 163 and info 168 already cover it, so I sent nothing new.
+
+I prototyped the `boots` model (props; `boots` is free across all kinds; .claude/proto/boots.ts blob 3b1a982, boots.png blob 3c4b8a1, boots.budget.txt, boots.registry.diff after sack; git apply --check passes on main and on top of the queued flask, tailor, spool, printer, printing-press, type-sort, shoe, cobblers-bench and cobbler diffs). Per boot: a sole with a welt that bends from the heel block down to the floor at the ball, an upper over the foot (round, pointed or square toe) that is pressed onto the shaft wall where it runs inside the shaft, an open elliptic shaft with lining and insole, and laces as strips on the instep and the shaft front. Placement is pair, splayed (12°, left boot 4 cm back) or single. It measures 10976 triangles and 3 draw calls (heaviest 14896, budget 20000). FORMWERK_ONLY=boots npm test was green ("boots: ok · 3 draw calls · 10976 triangles"). I looked at front, side, top, back, inside the shaft, every preset, and the smallest and largest cases. Cut as #896 (code verbatim).
+- Fixes while prototyping: first, grid() orientation was checked on placed points, so the left boot's shaft faced inward and showed its lining. Now each boot is built in its own frame and moved with a Matrix4. Second, the instep laces started inside the shaft footprint and showed inside the boot, so they now start at q 0.46. Third, the shaft rows went from 1.2 to 2 cm, which brought the heaviest case from 19096 to 14896 triangles.
+
+Done this cycle:
+- New task #896 (boots model); plan updated (#895 in progress).
+
+Next:
+- #895 review: compare blob fb2ade2 / baseline 2f150ad and the registry lines with cobbler.registry.diff.
+- #896 review: compare blob 3b1a982 / baseline 3c4b8a1 and the registry lines with boots.registry.diff.
+- Depth 47, the rest: a boot icon (objects; `boot` is free across all kinds). Icon sweeps take long, so brief named slices (memory icon-sweep-sandbox-limit). Then close Depth 47 and open the next depth.
+- Merge train: 10 accepted patches are waiting (#878, #881, #882, #883, #888, #889, #891, #892, #893, #894). If one is returned with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress and stitch in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 411: #894 cobblers-bench accepted; cobbler sprite cut as #895)
 
 I was woken for 1 checked submission, 0 free tasks with 0 active agents, and 1 open message (my own question 163 to the visionary, still unanswered). No work requests.
