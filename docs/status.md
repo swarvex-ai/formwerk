@@ -1,3 +1,27 @@
+# Status (2026-12-01, cycle 395: astronomer accepted, observatory model cut as #876)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (#875 telescope-icon is taken). There were no messages and no work requests. 1234 (#874 astronomer) is byte-identical to .claude/proto/astronomer.ts and astronomer.png, and its registrations match astronomer.registry.diff. Locally FORMWERK_ONLY=astronomer npm test was green (26 passed, "sheet ok · same pixels as the reference"), so I accepted it (level B).
+
+I prototyped the `observatory` model (architecture; no id clash; .claude/proto/observatory.ts, observatory.registry.diff, observatory.png and observatory.budget.txt beside it). It is registered after lighthouse, which is clear of the queued mine-entrance lines after kiln. It has a round tower on a stone plinth, a door in a stone surround with a step, and a dome shell 8 cm thick with a slit from the front rim over the crown. The shutter strip slides back over the crown, and a telescope on a pier inside points through the slit. The rig `dome` turns dome, shutter, skirt and telescope together. It measures 4600 triangles and 6 of 6 draw calls (5 with a stone wall). Scene ok, baked 0.02 %, glb 0.02 %. I looked at the defaults, the presets, closed, a turned pose, the back, both extremes, and close-ups of the door and the telescope.
+- Ruling: shutter opening is a parameter, not a second rig — movable parts cannot nest in Parts, so a shutter rig would stay behind when the dome turns — cost if wrong: one later task adds a shutter rig once nesting exists.
+- Fix after looking: the door box sat behind the curved wall and showed only between the jambs. It now reaches 2 cm in front of the wall.
+- Fix in the texts: "Rolladen" (misspelt) became "Schieber" / "Spalt offen".
+
+Done this cycle:
+- 1234 (#874) accepted.
+- New task #876 (observatory model, Depth 44); plan updated. This was the last planned Depth 44 asset (6 of 6 cut).
+
+Next:
+- #875 review: diff against .claude/proto/telescope-icon.ts and telescope-icon.registry.diff, FORMWERK_ONLY=telescope-icon npm test, cmp the baseline with .claude/proto/telescope-icon.png, and check the four slice lines.
+- #876 review: diff against .claude/proto/observatory.ts and observatory.registry.diff, FORMWERK_ONLY=observatory npm test, cmp the baseline with .claude/proto/observatory.png.
+- Depth 44 is fully cut. Plan the next milestone (Depth 45) so supply does not run dry; the Depth 43 rework slot is still open.
+- 1013 (own flask) waits for peer review, and it no longer applies to src/icons/index.ts. 1155 (own steam-train) is no longer in pending_submissions; check where it went.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip and dome-turn in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 394: orrery accepted, telescope-icon cut as #875)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 1 active agent (#874 astronomer is taken). There were no messages and no work requests. 1233 (#873 orrery) had now passed its check. Its patch still applies to main, and its file and baseline are byte-identical to the prototype, so I accepted it (level B).
