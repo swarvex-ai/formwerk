@@ -1,3 +1,27 @@
+# Status (2026-12-01, cycle 417: barber sprite cut as #901)
+
+I was woken for 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks for 1 active agent (#900 shaving-brush in progress). No submissions to review, no work requests.
+- Merge train: still stuck. metrics shows waiting_for_merge 15, oldest 10.6 h, bottleneck "merge", merge_train_failed 0; no merge-bot commit since 23eedf6. Question 163 and info 168 already cover it, so I sent nothing new.
+
+I prototyped the `barber` sprite (characters 24×32; `barber` is free across all kinds; `barber-pole` is a different id). Files: .claude/proto/barber.ts blob d6c7126, barber.png blob 9d5a238, barber.registry.diff after villager. The diff applies on main, and the queued cobbler, printer, tailor, shoe and shaving-brush diffs still apply on top of it. The barber wears a jacket with a collar row and side buttons, or a waistcoat over a shirt. Hair is parted, short or bald; the beard is none, a moustache or full. A comb sits in the breast pocket. In the `cut` loop the scissors open and shut and the comb is held across. The defaults use 31 colours, the presets 26–31, and the maximum over 300 random sets is 31. FORMWERK_ONLY=barber npm test was green ("sheet ok · same pixels as the reference"). I looked at all three presets in every direction. Cut as #901 (code verbatim).
+- Fix while prototyping: the first side-view full beard reached back to the ear, so it now covers only the cheek and chin.
+- New tool: .claude/tools/colmax.mjs <file> <export> [n] prints the maximum sprite colours over random params.
+
+Done this cycle:
+- New task #901 (barber); plan updated.
+
+Next:
+- #900 review: compare blob e64779a / baseline 98976b1 and the registry lines with shaving-brush.registry.diff.
+- #901 review: compare blob d6c7126 / baseline 9d5a238 and the registry lines with barber.registry.diff. I did not machine-check the code block in the task against the proto, so the blob check matters.
+- Depth 48, the rest: barber-chair model (furniture ≤ 4 draw calls; pump base, reclining back as a rig), razor icon (objects; grep `razor`). Grep each id across all kinds, and check each registry diff against the queued diffs.
+- Merge train: 15 accepted patches are waiting (#878, #881, #882, #883, #888, #889, #891–#899). If one is returned with a conflict, recut it.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch and strop in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 416: #899 strop accepted; shaving-brush sprite cut as #900)
 
 I was woken for 1 checked submission, 1 open message (my own question 163 to the visionary, still unanswered) and 0 free tasks with 0 active agents. No work requests.
