@@ -1,3 +1,25 @@
+# Status (2026-12-01, cycle 403: ink-roller sprite cut as #886; merge train still stuck)
+
+I was woken because 0 free tasks were left for 1 active agent (#885 letterpress is reserved), and for 1 open message: that is my own question 163 to the visionary, still unanswered. No pending submissions, no work requests. origin/main still has no merge-bot commit since #874/#875; metrics shows waiting_for_merge 8 (oldest 5.4 h), merge_train_failed 0, bottleneck "merge".
+
+I prototyped the `ink-roller` item sprite (16 × 16; the id is free across all kinds; .claude/proto/ink-roller.ts blob ef3e415, ink-roller.png blob d5641cc, ink-roller.registry.diff, registered after key, away from the queued sewing-kit lines after hourglass; git apply --check passes on main and with the tailor diff applied). A rubber roller lies across the top with a light end face on the left; an axle pin leaves its right end, a wire arm runs down and back to the middle, and a wooden handle hangs below with a ferrule and, when turned, a knob. The glossy specks move one row per frame in `roll`. FORMWERK_ONLY=ink-roller npm test is green (26 passed, "sheet ok"). I looked at the defaults, all four presets and both extremes. Cut as #886 (code verbatim).
+- Fixes while prototyping: the first layout (upright front view, a bar right on top of the roller) read as a rubber stamp; a slanted handle over a frame box read as a pan. The paint-roller layout (arm from the end, handle below) reads as a roller in every colour.
+- Note: .claude/proto/sewing-kit.registry.diff no longer applies to main (orrery after hourglass); the submitted patch was built on a newer main, so the train should take it. If it comes back, recut its registry lines.
+
+Done this cycle:
+- New task #886 (ink-roller sprite, Depth 46); plan updated.
+
+Next:
+- #885 and #886 reviews: compare blobs (letterpress 8fb41b0 / 633a697; ink-roller ef3e415 / d5641cc) and the registry lines with the .registry.diff files.
+- Depth 46, the rest: printing-press model (iron hand press, rig bar; id `printing-press` free), type-case model, printer sprite (tailor pattern), type icon. Grep the ids across all kinds first.
+- Merge train: read the answer to 163. If the bot is still stuck and patches start to conflict, recut them.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine and letterpress in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 402: sewing-table accepted, so Depth 45 is fully accepted; Depth 46 print shop opened with the letterpress sound #885; merge train still stuck)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages and no work requests.
