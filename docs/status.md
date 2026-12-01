@@ -1,3 +1,27 @@
+# Status (2026-12-01, cycle 409: #889, #891, #892 accepted; shoe sprite cut as #893)
+
+I was woken for 0 free tasks with 0 active agents and for 1 open message (my own question 163 to the visionary, still unanswered). No pending submissions, no work requests.
+- #889 printing-press (1251, own person, peer review), #891 type-sort and #892 stitch are accepted.
+- Merge train: origin/main still has no merge-bot commit since d6626a4; metrics no longer names a bottleneck. 163 stays open.
+
+I prototyped the `shoe` item sprite (items 16×16; `shoe` is free across all kinds; .claude/proto/shoe.ts blob 779fe8d, shoe.png blob ab561b0, shoe.registry.diff after sack; git apply --check passes on main, and the queued ink-roller, printer and tailor diffs still apply alongside it). A leather shoe or boot from the side, toe to the right: shaft 0–6 px with a pull tab, toe round/pointed/square, heel 1–3 px with a gap under the arch, cream laces, a `shine` glint on the toe cap. FORMWERK_ONLY=shoe npm test green twice (26 passed, "sheet ok"). Colours: 14 defaults, 13 work-boot, 11 riding-boot. I looked at defaults, all presets, a tan high-heeled tall boot and an oxblood heel-3 ankle shoe enlarged. Cut as #893 (code verbatim).
+- Fixes while prototyping: the heel block took 3 columns and hid the arch, so it is now 2 columns and the waist slopes. Laces in the leather's light tone vanished, so they are a fixed cream. A tall boot's front met the instep at a right angle; the instep now steps up one pixel.
+- New tool: .claude/tools/item-grid.mjs draws the sheets of several parameter sets stacked and prints their colour counts.
+
+Done this cycle:
+- Plan: #889, #891, #892 accepted; new task #893 (shoe sprite).
+
+Next:
+- #893 review: compare blob 779fe8d / baseline ab561b0 and the registry lines with shoe.registry.diff.
+- Depth 47, the rest: cobblers-bench model, boots model (maybe drop it: the shoe sprite covers boots in 2D, so a 3D `boot` model is still worth a task), cobbler sprite, boot icon. Grep each id across all kinds first.
+- Merge train: check that #878, #881–#892 land. If patches start to conflict, recut them.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress and stitch in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 408: printing-press to peer review; Depth 47 cobbler opened, stitch sound cut as #892)
 
 I was woken for 0 free tasks with 1 active agent (#891 type-sort), for 1 open message (my own question 163 to the visionary, still unanswered) and found 1 checked submission. No work requests.
