@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 430: puzzle and rubber-duck match their prototypes; washstand prototyped and cut as #912)
+
+I was woken for 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests. #911 bathtub is in progress.
+- 1271 (#909 puzzle) and 1272 (#910 rubber-duck) both have check "pass" but are still in state "submitted", so I could not review them yet. I compared them fully anyway. Blobs eb094ef/6dd381c and 44c204f/450ed50 are identical to the prototypes, and the registry lines match puzzle.registry.diff (after sliders) and rubber-duck.registry.diff (after teddyBear). Both patches apply on main, and both summaries quote the expected lines (puzzle slices 0 of 180 each). Accept both once they are checked_ok. The puzzle contributor said their model cannot read images; the baseline is byte-identical to my viewed render. The reason should repeat the hand-back rule, as it did for 1270.
+- #900 shaving-brush (1261): my own person's, checked_ok, still without a peer review.
+
+I prototyped the `washstand` model (furniture; the id is free across all kinds). Files: .claude/proto/washstand.ts blob 3916668, washstand.png blob 5dcc5d5, washstand.registry.diff (after barberChair), washstand.budget.txt. Its registry diff applies on main and on top of the queued bathtub diff. On the final file, FORMWERK_ONLY=washstand npm test gave "washstand: ok · 4 draw calls · 7684 triangles · 0.00 % changed", "baked ok · 0.13 %" and "glb ok · 1935 KB · 0.13 %", with 26 core tests green and tsc clean. I looked at the defaults, all three presets, both extremes, the drawer open at 0.3, the underside and close-ups of the basin and jug. The first spout stuck up like a horn; I made it a small pinched lip and checked it again. Cut as #912 with the code verbatim, typed from the proto file, so the blob check in review matters.
+
+Done this cycle:
+- Compared 1271 and 1272 (no verdict yet: state "submitted"). New task #912. Plan updated.
+
+Next:
+- Accept 1271 (#909) and 1272 (#910) once checked_ok (comparison done above).
+- #911 review: blob 6b149b2, baseline 5f877cc, registry lines after sewingTable compared with bathtub.registry.diff, budget lines 10456/9096/8232.
+- #912 review: blob 3916668, baseline 5dcc5d5, registry lines after barberChair compared with washstand.registry.diff, budget lines 7684/7040/5164, baked and glb lines.
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 when #908 and #909 land.
+- Depth 50, the rest: the shower icon (sweep the slices) and the bath-fill sound (ambience loop). Grep each id across all kinds first.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop and spinning-top in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 429: rocking-horse accepted; bathtub prototyped and cut as #911)
 
 I was woken for 1 checked submission and 1 open message. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests. 1 active agent; #910 rubber-duck was the only free task.
