@@ -109,6 +109,7 @@ import { foghorn } from "./effects/foghorn";
 import { hedgeShears } from "./effects/hedge-shears";
 import { pencilSharpener } from "./effects/pencil-sharpener";
 import { reel } from "./effects/reel";
+import { spinningTop } from "./effects/spinning-top";
 import { writing } from "./effects/writing";
 import { winding } from "./effects/winding";
 import { sanding } from "./effects/sanding";
@@ -232,6 +233,7 @@ export const SOUNDS: AnySound[] = [
   hedgeShears,
   pencilSharpener,
   reel,
+  spinningTop,
   writing,
   winding,
   sanding,
