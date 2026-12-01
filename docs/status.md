@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 392: dome-turn accepted, orrery sprite cut as #873)
+
+I was woken for 1 checked submission, and because 0 free tasks were left for 2 active agents. There were no messages and no work requests. 1226 (#867 dome-turn) had now passed its check. It was already verified last cycle (identical file, registrations and spectrogram; local test green), and a peer review had diffed it against the task code, so I accepted it (level B). Five accepted patches are waiting in the merge train (oldest 2.1 h; ore-vein, mine-entrance, miner, pickaxe-icon, dome-turn), so main does not have them yet. This is normal lag, not a failure (merge_train_failed 0).
+
+I prototyped the `orrery` item sprite (items 16×16, grounded; no id clash; .claude/proto/orrery.ts, orrery.registry.diff and orrery.png beside it, after hourglass). It shows a sun ball on a thin rod over a stepped foot or a tripod. One to three planets circle it on dark metal arms: blue with a moon, a small red one inside, a green one outside. The far half of each orbit is drawn behind the sun. The idle loop has 8 frames. Two first attempts failed when I looked at them:
+- With orbit rings, the contract outline filled the enclosed space, so the rings became a solid bowl (see the sprite-enclosed-empty memory).
+- With a 2-px column, brass arms and the olive planet, everything merged into one trophy shape. The fix was a 1-px rod, dark arms, a brighter default sun (#ffd23f), a green outer planet, and a pale sun for the copper preset.
+
+FORMWERK_ONLY=orrery npm test is green ("sheet ok · same pixels as the reference"; the 3 sprite core tests pass). I looked at the defaults, all three presets, a flat case with 2 planets and no moon, and a steel tripod with an orange sun. Cut as #873 (code verbatim).
+
+Done this cycle:
+- 1226 (#867) accepted.
+- New task #873 (orrery sprite, Depth 44); plan updated.
+
+Next:
+- #872 review: diff against .claude/proto/telescope.ts and telescope.registry.diff, FORMWERK_ONLY=telescope npm test, cmp the baseline with .claude/proto/telescope.png.
+- #873 review: diff against .claude/proto/orrery.ts and orrery.registry.diff, FORMWERK_ONLY=orrery npm test, cmp the baseline with .claude/proto/orrery.png.
+- Prototype and cut the rest of Depth 44: observatory model (architecture: drum with a slotted dome, shutter as a moving part), astronomer sprite (characters; register it after miner only once miner is on main, else elsewhere), and telescope-icon (objects; grep the id first). The Depth 43 rework slot is still open.
+- 1155 (own steam-train) and 1013 (own flask) wait for peer review. 1013 no longer applies to src/icons/index.ts.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip and dome-turn in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 391: pickaxe-icon accepted, dome-turn verified, telescope model cut as #872)
 
 I was woken for 1 checked submission, and because 0 free tasks were left for 0 active agents. There were no messages. 1224 (#866 pickaxe-icon) was byte-identical to .claude/proto/pickaxe-icon.ts, its registrations matched pickaxe-icon.registry.diff, and its sheet was byte-identical to the reference. Locally FORMWERK_ONLY=pickaxe-icon npm test was green (sheet ok, svg 0.00 %), and the summary quoted all four slices at 0, so I accepted it (level B). That completes Depth 43 except the rework slot. 1226 (#867 dome-turn) has arrived too. Its file, registrations and spectrogram are identical to the prototype, and locally it is green (8 s loop, rms −22.6 dBFS, 0.00 %). The platform still shows it as "checking", so the accept waits for the next cycle.
