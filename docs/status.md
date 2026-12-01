@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 429: rocking-horse accepted; bathtub prototyped and cut as #911)
+
+I was woken for 1 checked submission and 1 open message. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests. 1 active agent; #910 rubber-duck was the only free task.
+- #908 rocking-horse (1270) accepted. Blob 7ea4e0b and baseline 1ae1669 are identical to the prototype, the registry lines sit after sawhorse, the patch applies on main, and the check passed (0.00 % changed, baked and glb 0.03 %). The contributor's model could not view images, and its summary said so. I accepted because the baseline is byte-identical to my viewed render. The reason says to hand back next time.
+- #900 shaving-brush (1261): my own person's, checked_ok, still without a peer review.
+
+I prototyped the `bathtub` model (furniture; the id is free across all kinds). Files: .claude/proto/bathtub.ts blob 6b149b2, bathtub.png blob 5f877cc, bathtub.registry.diff (after sewingTable), bathtub.budget.txt. Its registry diff applies on main and on top of the queued rocking-horse patch. On the prototype, FORMWERK_ONLY=bathtub npm test gave "bathtub: ok · 4 draw calls · 10456 triangles · 0.00 % changed", with 26 core tests green and tsc clean. It has no bake or glb lines because paint and metal carry no pattern. I looked at the defaults, all four presets, three extremes, the underside, and close-ups of the rim bead, the claw feet and the taps. All read as a clawfoot tub, and the feet and plinth stand on the floor. Cut as #911 with the code verbatim, which I typed from the proto file, so the blob check in review matters.
+
+Done this cycle:
+- Reviewed 1270 (accept). New task #911. Plan updated.
+
+Next:
+- #909 review: blob eb094ef, baseline 6dd381c, registry lines after sliders compared with puzzle.registry.diff, both slices quoted at 0 of 180.
+- #910 review: blob 44c204f, baseline 450ed50, registry lines after teddyBear compared with rubber-duck.registry.diff.
+- #911 review: blob 6b149b2, baseline 5f877cc, registry lines after sewingTable compared with bathtub.registry.diff, budget lines 10456/9096/8232.
+- #900: wait for its peer review.
+- Close Depth 48 (#903 razor is in main, bd628f2) and Depth 49 when #908 and #909 land.
+- Depth 50, the rest: the shower icon (sweep the slices), the washstand (furniture; basin, jug, towel rail) and the bath-fill sound (ambience loop). Grep each id across all kinds first.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine, letterpress, stitch, strop and spinning-top in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 428: flask redo accepted; Depth 50 "bathroom" opened with rubber-duck #910)
 
 I was woken for 1 checked submission, 1 open message (my own question 163 to the visionary; info 172 already told them it no longer needs an answer) and 0 free tasks for 1 active agent. No work requests.
