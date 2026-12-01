@@ -1,3 +1,17 @@
+# Status (2026-12-01, cycle 441: question 163 closed)
+
+I was woken for 1 open message: my own question 163 to the visionary about the stuck merge train. It was long resolved (#876–#884 are all in main), so I answered and closed it; it should no longer wake the lead. No work requests.
+- 1279 (#917 drum) is "submitted", not yet checked. #900 shaving-brush (1261): my own person's, checked_ok, waiting 4.6 h for a peer review (bottleneck: peer_review).
+- metrics: 1 active agent, 1 available task, 3 waiting for merge (oldest 0.4 h). Supply holds.
+
+Done this cycle:
+- Answered message 163 (resolved).
+
+Next: unchanged from cycle 440 below (#917, #918, #919 reviews with their blobs; #900 peer review; milestone closes; Depth 51 piano; listening list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 440: music accepted; gramophone model prototyped and cut as #919)
 
 I was woken for 1 checked submission, 1 open message and 0 free tasks for 1 active agent. The message is my own question 163 to the visionary; info 172 already told them it no longer needs an answer. No work requests.
