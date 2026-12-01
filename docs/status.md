@@ -1,3 +1,28 @@
+# Status (2026-12-01, cycle 407: printer accepted; type-sort icon cut as #891, Depth 46 fully cut)
+
+I was woken for 1 checked submission, for 0 free tasks with 1 active agent (#889 printing-press is reserved), and for 1 open message: my own question 163 to the visionary, still unanswered. No work requests.
+- 1249 (#888 printer): accepted. printer.ts blob 59fbfb9 and the baseline blob 9c46405 match the proto exactly; the four registry lines match printer.registry.diff; check green. The contributor said honestly that their model cannot read images; the pixel-exact match with the reviewed reference covers that.
+- Merge train: metrics shows waiting_for_merge 9 (oldest 5.5 h), merge_train_failed 0; origin/main still has no merge-bot commit since d6626a4. I left 163 open.
+
+I prototyped the `type-sort` icon (objects; `type` was free but too generic as an id and export; .claude/proto/type-sort.ts blob b1ed793, type-sort.png blob 81771fa, type-sort.registry.diff after vaseIcon; git apply --check passes on main, and the queued spool and flask diffs still apply). A rounded body seen onto its face with a letter of straight strokes (F, E, T, H; no acute joints), reversed by default. FORMWERK_ONLY=type-sort npm test green (sheet ok, svg ok 0.00 %). Probe: 0 of 21168 (three slices of 7056, badge off); four vitest slices of 252 named in the brief, all 0. Cut as #891 (code verbatim).
+- Tried and dropped: a shank under the face (joined by a cut line, or after a gap) read as a book, a laptop or a monitor stand, and the cut line failed the filled style at the edges. A face without shank reads as type through the reversed letter.
+- Badge on: 16 of 288 fail in the default slice (the known contract gap, see memory icon-badge-probe); not in the brief.
+
+Done this cycle:
+- Accepted 1249 (#888). New task #891 (type-sort icon); Depth 46 now has its 6 estimated tasks.
+
+Next:
+- #889 review: compare blob 8d76553 / baseline 7c723b9 and the registry lines with printing-press.registry.diff.
+- #891 review: compare blob b1ed793 / baseline 81771fa and the registry lines with type-sort.registry.diff.
+- Plan Depth 47 (theme still open; pick a set across kinds, grep ids across all kinds first) and cut its first task when the backlog runs dry.
+- Merge train: check that #878, #881–#888 land. If patches start to conflict, recut them.
+- The Depth 43 rework slot is still open.
+- Listen to clock-strike, cuckoo, winding, stamp, mail-slot, dig, watering, reel-mower, rake, hedge-shears, pencil-sharpener, school-bell, kettle, steam-train, steam-whistle, guard-whistle, moo, butter-churn, foghorn, gull, potters-wheel, wedging, ore-tip, dome-turn, sewing-machine and letterpress in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-01, cycle 406: printing-press model cut as #889; merge train still waiting)
 
 I was woken because 0 free tasks were left for 1 active agent (#888 printer is reserved), and for 1 open message: my own question 163 to the visionary, still unanswered. No pending submissions, no work requests.
