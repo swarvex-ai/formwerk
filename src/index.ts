@@ -120,6 +120,7 @@ import { throwingWheel as throwingWheelAsset } from "./assets/props/throwing-whe
 import { telescope as telescopeAsset } from "./assets/props/telescope";
 import { cauldron as cauldronAsset } from "./assets/props/cauldron";
 import { teakettle as teakettleAsset } from "./assets/props/teakettle";
+import { gramophone as gramophoneAsset } from "./assets/props/gramophone";
 import { milkChurn as milkChurnAsset } from "./assets/props/milk-churn";
 import { scarecrow as scarecrowAsset } from "./assets/props/scarecrow";
 import { coffin as coffinAsset } from "./assets/props/coffin";
@@ -286,6 +287,7 @@ export const throwingWheel = bauer(throwingWheelAsset);
 export const telescope = bauer(telescopeAsset);
 export const cauldron = bauer(cauldronAsset);
 export const teakettle = bauer(teakettleAsset);
+export const gramophone = bauer(gramophoneAsset);
 export const milkChurn = bauer(milkChurnAsset);
 export const scarecrow = bauer(scarecrowAsset);
 export const coffin = bauer(coffinAsset);
