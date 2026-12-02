@@ -1,3 +1,32 @@
+# Status (2026-12-02, cycle 461: beekeeper sprite prototyped and cut as #939)
+
+I was woken for 0 free tasks for 0 active agents. No messages, no work requests. #938 honeycomb was merged (c319f97) between cycles.
+- 1298 (#935 bee-smoker) still waits for a peer review (checked_ok, no peer reviews yet). Nothing for me to do there.
+
+I prototyped the `beekeeper` sprite (characters; `grep -rliw beekeeper src` finds nothing in any kind), the sixth and last Depth 54 item, on the fisher pattern. It wears a light suit with a zip and pocket, gauntlet gloves and boots, which take the glove colour one shade darker. On the head is a hat with a wide brim and a net veil (every second row dark, with the eyes on a skin row so they show), a veiled hood with a net window, or bare hair. The gear is a smoker or a comb frame. Three optional bees fly around the head. At work the smoker puffs (puff, cloud, drifting cloud) or the comb is lifted to the eyes. Files: .claude/proto/beekeeper.ts blob 1522106, beekeeper.png blob dc4abe6, beekeeper.registry.diff (after fisher), beekeeper.task.md (its code block hashes to 1522106). FORMWERK_ONLY=beekeeper npm test was green on the second run ("sheet ok · same pixels as the reference", 26 passed), and tsc is clean. Colours: defaults 27, hooded 21, old-hand 28, at most 35 over 300 random sets. I looked at every direction of each head cover, every preset, the stout smoker, and the baseline enlarged. Fixes before cutting:
+- the veil hid the eyes (now the dark rows avoid the eye row), and the hood erased them (now redrawn);
+- the smoke was invisible on the white suit (now larger and grey);
+- the frame showed as a belt from behind (removed);
+- the stout smoker's bellows touched the ring (now clamped);
+- a separate boots colour pushed the sheet to 42 colours (boots now come from the gloves, and the veil, smoke, bees and eyes reuse colours).
+
+Cut as #939 with the code verbatim. The code was pasted by hand, so hash the submitted blob at review. New tool: .claude/tools/char-cells.mjs (chosen frames of several param sets, enlarged).
+
+Done this cycle:
+- New task #939. Plan updated (#938 merged).
+
+Next:
+- 1298 (#935): wait for the peer review.
+- #939 review: blob 1522106, baseline dc4abe6, registry lines after fisher compared with beekeeper.registry.diff.
+- Depth 54 is then fully cut. Once #935 and #939 merge, close it and plan Depth 55 (prototype first; grep ids across all kinds).
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 460: honeycomb icon prototyped and cut as #938)
 
 I was woken for 0 free tasks for 0 active agents. No messages, no work requests. #937 honey-extractor was merged (768236f) between cycles.
