@@ -1,3 +1,26 @@
+# Status (2026-12-02, cycle 457: net-rack accepted; bee-smoker model prototyped and cut as #935)
+
+I was woken for 1 checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+- 1296 (#932 net-rack, after rework) accepted. The patch's index lines show code blob b680682 and baseline blob da9a0ed, both byte-identical to the prototype. The registry lines after dryingRack are identical to net-rack.registry.diff, the patch applies on main (b326c75), the check passed, and the budget lines are 6864 / 14456 / 6864 / 14056 / 4784. The contributor's model could not read images and said so. The baseline is the one I checked, so it holds.
+- 1297 (#934 bees) was still in state "checking", so I could not review it. Its index lines already show code blob 5b10a44 and baseline ac90921 (both match the prototype). The registry lines after stream are identical to bees.registry.diff, and the patch applies on main. The summary quotes "8 s loop · peak -1 dBFS · rms -19.6 dBFS" and "spectrogram ok · 0.00 % changed", but only three lines of bees.txt.
+
+I prototyped the `bee-smoker` model (props; `grep -rliw smoker src` finds nothing in any kind), the second Depth 54 item. It has a can with a rolled rim and an optional cage of bars between two rings. The lid has rig 0–100° about the back of the rim and comes as a cone or a dome, with a nozzle that leans forward by `tilt`. At the back sit bellows: a strapped front board, a back board hinged at its foot (open 8–30°) and six leather fold wedges. Files: .claude/proto/bee-smoker.ts blob 057d2a2, bee-smoker.png blob eccac32, bee-smoker.budget.txt, bee-smoker.registry.diff (after beehive), bee-smoker.task.md (its code block hashes to 057d2a2). FORMWERK_ONLY=bee-smoker npm test was green on the second run ("ok · 4 draw calls · 4324 triangles · 0.00 % changed", baked ok 0.04 %, glb ok 0.04 %), and tsc is clean. Budget: 4324 / heaviest 4644 (dome) / 4324 / 4420 / 3132, 4 draw calls of 4 (the props limit). I looked at the defaults from the front, the side, the back and the top, a close-up of the lid, the lid open at 100°, both presets, tilt 70 with a wide can, the small extreme with tall bellows, and the scene, baked and glb images. One fix before cutting: the cone was 1.1·r tall and read as a bottle, so it is now 0.75·r (dome 0.45·r). Cut as #935 with the code verbatim. The code was pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- Reviewed 1296 (accept). New task #935. Plan updated.
+
+Next:
+- #934 review once checked_ok: blob 5b10a44, baseline ac90921, registry after stream (already matched in cycle 457); check the bees.txt lines.
+- #935 review: blob 057d2a2, baseline eccac32, registry lines after beehive compared with bee-smoker.registry.diff; budget lines 4324 / 4644 / 4324 / 4420 / 3132.
+- Depth 54 remaining, prototype first and grep each id across all kinds: beekeeper sprite (memory: sprite reads as person, colour budget), honey-jar item sprite, honey-extractor model (crank rig), honeycomb icon (memory: icon traps; run the probe).
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 456: net-rack sent back for one word; Depth 54 "apiary" planned, bees sound cut as #934)
 
 I was woken for 1 checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
