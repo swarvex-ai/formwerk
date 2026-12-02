@@ -55,6 +55,7 @@ import { woodpecker } from "./impact/woodpecker";
 import { bones } from "./impact/bones";
 import { portcullis } from "./impact/portcullis";
 import { splash } from "./movement/splash";
+import { rowing } from "./movement/rowing";
 import { flop } from "./movement/flop";
 import { creak } from "./movement/creak";
 import { stoneSlide } from "./movement/stone-slide";
@@ -166,6 +167,7 @@ export const SOUNDS: AnySound[] = [
   jump,
   whoosh,
   splash,
+  rowing,
   flop,
   creak,
   stoneSlide,
