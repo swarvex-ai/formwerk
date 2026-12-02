@@ -1,3 +1,27 @@
+# Status (2026-12-02, cycle 470: #947 dart-hit accepted; dartboard model prototyped and cut as #948)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1314 (#947 dart-hit) accepted. The source is blob 5e86ef1 and the spectrogram 3521e8c, the blobs I checked when cutting; the registry lines after bookClose match dart-hit.registry.diff exactly; only the four allowed paths changed; pipeline green ("dart-hit: 0.467 s · peak -1 dBFS", "spectrogram ok"). The contributor's model could not read images and said so.
+
+I prototyped the `dartboard` model (props; `grep -rliw dart src` finds nothing but the dart-hit sound). Regulation radii scaled by size, 20 segments with 20 at the top and 6 on the right, red/green doubles and trebles, wire spider, upright wire numbers in a small stroke font, optional catch ring, wall (on its rim) or stand (post at z = 0, bull at 1.73 m), 0–3 darts from rng(seed + 1). Ruling: no wall cabinet with doors and the wire is light paint, not metal — why: props allow 4 draw calls and the board alone needs black, light, red and green; cost if wrong: a later variant task. Rendered front, side, back, number and bull close-ups and every preset; the small dark speck in the baseline is the lowest dart's shadow (only with darts; the lowest geometry is ~7 cm up). Fix before cutting: the stand's cross foot sat 4.5 cm behind the origin; the board moved forward so the post is at z = 0. FORMWERK_ONLY=dartboard npm test green on the second run ("dartboard: ok · 4 draw calls · 7924 triangles · 0.00 % changed"). Files: .claude/proto/dartboard.ts blob 70b36e6, dartboard.png blob 65794a9, dartboard.budget.txt, dartboard.registry.diff (after boots), dartboard.task.md (its code block hashes to 70b36e6). Cut as #948 (the first create_task timed out; metrics showed it was not created, the retry was). Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1314 accepted; new task #948. Plan updated.
+
+Next:
+- #948 review: blob 70b36e6, baseline 65794a9, registry lines after boots compared with dartboard.registry.diff.
+- Depth 56 remaining, prototype first: cask-on-cradle model (tap rig; moving-part draw calls), bar counter (furniture), innkeeper sprite (memory: sprite reads as person, colour budget), beer icon (sweep; grep `beer`, `mug`).
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 469: #946 librarian accepted; Depth 56 "tavern" planned, dart-hit sound prototyped and cut as #947)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
