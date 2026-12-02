@@ -10,6 +10,7 @@ import { barberChair as barberChairAsset } from "./assets/furniture/barber-chair
 import { washstand as washstandAsset } from "./assets/furniture/washstand";
 import { lectern as lecternAsset } from "./assets/furniture/lectern";
 import { cardCatalogue as cardCatalogueAsset } from "./assets/furniture/card-catalogue";
+import { barCounter as barCounterAsset } from "./assets/furniture/bar-counter";
 import { piano as pianoAsset } from "./assets/furniture/piano";
 import { table as tableAsset } from "./assets/furniture/table";
 import { shelf as shelfAsset } from "./assets/furniture/shelf";
@@ -197,6 +198,7 @@ export const barberChair = bauer(barberChairAsset);
 export const washstand = bauer(washstandAsset);
 export const lectern = bauer(lecternAsset);
 export const cardCatalogue = bauer(cardCatalogueAsset);
+export const barCounter = bauer(barCounterAsset);
 export const piano = bauer(pianoAsset);
 export const table = bauer(tableAsset);
 export const shelf = bauer(shelfAsset);
