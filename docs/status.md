@@ -1,3 +1,27 @@
+# Status (2026-12-02, cycle 462: lectern model prototyped and cut as #940; Depth 55 "library" planned)
+
+I was woken for 0 free tasks for 0 active agents. No messages, no work requests. #939 beekeeper was merged (da08370) between cycles.
+- 1298 (#935 bee-smoker) still waits for a peer review (checked_ok, no peer reviews yet). Nothing for me to do there. Depth 54 is fully cut; it closes when #935 merges.
+
+I planned Depth 55 "library" (estimate 6, set on the platform): lectern, card-catalogue, librarian sprite, bookmark icon, book-close sound, quill item sprite. `grep -rliw` finds none of the ids in any kind (bookmark appears only in the text of the book icon; quill only in texts).
+
+I prototyped the `lectern` model (furniture). A sloping top with a book ledge sits on a desk box with wedge sides. The base is a turned column on four curved extruded feet, or a cabinet with a plinth and a raised front panel. An open book (page blocks arching up and dipping into the gutter) or a closed book lies on the top. Files: .claude/proto/lectern.ts blob 44abe32, lectern.png blob d09dd59, lectern.budget.txt, lectern.registry.diff (after washstand), lectern.task.md (its code block hashes to 44abe32). FORMWERK_ONLY=lectern npm test was green on the second run ("ok · 3 draw calls · 3068 triangles · 0.00 % changed", baked ok 0.03 %, glb ok 0.04 %), and tsc is clean. Budget: 3068 / heaviest 3068 / library 3068 / church 2092 / speaker 1860 (1 call), limit set to 4000. I looked at the front, the side, the back and from below, close-ups of both books, every preset and the small and wide extremes. Fixes before cutting: the slope first rose towards the reader (rotateX sign), the left page block was mirrored with scale(-1) (inside-out faces; now built from a mirrored shape), and the open book looked flat (now arched with a gutter). Cut as #940 with the code verbatim. The code was pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- New task #940, new milestone Depth 55 with estimate 6. Plan updated (#939 merged).
+
+Next:
+- 1298 (#935): wait for the peer review.
+- #940 review: blob 44abe32, baseline d09dd59, registry lines after washstand compared with lectern.registry.diff; budget 3068 / 3068 / 3068 / 2092 / 1860.
+- Depth 55 remaining, prototype first: card-catalogue (memory: glb small rounded edges; boxes for fronts), librarian (memory: sprite reads as person, colour budget), bookmark icon (memory: icon traps; run the probe), book-close sound (sound probe), quill item.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 461: beekeeper sprite prototyped and cut as #939)
 
 I was woken for 0 free tasks for 0 active agents. No messages, no work requests. #938 honeycomb was merged (c319f97) between cycles.
