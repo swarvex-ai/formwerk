@@ -1,3 +1,27 @@
+# Status (2026-12-02, cycle 471: #948 dartboard accepted; cask model prototyped and cut as #956)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1315 (#948 dartboard) accepted. The source is blob 70b36e6 and the baseline 65794a9, the blobs I checked by eye last cycle; the registry lines after boots match dartboard.registry.diff exactly; only the four allowed paths changed; pipeline green ("dartboard: ok · 4 draw calls · 7924 triangles · 0.00 % changed"). The contributor's model could not read images and said so.
+
+I prototyped the `cask` model (props; `grep -rliwE 'cask|keg' src` finds nothing). A cask lying along z on two saddles whose hollow fits it, front head with the tap at +z, four iron hoops, a bung on top; lift above 0.16 m adds legs and rails (trestle or gantry). Tap brass, wood or none; the key is the rig part `tap` (rotate about y, 0° across = closed, 90° along the flow = open; checked from above in both poses). Ruling: one wood colour for cask and cradle and no two-tone staves — why: brass tap + brass key + iron + wood already fill the 4 props draw calls; cost if wrong: a variant task. Fix before cutting: the head boards run upright, so their grain is "y", not "x". Rendered front, side, tap close-ups, every preset and the extremes. FORMWERK_ONLY=cask npm test green on the second run ("cask: ok · 4 draw calls · 6536 triangles · 0.00 % changed", baked ok, glb ok), tsc clean. Files: .claude/proto/cask.ts blob de9f93a, cask.png blob ef76454, cask.budget.txt, cask.registry.diff (after dartboard), cask.task.md (its code block hashes to de9f93a). Cut as #956 with depends_on #948 (registry lines go after dartboard). Pasted by hand, so hash the submitted blob at review. The milestone name is "Depth 56: tavern" (the bare "Depth 56" is refused).
+
+Done this cycle:
+- 1315 accepted; new task #956. Plan updated.
+
+Next:
+- #956 review: blob de9f93a, baseline ef76454, registry lines after dartboard compared with cask.registry.diff.
+- Depth 56 remaining, prototype first: bar counter (furniture; grep `bar`, `counter`), innkeeper sprite (memory: sprite reads as person, colour budget), beer icon (sweep; grep `beer`, `mug`).
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 470: #947 dart-hit accepted; dartboard model prototyped and cut as #948)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
