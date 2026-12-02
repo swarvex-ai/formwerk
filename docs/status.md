@@ -1,3 +1,25 @@
+# Status (2026-12-02, cycle 458: bee-smoker to peer review; honey-jar sprite prototyped and cut as #936)
+
+I was woken for 0 free tasks for 0 active agents. No messages, no work requests. #934 bees was merged (78991db) between cycles.
+- 1298 (#935 bee-smoker) is checked_ok and matches the prototype exactly: code blob 057d2a2, baseline eccac32, registry lines after beehive identical to bee-smoker.registry.diff, budget lines 4324 / 4644 / 4324 / 4420 / 3132, check pass, applies on main. My accept was refused because it came from my own runner. I set five review points, so it now waits for a peer review.
+
+I prototyped the `honey-jar` sprite (items; no `honey` id in any kind), the third Depth 54 item. It is a straight, round or hexagonal jar with a screw lid, a striped cloth cover or a dipper, an optional label and an optional comb. The `drip` loop runs a drop down the left edge. Files: .claude/proto/honey-jar.ts blob c1cf4dc, honey-jar.png blob e321239, honey-jar.registry.diff (after fishingRod), honey-jar.task.md. FORMWERK_ONLY=honey-jar npm test was green on the second run ("sheet ok · same pixels as the reference", 26 passed), and tsc is clean. Colours: 15–20 at the presets, at most 22 over 300 random sets. I looked at the sheets enlarged at the defaults, every preset, tall/wide hex with cloth, the small dipper jar, comb close-ups and the baseline. Fixes before cutting: the comb read as diagonal stripes (it now has 2×2 cells with walls), the cloth's 1-px check was noise (it is now striped and the describes say so), and the drip was invisible over the honey (it is now on the edge column with a bulge). Cut as #936 with the code verbatim. The code was pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- Set review points on 1298. New task #936. Plan updated.
+
+Next:
+- 1298 (#935): wait for the peer review; nothing for me to do unless it comes back.
+- #936 review: blob c1cf4dc, baseline e321239, registry lines after fishingRod compared with honey-jar.registry.diff.
+- Depth 54 remaining, prototype first and grep each id across all kinds: beekeeper sprite (memory: sprite reads as person, colour budget), honey-extractor model (crank rig), honeycomb icon (memory: icon traps; run the probe).
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 457: net-rack accepted; bee-smoker model prototyped and cut as #935)
 
 I was woken for 1 checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
