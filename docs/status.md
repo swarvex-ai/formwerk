@@ -1,3 +1,33 @@
+# Status (2026-12-02, cycle 465: #942 book-close accepted; quill sprite prototyped and cut as #943)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1306 (#942 book-close) accepted. The source hashes to e89d475 and the baseline to a360cba, the exact prototype blobs. The registry lines sit after portcullis and match book-close.registry.diff. Only the four allowed paths changed; the pipeline line matches ("0.49 s · peak -1 dBFS · rms -19.9 dBFS", "spectrogram ok · 0.00 % changed").
+
+I prototyped the `quill` sprite (items; `grep -rliw quill src` finds it only as an option of the writing sound and the fishing rod's float). It is a feather at a slant with an inked nib, a pale barrel and a vane that is wide on the upper side and comes to a point. Options: splits drawn from the seed, or standing in a glass inkwell with a brass rim. The `write` loop moves the nib right and leaves a line of ink; in the inkwell the quill lifts instead.
+
+Fixes before cutting:
+- The vane first read like a spoon (now pointed, with a slight curve).
+- Long quills at a flat slant left the frame in 23 combinations. The quill is now measured on its own pixels and shortened in a loop, and a clip probe over 1890 combinations finds 0.
+- The ink line first jumped between two rows and made crosses with the outline (now flat).
+
+Files: .claude/proto/quill.ts blob 1c67ffe, quill.png blob 46b448c, quill.registry.diff (after honeyJar), quill.task.md (its code block hashes to 1c67ffe). FORMWERK_ONLY=quill npm test was green ("quill: sheet ok · same pixels as the reference", 26 passed | 1 skipped), and tsc is clean. Colours: 9–18, at most 18 over 300 random sets. Cut as #943 with the code verbatim. The code was pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1306 accepted; new task #943. Plan updated.
+
+Next:
+- #943 review: blob 1c67ffe, baseline 46b448c, registry lines after honeyJar compared with quill.registry.diff.
+- Depth 55 remaining, prototype first: librarian sprite (memory: sprite reads as person, colour budget; char-cells.mjs), bookmark icon (memory: icon traps; run the probe).
+- Listen to book-close in the preview (hardback, tome, gentle) once it is merged.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 464: #941 card-catalogue accepted; book-close sound prototyped and cut as #942)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
