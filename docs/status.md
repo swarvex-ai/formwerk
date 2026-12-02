@@ -1,3 +1,26 @@
+# Status (2026-12-02, cycle 453: fishing-rod accepted; fishhook icon prototyped and cut as #931)
+
+I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
+- 1291 (#929 fishing-rod) accepted. The patch's index lines show code blob d41ab29 and baseline blob 77fd6e6, both byte-identical to the prototype; the registry lines after shavingBrush match fishing-rod.registry.diff; check pass ("sheet ok · same pixels as the reference", 26 passed). The contributor's model could not read images and said so; the baseline is the one I checked, so it holds.
+- #930 lobster-pot is open or in progress.
+
+I prototyped the `fishhook` icon (objects; `grep -rliw fishhook src` finds nothing in any kind), the fourth Depth 53 item: a ring eye as an area, shank, bend and point as one stroke (separate strokes left square caps sticking out at sharp corners), the barb as a solid dot arrowhead with a level underside, an optional line up from the eye. Files: .claude/proto/fishhook.ts blob 548e437, fishhook.png blob a7a3b7a, fishhook.registry.diff (after extinguisher), fishhook.task.md (its code block hashes to 548e437). icon-probe: 0 of 1176 at each of the six strokes (all 7056 without badge). With badge the probe reports "not centred" and slivers, but icons.test checks centring and legibility without the badge, so it does not apply. Vitest slices {"stroke":2.25,"corners":"sharp"} and {"stroke":1,"corners":"round"}: 0 of 588 each. FORMWERK_ONLY=fishhook npm test green on the second run (sheet ok, svg 0.00 %). After the last edit (German describe of barb: "der sich leicht lösen lässt, wenn der Fisch wieder ins Wasser kommt" instead of "Fangen und Freilassen") the test rewrote the identical baseline a7a3b7a. I looked at the sheet and at enlarged draws at strokes 1, 2 and 2.25, both corners, duotone and the line. Cut as #931 with the code verbatim.
+
+Done this cycle:
+- Reviewed 1291 (accept). New task #931. Plan updated.
+
+Next:
+- #930 review: blob e9d0f36, baseline 9a759ad, registry lines after hoseReel compared with lobster-pot.registry.diff; budget lines 3744 / 3792 / 3768 / 3396 / 3696.
+- #931 review: blob 548e437, baseline a7a3b7a, registry lines after extinguisher compared with fishhook.registry.diff, both slice lines.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- Depth 53 remaining items, prototype first and grep each id across all kinds: the fisher sprite (memory: sprite reads as person, colour budget), a net or net rack model.
+- The Depth 43 rework slot is still open.
+- Listen to rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 452: rowing accepted; lobster-pot model prototyped and cut as #930)
 
 I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
