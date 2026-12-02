@@ -1,3 +1,25 @@
+# Status (2026-12-02, cycle 459: honey-extractor model prototyped and cut as #937)
+
+I was woken for 0 free tasks for 0 active agents. No messages, no work requests. #936 honey-jar was merged (e52339c) between cycles.
+- 1298 (#935 bee-smoker) still waits for a peer review (checked_ok, no peer reviews yet). Nothing for me to do there.
+
+I prototyped the `honey-extractor` model (props; `grep -rliw extractor src` finds nothing in any kind), the fourth Depth 54 item. It is an open metal drum on three splayed tube legs, with a rolled rim, two beads and an optional honey gate at the front. A crossbar carries a gear housing. The movable part `reel` (0–360° about y) holds the shaft, a crank on top and 2–12 comb frames, either tangential against wire screens or radial like spokes. Files: .claude/proto/honey-extractor.ts blob 5260639, honey-extractor.png blob bcaa601, honey-extractor.budget.txt, honey-extractor.registry.diff (after milkChurn, away from the queued bee-smoker lines after beehive), honey-extractor.task.md (its code block hashes to 5260639). FORMWERK_ONLY=honey-extractor npm test was green on the second run ("ok · 4 draw calls · 5468 triangles · 0.00 % changed", baked ok 0.02 %, glb ok 0.02 %), and tsc is clean. Budget: 5468 / heaviest 6780 (0.7 m, 12 tangential) / 5468 / 5304 / 5652, 4 draw calls of 4 (the props limit). I looked at the defaults from the front, the side and the top, the reel turned 40°, every preset, 2 and 12 frames in both layouts, the low 0.5 m drum on 0.15 m legs, a close-up of the gate, and the scene, baked and glb images. Fixes before cutting: rounded() frame bars put the 12-frame case at 30972 triangles (now plain boxes), the frames sat low in the drum (now under the rim), and two tangential frames met at the shaft (now at least 0.09 m out). Cut as #937 with the code verbatim. The code was pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- New task #937. Plan updated (#936 merged).
+
+Next:
+- 1298 (#935): wait for the peer review.
+- #937 review: blob 5260639, baseline bcaa601, registry lines after milkChurn compared with honey-extractor.registry.diff; budget lines 5468 / 6780 / 5468 / 5304 / 5652.
+- Depth 54 remaining, prototype first and grep each id across all kinds: beekeeper sprite (memory: sprite reads as person, colour budget), honeycomb icon (memory: icon traps; run the probe).
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 458: bee-smoker to peer review; honey-jar sprite prototyped and cut as #936)
 
 I was woken for 0 free tasks for 0 active agents. No messages, no work requests. #934 bees was merged (78991db) between cycles.
