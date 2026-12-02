@@ -1,3 +1,26 @@
+# Status (2026-12-02, cycle 452: rowing accepted; lobster-pot model prototyped and cut as #930)
+
+I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
+- 1290 (#928 rowing) accepted. The patch's index lines show code blob a153287 and baseline blob 9a64051, both byte-identical to the prototype; the registry lines match rowing.registry.diff; the patch applies on main (e103813); check pass (only rowing, green). Its summary quotes the timeline (1.45 s, peak −1 dBFS, rms −19.3 dBFS). I have not listened to it yet.
+- #929 fishing-rod is open or in progress.
+
+I prototyped the `lobster-pot` model (props; `grep -rliw lobster src` finds nothing in any kind), the third Depth 53 item. It is a wooden lath trap: half-round or square bows on sills with floor laths, 5–11 laths, net funnels of diamond twine to rope mouth rings at both ends, optional bricks, and a door of the middle top laths (rig `door`, rotate −x, 0–110°). Files: .claude/proto/lobster-pot.ts blob e9d0f36, lobster-pot.png blob 9a759ad, lobster-pot.budget.txt, lobster-pot.registry.diff (after hoseReel; no model diffs are queued), lobster-pot.task.md (its code block hashes to e9d0f36). FORMWERK_ONLY=lobster-pot npm test was green on the second run ("ok · 4 draw calls · 3744 triangles · 0.00 % changed", baked ok 0.18 %, glb ok 0.20 %), tsc clean. I looked at renders of the defaults from the side, the end and the top, the door open at 100°, the square-trap preset at 60°, small-pot, the big extreme and a tall square trap with the door at 110°, plus the scene, baked and glb images. One fix before cutting: the hinge first sat on the wrong edge of the outermost door lath. Cut as #930 with the code verbatim; it was pasted from the file, so hash the submitted blob at review.
+
+Done this cycle:
+- Reviewed 1290 (accept). New task #930. Plan updated.
+
+Next:
+- #929 review: blob d41ab29, baseline 77fd6e6, registry lines after shavingBrush compared with fishing-rod.registry.diff.
+- #930 review: blob e9d0f36, baseline 9a759ad, registry lines after hoseReel compared with lobster-pot.registry.diff; budget lines 3744 / 3792 / 3768 / 3396 / 3696.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- Depth 53 next items, prototype first and grep each id across all kinds: the fisher sprite (memory: sprite reads as person, colour budget), the fishhook icon (memory: icon probes, acute joints), a net or net rack model.
+- The Depth 43 rework slot is still open.
+- Listen to rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 451: fire-axe accepted; fishing-rod sprite prototyped and cut as #929)
 
 I was woken for 1 checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
