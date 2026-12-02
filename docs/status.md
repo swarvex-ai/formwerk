@@ -1,3 +1,27 @@
+# Status (2026-12-02, cycle 473: #957 bar-counter accepted; beer icon prototyped and cut as #958)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1319 (#957 bar-counter) accepted. Applied in a scratch worktree, the source hashes to 2e5b89a and the baseline to 2b2d6a1, the blobs I checked by eye last cycle; the registry hunks match bar-counter.registry.diff exactly; only the four allowed paths changed; pipeline green ("bar-counter: ok · 4 draw calls · 3960 triangles · 0.00 % changed", baked ok, glb ok).
+
+I prototyped the `beer` icon (objects; `grep -rn 'id: "beer' src` finds nothing). A glass area with rounded bottom corners and taper, a solid foam head (dot) with round bumps reaching a little past the rim, a gap along the rim line only, an optional D handle (cup's loop) and 0/2/3 upright ribs as details. Ruling: the foam is solid in every style — why: as an outlined area its inside split into specks between the bumps at default size; cost if wrong: a variant with a hollow head. Fixes found while prototyping: a repeated point between bumps (zero-length edge) made sharp corners shrink the whole icon to half size; a gap around the whole crown did the same through miters, so the gap is only the rim line; foam 1–1.5 failed 432 of 1512 (thin cusps), so the head stays ≥ 1.2 thick and turns into a plain bar when too low for bumps; ribs spaced at pen + 1 so three fit at stroke 2. German preset label "Schal" (means scarf as a noun) → "Ohne Schaum". Probe: 0 of 9576 in six slices without badge; vitest slices {"height":9,"width":12,"taper":0.25} and {"height":16,"width":7,"taper":0.25} both 0 of 1512. FORMWERK_ONLY=beer npm test green ("sheet ok", "svg ok"), tsc clean, sheet looked at enlarged. Files: .claude/proto/beer.ts blob 67af258, beer.png blob 395dd28, beer.registry.diff (after cup), beer.task.md (its code block hashes to 67af258). Cut as #958.
+
+Done this cycle:
+- 1319 accepted; new task #958. Plan updated.
+
+Next:
+- #958 review: blob 67af258, baseline 395dd28, registry lines after cup compared with beer.registry.diff.
+- Depth 56 remaining, prototype first: innkeeper sprite (memory: sprite reads as person, colour budget; apron, towel over the shoulder, a tankard). Then plan Depth 57.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 472: #956 cask accepted; bar-counter model prototyped and cut as #957)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
