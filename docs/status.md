@@ -1,3 +1,27 @@
+# Status (2026-12-02, cycle 474: #958 beer accepted; innkeeper sprite prototyped and cut as #959)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1323 (#958 beer) accepted. Applied in a scratch worktree on origin/main, beer.ts hashes to 67af258 and the baseline to 395dd28, the blobs I checked by eye last cycle; the registry lines after cup match beer.registry.diff exactly; only the four allowed paths changed; pipeline green (sheet ok, svg ok 0.00 %), both sweep slices 0 of 1512 in the summary.
+
+I prototyped the `innkeeper` sprite (characters; `grep -rn innkeeper src` finds nothing). On the baker pattern: rolled sleeves (shirt to the elbow, then forearm and hand in skin), a waist apron with a dark band (band and bow from behind), a white towel over the left shoulder (right of the image from the front, down the back in the side and back views), hair short/bald/tied, beard moustache/full/none, carry tankard/polish/none with three work animations (raise, polish, wipe). Rulings: the default shirt is pale blue (#a9bccb), not linen white — why: the white towel and the foam vanished against a cream shirt; cost if wrong: a preset change. The tankard's dark band is AUGE and the towel stripes use schuerze.dark — why: with their own colours random sets reached 43 of 40; now at most 39 over 1000; cost if wrong: duller stripes. Looked at all 12 rows of the default sheet enlarged and 13 chosen frames of each preset plus a stout full-beard polish set without apron and towel. FORMWERK_ONLY=innkeeper npm test green on the second run ("innkeeper: sheet ok", 26 passed | 1 skipped), tsc clean. Files: .claude/proto/innkeeper.ts blob ea69890, innkeeper.png blob 414b964, innkeeper.registry.diff (after librarian), innkeeper.task.md (its code block hashes to ea69890). Cut as #959. Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1323 accepted; new task #959. Plan updated. Depth 56 now has all six tasks.
+
+Next:
+- #959 review: blob ea69890, baseline 414b964, registry lines after librarian compared with innkeeper.registry.diff.
+- Close Depth 56 once #957, #958 and #959 merge; then plan Depth 57 (prototype first, grep each id across all kinds).
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 473: #957 bar-counter accepted; beer icon prototyped and cut as #958)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
