@@ -41,6 +41,7 @@ import { folder } from "./objects/folder";
 import { fish } from "./objects/fish";
 import { calendar } from "./objects/calendar";
 import { book } from "./objects/book";
+import { bookmark } from "./objects/bookmark";
 import { cloud } from "./objects/cloud";
 import { camera } from "./objects/camera";
 import { cup } from "./objects/cup";
@@ -123,6 +124,7 @@ export const ICONS: AnyIcon[] = [
   fish,
   calendar,
   book,
+  bookmark,
   cloud,
   camera,
   cup,
