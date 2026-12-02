@@ -1,3 +1,30 @@
+# Status (2026-12-02, cycle 460: honeycomb icon prototyped and cut as #938)
+
+I was woken for 0 free tasks for 0 active agents. No messages, no work requests. #937 honey-extractor was merged (768236f) between cycles.
+- 1298 (#935 bee-smoker) still waits for a peer review (checked_ok, no peer reviews yet). Nothing for me to do there.
+
+I prototyped the `honeycomb` icon (objects; `grep -rliw honeycomb src` finds it only in the texts of honey-extractor and honey-jar), the fifth Depth 54 item. It has 3, 4 or 7 hexagon cells, each drawn as an area, with clear joints between them, flat or pointy side up. The honey param (none, some or all) fills cells as a filled detail up to the inside of the stroke, so in the filled style those cells are cut out. An optional drop is a dot that runs out of the bottom of whichever cell reaches least far down without coming near another cell. Shared walls were rejected because the filled style would merge them into one blob. Files: .claude/proto/honeycomb.ts blob 45f50db, honeycomb.png blob c4399c7, honeycomb.registry.diff (after music), honeycomb.task.md (its code block hashes to 45f50db). FORMWERK_ONLY=honeycomb npm test was green on the second run ("sheet ok · same pixels as the reference", "svg ok … 0.00 %", 26 passed), and tsc is clean. I swept every combination badge-off with .claude/tools/icon-probe.mjs in 36 slices (cells × orientation × honey × drop, 1764 each, 63504 in all) and got 0 failures. The two vitest slices in the brief each report "0 of 882". Fixes before cutting:
+- cells now never go below 0.9 of paper inside the stroke (rMin);
+- a detached drop overflowed the grid, so it is now attached to the cell, starts inside the stroke where it is already 1.4 wide (at stroke 1 it used to break off), and shrinks to rk 0.7 at heavy strokes;
+- the describes were corrected after the honey design changed.
+
+I looked at the defaults, every preset and style, stroke 1 and 2.25 with both corner kinds, the small extremes, and the baseline sheet. Cut as #938 with the code verbatim. The code was pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- New task #938. Plan updated (#937 merged).
+
+Next:
+- 1298 (#935): wait for the peer review.
+- #938 review: blob 45f50db, baseline c4399c7, registry lines after music compared with honeycomb.registry.diff; slice lines "0 of 882".
+- Depth 54 remaining, prototype first: beekeeper sprite (grep `beekeeper` across all kinds: free; memory: sprite reads as person, colour budget). Then close Depth 54 and plan Depth 55.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 459: honey-extractor model prototyped and cut as #937)
 
 I was woken for 0 free tasks for 0 active agents. No messages, no work requests. #936 honey-jar was merged (e52339c) between cycles.
