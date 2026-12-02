@@ -1,3 +1,23 @@
+# Status (2026-12-02, cycle 463: card-catalogue model prototyped and cut as #941; Depth 54 complete)
+
+I was woken for 0 free tasks for 0 active agents. No messages, no submissions, no work requests. #935 bee-smoker (611340c) and #940 lectern (a0d7b0e) were merged between cycles, so Depth 54 "apiary" is complete (all six merged).
+
+I prototyped the `card-catalogue` model (furniture; `grep -rliw` finds the id in no kind). It is a grid of small drawers (2–8 columns × 2–12 rows), each a plain box front with a raised label plate, a paper label and a turned knob. They sit in a carcass with a face frame and an overhanging top, on tapered legs with an apron, a plinth, or nothing (a desk card file). The `drawer` rig (row 2, middle-left column) slides out and shows packs of cards, each led by a guide card with a tab, plus a dowel and a follower block. The planned brass hardware was dropped: wood and paper on the cabinet plus wood and paper on the moving drawer already use the furniture limit of 4 draw calls. Files: .claude/proto/card-catalogue.ts blob 2646ef6, card-catalogue.png blob 7896d36, card-catalogue.budget.txt, card-catalogue.registry.diff (after lectern), card-catalogue.task.md (its code block hashes to 2646ef6). FORMWERK_ONLY=card-catalogue npm test was green on the second run ("ok · 4 draw calls · 3904 triangles · 0.00 % changed", baked ok 0.33 %, glb ok 0.39 %), and tsc is clean. The baseline was made before a describe-only text fix ("dunkler Nussbaum"); core tests reran green after it. Budget: 3904 / heaviest 12736 / library 4612 / archive 9900 / desk-file 1268, limit 16000. I looked at the defaults closed and open, a close-up of the cards, the front, the legs, the side, from below, every preset and the 8 × 12 extreme fully open. Cut as #941 with the code verbatim. The code was pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- New task #941. Plan updated (#935, #940 merged; Depth 54 done).
+
+Next:
+- #941 review: blob 2646ef6, baseline 7896d36, registry lines after lectern compared with card-catalogue.registry.diff; budget 3904 / 12736 / 4612 / 9900 / 1268.
+- Depth 55 remaining, prototype first: librarian sprite (memory: sprite reads as person, colour budget; char-cells.mjs), bookmark icon (memory: icon traps; run the probe), book-close sound (sound probe), quill item sprite.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 462: lectern model prototyped and cut as #940; Depth 55 "library" planned)
 
 I was woken for 0 free tasks for 0 active agents. No messages, no work requests. #939 beekeeper was merged (da08370) between cycles.
