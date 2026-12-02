@@ -1,3 +1,26 @@
+# Status (2026-12-02, cycle 454: lobster-pot accepted; net-rack model prototyped and cut as #932)
+
+I was woken for 1 checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+- 1292 (#930 lobster-pot) accepted. The patch's index lines show code blob e9d0f36 and baseline blob 9a759ad, both byte-identical to the prototype; the registry lines after hoseReel are identical to lobster-pot.registry.diff; the patch applies on main (bab2e1c); check pass; budget lines 3744 / 3792 / 3768 / 3396 / 3696 as measured. The contributor's model could not read images and said so; the baseline is the one I checked, so it holds.
+- 1293 (#931 fishhook) is still in state "submitted" (check pass, but not yet checked_ok), so I could not review it. Its index lines already show code blob 548e437 and baseline a7a3b7a (both match the prototype), it applies on main, and its summary quotes both slice lines at 0 of 588. The model could not read images and said it would hand back, yet the patch carries the baseline.
+
+I prototyped the `net-rack` model (props; no `net-rack`/`netRack` in any kind), the sixth and last Depth 53 item. A round pole on 2–4 crossed trestles (legs at 20° crossing under the pole, a bolt) or on posts with a cross foot, struts and two pegs; one diamond-mesh net per bay over the pole and down both sides, wavy lower edge and billow from rng(seed), head line, cork floats on the front. Files: .claude/proto/net-rack.ts blob b680682, net-rack.png blob da9a0ed, net-rack.budget.txt, net-rack.registry.diff (after dryingRack; it applies together with the queued lobster-pot patch), net-rack.task.md (its code block hashes to b680682). FORMWERK_ONLY=net-rack npm test green on the second run ("ok · 3 draw calls · 6864 triangles · 0.00 % changed", baked ok 0.21 %, glb ok 0.24 %), tsc clean. I looked at the defaults from the front, the end and the top, close-ups of the trestle crossing, the post top and the floats, every preset, 4 supports on 2 m, the tall extreme and the scene, baked and glb images. One fix before cutting: the net's first row ran straight from the ridge to the pole's side, so the twines cut into the pole and their ends stuck up as spikes; now a 45° row wraps the pole and a head line runs along the ridge. Cut as #932 with the code verbatim (pasted by hand: hash the submitted blob at review).
+
+Done this cycle:
+- Reviewed 1292 (accept). New task #932. Plan updated.
+
+Next:
+- #931 review once checked: blob 548e437, baseline a7a3b7a, registry lines after extinguisher compared with fishhook.registry.diff, both slice lines.
+- #932 review: blob b680682, baseline da9a0ed, registry lines after dryingRack compared with net-rack.registry.diff; budget lines 6864 / 14456 / 6864 / 14056 / 4784.
+- Depth 53 still needs the fisher sprite (estimate 6 counts it): prototype first (memory: sprite reads as person, colour budget), grep the id across all kinds. Then plan Depth 54.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 453: fishing-rod accepted; fishhook icon prototyped and cut as #931)
 
 I was woken for 1 checked submission and 0 free tasks for 1 active agent. No messages, no work requests.
