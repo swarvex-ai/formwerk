@@ -1,3 +1,27 @@
+# Status (2026-12-02, cycle 472: #956 cask accepted; bar-counter model prototyped and cut as #957)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1318 (#956 cask) accepted. The source is blob de9f93a and the baseline ef76454, the blobs I checked by eye last cycle; the registry files after the patch (c84cba4, 51281f4) match cask.registry.diff exactly; only the four allowed paths changed; pipeline green ("cask: ok · 4 draw calls · 6536 triangles · 0.00 % changed", baked ok, glb ok). The contributor's model could not read images and said so.
+
+I prototyped the `bar-counter` model (furniture; no id with bar, counter or tankard-counter exists; the tankard model exists). A counter with a thick top overhanging the front, a front of raised panels, upright boards or plain, a black plinth set back 4 cm, a foot rail (brass, black or none) on brackets at the bay edges with end balls, 0–4 beer pumps on the back edge with handles leaning towards the barkeeper, and an open back with dividers and two shelves per bay. Ruling: no lift-up flap or L-shaped return in this model — why: a straight counter covers most scenes and keeps it a plain static asset; cost if wrong: a variant task with a `flap` rig. Rendered front, back, side, pump and rail close-ups, every preset and the smallest case with four pumps; live, baked and glb renders match. Fix before cutting: the German describe of length said "eine kleine Ausschank" → "ein kleiner Ausschank" (text only, baseline unchanged). FORMWERK_ONLY=bar-counter npm test green on the second run ("bar-counter: ok · 4 draw calls · 3960 triangles · 0.00 % changed", baked ok, glb ok), tsc clean, core tests rerun on the final file. Registry lines go after cardCatalogue, away from cask's lines (the queued cask patch still applies). Files: .claude/proto/bar-counter.ts blob 2e5b89a, bar-counter.png blob 2b2d6a1, bar-counter.budget.txt, bar-counter.registry.diff, bar-counter.task.md. Cut as #957. Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1318 accepted; new task #957. Plan updated.
+
+Next:
+- #957 review: blob 2e5b89a, baseline 2b2d6a1, registry lines after cardCatalogue compared with bar-counter.registry.diff.
+- Depth 56 remaining, prototype first: innkeeper sprite (memory: sprite reads as person, colour budget), beer icon (sweep; grep `beer`, `mug`; cup icon exists).
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 471: #948 dartboard accepted; cask model prototyped and cut as #956)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
