@@ -1,3 +1,27 @@
+# Status (2026-12-02, cycle 469: #946 librarian accepted; Depth 56 "tavern" planned, dart-hit sound prototyped and cut as #947)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1313 (#946 librarian) accepted. The source is blob bd01192 and the baseline 9bce21f, the blobs I checked by eye in cycle 468; the index.ts/lib.ts blobs after the patch (2d12a5f, 6d787de) match librarian.registry.diff exactly; only the four allowed paths changed; pipeline green ("librarian: sheet ok · same pixels as the reference"). The contributor's model could not read images and said so. With #944 bookmark merged (7771066), all 7 Depth 55 tasks are accepted or merged.
+
+Depth 56 "tavern" planned (estimate 6): dart-hit sound, dartboard, cask on a cradle with a tap, bar counter, innkeeper sprite, beer icon. I prototyped `dart-hit` (impact; `grep -rliw dart src` finds nothing): a hiss rising in pitch, a dull thock (body 160–420 Hz by board) with a point tick and fibre crunch, then a quiver rattle pulsed at 18→32 Hz. The first quiver sat 30 dB under the hit and was barely audible; its gain went from 0.55 to 3 (now 12–15 dB under). Presets bullseye 0.51 s, soft 0.33 s, plank 0.70 s, knife 0.79 s. FORMWERK_ONLY=dart-hit npm test green on the second run ("dart-hit: 0.467 s · peak -1 dBFS · rms -24.8 dBFS", "spectrogram ok · 0.00 % changed"), tsc clean; the spectrogram shows the rising hiss, the hit edge with a low band, and about eight quickening stripes. Files: .claude/proto/dart-hit.ts blob 5e86ef1, dart-hit.png blob 3521e8c, dart-hit.registry.diff (after bookClose), dart-hit.task.md (its code block hashes to 5e86ef1). Cut as #947 with the code verbatim; pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1313 accepted; Depth 56 milestone with estimate 6; new task #947. Plan updated.
+
+Next:
+- #947 review: blob 5e86ef1, baseline 3521e8c, registry lines after bookClose compared with dart-hit.registry.diff.
+- Depth 56 remaining, prototype first: dartboard model, cask-on-cradle model (tap rig), bar counter, innkeeper sprite (memory: sprite reads as person, colour budget), beer icon (sweep).
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 468: #945 quill accepted; librarian sprite prototyped and cut as #946)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
