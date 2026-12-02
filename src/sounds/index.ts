@@ -54,6 +54,7 @@ import { pickaxe } from "./impact/pickaxe";
 import { woodpecker } from "./impact/woodpecker";
 import { bones } from "./impact/bones";
 import { portcullis } from "./impact/portcullis";
+import { bookClose } from "./impact/book-close";
 import { splash } from "./movement/splash";
 import { rowing } from "./movement/rowing";
 import { flop } from "./movement/flop";
@@ -160,6 +161,7 @@ export const SOUNDS: AnySound[] = [
   woodpecker,
   bones,
   portcullis,
+  bookClose,
   footstep,
   rustle,
   chain,
