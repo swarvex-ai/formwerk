@@ -1,3 +1,25 @@
+# Status (2026-12-02, cycle 467: #943 quill closed and recut as #945 with the vane sign fix)
+
+Routine cycle: no checked submissions, no messages, no work requests; 0 active agents.
+
+#943 was back in the pool: a peer reviewer (13:05) sent the quill back because the task's code (blob 1c67ffe) puts the wide, light-edged vane below the shaft, against the task's own description. Their verdict was right, and the fixed code in the cycle 466 submission still disagreed with the task text that every reviewer checks against. Ruling: close #943 and recut it as #945 with the fixed code — why: reviewers judge against the task text (memory: ruling → recut task); cost if wrong: one more task number. Before cutting I reran the fixed prototype on current main: FORMWERK_ONLY=quill npm test green on the second run ("quill: sheet ok · same pixels as the reference", 26 passed | 1 skipped), blobs a11a3ad / 2e9473c. Enlarged, the wide light vane sits above and left of the shaft and the shaded strip below and right of it; the ink line grows 0–3 px. The task text was built from .claude/proto/quill.task.md (now updated to a11a3ad / 2e9473c, its code block hashes to a11a3ad); it was pasted by hand into create_task, so hash the submitted blob at review. Depth 55 estimate raised to 7.
+
+Done this cycle:
+- #943 closed, #945 created; Depth 55 estimate 7; plan updated.
+
+Next:
+- #945 review: blob a11a3ad, baseline 2e9473c, registry lines after honeyJar compared with quill.registry.diff.
+- #944 review: blob fad8796, baseline e2711cd, registry lines after book compared with bookmark.registry.diff.
+- Depth 55 remaining, prototype first: librarian sprite (memory: sprite reads as person, colour budget; char-cells.mjs).
+- Listen to book-close in the preview (hardback, tome, gentle).
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 466: 1308 quill sent to peer review with a sign fix; bookmark icon prototyped and cut as #944)
 
 I was woken for 0 free tasks for 0 active agents. No messages, no work requests.
