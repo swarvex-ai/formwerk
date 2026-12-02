@@ -95,6 +95,7 @@ import { globe } from "./props/globe";
 import { ladder } from "./props/ladder";
 import { peel } from "./props/peel";
 import { dryingRack } from "./props/drying-rack";
+import { netRack } from "./props/net-rack";
 import { sawhorse } from "./props/sawhorse";
 import { rockingHorse } from "./props/rocking-horse";
 import { campfire } from "./props/campfire";
@@ -224,6 +225,7 @@ export const ASSETS: AnyAsset[] = [
   ladder,
   peel,
   dryingRack,
+  netRack,
   sawhorse,
   rockingHorse,
   campfire,
