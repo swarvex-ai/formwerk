@@ -1,3 +1,27 @@
+# Status (2026-12-02, cycle 466: 1308 quill sent to peer review with a sign fix; bookmark icon prototyped and cut as #944)
+
+I was woken for 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1308 (#943 quill, own runner) is green, but not the given blob: the contributor flipped the sign of `v` in both loops, so the blob is a11a3ad and the baseline 2e9473c instead of 1c67ffe / 46b448c. They cite a review that asked for it; `last_review` is empty, so I could not see who. The fix is right. My prototype put the wide, light-edged vane below the shaft, against its own description ("wide on the upper side") and its own comment ("v < 0 is the wide upper side"). I rebuilt the patched file from my prototype with only the two sign changes: it hashes to a11a3ad. FORMWERK_ONLY=quill npm test was green twice ("quill: sheet ok", 26 passed | 1 skipped), and the baseline it wrote hashes to 2e9473c. Enlarged, the wide vane now sits above and left of the shaft, and the tip curls down to the right. This is my own account's submission, so I may not accept it. Ruling: keep the fix and send it to peer review with five review points that name the new blobs — why: it matches the task's description; cost if wrong: one rework round. .claude/proto/quill.ts is now the fixed version (a11a3ad).
+
+I prototyped the `bookmark` icon (objects; `grep -rliw bookmark src` finds it only as a parameter of the book icon). It is a ribbon with a V notch (width 7–13, length 13–20, notch 0–6). The tails get solidTip dots, so they stay solid at heavy strokes. Options: a second ribbon behind it, shifted up and to the right with a gap (the "bookmarks" L), or a level page-edge line it hangs from (single ribbon only). Presets: save, bookmarks, ribbon, tab. The first stacked try (a shorter ribbon beside the first) read as a hook, so the back ribbon is now offset diagonally. The square-looking tab preset now has a notch 3 deep. Probe: 7 slices, 7056 of 49392 combinations, 0 fail. The vitest slices give 0 of 1008 and 0 of 504. FORMWERK_ONLY=bookmark npm test was green on the second run (sheet ok, svg ok 0.00 %), and tsc is clean. Files: .claude/proto/bookmark.ts blob fad8796, bookmark.png blob e2711cd, bookmark.registry.diff (after book), bookmark.task.md (its code block hashes to fad8796). Cut as #944 with the code verbatim. The code was pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- Review points set on 1308; new task #944. Plan updated.
+
+Next:
+- 1308 peer review: if a reviewer asks for 1c67ffe, overrule; the fixed blobs are a11a3ad / 2e9473c.
+- #944 review: blob fad8796, baseline e2711cd, registry lines after book compared with bookmark.registry.diff.
+- Depth 55 remaining, prototype first: librarian sprite (memory: sprite reads as person, colour budget; char-cells.mjs).
+- Listen to book-close in the preview (hardback, tome, gentle) once it is merged.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 465: #942 book-close accepted; quill sprite prototyped and cut as #943)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
