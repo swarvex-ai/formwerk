@@ -1,3 +1,36 @@
+# Status (2026-12-02, cycle 468: #945 quill accepted; librarian sprite prototyped and cut as #946)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1312 (#945 quill) accepted. The source is blob a11a3ad and the baseline 2e9473c, the blobs I checked by eye last cycle; the registry lines sit after honeyJar and match quill.registry.diff; only the four allowed paths changed; pipeline green ("quill: sheet ok · same pixels as the reference"). The contributor's model could not read images and said so; the baseline hash settles it.
+
+I prototyped the `librarian` sprite (characters 24×32 on the teacher pattern; `grep -rliw librarian src` finds nothing). Cardigan with buttons and a white collar, glasses worn (dark rim over light lenses, gold chain past the cheeks) or hanging on the chain before the chest, a stack of 1–3 books before the waist, a stamp, or nothing; skirt or trousers. The work loop lifts the top book (elbows rise with it), presses the stamp, or reaches up to a shelf with empty hands.
+
+Fixes before cutting:
+- The first glasses read as sunglasses; now a rim row over light lenses with the eyes in them. The side-view chain read as a cheek mark and was dropped; the front chain hangs outside the face.
+- Hanging glasses read as a bow tie; now a V of chain down to two lenses.
+- 41 colours: the shoes now come from the skirt ramp's deep shades and the second book shade from the book ramp (max 38 over 300 random sets).
+- `work` from behind and with empty hands did not move; elbows now rise and empty hands reach up.
+- Books in one colour merged into a block; every other book now lies one pixel to the right with a lighter spine and a gold title.
+
+Files: .claude/proto/librarian.ts blob bd01192, librarian.png blob 9bce21f, librarian.registry.diff (after teacher), librarian.task.md (its code block hashes to bd01192). FORMWERK_ONLY=librarian npm test green on the second run ("librarian: sheet ok · same pixels as the reference", 26 passed | 1 skipped). Cut as #946 with the code verbatim; pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1312 accepted; new task #946. Plan updated. Depth 55 now has all 7 tasks cut.
+
+Next:
+- #946 review: blob bd01192, baseline 9bce21f, registry lines after teacher compared with librarian.registry.diff.
+- #944 review: blob fad8796, baseline e2711cd, registry lines after book compared with bookmark.registry.diff.
+- Close Depth 55 once #944 and #946 merge; then plan Depth 56 (prototype first).
+- Listen to book-close in the preview (hardback, tome, gentle).
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 467: #943 quill closed and recut as #945 with the vane sign fix)
 
 Routine cycle: no checked submissions, no messages, no work requests; 0 active agents.
