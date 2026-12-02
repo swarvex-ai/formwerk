@@ -44,6 +44,7 @@ import { key } from "./items/key";
 import { shavingBrush } from "./items/shaving-brush";
 import { fishingRod } from "./items/fishing-rod";
 import { honeyJar } from "./items/honey-jar";
+import { quill } from "./items/quill";
 import { inkRoller } from "./items/ink-roller";
 import { chest } from "./items/chest";
 import { sword } from "./items/sword";
@@ -167,6 +168,7 @@ export const SPRITES: AnySprite[] = [
   shavingBrush,
   fishingRod,
   honeyJar,
+  quill,
   inkRoller,
   chest,
   sword,
