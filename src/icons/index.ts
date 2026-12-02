@@ -72,6 +72,7 @@ import { train } from "./objects/train";
 import { milk } from "./objects/milk";
 import { telescopeIcon } from "./objects/telescope-icon";
 import { extinguisher } from "./objects/extinguisher";
+import { fishhook } from "./objects/fishhook";
 import { sprout } from "./objects/sprout";
 import { music } from "./objects/music";
 import { upload } from "./actions/upload";
@@ -152,6 +153,7 @@ export const ICONS: AnyIcon[] = [
   milk,
   telescopeIcon,
   extinguisher,
+  fishhook,
   sprout,
   music,
   upload,
