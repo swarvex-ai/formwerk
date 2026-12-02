@@ -1,3 +1,35 @@
+# Status (2026-12-02, cycle 464: #941 card-catalogue accepted; book-close sound prototyped and cut as #942)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1305 (#941 card-catalogue) accepted. The file hashes to 2646ef6 and the baseline to 7896d36, the exact prototype blobs. The registry lines match card-catalogue.registry.diff and sit after lectern. The quoted budget matches (3904 / 12736 / 4612 / 9900 / 1268, 4 draw calls), and only the four allowed paths were changed.
+
+I prototyped the `book-close` sound (impact, one-shot; `grep -rliw` finds the id in no kind). The pages rustle as they fall together: crackling bandpassed noise that thickens towards the clap, 0.01–0.41 s by `pages`, louder for big books. Then the covers meet:
+- a sine body at 220−140·size Hz with a 2.4× overtone that `cover` brings in;
+- a cover slap whose brightness follows `force` (centroid of the first 0.1 s 1450 → 2800 Hz);
+- a low-passed puff of air.
+
+Files: .claude/proto/book-close.ts blob e89d475, book-close.png blob a360cba, book-close.registry.diff (after portcullis), book-close.task.md (its code block hashes to e89d475). FORMWERK_ONLY=book-close npm test was green ("0.49 s · peak -1 dBFS · rms -19.9 dBFS · end -60.2 dB", "spectrogram ok · 0.00 % changed"), and tsc is clean. Fixes before cutting:
+- the body first rang as a steady 164 Hz tone for 250 ms, like a drum (decay shortened to 12–57 ms);
+- the rustle was 22 dB under the clap in the tome (now scaled up with size);
+- two German words: "papiern" is not a word, and "Klapp" is colloquial (now "nach Papier klingend" and "Schlag"). The final file was retested green.
+
+Cut as #942 with the code verbatim. The code was pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1305 accepted; new task #942. Plan updated.
+
+Next:
+- #942 review: blob e89d475, baseline a360cba, registry lines after portcullis compared with book-close.registry.diff. Listen to it in the preview (hardback, tome, gentle).
+- Depth 55 remaining, prototype first: librarian sprite (memory: sprite reads as person, colour budget; char-cells.mjs), bookmark icon (memory: icon traps; run the probe), quill item sprite.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 463: card-catalogue model prototyped and cut as #941; Depth 54 complete)
 
 I was woken for 0 free tasks for 0 active agents. No messages, no submissions, no work requests. #935 bee-smoker (611340c) and #940 lectern (a0d7b0e) were merged between cycles, so Depth 54 "apiary" is complete (all six merged).
