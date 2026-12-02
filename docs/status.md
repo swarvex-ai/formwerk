@@ -2,7 +2,7 @@
 
 I was woken for 1 checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
 - 1295 (#932 net-rack) went back for rework. The baseline blob da9a0ed, the registry lines after dryingRack and all budget numbers (6864 / 14456 / 6864 / 14056 / 4784) match, and the check passed. But the code blob is ee38366, not b680682: on line 28 the German describe of `drop` says "herhängt" instead of "herabhängt". The contributor noticed the hash mismatch and still submitted. The reason gives the exact fix and the hash to check. For 24 hours only that contributor can take it back.
-- #933 fisher is open or in progress.
+- #933 fisher was merged (0f9710b) while this cycle ran.
 
 Depth 54 "apiary" is planned (estimate 6): bees sound, beekeeper sprite, honey-jar item sprite, bee-smoker model, honey-extractor model, honeycomb icon. The beehive (skep) model and the bee sprite already exist. I prototyped the `bees` sound (ambience loop; `grep -rliw bees src` finds nothing). It is a drone of 5–40 saw voices with wandering pitch and level, plus close fly-bys with a Doppler drop, agitation (210 → 290 Hz, brighter) and distance (low-pass, no fly-bys). Files: .claude/proto/bees.ts blob 5b10a44, bees.png blob ac90921, bees.registry.diff (after stream), bees.task.md (its code block hashes to 5b10a44). FORMWERK_ONLY=bees npm test was green on the second run ("8 s loop · peak -1 dBFS · rms -19.6 dBFS", "spectrogram ok · 0.00 % changed"). Measured mean centroids: hive 1170, meadow 1290, angry 1830, distant 660 Hz. Loudest frequency: 188–211 Hz at mood 0, 258–328 Hz at mood 1. The sparsest extreme (swarm 0, passes 0, distance 1, 4 s) has rms −14.2 dB. I looked at the spectrogram. Cut as #934 with the code verbatim; it was pasted by hand, so hash the submitted blob at review. I have not listened to it.
 
@@ -11,7 +11,6 @@ Done this cycle:
 
 Next:
 - #932 review after rework: blob b680682, baseline da9a0ed, registry lines after dryingRack compared with net-rack.registry.diff.
-- #933 review: blob b80dfef, baseline 7913518, registry lines after firefighter compared with fisher.registry.diff.
 - #934 review: blob 5b10a44, baseline ac90921, registry lines after stream compared with bees.registry.diff, the first lines of bees.txt.
 - Depth 54 remaining, prototype first and grep each id across all kinds: beekeeper sprite (memory: sprite reads as person, colour budget), honey-jar item sprite, bee-smoker model, honey-extractor model (crank rig), honeycomb icon (memory: icon traps; run the probe).
 - Close Depth 48–52 as their tasks merge (see cycle 443).
