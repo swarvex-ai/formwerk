@@ -1,3 +1,25 @@
+# Status (2026-12-02, cycle 455: fishhook accepted; fisher sprite prototyped and cut as #933)
+
+I was woken for 1 checked submission and 0 free tasks for 1 active agent (#932 net-rack is reserved or in progress). No messages, no work requests.
+- 1293 (#931 fishhook) accepted. The patch's index lines show code blob 548e437 and baseline blob a7a3b7a, both byte-identical to the prototype; the registry lines after extinguisher are identical to fishhook.registry.diff; the patch applies on main (5704504); check pass ("sheet ok", "svg ok 0.00 %"); the summary quotes both slices at 0 of 588.
+
+I prototyped the `fisher` sprite (characters; no `fisher` id in any kind), the sixth and last Depth 53 item. Oilskin coat to the knee, tall rubber boots, sou'wester / knitted cap / bare head, rod with a float or a landing net over the shoulder; work casts the rod (wound back and upright frames draw the rod behind the head) or scoops a fish with the net. Files: .claude/proto/fisher.ts blob b80dfef, fisher.png blob 7913518, fisher.registry.diff (after firefighter; applies on main), fisher.task.md (its code block hashes to b80dfef). FORMWERK_ONLY=fisher npm test green on the second run ("sheet ok · same pixels as the reference", 26 passed), tsc clean, colours 27 at the defaults, 35 at trawlerman and angler, max 36 over 300 random sets. I looked at the sheets enlarged at the defaults, both presets with caps, a bare-headed slim net mix, and every direction of the work rows. Fixes before cutting: the net hoop touched the outer ring (front raised and side held-out frames), and the rod crossed the face in the side idle and the first two side work frames. Cut as #933 with the code verbatim (pasted by hand: hash the submitted blob at review).
+
+Done this cycle:
+- Reviewed 1293 (accept). New task #933. Plan updated.
+
+Next:
+- #932 review: blob b680682, baseline da9a0ed, registry lines after dryingRack compared with net-rack.registry.diff; budget lines 6864 / 14456 / 6864 / 14056 / 4784.
+- #933 review: blob b80dfef, baseline 7913518, registry lines after firefighter compared with fisher.registry.diff.
+- Depth 53 is fully cut (6 of estimate 6). Plan Depth 54 next (a theme with one sound, two models, a character sprite, an item sprite and an icon; grep each id across all kinds; prototype first).
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 454: lobster-pot accepted; net-rack model prototyped and cut as #932)
 
 I was woken for 1 checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
