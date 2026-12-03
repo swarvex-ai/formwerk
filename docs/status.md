@@ -1,3 +1,30 @@
+# Status (2026-12-03, cycle 477: #960 palette accepted; brush-stroke sound prototyped and cut as #967)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1331 (#960 palette) accepted. Applied on origin/main, palette.ts hashes to 890d2af and the baseline to 2ab5bd5; the registry lines after music match palette.registry.diff exactly; only the four allowed paths changed; pipeline green, both sweep slices 0 of 108 in the summary. 1332 (#961 easel) was still "checking": I applied it ahead, easel.ts hashes to a3fb411, the baseline to a4a467b and the registry lines after chalkboard match easel.registry.diff, so next cycle only the pipeline result is left to read.
+
+I prototyped the `brush-stroke` sound (effects; `grep` finds only shaving-brush). Strokes back and forth with short lifts and a longer lift for fresh paint every 3–5 strokes; brush fine / flat / wide, ground canvas / paper / wall, wetness, speed, optional two taps on the jar. Ruling: a low-pass at 1.8× the brush band after the band-passes, and the wet smear through two biquad low-passes instead of one-pole ones — why: without them the centroid hardly moved between brushes (5–6 kHz everywhere) and a wet brush came out brighter than a dry one; now flat on canvas runs 4.1 kHz dry → 1.9 kHz wet, brushes 5 / 3 / 1.8 kHz; cost if wrong: a duller sound, one value to change. Ruling: the last stroke shrinks to fit the time instead of leaving silence, and short times always get one stroke — why: speed 0 at 0.5 s was silent; cost if wrong: none. Label "Nässe" not "Farbe" (Farbe reads as colour). FORMWERK_ONLY=brush-stroke npm test green on the second run on the final file ("1.4 s · peak -1 dBFS · rms -18 dBFS", "spectrogram ok · 0.00 % changed"), tsc clean, spectrogram looked at. Files: .claude/proto/brush-stroke.ts blob e308784, brush-stroke.png blob 8a8e2f8, brush-stroke.registry.diff (after writing), brush-stroke.task.md. Cut as #967. Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1331 accepted; 1332 pre-checked; new task #967. Plan updated.
+
+Next:
+- #961 review (1332): hashes already match; read the pipeline result and accept if green.
+- #967 review: blob e308784, baseline 8a8e2f8, registry lines after writing compared with brush-stroke.registry.diff.
+- Depth 57 remaining, prototype first: painter sprite (memory: sprite reads as person, colour budget; smock, beret, palette and brush), paint item sprite (tube or brush jar), a sixth (paint pots or canvas stack).
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 476: #959 innkeeper accepted; easel model prototyped and cut as #961)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (#960 palette is reserved). No messages, no work requests.
