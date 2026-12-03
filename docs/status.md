@@ -1,3 +1,31 @@
+# Status (2026-12-03, cycle 496: #985 quiver accepted; bow-rack model prototyped and cut as #986)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1358 (#985 quiver) accepted. The patch's index lines give quiver.ts blob 0b5a5f7 and baseline 7370306, both identical to the prototype. The registry diff after seashell is identical to quiver.registry.diff (same result hashes d49e067 and aa0cf4d). Only the four allowed paths changed, the pipeline is green and there were no peer reviews.
+
+I prototyped the `bow-rack` model (props; `grep '"bow-rack"'` finds nothing, the sound `bow` is a different id). It is two posts on runners, a bottom board, a top rail with pegs and a holed arrow rail behind. The bows are recurve or longbow, strung or unstrung, built as grid() tubes with a grip wrap, and the arrows come from rng(seed + 1). It uses 4 materials (the props limit). Two fixes came from looking: the end pegs sat half inside the posts (the inner width now leaves 5 cm), and the arrow rail floated behind the posts (it is full width now, at z −0.1). I rendered the defaults, side views (recurve and longbow), behind, close-ups of the top and bottom, every preset and the narrow extreme with 8 bows (clamped to 5). FORMWERK_ONLY=bow-rack npm test was green on the second run ("ok · 4 draw calls · 6084 triangles · 0.00 % changed", baked 0.21 %, glb 0.23 %); the heaviest case is 10036 of 20000. One German describe changed after the test ("ein langer Ständer im Verein"); that is text only and leaves the baseline the same. Files: .claude/proto/bow-rack.ts blob b8e5133, bow-rack.png (baseline blob 8fc7ef0), bow-rack.registry.diff (after archeryTarget), bow-rack.task.md (its code block hashes to b8e5133), bow-rack.budget.txt. Cut as #986 (role art). I pasted the code by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1358 accepted; new task #986. Plan updated.
+
+Next:
+- #986 review: blob b8e5133, baseline 8fc7ef0, registry lines after archeryTarget compared with bow-rack.registry.diff.
+- Depth 60 remaining, prototype first: target icon (sweep 0 before cutting; grep `target` across kinds) and archer sprite (fisher pattern; it must read as a person; colour budget). The arrow-hit sound overlaps dart-hit, so cut it only if it is clearly distinct (straw boss, a long low shaft quiver); otherwise drop it from the plan with a reason.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 495: #984 archery-target accepted; quiver sprite prototyped and cut as #985)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
