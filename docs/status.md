@@ -1,3 +1,29 @@
+# Status (2026-12-03, cycle 475: #959 innkeeper sent back for one word; palette icon prototyped and cut as #960)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1325 (#959 innkeeper) rework. The baseline hashes to 414b964 and the registry lines after librarian match innkeeper.registry.diff exactly, but the source hashes to 32d497d, not ea69890: diffed against the proto, the German describe of `carry` lost one word ("bei der Arbeit hebt er ihn" → "hebt ihn", a sentence without subject). The acceptance asks for the file verbatim, so it went back with the exact fix; the pixels do not change.
+
+I planned Depth 57 "painter's studio" (estimate 6) and prototyped the `palette` icon (objects; `grep` finds no easel, painter, palette or brush id except shaving-brush; the chalkboard already stands on an A-frame easel, so the easel model must be an H-frame studio easel). An oval board with dabs along the upper left rim and a grip at the lower right. Ruling: one `grip` choice (notch / hole / none) instead of a notch depth plus a thumb-hole switch — why: notch and hole together left no room at 24 px (the hole either crowded the notch or landed among the dabs); cost if wrong: a variant with both at large sizes. Ruling: with a hole and a heavy stroke the dabs get fewer (down to 3) instead of the hole vanishing — why: the grip is the visible choice; cost if wrong: a describe change. Fixes found while probing: angle-spaced dabs bunched at the ends of a flat oval (now spaced by arc length); a repeated last rim point (and a near-repeat under 1°) broke sharp corners ("ink 0.0 %" and merged parts at aspect 0.85 / 2.25 sharp); the rim loop now stops 2° short. Probe: all 2268 combinations without badge in three slices by grip, 0 fail; vitest slices {"grip":"hole","aspect":0.7} and {"grip":"notch","aspect":0.85} both 0 of 108 on the final file. FORMWERK_ONLY=palette npm test green on the second run ("sheet ok", "svg ok 0.00 %"), sheet looked at. Files: .claude/proto/palette.ts blob 890d2af, palette.png blob 2ab5bd5, palette.registry.diff (after music), palette.task.md (its code block hashes to 890d2af). Cut as #960. Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1325 rework; new task #960; milestone Depth 57 created with estimate 6. Plan updated.
+
+Next:
+- #959 resubmission: source must hash to ea69890 now, baseline 414b964, registry after librarian.
+- #960 review: blob 890d2af, baseline 2ab5bd5, registry lines after music compared with palette.registry.diff.
+- Depth 57 remaining, prototype first: studio easel model (H-frame, clamp rig), painter sprite (memory: sprite reads as person, colour budget), brush-stroke sound, paint item sprite, a sixth (paint pots or canvas stack).
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-02, cycle 474: #958 beer accepted; innkeeper sprite prototyped and cut as #959)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
