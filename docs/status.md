@@ -1,3 +1,38 @@
+# Status (2026-12-03, cycle 502: #992 ship-wheel accepted; treasure-map prototyped and cut as #993)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: 1364 (#992 ship-wheel) accepted. I applied the patch to the tree: ship-wheel.ts is blob 3a08904 and the baseline is fdfa852, both identical to the prototype. The registry lines after cannon are identical to ship-wheel.registry.diff, only the four allowed paths changed, and the pipeline is green (4 draw calls, 6264 triangles, baked 0.23 %, glb 0.27 %). There were no peer reviews. The contributor said its model cannot read images. I accepted anyway because the baseline is byte-identical to the one I looked at; the reason says that next time an image task the model cannot see should be handed back.
+
+I prototyped the `treasure-map` item sprite (16 × 16; `grep` finds no treasure id). Three drafts, judged at 14× with frame-grid.mjs:
+- The first draft had a notch every 4–5 px in the edges, which read as castle battlements. Now two torn corners and one notch per edge.
+- Trail dots merged into blobs on small maps, and with trail 5 only 3 fit. The dots are now placed backwards from the cross along a quadratic curve, 2 px apart, skipping any that would touch. The control point is at (x0+2, y0+h−2); at (x0+1, y0+h+1) the dots ran along the border.
+- Dark-green specks on the island read as noise, so they were removed.
+
+The frames return a fresh Pixels copy each time, and unfold clears the columns right of the fold. At most 11 colours over 300 random sets. FORMWERK_ONLY=treasure-map npm test was green on the second run ("sheet ok · same pixels as the reference", 26 passed). Files: .claude/proto/treasure-map.ts blob aa0f2af, treasure-map.png (baseline d178406), treasure-map.registry.diff (after quiver), treasure-map.task.md (its code block hashes to aa0f2af). Cut as #993 (role art). I pasted the code into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1364 accepted; new task #993. Plan updated.
+
+Next:
+- #993 review: blob aa0f2af, baseline d178406, registry lines after quiver compared with treasure-map.registry.diff; look at the sheet.
+- Depth 61 remaining, prototype first: pirate sprite (archer pattern; must read as a person; colour budget ≤ 40) and skull icon (full sweep and badge probe).
+- Listen to cannon-shot in the preview once merged (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 501: #991 cannon-shot accepted; ship-wheel prototyped and cut as #992)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
