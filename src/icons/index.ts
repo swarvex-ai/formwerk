@@ -75,6 +75,7 @@ import { milk } from "./objects/milk";
 import { telescopeIcon } from "./objects/telescope-icon";
 import { microscopeIcon } from "./objects/microscope-icon";
 import { umbrella } from "./objects/umbrella";
+import { target } from "./status/target";
 import { extinguisher } from "./objects/extinguisher";
 import { fishhook } from "./objects/fishhook";
 import { sprout } from "./objects/sprout";
@@ -162,6 +163,7 @@ export const ICONS: AnyIcon[] = [
   telescopeIcon,
   microscopeIcon,
   umbrella,
+  target,
   extinguisher,
   fishhook,
   sprout,
