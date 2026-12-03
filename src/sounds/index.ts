@@ -7,6 +7,7 @@ import { pop } from "./ui/pop";
 import { toggle } from "./ui/toggle";
 import { buzz } from "./ui/buzz";
 import { alert } from "./ui/alert";
+import { heartMonitor } from "./ui/heart-monitor";
 import { hit } from "./impact/hit";
 import { explosion } from "./impact/explosion";
 import { footstep } from "./movement/footstep";
@@ -142,6 +143,7 @@ export const SOUNDS: AnySound[] = [
   toggle,
   buzz,
   alert,
+  heartMonitor,
   typing,
   page,
   hit,
