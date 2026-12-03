@@ -1,3 +1,30 @@
+# Status (2026-12-03, cycle 482: #971 paint-pots accepted; Depth 58 "laboratory" opened, microscope prototyped and cut as #972)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1342 (#971 paint-pots) accepted. The patch applies on origin/main; paint-pots.ts is blob f948623 and the baseline dcba679 (the prototype I looked at); the registry lines after easel match paint-pots.registry.diff exactly; only the four allowed paths changed; pipeline green. The contributor's model cannot read images and said so; the byte-identical baseline covers it. Depth 57 now has all six tasks accepted.
+
+New milestone Depth 58 "laboratory" (estimate 6, see plan). I prototyped the `microscope` model (props; `grep -rliw microscope` finds nothing). Painted stand (horseshoe or block foot, pillar, stage with clips and slide, curved extruded arm with focus knobs), mirror in a fork or a lamp housing below the stage, and the tube as rig `focus` (slide y, 0–0.035 m × height/0.33) with a nosepiece of 1–4 objectives and a straight or 45° inclined eyepiece. Ruling: no rig for the mirror or the nosepiece — why: props allow 4 draw calls and the moving tube already takes the fourth; cost if wrong: a follow-up that merges the mirror into the tube's part. Ruling: registry after telescope, not after easel — why: the queued paint-pots diff adds lines after easel and the train uses plain git apply (I checked both diffs apply one after the other); cost if wrong: none. Looked at the scene image, side, front, back, top, below the stage, the tube raised, every preset. FORMWERK_ONLY=microscope npm test green on the second run ("microscope: ok · 4 draw calls · 4832 triangles · 0.00 % changed", 26 passed | 1 skipped). Files: .claude/proto/microscope.ts blob f571d9d, microscope.png blob de12388, microscope.registry.diff (after telescope), microscope.budget.txt, microscope.task.md (its code block hashes to f571d9d). Cut as #972. Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1342 accepted; Depth 58 opened (estimate 6); new task #972. Plan updated.
+
+Next:
+- #972 review: blob f571d9d, baseline de12388, registry lines after telescope compared with microscope.registry.diff.
+- Depth 58 remaining, prototype first: test-tube rack model, scientist sprite, beaker item sprite, bunsen-burner sound, microscope icon (id clash with the model: name it `microscope-icon`, baseline path to match).
+- Close Depth 57 once #971 merges.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 481: #970 paint-tube accepted; paint-pots model prototyped and cut as #971)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
