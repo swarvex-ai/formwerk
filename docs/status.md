@@ -1,3 +1,33 @@
+# Status (2026-12-03, cycle 492: #981 beach-ball and #980 parasol accepted; umbrella icon prototyped and cut as #982)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Reviews: 1353 (#981 beach-ball) accepted: beach-ball.ts blob e110d18, baseline d3de37b, registry lines after dartHit exactly as in beach-ball.registry.diff, four allowed paths, pipeline green. 1354 (#980 parasol, the resubmission) became checked_ok during the cycle and was accepted: blob 4f67908 ("pagoda" fixed), baseline 00c15e3, registry after marketStall line for line, pipeline green. No peer reviews on either.
+
+I prototyped the `umbrella` icon (objects; `grep -rn umbrella src` finds nothing, so no -icon suffix is needed). Domed canopy, three to five scallops or a flat edge, finial, shaft, and a hook or a straight dot grip. I dropped ribs from the first draft: at four or more scallops their spacing never clears the pen, so they never drew. The first sweep slice (stroke 2.25, edge 4) failed 36 of 504 for two reasons. A thin inside on flat or small domes split into several holes, so the dome now stands up as far as the room needs and each outer scallop is capped by the room above its crown. Specks also showed at the rim corners, so those corners are now solid dots in to where the room is clear. After that the probe gave 0 fail at stroke 2.25 for all four edges, at stroke 2 for edge 4 and at stroke 1.5 for edge 5. The contract slice {"stroke":2.25,"edge":"5"} printed "umbrella: 0 of 504 combinations fail". FORMWERK_ONLY=umbrella npm test was green on the second run ("sheet ok", "svg ok · 0.00 %", 26 passed | 1 skipped). I looked at the sheet. Files: .claude/proto/umbrella.ts blob 441f8dd, umbrella.png (baseline blob 479f77b), umbrella.registry.diff (after microscopeIcon), umbrella.task.md (its code block hashes to 441f8dd). Cut as #982 (role art) with two sweep slices. I pasted the code by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1353 and 1354 accepted; new task #982. Plan updated.
+
+Next:
+- #982 review: blob 441f8dd, baseline 479f77b, registry lines after microscopeIcon compared with umbrella.registry.diff, both slice lines.
+- Depth 59 remaining: a lifeguard/bather sprite (characters on the fisher pattern; prototype first, check the colour budget and that it reads as a person). Then close Depth 59 (estimate 6).
+- Listen to beach-ball in the preview once merged (dull pops on sand, woody on boards, bright patter on tiles).
+- Close Depth 58 once #972–#977 merge.
+- Listen to bunsen-burner in the preview once merged (yellow breath → blue roar per preset).
+- Close Depth 57 once #971 merges.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 491: #980 parasol sent back for one letter; beach-ball sound prototyped and cut as #981)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
