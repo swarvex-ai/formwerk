@@ -1,3 +1,30 @@
+# Status (2026-12-03, cycle 484: #973 test-tube-rack accepted; bunsen-burner sound prototyped and cut as #974)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1345 (#973 test-tube-rack) accepted. The patch applies on origin/main; test-tube-rack.ts is blob 01c3432 and the baseline f80ffa7 (the prototype I looked at); the registry lines after globe match test-tube-rack.registry.diff exactly; only the four allowed paths changed; pipeline green. The summary ended on terminal output instead of the checkpoints; I said so in the reason. No peer review yet.
+
+I prototyped the `bunsen-burner` sound (`grep -rliw` for bunsen, burner, blowtorch finds nothing). Ruling: an ambience loop, not an effects one-shot as the plan said — why: a burning flame is a steady sound a scene loops, like fire and bubbling; lighting it is a separate one-shot; cost if wrong: a follow-up one-shot "bunsen-light" (pop and whoosh). Air 0–1 moves from a low yellow luminous breath to a blue roar, gas sets the jet hiss and size, flutter swells the flame. Checked each preset by band energy (new tool .claude/tools/bands.mjs: power share per octave band after makeSound): safety-flame most energy below 300 Hz, blue-flame even 100–1200 Hz, roaring peak 600–1200 Hz; the first draft had the hiss on top in every preset (centroid 5 kHz everywhere), so I lowered it and changed the roar from a band-pass to a low-pass. Looked at the spectrogram. FORMWERK_ONLY=bunsen-burner npm test green on the second run ("bunsen-burner: 8 s loop · peak -1 dBFS · rms -15.4 dBFS · end -3.4 dB below the loudest 50 ms", "spectrogram ok · 0.00 % changed"). Files: .claude/proto/bunsen-burner.ts blob 4ab4b65, bunsen-burner.png (baseline blob 3b43f66), bunsen-burner.registry.diff (after fire), bunsen-burner.task.md (its code block hashes to 4ab4b65). Cut as #974. Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1345 accepted; new task #974. Plan updated.
+
+Next:
+- #974 review: blob 4ab4b65, baseline 3b43f66, registry lines after fire compared with bunsen-burner.registry.diff. Listen to it in the preview once merged.
+- Depth 58 remaining, prototype first: scientist sprite, beaker item sprite (potion exists: make it lab glass, straight with a scale and a lip), microscope icon (id clash with the model: name it `microscope-icon`, baseline path to match).
+- Close Depth 57 once #971 merges.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 483: #972 microscope accepted; test-tube-rack prototyped and cut as #973)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
