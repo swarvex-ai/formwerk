@@ -1,3 +1,31 @@
+# Status (2026-12-03, cycle 486: #975 beaker accepted; scientist sprite prototyped and cut as #976)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1347 (#975 beaker) accepted. The patch applies on main; beaker.ts is blob 9e5867b and the baseline 642ded0 (the prototype I looked at); the registry lines after potion match beaker.registry.diff exactly; only the four allowed paths changed; pipeline green. The summary answered the checkpoints in order (no git in the sandbox; hashed by hand, correctly). No peer review yet.
+
+I prototyped the `scientist` character sprite on the teacher pattern (`grep -rliw scientist src` finds nothing). Long coat over the knees, open over a dark shirt with a breast pocket; goggles on the forehead, worn or none; a flask or a clipboard. The work animation lifts the flask to eye height and swirls it, or holds the clipboard at the chest while the free hand writes. First draft put the side-view flask over the face and the clipboard read as a ring; moved the flask two pixels forward and enlarged the board to 5 × 6. Shoes are trousers.deep, so no own ramp: colmax 36 over 300 random sets (limit 40). Looked at the sheet enlarged and frames of every preset plus stout. FORMWERK_ONLY=scientist npm test green on the second run ("scientist: sheet ok · same pixels as the reference", 26 passed | 1 skipped); after a text-only fix (describe 5 × 6, a comment) rerun green with the same baseline. Files: .claude/proto/scientist.ts blob 7e415a5, scientist.png (baseline blob 5288a7b), scientist.registry.diff (after teacher), scientist.task.md (its code block hashes to 7e415a5). Cut as #976. Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1347 accepted; new task #976. Plan updated.
+
+Next:
+- #976 review: blob 7e415a5, baseline 5288a7b, registry lines after teacher compared with scientist.registry.diff.
+- Depth 58 remaining, prototype first: microscope icon (id clash with the model: name it `microscope-icon`, baseline path to match; sweep 0 before cutting). Then close Depth 58 once its tasks merge.
+- Listen to bunsen-burner in the preview once merged (yellow breath → blue roar per preset).
+- Close Depth 57 once #971 merges.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 485: #974 bunsen-burner accepted; beaker sprite prototyped and cut as #975)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
