@@ -1,3 +1,31 @@
+# Status (2026-12-03, cycle 497: #986 bow-rack accepted; target icon prototyped and cut as #987)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1359 (#986 bow-rack) accepted. The patch's index lines give bow-rack.ts blob b8e5133 and baseline 8fc7ef0, both identical to the prototype. The registry lines after archeryTarget are identical to bow-rack.registry.diff, the patch applies to main, only the four allowed paths changed, the pipeline is green (4 draw calls, 6084 triangles) and there were no peer reviews.
+
+I prototyped the `target` icon (status; `grep '"target"'` finds only the model archery-target). It has a rim, rings 1–3 that are clamped to what stays apart, a bullseye, and an optional arrow from the top right with solid swallow-tail feathers. With the arrow, the target is 0.9 × size at the bottom left, and a gap runs along the shaft. Two fixes came from the probe. First, the shaft has to end at the feathers' notch: ending at the front tip left a thin neck. Second, in filled style the black band inside the innermost ring was eaten by the gap's end, so the innermost ring sits further out with the arrow, and further still with sharp corners. I wrote .claude/tools/icon-parts.mjs, which lists the ink parts before and after thinning, to find that. The default rings value was 3 and changed nothing at stroke 2 (the test "own parameters change the drawing" failed), so rings is now 1–3 with default 2. Results: full vitest sweep 0 of 3024 (25 s), badge probe 0 of 7056, and FORMWERK_ONLY=target npm test green on the second run. I looked at the sheet. Files: .claude/proto/target.ts blob b083a89, target.png (baseline bc73bd7), target.registry.diff (after umbrella), target.task.md (its code block hashes to b083a89). Cut as #987 (role art).
+
+Done this cycle:
+- 1359 accepted; new task #987. Plan updated.
+
+Next:
+- #987 review: blob b083a89, baseline bc73bd7, registry lines after umbrella compared with target.registry.diff.
+- Depth 60 remaining, prototype first: archer sprite (fisher pattern; must read as a person; colour budget). The arrow-hit sound overlaps dart-hit, so cut it only if it is clearly distinct (straw boss, a long low shaft quiver); otherwise drop it from the plan with a reason. Then close Depth 60 once #984–#987 merge, and plan Depth 61.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 496: #985 quiver accepted; bow-rack model prototyped and cut as #986)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
