@@ -143,6 +143,7 @@ import { boots } from "./props/boots";
 import { dartboard } from "./props/dartboard";
 import { archeryTarget } from "./props/archery-target";
 import { bowRack } from "./props/bow-rack";
+import { cannon } from "./props/cannon";
 import { cask } from "./props/cask";
 
 export const ASSETS: AnyAsset[] = [
@@ -288,6 +289,7 @@ export const ASSETS: AnyAsset[] = [
   dartboard,
   archeryTarget,
   bowRack,
+  cannon,
   cask,
 ];
 export const assetById = (id: string) => ASSETS.find((a) => a.id === id);
