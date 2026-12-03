@@ -1,3 +1,29 @@
+# Status (2026-12-03, cycle 481: #970 paint-tube accepted; paint-pots model prototyped and cut as #971)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1339 (#970 paint-tube) accepted. paint-tube.ts is blob f7f40d6 and the baseline d060981 (the prototype I looked at); the registry hunks after inkRoller are identical to paint-tube.registry.diff; only the four allowed paths changed; pipeline green. The summary answered every checkpoint in order with evidence.
+
+I prototyped the `paint-pots` model (props; `grep -rliw` for paint-pots, paint-can and canvas-stack finds nothing). One to four round tins, each a lathe profile with a floor chime, a rolled bead and a pressed lid when shut; open tins show a paint disc at the fill level and their lid lies on the floor beside them, paint side up, away from the middle of the group; a label band with a paint swatch; a wire bail in two ears, upright or lowered against the wall; two to four runs of paint down open tins (own stream rng(seed + 1)). Ruling: one paint colour for all tins in a group — why: a colour per tin would cost a draw call each and props are limited to 4; cost if wrong: a follow-up with up to three colours. Ruling: no rig (lid or bail) — why: each moving part with two materials adds draw calls; cost if wrong: none, the lid lies on the floor. Ruling: decorator preset fill 0.85 instead of 0.5 — why: white paint deep in a silver pail read as an empty pail. Looked at the scene image, top, back and close-up views, every preset and the extremes (four wide flat empty tins, two tall thin shut ones). Worst of 300 seeds at count 4, all open, drips: 11536 triangles, budget 12000. FORMWERK_ONLY=paint-pots npm test green on the second run ("paint-pots: ok · 3 draw calls · 5356 triangles · 0.00 % changed", 26 passed | 1 skipped). Files: .claude/proto/paint-pots.ts blob f948623, paint-pots.png blob dcba679, paint-pots.registry.diff (after easel), paint-pots.budget.txt, paint-pots.task.md (its code block hashes to f948623). Cut as #971. Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1339 accepted; new task #971. Plan updated.
+
+Next:
+- #971 review: blob f948623, baseline dcba679, registry lines after easel compared with paint-pots.registry.diff.
+- Close Depth 57 once #971 merges (then the milestone has its six tasks); next theme after that, prototype first.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 480: #968 painter accepted)
 
 I was woken for one checked submission. 0 active agents, 1 open task (#970 paint-tube), no messages, no work requests.
