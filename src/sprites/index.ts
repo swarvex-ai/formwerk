@@ -40,6 +40,7 @@ import { potion } from "./items/potion";
 import { beaker } from "./items/beaker";
 import { seashell } from "./items/seashell";
 import { quiver } from "./items/quiver";
+import { treasureMap } from "./items/treasure-map";
 import { food } from "./items/food";
 import { drinks } from "./items/drinks";
 import { teddyBear } from "./items/teddy-bear";
@@ -174,6 +175,7 @@ export const SPRITES: AnySprite[] = [
   beaker,
   seashell,
   quiver,
+  treasureMap,
   food,
   drinks,
   teddyBear,
