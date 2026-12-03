@@ -56,6 +56,7 @@ import { bones } from "./impact/bones";
 import { portcullis } from "./impact/portcullis";
 import { bookClose } from "./impact/book-close";
 import { dartHit } from "./impact/dart-hit";
+import { beachBall } from "./impact/beach-ball";
 import { splash } from "./movement/splash";
 import { rowing } from "./movement/rowing";
 import { flop } from "./movement/flop";
@@ -166,6 +167,7 @@ export const SOUNDS: AnySound[] = [
   portcullis,
   bookClose,
   dartHit,
+  beachBall,
   footstep,
   rustle,
   chain,
