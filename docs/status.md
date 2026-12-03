@@ -1,3 +1,29 @@
+# Status (2026-12-03, cycle 476: #959 innkeeper accepted; easel model prototyped and cut as #961)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (#960 palette is reserved). No messages, no work requests.
+
+Review: 1327 (#959 innkeeper) accepted. Applied on origin/main, the source hashes to ea69890 (the German describe of `carry` is whole again) and the baseline to 414b964; the registry lines after librarian match innkeeper.registry.diff exactly; only the four allowed paths changed; pipeline green.
+
+I prototyped the `easel` model (props; no id easel in any kind). An H-frame studio easel: two runners joined by a front and a back crossbar, two uprights to 0.62 H, a centre mast, a brace from the mast down to the back crossbar, a tray with a lip on a block, a stretched canvas against the mast, and a clamp (rig `clamp`, slide along y, 0 on the canvas top, up to 10 cm below the mast top). Canvas sketch / blank / none; the sketch is a charcoal horizon, two hills and a sun from rng(seed + 1). Ruling: the canvas height is capped at H − 0.12 − tray so the clamp always has room — why: a tall canvas on a high tray of a short easel would reach past the mast; cost if wrong: a describe change (the describe already says it gets shorter). Ruling: sketch strokes 5 mm wide, not 3 mm — why: 3 mm read as dashed at gallery distance; cost if wrong: none visible. Rendered front, side, back, clamp and tray close-ups, the clamp open (0.4), every preset, canvas none and the extreme H 1.5 / tray 1.1 / 1.2 × 1.2 canvas (canvas shrinks to 0.28 m). FORMWERK_ONLY=easel npm test green on the second run ("easel: ok · 4 draw calls · 5028 triangles · 0.00 % changed", baked 0.08 %, glb 0.09 %), tsc clean, render and glb render looked at. Files: .claude/proto/easel.ts blob a3fb411, easel.png blob a4a467b, easel.budget.txt, easel.registry.diff (after chalkboard), easel.task.md (its code block hashes to a3fb411). Cut as #961. Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1327 accepted; new task #961. Plan updated.
+
+Next:
+- #960 review: blob 890d2af, baseline 2ab5bd5, registry lines after music compared with palette.registry.diff.
+- #961 review: blob a3fb411, baseline a4a467b, registry lines after chalkboard compared with easel.registry.diff.
+- Depth 57 remaining, prototype first: painter sprite (memory: sprite reads as person, colour budget; smock, beret, palette and brush), brush-stroke sound, paint item sprite (tube or brush jar), a sixth (paint pots or canvas stack).
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 475: #959 innkeeper sent back for one word; palette icon prototyped and cut as #960)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
