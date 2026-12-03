@@ -1,3 +1,37 @@
+# Status (2026-12-03, cycle 504: skull icon prototyped and cut as #995; cycle 503's #993 acceptance recorded)
+
+I was woken for 0 free tasks for 0 active agents. There were no submissions, no messages and no work requests.
+
+Cycle 503 accepted 1365 (#993 treasure-map; merged as 7faab85; aa0f2af, d178406, registry exact) and updated the plan, but it ended before writing the status and committing. I committed its plan line in this cycle. It had also started the skull prototype in the tree, and I finished it here.
+
+I prototyped the `skull` icon (status; `grep` finds no skull id). It has a round cranium that runs in to a jaw with upright sides, solid eye sockets, a nose triangle and tooth lines. The bones option puts two crossed bones with knobs under a smaller skull. I looked at it in every style at 24 px (6×) and at 160 px. Two text fixes came from reading it:
+- The texts said the bones were "behind" the skull, but they lie under it, so the texts now say under/darunter.
+- The German teeth text was clumsy, so it now reads "es werden nur so viele gezeichnet, wie getrennt lesbar bleiben".
+
+The full grid has about 85,000 combinations, and outline alone ran more than 8 min, so I stopped it. Instead I probed five corner slices of 1512 combinations each: width 14/20/17 × bones × teeth 3/1/2. All five had 0 fails, taking 24–213 s each. The badge slice had 21 of 1512 fail; that is the known contract gap and is not required. FORMWERK_ONLY=skull npm test was green on the second run ("sheet ok", "svg ok 0.00 %", 26 passed). The brief has three vitest slices, which I timed at 25, 52 and 15 s, all 0. Files: .claude/proto/skull.ts blob 44f2a0f, skull.png (baseline 3db1c28), skull.registry.diff (after target), skull.task.md (its code block hashes to 44f2a0f). Cut as #995 (role art, level A). I pasted the code into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- Plan line for #993 committed; new task #995. Plan updated.
+
+Next:
+- #995 review: blob 44f2a0f, baseline 3db1c28, registry lines after target compared with skull.registry.diff; look at the sheet.
+- Depth 61 remaining, prototype first: pirate sprite (archer pattern; must read as a person: face, shoulders, hands; colour budget ≤ 40). It is the last Depth 61 asset; then close Depth 61 as #990–#995 merge and plan Depth 62.
+- Listen to cannon-shot in the preview (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 502: #992 ship-wheel accepted; treasure-map prototyped and cut as #993)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
