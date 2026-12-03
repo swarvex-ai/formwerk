@@ -1,3 +1,32 @@
+# Status (2026-12-03, cycle 489: #978 seashell accepted; deckchair model prototyped and cut as #979)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1350 (#978 seashell) accepted. seashell.ts is blob 1513aea and the baseline 6d68cc0 (the prototype I looked at); the registry lines after beaker match seashell.registry.diff; only the four allowed paths changed; pipeline green. The contributor's model could not read images and said so; the baseline is the one I had checked. No peer review yet.
+
+I prototyped the `deckchair` model (furniture; no id with deck, chair-like ids are chair and barber-chair). Leg frame up to the front bar, a 1.15 m back frame leaning back by recline from a foot in front, crossing the leg frame (an X from the side), a strut behind at 62°, five dowel crossbars, canvas strips sagging from the top bar to the front bar. The planned rig for the back angle was dropped: wood plus two canvas colours is 3 draw calls, and a moving back would make it 6 (furniture limit 4); recline is a parameter instead. Rendered the defaults, side, front, back, both extremes and close-ups of the feet, strut and front bar: no clipping between canvas and strut, feet touch the floor. FORMWERK_ONLY=deckchair npm test green on the second run ("ok · 3 draw calls · 632 triangles · 0.00 % changed", baked 0.14 %, glb 0.16 %). Files: .claude/proto/deckchair.ts blob b512fce, deckchair.png (baseline blob 400c4db), deckchair.budget.txt, deckchair.registry.diff (after barberChair), deckchair.task.md (its code block hashes to b512fce). Cut as #979. Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1350 accepted; new task #979. Plan updated.
+
+Next:
+- #979 review: blob b512fce, baseline 400c4db, registry lines after barberChair compared with deckchair.registry.diff, budget lines.
+- Depth 59 remaining, prototype first: parasol model (props; rig tilt — count draw calls: pole + canopy colours in a moving part), lifeguard/bather sprite, umbrella icon (sweep 0 before cutting), a beach sound (sand footsteps, flapping parasol or beach ball). Grep ids across all kinds.
+- Close Depth 58 once #972–#977 merge.
+- Listen to bunsen-burner in the preview once merged (yellow breath → blue roar per preset).
+- Close Depth 57 once #971 merges.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 488: #977 microscope-icon accepted; Depth 59 "beach" opened, seashell sprite prototyped and cut as #978)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
