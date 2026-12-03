@@ -98,6 +98,7 @@ import { chalkboard } from "./props/chalkboard";
 import { easel } from "./props/easel";
 import { paintPots } from "./props/paint-pots";
 import { globe } from "./props/globe";
+import { testTubeRack } from "./props/test-tube-rack";
 import { ladder } from "./props/ladder";
 import { peel } from "./props/peel";
 import { dryingRack } from "./props/drying-rack";
@@ -238,6 +239,7 @@ export const ASSETS: AnyAsset[] = [
   easel,
   paintPots,
   globe,
+  testTubeRack,
   ladder,
   peel,
   dryingRack,
