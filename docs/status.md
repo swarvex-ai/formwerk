@@ -1,3 +1,34 @@
+# Status (2026-12-03, cycle 495: #984 archery-target accepted; quiver sprite prototyped and cut as #985)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1357 (#984 archery-target) accepted. I applied the patch to the tree: archery-target.ts blob af30b9a, baseline d7a90a6, registry lines after dartboard identical to archery-target.registry.diff, four allowed paths, pipeline green (4 draw calls, 4392 triangles, baked and glb 0.07 %). No peer reviews.
+
+I prototyped the `quiver` item sprite (items; `grep -rn 'id: "quiver"' src` finds nothing). It took three drafts, judged at 14× with frame-grid.mjs. Draft 1 had parallel shafts in adjacent columns, which merged into a tan block. Draft 2 fanned them out, but the shafts still merged and the dark nocks vanished into the outline. Draft 3 dropped the nocks, made the lower shafts dark so they read as the quiver's opening, and gave each arrow two rows of feathers that fan out to 2 px apart. Length is now 5–8 (it was 6–9) so that arrows have room above the rim. Arrows go from 1 to 5. The strap is a light-brown arc, because a dark one merged with the outline. Comments only were changed after the test run (blob 0b5a5f7; the baseline cannot change). At most 22 colours over 300 random sets (colmax). FORMWERK_ONLY=quiver npm test was green on the second run ("sheet ok · same pixels as the reference", 26 passed | 1 skipped). I looked at the sheet enlarged: the draw frames raise the middle tuft. Files: .claude/proto/quiver.ts blob 0b5a5f7, quiver.png (baseline blob 7370306), quiver.registry.diff (after seashell), quiver.task.md (its code block hashes to 0b5a5f7). Cut as #985 (role art). I pasted the code by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1357 accepted; new task #985. Plan updated.
+
+Next:
+- #985 review: blob 0b5a5f7, baseline 7370306, registry lines after seashell compared with quiver.registry.diff.
+- Depth 60 remaining, prototype first: target icon (sweep 0 before cutting; grep `target` across kinds), archer sprite (fisher pattern; reads as a person, colour budget), bow-rack model. The arrow-hit sound overlaps dart-hit, whose description already covers "arrows that stick in wood". Only cut it if it is clearly distinct: straw boss, a long, low shaft quiver. Otherwise drop it from the plan with a reason.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged (dull pops on sand, woody on boards, bright patter on tiles).
+- Close Depth 58 once #972–#977 merge.
+- Listen to bunsen-burner in the preview once merged (yellow breath → blue roar per preset).
+- Close Depth 57 once #971 merges.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 494: #983 lifeguard accepted; Depth 60 archery planned, archery-target prototyped and cut as #984)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
