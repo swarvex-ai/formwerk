@@ -1,3 +1,37 @@
+# Status (2026-12-03, cycle 501: #991 cannon-shot accepted; ship-wheel prototyped and cut as #992)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: 1363 (#991 cannon-shot) accepted. I applied the patch to the tree: cannon-shot.ts is blob caea311 and the baseline is b66e35e, both identical to the prototype. The registry lines after beachBall are identical to cannon-shot.registry.diff, only the four allowed paths changed, and the pipeline is green (2.35 s, rms −22.6 dBFS, 0.00 % changed). There were no peer reviews. The summary answered every checkpoint in order and described the spectrogram, so the reason holds it up as an example.
+
+I prototyped the `ship-wheel` model (props; `grep` finds no ship-wheel or helm id). It has 4 draw calls: static wood and metal, plus moving wood and metal. The wheel has a rim with a thin metal inlay, turned spokes that run out as handles with two swells, and a hub with a cap. The stand is a pedestal, a drum between two standards on floor sills, or a double wheel (the drum with a second wheel behind). The drum turns with the wheel, and the hub height clamps so the handles stay 12 cm off the floor. I rendered the defaults, side, back, every preset, the extremes, a hub close-up and a 30° pose with 6 spokes. Two fixes came from looking:
+- Rim and spokes were too thin for a helm, so they now scale ×1.3 (rs 0.021·s, rim 0.065·s).
+- The brass band covered most of the rim's face, so it is now a thin inlay (0.38–0.62 of the rim width).
+
+FORMWERK_ONLY=ship-wheel npm test was green on the second run ("ok · 4 draw calls · 6264 triangles", baked 0.23 %, glb 0.27 %). The heaviest case is 10432 of 12000. Files: .claude/proto/ship-wheel.ts blob 3a08904, ship-wheel.png (baseline fdfa852), ship-wheel.registry.diff (after cannon), ship-wheel.task.md (its code block hashes to 3a08904), ship-wheel.budget.txt. Cut as #992 (role art). I pasted the code into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1363 accepted; new task #992. Plan updated.
+
+Next:
+- #992 review: blob 3a08904, baseline fdfa852, registry lines after cannon compared with ship-wheel.registry.diff.
+- Depth 61 remaining, prototype first: pirate sprite (archer pattern; must read as a person; colour budget ≤ 40), treasure-map item sprite (16 × 16; judge at 14× with frame-grid.mjs), skull icon (full sweep and badge probe).
+- Listen to cannon-shot in the preview once merged (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 500: #990 cannon accepted; cannon-shot sound prototyped and cut as #991)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
