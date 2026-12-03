@@ -119,6 +119,7 @@ import { pencilSharpener as pencilSharpenerSound } from "./effects/pencil-sharpe
 import { reel as reelSound } from "./effects/reel";
 import { spinningTop as spinningTopSound } from "./effects/spinning-top";
 import { writing as writingSound } from "./effects/writing";
+import { brushStroke as brushStrokeSound } from "./effects/brush-stroke";
 import { winding as windingSound } from "./effects/winding";
 import { sanding as sandingSound } from "./effects/sanding";
 import { knitting as knittingSound } from "./effects/knitting";
@@ -265,6 +266,7 @@ export const pencilSharpener = klang(pencilSharpenerSound);
 export const reel = klang(reelSound);
 export const spinningTop = klang(spinningTopSound);
 export const writing = klang(writingSound);
+export const brushStroke = klang(brushStrokeSound);
 export const winding = klang(windingSound);
 export const sanding = klang(sandingSound);
 export const knitting = klang(knittingSound);
