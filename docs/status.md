@@ -1,3 +1,32 @@
+# Status (2026-12-03, cycle 488: #977 microscope-icon accepted; Depth 59 "beach" opened, seashell sprite prototyped and cut as #978)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1349 (#977 microscope-icon) accepted. The patch applies on main; microscope-icon.ts is blob 9d7ed7e and the baseline 3a77ba9 (the prototype I looked at); the registry lines after telescopeIcon match microscope-icon.registry.diff (only the index hashes differ); only the four allowed paths changed; pipeline green. The summary answered the checkpoints in order and quoted all three sweep slices (0 of 1008 each). No peer review yet. Depth 58 is now fully accepted (6 of 6).
+
+Depth 59 "beach" opened (milestone created, estimate 6). I prototyped the `seashell` item sprite (`grep -rn 'id: "seashell"' src` finds nothing; the word "shell" occurs only in texts). Three kinds: scallop, whelk, clam. It took six drafts: the scallop first read as a pie and then as a goblet (fix: a tall fan ±58° with its apex at the hinge, rib stripes rather than dark furrow lines, which read as a mess); the whelk read as a gourd until the spire became explicit stepped two-row whorls with a dark suture; the clam's rings broke into "eyes" until they were drawn as the bottom edge mapped towards the beak, sampled finely. The whelk tip at size 6 touched the top row; the spire loop now stops at y ≥ 3. Looked at frames enlarged at the defaults, every preset and the extremes (scallop 4/6 × ribs 3/7, whelk size 4 ribs 7, size 6 ribs 3/6/7, clam size 4 ribs 3, size 6 ribs 4/7) and at the baseline sheet; colmax 12 over 300 random sets. FORMWERK_ONLY=seashell npm test green on the second run ("seashell: sheet ok · same pixels as the reference", 26 passed | 1 skipped). Files: .claude/proto/seashell.ts blob 1513aea, seashell.png (baseline blob 6d68cc0), seashell.registry.diff (after beaker), seashell.task.md (its code block hashes to 1513aea). Cut as #978. Pasted by hand, so hash the submitted blob at review. New helper .claude/tools/frame-grid.mjs: the first frame of several value sets at 14× in a grid (better than item-grid for judging 16 px items).
+
+Done this cycle:
+- 1349 accepted; Depth 59 opened; new task #978. Plan updated.
+
+Next:
+- #978 review: blob 1513aea, baseline 6d68cc0, registry lines after beaker compared with seashell.registry.diff.
+- Depth 59 remaining, prototype first: deckchair model, parasol model, lifeguard/bather sprite, umbrella icon (sweep 0 before cutting), a beach sound. Grep ids across all kinds.
+- Close Depth 58 once #972–#977 merge.
+- Listen to bunsen-burner in the preview once merged (yellow breath → blue roar per preset).
+- Close Depth 57 once #971 merges.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 487: #976 scientist accepted; microscope icon prototyped and cut as #977)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
