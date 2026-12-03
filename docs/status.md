@@ -1,3 +1,30 @@
+# Status (2026-12-03, cycle 478: #961 easel accepted; painter sprite prototyped and cut as #968)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (#967 brush-stroke is reserved). No messages, no work requests.
+
+Review: 1332 (#961 easel) accepted. The patch applies on origin/main, easel.ts is blob a3fb411 and the baseline a4a467b (the prototype); the registry lines sit after chalkboard; only the four allowed paths changed; pipeline green (4 draw calls, 5028 triangles, baked 0.08 %, glb 0.09 %).
+
+I prototyped the `painter` sprite (characters; `grep -rliw painter src` finds only a text in ladder.ts). Built on the innkeeper: a long smock flaring to the knees with paint spots, a neckerchief, a slanted beret, a palette with three dabs in his left hand and a brush in his right; hair short / long / bald, goatee / full / none, carry palette / brush / none; work dabs with the brush (side: palette at the waist, brush forward; back: brush above the right shoulder). Ruling: the third dab and spot take `muetze.light` instead of a fixed yellow — why: with yellow the worst of 1000 random colour sets reached exactly 40, now 39 (same margin as the innkeeper); cost if wrong: one less distinct paint colour. Ruling: side work lowered by one pixel and the back-view arm drawn as one raised sleeve — why: the first draft put the brush at mouth level and the back hand floated off the shoulder; cost if wrong: none. Looked at every direction and animation enlarged for the defaults, all presets, stout/short/no hat/brush and bald/goatee/none. FORMWERK_ONLY=painter npm test green on the second run ("painter: sheet ok · same pixels as the reference", 26 passed | 1 skipped). Files: .claude/proto/painter.ts blob 3fea898, painter.png blob 628c33d, painter.registry.diff (after innkeeper), painter.task.md (its code block hashes to 3fea898). Cut as #968. Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1332 accepted; new task #968. Plan updated.
+
+Next:
+- #967 review: blob e308784, baseline 8a8e2f8, registry lines after writing compared with brush-stroke.registry.diff.
+- #968 review: blob 3fea898, baseline 628c33d, registry lines after innkeeper compared with painter.registry.diff.
+- Depth 57 remaining, prototype first: paint item sprite (tube or brush jar), a sixth (paint pots or canvas stack). Then close Depth 57 once all merge.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 477: #960 palette accepted; brush-stroke sound prototyped and cut as #967)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
