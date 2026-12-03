@@ -1,3 +1,35 @@
+# Status (2026-12-03, cycle 493: #982 umbrella accepted; lifeguard sprite prototyped and cut as #983)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1355 (#982 umbrella) accepted. I applied the patch to the tree: umbrella.ts blob 441f8dd, baseline 479f77b, the four registry lines after microscopeIcon identical to umbrella.registry.diff, four allowed paths, pipeline green, both sweep slices quoted at 0 of 504. No peer reviews.
+
+I prototyped the `lifeguard` sprite (characters, on the fisher pattern; `grep -rn "lifeguard\|bather" src` finds nothing). Barefoot, vest / swimsuit / bare chest, sun hat / peaked cap / hair, whistle on a cord, a red rescue tube / life ring / nothing; work blows the whistle and waves the free arm. Two fixes from looking: from the side the waving arm crossed the face, so it is drawn before the head now and the hand shows in front of the brim; the tube was 9 px and touched the bottom row in idle frame 1 (ring test), now 8. All 54 choice combinations keep the outer ring free (/tmp ring probe over build()), at most 34 colours over 300 random sets (colmax). FORMWERK_ONLY=lifeguard npm test green on the second run ("sheet ok · same pixels as the reference", 26 passed | 1 skipped). German labels use "Trägerhemd" and "Hemdfarbe" rather than "Hemdchen". Files: .claude/proto/lifeguard.ts blob cb7250f, lifeguard.png (baseline blob dd32734), lifeguard.registry.diff (after fisher), lifeguard.task.md (its code block hashes to cb7250f), .claude/tools/lifeguard-draw.mjs (cases × cells at 7×). Cut as #983 (role art). Pasted by hand, so hash the submitted blob at review.
+
+With #983 every planned Depth 59 piece has a task (seashell, deckchair, parasol, beach-ball, umbrella, lifeguard).
+
+Done this cycle:
+- 1355 accepted; new task #983. Plan updated.
+
+Next:
+- #983 review: blob cb7250f, baseline dd32734, registry lines after fisher compared with lifeguard.registry.diff. Then close Depth 59 (estimate 6) once it merges.
+- Plan the next depth (Depth 60): pick a theme, grep ids across kinds, prototype first; keep tasks ahead of agents.
+- Listen to beach-ball in the preview once merged (dull pops on sand, woody on boards, bright patter on tiles).
+- Close Depth 58 once #972–#977 merge.
+- Listen to bunsen-burner in the preview once merged (yellow breath → blue roar per preset).
+- Close Depth 57 once #971 merges.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 492: #981 beach-ball and #980 parasol accepted; umbrella icon prototyped and cut as #982)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
@@ -27,7 +59,6 @@ Next:
 
 
 
-Earlier
 # Status (2026-12-03, cycle 491: #980 parasol sent back for one letter; beach-ball sound prototyped and cut as #981)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
