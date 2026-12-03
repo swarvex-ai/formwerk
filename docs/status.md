@@ -1,3 +1,42 @@
+# Status (2026-12-03, cycle 507: #997 heart-monitor accepted; bandage sprite prototyped and cut as #998)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages, work requests or preview feedback.
+
+Review: 1368 (#997 heart-monitor) accepted. The patch's heart-monitor.ts is blob ccb3cab and the baseline is 3941445, both identical to the prototype. The four registry lines after alert are identical to heart-monitor.registry.diff, index hashes included. Only the four allowed paths changed, and the pipeline is green (25 passed, "spectrogram ok · 0.00 % changed"). There were no peer reviews.
+
+I prototyped the `bandage` item sprite (16 × 16, idle only; `grep` finds no bandage id). The plaster slants across the frame with a cream wound pad and air holes. The gauze roll lies on its side, with its round face to the front left, its body behind and its end unwound to the right. Fixes that came from looking at 14×:
+- The first roll stood upright and read as a box or barrel, so it now lies on its side with a round face.
+- The air holes never showed: `(t - s) % 4` is always odd on that row, and JS modulo is negative for the lower half. They are now placed from the pad outwards, symmetrically.
+- At pad 4 on a short plaster the pad swallowed the sticky ends, so it is clamped to leave 2 px each side.
+- A dark layer ring at width 7 merged with the rim, so the ring is in the base tone.
+- The texts still said "upright roll", so they now describe the lying roll and what length and width mean for it.
+
+Checks: all 1600 style/length/width/pad/tail/holes combinations draw only inside 1..14 (probe on build output); at most 9 colours. FORMWERK_ONLY=bandage npm test was green on the second and third runs ("sheet ok", 26 passed). Files: .claude/proto/bandage.ts blob a6edda3, bandage.png (baseline 83fe207), bandage.registry.diff (after treasureMap), bandage.task.md (its code block hashes to a6edda3). Cut as #998 (role art, level A). I pasted the code into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1368 accepted; new task #998. Plan updated.
+
+Next:
+- #998 review: blob a6edda3, baseline 83fe207, registry lines after treasureMap compared with bandage.registry.diff; look at the sheet enlarged.
+- Depth 62 remaining, prototype first: examination-couch, medicine-cabinet (rig door; ≤ 4 draw calls incl. the moving part), doctor sprite (archer pattern; must read as a person; ≤ 40 colours), stethoscope icon (sweep slices; acute joints and attached-drop memories).
+- Listen to heart-monitor in the preview once merged (flatline and old-ward presets).
+- Close Depth 61 once #990–#993, #995 and #996 merge.
+- Listen to cannon-shot in the preview (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 506: #996 pirate accepted, Depth 61 all accepted; Depth 62 "clinic" planned, heart-monitor cut as #997)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages, work requests or preview feedback; the open findings are the old ones.
