@@ -1,3 +1,42 @@
+# Status (2026-12-03, cycle 498: #987 target accepted; archer sprite prototyped and cut as #989; arrow-hit dropped)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: 1360 (#987 target) accepted. I applied the patch to the tree. target.ts is blob b083a89 and the baseline is bc73bd7, both identical to the prototype. The registry lines after umbrella are identical to target.registry.diff, only the four allowed paths changed, and the pipeline is green ("sheet ok", "svg ok", 26 passed). There were no peer reviews. The summary was build output, and the reason notes checkpoint 1.
+
+I prototyped the `archer` sprite (characters; `grep '"archer"'` finds nothing) on the lifeguard pattern. It has a hood, felt hat or bare head, a longbow or recurve, and a quiver on the back or none. The work animation is side-on: the bow arm is out at shoulder height and the string is drawn to the jaw, then loosed. Four fixes came from looking:
+- The side idle string ran through the body, so the bow is now an edge-on stave.
+- The draw arm vanished into the face, so the arrow now sits at row 15 under the chin.
+- The quiver shafts merged into a tan block, so there are now two arrows 2 px apart with short shafts.
+- The arms merged with the tunic, so the sleeve ramp is darker.
+
+Colours were 42 at the defaults and 49 over random sets, above the limit of 40. The outline makes a shade for every thin edge part. I dropped the bow colour parameter (the bow takes the leather colour), reused existing colours for the arrowhead and the buckle, flattened the hair to one tone and took the deep shade out of the sleeve and hose ramps. The result is at most 34 over 300 random sets. The felt-hat feather touched row 0 in the walk frames that lift the body, so it now starts one row lower. A raw-frame probe over all 24 choice combinations finds 0 ring pixels (/tmp/ring.mjs pattern: call `sprite.build(values)` directly, because makeSheet adds the outline in the ring). FORMWERK_ONLY=archer npm test was green on the second run. I looked at the sheet enlarged. Files: .claude/proto/archer.ts blob cb1d046, archer.png (baseline 259a619), archer.registry.diff (after lifeguard), archer.task.md (its code block hashes to cb1d046).
+
+Mistake: my first create_task call went out with a placeholder description, as #988. I closed it at once with a reason, and the real task is #989.
+
+Ruling: arrow-hit sound dropped. dart-hit already covers arrows sticking in wood, and a straw-boss variant would differ too little to earn its own id. Cost if wrong: one sound task later. Depth 60 estimate 6 → 5.
+
+Done this cycle:
+- 1360 accepted; new task #989 (#988 closed). Plan and the Depth 60 estimate updated.
+
+Next:
+- #989 review: blob cb1d046, baseline 259a619, registry lines after lifeguard compared with archer.registry.diff.
+- Plan Depth 61 now: only #989 is free. Pick a theme with a model, an item sprite, an icon, a sound and a character, grep each id, and prototype first.
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 497: #986 bow-rack accepted; target icon prototyped and cut as #987)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
