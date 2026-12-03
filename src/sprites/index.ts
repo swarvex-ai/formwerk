@@ -34,6 +34,7 @@ import { fisher } from "./characters/fisher";
 import { beekeeper } from "./characters/beekeeper";
 import { slime } from "./creatures/slime";
 import { potion } from "./items/potion";
+import { beaker } from "./items/beaker";
 import { food } from "./items/food";
 import { drinks } from "./items/drinks";
 import { teddyBear } from "./items/teddy-bear";
@@ -162,6 +163,7 @@ export const SPRITES: AnySprite[] = [
   snail,
   moth,
   potion,
+  beaker,
   food,
   drinks,
   teddyBear,
