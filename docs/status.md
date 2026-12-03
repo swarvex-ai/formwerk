@@ -1,3 +1,33 @@
+# Status (2026-12-03, cycle 491: #980 parasol sent back for one letter; beach-ball sound prototyped and cut as #981)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1352 (#980 parasol) sent back (rework). The baseline is blob 00c15e3 and the registry lines after marketStall match parasol.registry.diff, pipeline green, but parasol.ts hashed to 951dd8a instead of 4f67908: line 19 (the rise describe, English) says "pagode" instead of "pagoda". The summary claimed a character-for-character match and a needed paren fix that was not needed (the task already had `.setY(0)));`). The reason names the one letter and the hash to check. The contributor's model could not read images; the baseline is still the one I looked at.
+
+I prototyped the `beach-ball` sound (impact; `grep -rn beach-ball src` finds nothing). Dropped from height, every impact keeps `bounce` of the speed, pause = air time 2v/g after the reduction (first draft added the pause before reducing: first gap 0.9 s instead of 0.36 s, caught in the timeline), stop 30 dB down or at 3.2 s. Each impact: skin modes at 180 Hz × 0.4/size with a slight pitch drop, plastic slap, then per ground: sand short ring plus a crunch, boards a 170 Hz knock, tiles a 900 Hz knock and a longer ring. Checked bands per preset and both size extremes (most energy at f0: 120 / 180 / 290 Hz), longest extreme 3.70 s (limit 3.8). FORMWERK_ONLY=beach-ball npm test green on the second run ("0.796 s · peak -1 dBFS · rms -23.1 dBFS", "spectrogram ok · 0.00 % changed"); spectrogram shows four impacts with shrinking gaps. Files: .claude/proto/beach-ball.ts blob e110d18, beach-ball.png (baseline blob d3de37b), beach-ball.registry.diff (after dartHit), beach-ball.task.md (its code block hashes to e110d18). Cut as #981 (role audio). Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1352 rework; new task #981. Plan updated.
+
+Next:
+- #980 resubmission: blob 4f67908 (only the pagode → pagoda letter), baseline 00c15e3, registry after marketStall.
+- #981 review: blob e110d18, baseline d3de37b, registry lines after dartHit compared with beach-ball.registry.diff; listen in the preview once merged (dull pops on sand, woody on boards, bright patter on tiles).
+- Depth 59 remaining, prototype first: lifeguard/bather sprite, umbrella icon (sweep 0 before cutting; check id umbrella across kinds). Then close Depth 59 (estimate 6).
+- Close Depth 58 once #972–#977 merge.
+- Listen to bunsen-burner in the preview once merged (yellow breath → blue roar per preset).
+- Close Depth 57 once #971 merges.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 490: #979 deckchair accepted; parasol model prototyped and cut as #980)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
