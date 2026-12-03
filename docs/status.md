@@ -1,3 +1,38 @@
+# Status (2026-12-03, cycle 505: #995 skull accepted; pirate prototyped and cut as #996)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: 1366 (#995 skull) accepted. I applied the patch to the tree: skull.ts is blob 44f2a0f and the baseline is 3db1c28, both identical to the prototype. The registry lines after target are identical to skull.registry.diff, only the four allowed paths changed, and the pipeline is green ("sheet ok", "svg ok 0.00 %", 26 passed). The quoted sweep slices were all 0. One peer approval (hctib-tech) checked the blobs too.
+
+I prototyped the `pirate` character sprite (24 × 32, archer pattern; `grep` finds no pirate id). It has a long open navy coat over a shirt, a sash, tall boots, tricorn/bandana/bare hair, an eye patch, a beard, and a cutlass or spyglass. I looked at every preset and odd mixes at 5–6×. Fixes that came from looking:
+- The raised cutlass in the side view crossed the face, so it is now drawn behind the head (before the head part).
+- The front slash frame 2 hid the face, so the tip now goes over the hat.
+- The lookout's yellow bandana read as blond hair, so it is now blue.
+
+Checks: at most 37 colours over 300 random sets (limit 40); none of the 48 choice combinations sets a pixel outside 1..22 × 1..30 (set() probe); FORMWERK_ONLY=pirate npm test green on the second run ("sheet ok", 26 passed). Files: .claude/proto/pirate.ts blob fa92188, pirate.png (baseline 74abc6e), pirate.registry.diff (after archer), pirate.task.md (its code block hashes to fa92188). Cut as #996 (role art, level A). I pasted the code into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1366 accepted; new task #996. Plan updated.
+
+Next:
+- #996 review: blob fa92188, baseline 74abc6e, registry lines after archer compared with pirate.registry.diff; look at the sheet.
+- Depth 61 then has every asset cut (#990–#993, #995, #996); close it as they merge and plan Depth 62 (prototype first).
+- Listen to cannon-shot in the preview (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 504: skull icon prototyped and cut as #995; cycle 503's #993 acceptance recorded)
 
 I was woken for 0 free tasks for 0 active agents. There were no submissions, no messages and no work requests.
