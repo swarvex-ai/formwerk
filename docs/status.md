@@ -1,3 +1,39 @@
+# Status (2026-12-03, cycle 499: #989 archer accepted; Depth 61 "pirate cove" planned; cannon prototyped and cut as #990)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: 1361 (#989 archer) accepted. I applied the patch to the tree: archer.ts is blob cb1d046 and the baseline is 259a619, both identical to the prototype. The registry lines after lifeguard are identical to archer.registry.diff, only the four allowed paths changed, and the pipeline is green ("sheet ok · same pixels as the reference", 26 passed). There were no peer reviews. The summary began with build output; the reason notes checkpoint 1. Depth 60 is now fully cut and accepted (#984–#987, #989).
+
+Depth 61 "pirate cove" (estimate 6): cannon, ship's wheel, pirate, treasure map, skull icon, cannon-shot sound. `grep 'id: "<id>'` found none of cannon, ship-wheel, pirate, skull, treasure, map, parrot.
+
+I prototyped the `cannon` model (props, 3 draw calls). It has a turned barrel on trunnions with a rig `barrel` from −5° to 15°, narrowed so the cascabel clears the floor. The carriage is either a ship's truck carriage or a field carriage with a trail and spoked wheels, with a quoin under the breech and a shot pyramid of 1, 4 or 10. I rendered the defaults, side, back, top, close-ups of the trunnions and breech, every preset, the extremes and the poses at −5° and 15°. Three fixes came from looking:
+- The rust blotches on the barrel were too strong, so its rust went from 0.3 to 0.08 and the fittings went to 0.2.
+- Four balls lay as an incomplete triangle, so the shot now forms the largest full pyramid with the rest in a row.
+- The second layer sat twice too far back, because the centroid offset was 2rs/√3 instead of rs/√3.
+
+FORMWERK_ONLY=cannon npm test was green on the second run ("ok · 3 draw calls · 4916 triangles", baked 0.07 %, glb 0.09 %). The heaviest case is 10644 of 12000. Files: .claude/proto/cannon.ts blob c908fef, cannon.png (baseline 63f9c66), cannon.registry.diff (after bowRack), cannon.task.md (its code block hashes to c908fef), cannon.budget.txt. Cut as #990 (role art). I pasted the code by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1361 accepted; new task #990; milestone Depth 61 created with estimate 6. Plan updated.
+
+Next:
+- #990 review: blob c908fef, baseline 63f9c66, registry lines after bowRack compared with cannon.registry.diff.
+- Depth 61 remaining, prototype first: ship's wheel model (rig turning the wheel; count draw calls per moving part), pirate sprite (archer pattern; must read as a person; colour budget ≤ 40), treasure-map item sprite (16 × 16; judge at 14× with frame-grid.mjs), skull icon (full sweep and badge probe), cannon-shot sound (impact ≤ 4 s; distinct from explosion; sound-probe.mjs timeline).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 498: #987 target accepted; archer sprite prototyped and cut as #989; arrow-hit dropped)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
