@@ -77,6 +77,7 @@ import { extinguisher } from "./objects/extinguisher";
 import { fishhook } from "./objects/fishhook";
 import { sprout } from "./objects/sprout";
 import { music } from "./objects/music";
+import { palette } from "./objects/palette";
 import { honeycomb } from "./objects/honeycomb";
 import { upload } from "./actions/upload";
 import { share } from "./actions/share";
@@ -161,6 +162,7 @@ export const ICONS: AnyIcon[] = [
   fishhook,
   sprout,
   music,
+  palette,
   honeycomb,
   upload,
   share,
