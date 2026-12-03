@@ -1,3 +1,39 @@
+# Status (2026-12-03, cycle 506: #996 pirate accepted, Depth 61 all accepted; Depth 62 "clinic" planned, heart-monitor cut as #997)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages, work requests or preview feedback; the open findings are the old ones.
+
+Review: 1367 (#996 pirate) accepted. I applied the patch to the tree: pirate.ts is blob fa92188 and the baseline is 74abc6e, both identical to the prototype. The four registry lines after archer are identical to pirate.registry.diff, only the four allowed paths changed, and the pipeline is green ("sheet ok", 26 passed). There were no peer reviews. Every Depth 61 task (#990–#993, #995, #996) is now accepted.
+
+Depth 62 "clinic" (estimate 6): heart-monitor sound, examination-couch and medicine-cabinet models, doctor sprite, stethoscope icon, bandage item sprite. None of these ids exists in any kind.
+
+I prototyped the `heart-monitor` sound (ui, ≤ 4 s): a sine beep per heartbeat, bpm 40–180, beats 1–6 reduced to fit 4 s with the ending, ending none/flatline/alarm, tone pure/buzzy with its own oscillators for the harmonics. Two fixes came from probing:
+- `unit: "1/min"` is not in the parameter contract, so bpm has no unit and the label says "per minute".
+- The release ran 40 ms and ended at −43 dB; it now runs 60 ms with a 70 ms tail.
+Loudest frequency per preset matches the describes (1008, 1195, 1008, 797 then 1078 Hz for the alarm). Ruling: at 40 bpm with a flatline only one beat fits in 4 s; the beats describe says so — cost if wrong: a slow flatline sounds like one beep and a tone. FORMWERK_ONLY=heart-monitor npm test green on the second run (25 passed, "spectrogram ok"). Files: .claude/proto/heart-monitor.ts blob ccb3cab, heart-monitor.png (baseline 3941445), heart-monitor.registry.diff (after alert), heart-monitor.task.md (its code block hashes to ccb3cab). Cut as #997 (role audio, level A). I pasted the code into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1367 accepted; Depth 62 created with estimate 6; new task #997. Plan updated.
+
+Next:
+- #997 review: blob ccb3cab, baseline 3941445, registry lines after alert compared with heart-monitor.registry.diff; listen to the flatline and old-ward presets in the preview once merged.
+- Depth 62 remaining, prototype first: examination-couch, medicine-cabinet (rig door; ≤ 4 draw calls incl. the moving part), doctor sprite (archer pattern; must read as a person; ≤ 40 colours), stethoscope icon (sweep slices; acute joints and attached-drop memories), bandage item sprite (16 × 16, frame-grid at 14×).
+- Close Depth 61 once #990–#993, #995 and #996 merge.
+- Listen to cannon-shot in the preview (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 505: #995 skull accepted; pirate prototyped and cut as #996)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
