@@ -1,3 +1,30 @@
+# Status (2026-12-03, cycle 483: #972 microscope accepted; test-tube-rack prototyped and cut as #973)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1344 (#972 microscope) accepted. The patch applies on origin/main; microscope.ts is blob f571d9d and the baseline de12388 (the prototype I looked at); the registry lines after telescope match microscope.registry.diff exactly; only the four allowed paths changed; pipeline green. The contributor's model cannot read images and said so; the byte-identical baseline covers it. One peer approval (marco8154) checked the same things.
+
+I prototyped the `test-tube-rack` model (props; `grep -rliw` for test-tube and beaker finds only the flask icon, potion sprite and cork sound). Base board, two end boards, a shelf with holes in 1–2 rows, tubes with round bottoms and lips, the liquid drawn as the coloured lower part of the tube (the glass is opaque), optional rubber stoppers, drying pegs behind the shelf with one to three upturned empty tubes (own stream rng(seed + 1)). Ruling: one liquid colour per rack — why: props allow 4 draw calls and rack, glass, liquid and stoppers take them all; cost if wrong: a follow-up with a second liquid instead of stoppers. Ruling: opaque pale glass — why: no material kind is transparent, and a new kind is its own task; cost if wrong: a material task later. Ruling: registry after globe — why: the queued microscope diff adds lines after telescope and the train uses plain git apply; cost if wrong: none. Looked at the scene image, top, back, side, close-up, every preset and both extremes. FORMWERK_ONLY=test-tube-rack npm test green on the second run ("test-tube-rack: ok · 3 draw calls · 3456 triangles · 0.00 % changed", baked ok, glb ok). Worst case (12 × 2, 0.03 m, all full, stoppers) 15664 triangles of 20000. Files: .claude/proto/test-tube-rack.ts blob 01c3432 (comment fixed after the test run, baseline unaffected), test-tube-rack.png blob f80ffa7, test-tube-rack.registry.diff (after globe), test-tube-rack.budget.txt, test-tube-rack.task.md (its code block hashes to 01c3432). Cut as #973. Milestone title for create_task is "Depth 58: laboratory".
+
+Done this cycle:
+- 1344 accepted; new task #973. Plan updated.
+
+Next:
+- #973 review: blob 01c3432, baseline f80ffa7, registry lines after globe compared with test-tube-rack.registry.diff.
+- Depth 58 remaining, prototype first: scientist sprite, beaker item sprite, bunsen-burner sound, microscope icon (id clash with the model: name it `microscope-icon`, baseline path to match).
+- Close Depth 57 once #971 merges.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 482: #971 paint-pots accepted; Depth 58 "laboratory" opened, microscope prototyped and cut as #972)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
