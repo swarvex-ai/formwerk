@@ -95,6 +95,7 @@ import { banner } from "./props/banner";
 import { lantern } from "./props/lantern";
 import { plantPot } from "./props/plant-pot";
 import { chalkboard } from "./props/chalkboard";
+import { easel } from "./props/easel";
 import { globe } from "./props/globe";
 import { ladder } from "./props/ladder";
 import { peel } from "./props/peel";
@@ -232,6 +233,7 @@ export const ASSETS: AnyAsset[] = [
   lantern,
   plantPot,
   chalkboard,
+  easel,
   globe,
   ladder,
   peel,
