@@ -7,6 +7,7 @@ import { clockmaker } from "./characters/clockmaker";
 import { postman } from "./characters/postman";
 import { teacher } from "./characters/teacher";
 import { librarian } from "./characters/librarian";
+import { innkeeper } from "./characters/innkeeper";
 import { conductor } from "./characters/conductor";
 import { cobbler } from "./characters/cobbler";
 import { keeper } from "./characters/keeper";
@@ -105,6 +106,7 @@ export const SPRITES: AnySprite[] = [
   postman,
   teacher,
   librarian,
+  innkeeper,
   conductor,
   cobbler,
   keeper,
