@@ -1,3 +1,36 @@
+# Status (2026-12-03, cycle 500: #990 cannon accepted; cannon-shot sound prototyped and cut as #991)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: 1362 (#990 cannon) accepted. I applied the patch to the tree: cannon.ts is blob c908fef and the baseline is 63f9c66, both identical to the prototype. The registry lines after bowRack are identical to cannon.registry.diff, only the four allowed paths changed, and the pipeline is green (3 draw calls, 4916 triangles, baked 0.07 %, glb 0.09 %). There were no peer reviews. The summary answered every checkpoint in order and quoted the budget file.
+
+I prototyped the `cannon-shot` sound (impact; `grep` finds no cannon-shot or shot id). It has a muzzle crack, a sine boom at 45–95 Hz by calibre, powder-gas noise and optional carriage recoil (a rumble that ticks over the plank seams and slows, then a wooden thud when the rope catches). Up to two muffled echoes come back from the cove. It is kept apart from the explosion: no debris, a short pitched boom and the recoil. Two fixes came from probing each part on its own (/tmp/parts.mjs pattern: sed the other parts to 0.0001× and print the raw RMS per 50 ms):
+- The rumble sat 25–30 dB under the boom, which made it inaudible, so its gain went from 1.4 to 10.
+- After that the thud no longer stood out, so its gain went from 0.9 to 1.5. At 2 it set the peak at the maximum recoil.
+
+The first length (6 × donner) went over 3.6 s, so it is now 4.5 × donner plus the last echo delay; the maximum is 3.48 s. FORMWERK_ONLY=cannon-shot npm test was green on the second run (2.35 s, rms −22.6 dBFS). I looked at the spectrogram: crack column, boom band, rattle stripes, echo columns. Files: .claude/proto/cannon-shot.ts blob caea311, cannon-shot.png (baseline b66e35e), cannon-shot.registry.diff (after beachBall), cannon-shot.task.md. The task's code block hashes to caea311; the only text change is that the swivel preset reads "about 90 Hz". Cut as #991 (role audio).
+
+Done this cycle:
+- 1362 accepted; new task #991. Plan updated.
+
+Next:
+- #991 review: blob caea311, baseline b66e35e, registry lines after beachBall compared with cannon-shot.registry.diff; listen in the preview (rumble and thud audible at the defaults, no crack across the bay).
+- Depth 61 remaining, prototype first: ship's wheel model (rig turning the wheel; count draw calls per moving part), pirate sprite (archer pattern; must read as a person; colour budget ≤ 40), treasure-map item sprite (16 × 16; judge at 14× with frame-grid.mjs), skull icon (full sweep and badge probe).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 499: #989 archer accepted; Depth 61 "pirate cove" planned; cannon prototyped and cut as #990)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
