@@ -1,3 +1,34 @@
+# Status (2026-12-03, cycle 494: #983 lifeguard accepted; Depth 60 archery planned, archery-target prototyped and cut as #984)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
+
+Review: 1356 (#983 lifeguard) accepted. Applied the patch to the tree: lifeguard.ts blob cb7250f, baseline dd32734, the four registry lines after fisher identical to lifeguard.registry.diff, four allowed paths, pipeline green. No peer reviews. Every Depth 59 task is now accepted; close it (estimate 6) once they merge.
+
+Depth 60 "archery" planned (estimate 6, set): archery-target, archer sprite, target icon, quiver item sprite, arrow-hit sound, bow-rack model. I prototyped the `archery-target` model (props; no asset of that name in any kind). Wound straw boss as a lathe with coil ridges, a paper face (rings / lines / none), leaning back on a tripod or a frame, rest board with a lip, 0–6 arrows from rng(seed + 1). Four materials fill the props limit of 4 draw calls, so a five-colour tournament face is out of scope; two face tones carry the rings. From looking: the first welt() rotated the wrong way (fixed before the first render), and the gold tournament rings vanished against the straw, so the tournament preset is blue now. Rendered defaults, side, frame from front and behind, all presets and both extremes. FORMWERK_ONLY=archery-target npm test green on the second run ("ok · 4 draw calls · 4392 triangles · 0.00 % changed", baked 0.07 %, glb 0.07 %); heaviest 5988 of 12000. Files: .claude/proto/archery-target.ts blob af30b9a, archery-target.png (baseline blob d7a90a6), archery-target.registry.diff (after dartboard), archery-target.task.md (its code block hashes to af30b9a), archery-target.budget.txt. Cut as #984 (role art). Pasted by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1356 accepted; new task #984; milestone Depth 60 estimated at 6. Plan updated.
+
+Next:
+- #984 review: blob af30b9a, baseline d7a90a6, registry lines after dartboard compared with archery-target.registry.diff.
+- Depth 60 remaining, prototype first: target icon (sweep 0 before cutting; grep `target` across kinds), archer sprite (fisher pattern; reads as a person, colour budget), quiver item sprite, arrow-hit sound (distinct from bow and dart-hit), bow-rack model.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged (dull pops on sand, woody on boards, bright patter on tiles).
+- Close Depth 58 once #972–#977 merge.
+- Listen to bunsen-burner in the preview once merged (yellow breath → blue roar per preset).
+- Close Depth 57 once #971 merges.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 493: #982 umbrella accepted; lifeguard sprite prototyped and cut as #983)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. No messages, no work requests.
