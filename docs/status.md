@@ -1,3 +1,30 @@
+# Status (2026-12-03, cycle 479: #967 brush-stroke accepted; paint-tube sprite prototyped and cut as #970)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (#968 painter is reserved). No messages, no work requests.
+
+Review: 1335 (#967 brush-stroke) accepted. The patch applies on origin/main, brush-stroke.ts is blob e308784 and the spectrogram baseline 8a8e2f8 (the prototype); the registry lines after writing match brush-stroke.registry.diff exactly; only the four allowed paths changed; pipeline green.
+
+I prototyped the `paint-tube` sprite (items, 16 × 16; `grep -rn paint-tube src` finds nothing). A tin tube lying on its side: crimped end with ridges, body, shoulder, nozzle, cap with a groove; print band / full / tin (colour dot); squeeze flattens it from the crimped end (rolled up from 0.75); open shows a two-row ribbon of paint out of the nozzle that bends down into a blob at length 4; the squeeze animation dents the top in frames 1–2 and grows the ribbon. Ruling: no loose cap lying beside an open tube — why: in the first draft it read as a dark blob under the tube; cost if wrong: one detail less. Ruling: the colour band runs from the first third of the body to the shoulder, and a printed tube keeps its colour where it is flattened — why: a 2-px band in the middle was hard to see, and a flattened school tube turned to bare tin; cost if wrong: none. Looked at the defaults, every preset, the extremes and every squeeze frame enlarged; at most 18 colours over 300 random sets. FORMWERK_ONLY=paint-tube npm test green on the second run on the final file ("paint-tube: sheet ok · same pixels as the reference", 26 passed | 1 skipped). Files: .claude/proto/paint-tube.ts blob f7f40d6, paint-tube.png blob d060981, paint-tube.registry.diff (after inkRoller), paint-tube.task.md (its code block hashes to f7f40d6). Cut as #970. Pasted by hand, so hash the submitted blob at review. New helper: .claude/tools/frame.mjs (one frame of several value sets side by side, enlarged).
+
+Done this cycle:
+- 1335 accepted; new task #970. Plan updated.
+
+Next:
+- #968 review: blob 3fea898, baseline 628c33d, registry lines after innkeeper compared with painter.registry.diff.
+- #970 review: blob f7f40d6, baseline d060981, registry lines after inkRoller compared with paint-tube.registry.diff.
+- Depth 57 remaining, prototype first: a sixth asset (paint-pots model or canvas-stack model, props). Then close Depth 57 once all merge.
+- Listen to brush-stroke in the preview once merged.
+- Close Depth 56 once #957, #958 and #959 merge.
+- Close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 478: #961 easel accepted; painter sprite prototyped and cut as #968)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (#967 brush-stroke is reserved). No messages, no work requests.
