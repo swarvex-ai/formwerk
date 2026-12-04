@@ -96,8 +96,8 @@ export const mineCart = defineAsset({
         }
       }
     } else {
-      // Sheet steel tub: floor and walls as plates, a rolled bead round the top
-      t.add(wanne, rounded(W - 2 * d + 0.004, 0.012, L - 2 * d + 0.004, 0.003, 0, yb + 0.006, 0));
+      // Sheet steel tub: floor and walls as plates, a rolled bead round the top; the floor reaches the walls
+      t.add(wanne, rounded(W - 0.024, 0.012, L - 0.024, 0.003, 0, yb + 0.006, 0));
       for (const s of [-1, 1]) {
         t.add(wanne, rounded(0.012, D, L, 0.004, s * (W / 2 - 0.006), yb + D / 2, 0));
         t.add(wanne, rounded(W - 0.024, D, 0.012, 0.004, 0, yb + D / 2, s * (L / 2 - 0.006)));
@@ -130,9 +130,9 @@ export const mineCart = defineAsset({
     }
 
     if (p.load > 0.02) {
-      // The load: a heaped surface of broken rock between the walls, with loose lumps lying on it
+      // The load: a heaped surface of broken rock reaching the walls, with loose lumps lying on it
       const erz = material("stone", p.loadColor), zr = rng(seed + 1);
-      const hw = W / 2 - d - 0.002, hl = L / 2 - d - 0.002, y0 = yb + d + (D - d) * p.load * 0.85, kuppe = D * 0.5 * p.load + 0.02;
+      const wd = holzig ? d : 0.012, hw = W / 2 - wd - 0.002, hl = L / 2 - wd - 0.002, y0 = yb + d + (D - d) * p.load * 0.85, kuppe = D * 0.5 * p.load + 0.02;
       const hoehe = (x: number, z: number) => {
         const u = x / hw, v = z / hl;
         return y0 + kuppe * (1 - u * u) * (1 - v * v) + 0.012 * Math.sin(x * 37 + 1.3) * Math.sin(z * 29 + 0.7) + 0.008 * Math.sin(x * 71 + z * 53);
