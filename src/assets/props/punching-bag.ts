@@ -77,9 +77,9 @@ export const punchingBag = defineAsset({
     t.add(stahl, rounded(S * 0.7, len, S * 0.7, 0.005, 0, 0, 0, 2).rotateX(ang).translate(0, (ay + H) / 2, (postZ + bz) / 2));
     t.add(stahl, new TorusGeometry(0.02, 0.005, 6, 12).translate(0, hook - 0.016, bagZ));
     const s = t.moving("swing", 0, hook, bagZ);
-    // A short chain to the swivel ring, four chains from there to D-rings on the bag's shoulder
+    // A short chain whose last link hangs through the swivel ring, four chains from there to D-rings on the bag's shoulder
     const ringY = top + 0.3, ra = new Vector3(0, hook - 0.035, bagZ);
-    glieder(s, ra, new Vector3(0, ringY + 0.022, bagZ));
+    glieder(s, ra, new Vector3(0, ringY + 0.01, bagZ));
     s.add(kette, new TorusGeometry(0.024, 0.005, 6, 16).rotateX(Math.PI / 2).translate(0, ringY + 0.01, bagZ));
     for (let k = 0; k < 4; k++) {
       const a = Math.PI / 4 + k * Math.PI / 2, x = Math.cos(a) * r * 0.72, z = bagZ + Math.sin(a) * r * 0.72;
