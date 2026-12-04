@@ -85,6 +85,7 @@ import { sprout } from "./objects/sprout";
 import { music } from "./objects/music";
 import { palette } from "./objects/palette";
 import { honeycomb } from "./objects/honeycomb";
+import { stopwatch } from "./objects/stopwatch";
 import { upload } from "./actions/upload";
 import { share } from "./actions/share";
 import { link } from "./actions/link";
@@ -176,6 +177,7 @@ export const ICONS: AnyIcon[] = [
   music,
   palette,
   honeycomb,
+  stopwatch,
   upload,
   share,
   link,
