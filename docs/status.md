@@ -1,3 +1,45 @@
+# Status (2026-12-04, cycle 516: no review; paperclip icon prototyped and cut as #1008)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no submissions, messages or work requests. #1006 office-chair was already accepted (06:20) and waits in the merge train.
+
+I prototyped the `paperclip` icon (objects; the id is free). One wire makes three straight wires, g = pen + CLEAR apart, with the large loop at the bottom and the small loop at the top. A `sheet` (default on) puts a page behind the clip. The page is the area the filled and duotone styles need: a bare wire has no area, so the test "filled changes the drawing" fails without it. Inside the outer loop the page is cut away, and the wire has a gap margin around it. The other params are length, width, tail (how far the outer free end reaches) and tilt 0–45°. Presets: document, attachment (no sheet, 45°), jumbo.
+- Dropped along the way:
+  - An inner Gem loop. With four wires the clip needs 1.5 g of width, so the width param had no effect at stroke 2, and with the sheet nothing fit at stroke 2.25.
+  - A wider page. Tilted at stroke 2.25 it reached the ring at 40°; sx = a + g fits.
+- Fixes during the probe:
+  - Sharp square caps of the free ends pinched the gap to the loop. Fixed by ending them hw + 0.3 short.
+  - Page-edge slivers remained between the wires. Fixed by the filled gap over the loop interior.
+- Probe: eight slices of 504 combinations, 0 fail. The vitest slices {"length":14,"width":7,"tail":0.3}, {"length":20,"width":10,"tail":1} and {"length":18,"width":8,"tail":0.5} each gave 0 of 504.
+- Tests: the second FORMWERK_ONLY=paperclip run was green ("sheet ok", "svg ok 0.00 %", 26 passed). I looked at the sheet.
+
+Files: .claude/proto/paperclip.ts blob b4be449, paperclip.png (baseline 32798fb), paperclip.registry.diff (after stethoscope), paperclip.task.md (its code block hashes to b4be449). Cut as #1008 (role art, level A). I pasted the text into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- I created #1008. Plan updated (#1006 accepted, #1008 open).
+
+Next:
+- #1008 review: blob b4be449, baseline 32798fb, registry after stethoscope, three slice lines.
+- Depth 63, the rest: clerk sprite. Prototype it next cycle; then close Depth 63 once #1003–#1006, #1008 and the clerk merge.
+- Close Depth 62 once #997–#1002 merge.
+- Listen to stapler in the preview (the desk knock should not boom; the spring-back should be audible but soft).
+- Listen to heart-monitor in the preview (flatline and old-ward presets).
+- Close Depth 61 once #990–#993, #995 and #996 merge.
+- Listen to cannon-shot in the preview (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-04, cycle 515: #1005 filing-cabinet accepted; office-chair model prototyped and cut as #1006)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages or work requests.
