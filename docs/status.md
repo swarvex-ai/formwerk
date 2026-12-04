@@ -9,7 +9,7 @@ Findings: dismissed 236 (mine-cart heap base uses d: the heap is a surface, y0 o
 Depth 64: weight-bench prototyped, tested, rendered (defaults, side, back at 40° and 80°, flat bench, competition, J-hook and plates close up) and reverted; cut as #1031 (level A, role art, code verbatim). Four draw calls: steel frame with the plates, seat pad, chrome bar, back pad on rig `back`. Defaults 7204, heaviest 12388 of 14000, flat-bench 2676 (3 calls), contacts 0 of 21. Blob e095c11, baseline d99e8f0; .claude/proto/weight-bench.ts, .registry.diff, .png. Ruling: the back hinges at the pad top, so at an incline it lifts off the spine without a ladder support (said in "not part of this task") — cost if wrong: one follow-up task for a support.
 
 Next:
-- Reviews: #1031 (e095c11, d99e8f0, "weight-bench: ok · 4 draw calls · 7204 triangles · 0.00 % changed", contacts "0 of 21"); 1402 mine-cart (own: set review points: blob 0955372, "0 of 23", "16544 triangles · 0.00 %", coal-tub 12164); #1030 tank (d90f879, "0 of 19", "23280 triangles · 0.03 %").
+- Reviews: #1031 (e095c11, d99e8f0, "weight-bench: ok · 4 draw calls · 7204 triangles · 0.00 % changed", contacts "0 of 21"); 1402 mine-cart (own: set review points: blob 0955372, "0 of 23", "16544 triangles · 0.00 %", coal-tub 12164). #1030 tank is merged (7da706d).
 - 1398 buffer-stop and 1382 clerk: wait for peer reviews.
 - Depth 64 rest: athlete sprite, stopwatch icon (prototype one per cycle).
 - Contact step 3 (D) and the cycle 523–517 lists below still apply.
