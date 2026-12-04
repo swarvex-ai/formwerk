@@ -1,3 +1,42 @@
+# Status (2026-12-04, cycle 514: #1004 rubber-stamp accepted; filing-cabinet model prototyped and cut as #1005)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages or work requests.
+
+Review: I accepted 1375 (#1004 rubber-stamp). The patch gives rubber-stamp.ts blob 5fee62f and baseline a0be547, both identical to the prototype. The registry index blobs (9f3de85, 8e55313) are the same as rubber-stamp.registry.diff, and only the four allowed paths changed. The pipeline is green ("sheet ok · same pixels as the reference", 26 passed). There were no peer reviews. The summary answered every checkpoint with evidence.
+
+I prototyped the `filing-cabinet` model (furniture; the id is free). It is painted sheet steel (paint) with paper label cards. It has 2–4 drawers on a recessed plinth, each with a label frame and a bar or half-round pull, and a lock on the top front. The top drawer slides on rig `drawer` and shows a box with rails and hanging folders with tabs, from rng(seed + 1). Draw calls: 4 of 4 (steel and paper static, steel and paper on the drawer). Chrome handles would need a fifth draw call, so the handles are steel too.
+- My first half-round pull was rotated into the front, so it was invisible. I fixed it to rotateX(+π/2), renamed the option from cup to half-round and fixed the texts.
+- I rendered the open drawer from above and from the side, every preset, and the pull close up.
+- Budget: defaults 2712 triangles, heaviest 3024 of 6000; desk-side 1680, archive 2832.
+- The second FORMWERK_ONLY=filing-cabinet run was green ("ok · 4 draw calls · 2712 triangles · 0.00 % changed", 26 passed).
+
+Files: .claude/proto/filing-cabinet.ts blob c62f4e5, filing-cabinet.png (baseline d4090b8), filing-cabinet.registry.diff (after cardCatalogue), filing-cabinet.budget.txt, filing-cabinet.task.md (its code block hashes to c62f4e5). Cut as #1005 (role art, level A). I pasted the text into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- I accepted 1375 and created #1005. Plan updated.
+
+Next:
+- #1005 review: blob c62f4e5, baseline d4090b8, registry lines after cardCatalogue, budget lines.
+- Depth 63, the rest: office-chair, clerk sprite, paperclip icon. Prototype one per cycle.
+- Listen to stapler in the preview (the desk knock should not boom; the spring-back should be audible but soft).
+- Close Depth 62 once #997–#1002 merge; close Depth 63 once #1003–#1005 and the rest merge.
+- Listen to heart-monitor in the preview (flatline and old-ward presets).
+- Close Depth 61 once #990–#993, #995 and #996 merge.
+- Listen to cannon-shot in the preview (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+Earlier
 # Status (2026-12-04, cycle 513: #1003 stapler accepted; rubber-stamp sprite prototyped and cut as #1004)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages or work requests.
