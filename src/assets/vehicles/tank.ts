@@ -62,7 +62,8 @@ export const tank = defineAsset({
     const mz = kreise.reduce((a, k) => a + k[0], 0) / kreise.length, my = kreise.reduce((a, k) => a + k[1], 0) / kreise.length;
     for (const sx of [-1, 1]) {
       const xm = sx * (W / 2 - kb / 2);
-      // The track: one cast link every 16 cm, each with a grouser bar across its outer face
+      // The track: one cast link every 16 cm, each with a grouser bar across its outer face and a hinge block that
+      // reaches into the next link
       let k = 0, rest = 0;
       for (let g = 0; g < glieder; g++) {
         const d = g * teil + teil / 2;
@@ -76,6 +77,7 @@ export const tank = defineAsset({
         const lage = (g2: BoxGeometry, aus: number) => g2.applyMatrix4(new Matrix4().makeBasis(new Vector3(1, 0, 0), new Vector3(0, ny, nz), new Vector3(0, ty, tz)).setPosition(xm, py + ny * aus, pz + nz * aus));
         t.add(stahl, lage(new BoxGeometry(kb, dick, teil * 0.86), 0));
         t.add(stahl, lage(new BoxGeometry(kb * 0.96, steg, teil * 0.22), (dick + steg) / 2));
+        t.add(stahl, lage(new BoxGeometry(kb * 0.7, dick * 0.45, teil * 0.3).translate(0, 0, teil / 2), 0));
       }
       // Road wheels: a rubber tyre on a dished steel wheel with a hub cap
       const innen = xm - (sx * ww) / 2;
@@ -93,6 +95,10 @@ export const tank = defineAsset({
       }
       for (const o of [0.12, 0.88]) t.add(stahl, new ExtrudeGeometry(zahn, { depth: 0.04, bevelEnabled: false, curveSegments: 1 }).rotateY(Math.PI / 2).translate(innen + sx * (ww * o - 0.02), ys, zs));
       t.add(lack, rad([[0, 0], [rs - 0.02, 0], [rs - 0.02, ww], [rs * 0.4, ww], [rs * 0.35, ww + 0.06], [0, ww + 0.06]], 24, sx, innen, ys, zs));
+      // Suspension: a steel arm from the lower hull into the hub of every wheel
+      const xa0 = W / 2 - kb - 0.06, xa1 = Math.abs(innen) + 0.03;
+      const naben: [number, number][] = [[zs, ys], [zi, yi], ...Array.from({ length: n }, (_, i): [number, number] => [z0 + abstand * i, steg + dick + rw])];
+      for (const [z, y] of naben) t.add(stahl, new BoxGeometry(xa1 - xa0, 0.24, 0.12).translate((sx * (xa0 + xa1)) / 2, y + 0.06, z));
     }
     // The hull: a narrow lower hull between the tracks with sloped plates front and rear, and the upper hull over the
     // full width, its sponsons covering the tracks like fenders; eased edges
@@ -130,7 +136,7 @@ export const tank = defineAsset({
       turm.add(gummi, new BoxGeometry(rk * 0.3, 0.06, 0.03).rotateY(-w + Math.PI / 2).translate(cx + Math.cos(w) * (rk - 0.005), oben + 0.1, cz + Math.sin(w) * (rk - 0.005)));
     }
     turm.add(lack, rounded(Math.min(0.55, tr * 0.5), 0.05, Math.min(0.6, tr * 0.55), 0.02, tr * 0.42, oben + 0.02, zt - tr * 0.3));
-    turm.add(gummi, rounded(0.24, 0.12, 0.08, 0.01, tr * 0.42, oben + 0.08, zt + tr * 0.35));
+    turm.add(gummi, rounded(0.24, 0.12, 0.08, 0.01, tr * 0.42, oben + 0.06, zt + tr * 0.35));
     return t.group();
   },
 });
