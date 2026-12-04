@@ -55,8 +55,8 @@ export const serverRack = defineAsset({
     const anzahl = Math.min(p.servers, Math.floor(p.units / p.serverHeight));
     for (let i = 0; i < anzahl; i++) {
       const hh = p.serverHeight * HE, y = 0.08 + (i + 0.5) * hh;
-      // Gehäuse hinter den Schienen, Frontplatte mit Ohren und je ein Griff auf jedem Ohr
-      t.add(geraet, rounded(ZOLL19 - 0.05, hh - 0.004, d - 0.14, 0.003, 0, y, -0.02, 1));
+      // Gehäuse hinter den Schienen bis an die Frontplatte, Frontplatte mit Ohren und je ein Griff auf jedem Ohr
+      t.add(geraet, rounded(ZOLL19 - 0.05, hh - 0.004, d - 0.09, 0.003, 0, y, 0.005, 1));
       t.add(geraet, rounded(ZOLL19, hh - 0.003, 0.006, 0.002, 0, y, d / 2 - 0.037, 1));
       for (const sx of [-1, 1]) t.add(geraet, rounded(0.01, Math.min(0.03, hh * 0.6), 0.012, 0.003, sx * (ZOLL19 / 2 - 0.012), y, d / 2 - 0.028, 1));
       if (p.leds) for (let k = 0; k < 2; k++) t.box(led, 0.008, 0.006, 0.004, -ZOLL19 / 2 + 0.04 + k * 0.016, y, d / 2 - 0.032);
