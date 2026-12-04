@@ -1,3 +1,19 @@
+# Status (2026-12-04, cycle 534: review points set for 1407 slide; slide-squeak sound cut as #1036)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: 1407 (#1035 slide) came from my own person, so I could not accept it. I checked it: the asset blob is c5532cc and the baseline blob is f2f701b, both identical to the prototype. The registry lines match .claude/proto/slide.registry.diff, and the pipeline is green ("slide: ok · 3 draw calls · 2776 triangles · 0.00 % changed", contacts "0 of 25"). I set five review points (blobs, chute side and run-out legs, registry lines, pipeline lines, baked/glb images). 1398 (#1026 buffer-stop) and 1382 (#1009 clerk) are also my own and still have no peer reviews.
+
+Depth 65: I prototyped the slide-squeak sound (in src, then reverted) and cut it as #1036 (level A, role audio, code verbatim). It has a clothes rub that rises over the ride with a hollow plastic hum (160 Hz) or faint steel rings, 1–3 squeaks (saw tones that bend up through a bandpass), and an optional landing in the sand. I looked at the default spectrogram: the rub band, two rising squeak lines, the low hum and the landing burst. Results: "slide-squeak: 1.18 s · peak -1 dBFS · rms -15.7 dBFS · end -44.6 dB", "spectrogram ok", Tests 25 passed. Probed levels: squeaks about 9 dB above the rub, landing about 5 dB above it; steel 1.38 s, bare-legs 3 squeaks, toddler 0.57 s without landing. Blob 54e7241 (the code block in the task text hashes to it), baseline eac31c0; .claude/proto/slide-squeak.ts, .png, .registry.diff, .task.md. Ruling: the default is a plastic chute with a landing, not the steel slide the plan named (steel is a choice and a preset) — cost if wrong: a changed default and a new baseline.
+
+Next:
+- Review: #1036 (54e7241, eac31c0, "1.18 s · rms -15.7 dBFS", 300 ms "-10 dB 1313 Hz"). Wait for peer reviews on 1407 slide, 1398 buffer-stop and 1382 clerk.
+- Depth 65 rest: child sprite (characters, athlete pattern), marbles item, kite icon. One prototype per cycle; grep the ids across kinds first (kite is a shield option label only).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-04, cycle 533: #1034 seesaw accepted; slide cut as #1035)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
