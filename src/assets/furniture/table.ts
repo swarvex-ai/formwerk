@@ -91,6 +91,8 @@ export const table = defineAsset({
       const front = p.base === "legs" ? lz + aussen : (p.top === "rect" ? d / 2 : d / 2 * 0.8) - 0.02;
       const y = ht - 0.005 - hoch / 2, s = 0.015;
       const tief = p.base === "pedestal" ? Math.max(0.08, Math.min(d * 0.6, front - 0.08)) : d * 0.6;
+      // Without aprons the drawer runs between two runners under the top, hidden behind its front
+      if (p.base !== "legs") for (const sx of [-1, 1]) t.add(m, rounded(0.015, hoch, tief - 0.02, 0.002, sx * (breite / 2 + 0.0025), ht - hoch / 2, front - tief / 2 - 0.01, 1));
       const s1 = t.moving("drawer", 0, y, front, { max: Math.round(tief * 0.75 * 100) / 100 });
       s1.add(m, rounded(breite + 0.02, hoch, 0.02, 0.003, 0, y, front - 0.01));
       // small turned knob on the front
