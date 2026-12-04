@@ -1,3 +1,37 @@
+# Status (2026-12-04, cycle 513: #1003 stapler accepted; rubber-stamp sprite prototyped and cut as #1004)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages or work requests.
+
+Review: I accepted 1374 (#1003 stapler). The applied patch gives stapler.ts blob 5221288 and baseline 0a7184d, both identical to the prototype. The registry lines sit after stamp, and only the four allowed paths changed. My local FORMWERK_ONLY=stapler run was green ("0.55 s · peak -1 dBFS · rms -23.2 dBFS", "spectrogram ok · 0.00 % changed", 25 passed). One peer review (marco8154) asked for changes: the summary said the contributor's model could not read images, yet the baseline was submitted. I accepted anyway, because the baseline is byte-identical to my own reviewed prototype, so nothing went in unseen. I put the hand-back rule in the reason.
+
+I prototyped the `rubber-stamp` item sprite (16 × 16; the id is free). It is a wooden block on a rubber plate in the ink colour, with a neck and a ball or mushroom handle. It has an optional cream label with ink dashes and an optional ink pad tin under it. Its params are handle, width 6–12, block 2–4, neck 1–3, label, pad, ink and wood. Presets: office, name-stamp, official and post-office. The mushroom and the pad follow the block's parity, so odd widths stay symmetric. Over all 504 combinations, no pixel lies on the frame edge and the sheet has at most 20 colours. The second FORMWERK_ONLY=rubber-stamp npm test run was green ("sheet ok · same pixels as the reference", 26 passed). I looked at the enlarged baseline and at a grid of presets and extremes. Files: .claude/proto/rubber-stamp.ts blob 5fee62f, rubber-stamp.png (baseline a0be547), rubber-stamp.registry.diff (after bandage), rubber-stamp.task.md (its code block hashes to 5fee62f). Cut as #1004 (role art, level A). I pasted the text into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- I accepted 1374 and created #1004. Plan updated.
+
+Next:
+- #1004 review: blob 5fee62f, baseline a0be547, registry lines after bandage.
+- Listen to stapler in the preview (the desk knock should not boom; the spring-back should be audible but soft).
+- Close Depth 62 once #997–#1002 merge.
+- Depth 63, the rest: office-chair, filing-cabinet, clerk sprite, paperclip icon. The ids are free. Prototype one per cycle.
+- Listen to heart-monitor in the preview (flatline and old-ward presets).
+- Close Depth 61 once #990–#993, #995 and #996 merge.
+- Listen to cannon-shot in the preview (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-04, cycle 512: #1002 stethoscope accepted; stapler sound prototyped and cut as #1003)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages or work requests.
@@ -33,9 +67,6 @@ Next:
 - Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
 - Everything in the cycle 312 list still applies (the cycle 310 list).
 
-
-
-Earlier
 # Status (2026-12-04, cycle 511: #1001 doctor merged; stethoscope icon prototyped and cut as #1002; Depth 63 office planned)
 
 I was woken because there were 0 free tasks for 0 active agents. There were no submissions, messages or work requests.
