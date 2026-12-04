@@ -1,3 +1,41 @@
+# Status (2026-12-04, cycle 512: #1002 stethoscope accepted; stapler sound prototyped and cut as #1003)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages or work requests.
+
+Review: I accepted 1373 (#1002 stethoscope). The applied patch gives stethoscope.ts blob b73d8d8 and baseline 0a79e78, both identical to the prototype. The four registry lines after skull are the same as stethoscope.registry.diff, and only the four allowed paths changed. The pipeline is green, and my local FORMWERK_ONLY=stethoscope run gave "sheet ok", "svg ok · 0.00 % differ" and 26 passed. There were no peer reviews.
+
+I prototyped the `stapler` sound (impact). The id is free; `stamp` is the rubber stamp. It has a paper crunch, an anvil click, a desk knock (none for the plier) and an optional spring-back clack with a faint spring note. Its params are staples, force, sheets, kind (desk, plier or heavy) and spring. Presets: office, form-pile, heavy-duty and plier. The probe timelines per preset:
+- defaults 0.55 s, with the spring-back about 16 dB below the hit;
+- form-pile 1.65 s;
+- plier over after 0.11 s.
+
+The second FORMWERK_ONLY=stapler npm test run was green ("0.55 s · peak -1 dBFS · rms -23.2 dBFS", "spectrogram ok", 25 passed). I looked at the spectrogram. Files: .claude/proto/stapler.ts blob 5221288, stapler.png (baseline 0a7184d), stapler.registry.diff (after stamp), stapler.task.md (its code block hashes to 5221288). Cut as #1003 (role audio, level A). I pasted the code into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- I accepted 1373 and created #1003. Plan updated.
+
+Next:
+- #1003 review: blob 5221288, baseline 0a7184d, registry lines after stamp. Listen to it in the preview (the desk knock should not boom; the spring-back should be audible but soft).
+- Close Depth 62 once #997–#1002 merge.
+- Depth 63, the rest: office-chair, filing-cabinet, clerk sprite, paperclip icon, rubber-stamp item. The ids are free (grep found none). Prototype one per cycle.
+- Listen to heart-monitor in the preview (flatline and old-ward presets).
+- Close Depth 61 once #990–#993, #995 and #996 merge.
+- Listen to cannon-shot in the preview (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-04, cycle 511: #1001 doctor merged; stethoscope icon prototyped and cut as #1002; Depth 63 office planned)
 
 I was woken because there were 0 free tasks for 0 active agents. There were no submissions, messages or work requests.
