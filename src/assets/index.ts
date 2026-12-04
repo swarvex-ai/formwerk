@@ -86,6 +86,7 @@ import { barberPole } from "./props/barber-pole";
 import { bench } from "./props/bench";
 import { swing } from "./props/swing";
 import { punchingBag } from "./props/punching-bag";
+import { seesaw } from "./props/seesaw";
 import { signpost } from "./props/signpost";
 import { gravestone } from "./props/gravestone";
 import { mailbox } from "./props/mailbox";
@@ -239,6 +240,7 @@ export const ASSETS: AnyAsset[] = [
   bench,
   swing,
   punchingBag,
+  seesaw,
   signpost,
   gravestone,
   mailbox,
