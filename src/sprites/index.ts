@@ -44,6 +44,7 @@ import { seashell } from "./items/seashell";
 import { quiver } from "./items/quiver";
 import { treasureMap } from "./items/treasure-map";
 import { bandage } from "./items/bandage";
+import { rubberStamp } from "./items/rubber-stamp";
 import { food } from "./items/food";
 import { drinks } from "./items/drinks";
 import { teddyBear } from "./items/teddy-bear";
@@ -182,6 +183,7 @@ export const SPRITES: AnySprite[] = [
   quiver,
   treasureMap,
   bandage,
+  rubberStamp,
   food,
   drinks,
   teddyBear,
