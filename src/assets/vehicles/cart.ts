@@ -32,10 +32,11 @@ export const cart = defineAsset({
   build(p) {
     const holz = material("wood", p.color, 1, 450, { grain: "part" }), eisen = material("metal", p.metalColor), t = new Parts();
     const r = p.wheelRadius, L = p.length, W = p.width, boden = r + 0.06, d = 0.04;
-    // The bed: boards along the cart with 4 mm joints, on two beams that carry it on the axles
+    // The bed: boards along the cart with 4 mm joints, on two beams that carry it on the axles and two cross bearers at the ends
     const bretter = Math.max(3, Math.round(W / 0.15)), bb = W / bretter;
     for (let i = 0; i < bretter; i++) t.add(holz, grained(rounded(bb - 0.004, d, L, 0.004, -W / 2 + bb * (i + 0.5), boden + d / 2, 0), "z"));
     for (const x of [-W * 0.3, W * 0.3]) t.add(holz, grained(rounded(0.07, 0.07, L, 0.006, x, boden - 0.035, 0), "z"));
+    for (const z of [-1, 1]) t.add(holz, grained(rounded(W - 0.02, 0.05, 0.07, 0.006, 0, boden - 0.025, z * (L / 2 - 0.035)), "x"));
     if (p.sides > 0.02) {
       // Side and end walls from boards 4 mm apart, a stake at each corner outside the side walls
       const reihen = Math.max(1, Math.ceil(p.sides / 0.14)), bh = p.sides / reihen, y0 = boden + d;
