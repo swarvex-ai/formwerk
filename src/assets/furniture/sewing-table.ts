@@ -58,7 +58,7 @@ export const sewingTable = defineAsset({
     t.add(holz, grained(rounded(W, dick, D, 0.008, 0, H - dick / 2, 0), "x"));
     // Drawer stacks hang under the top outside the iron side frames, one box per side with n fronts and turned knobs
     if (n > 0) {
-      const x0 = xs + 0.02, x1 = W / 2 - 0.02, hk = 0.11 * n, bw = x1 - x0, zb = D / 2 - 0.02;
+      const x0 = xs + 0.02, x1 = W / 2 - 0.02, hk = 0.11 * n, bw = x1 - x0, zb = D / 2 - 0.023;
       for (const s of [-1, 1]) {
         const xm = s * (x0 + x1) / 2;
         t.add(holz, grained(rounded(bw, hk, D - 0.05, 0.004, xm, unter - hk / 2, -0.005), "x"));
