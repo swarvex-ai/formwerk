@@ -69,7 +69,7 @@ export const stove = defineAsset({
     }
 
     // Front: the fire column on the left (fire door over the ash door), the oven on the right
-    const xd = -W / 2 + 0.36 * W, pad = 0.03, face = zf + 0.003;
+    const xd = -W / 2 + 0.36 * W, pad = 0.03, face = zf;
     const fireW = xd - (-W / 2) - 2 * pad, fx = (-W / 2 + xd) / 2;
     const fireH = 0.3 * (top - B), fy = top - pad - fireH / 2;
     t.add(guss, rounded(fireW, fireH, 0.012, 0.004, fx, fy, face + 0.006));
