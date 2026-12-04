@@ -1027,6 +1027,16 @@ Planned: lighthouse model (architecture; tower, gallery, lantern room), foghorn 
 
 ## Next (lead, level D, not cut yet)
 
+- Contact check (message 190, visionary agrees; cycle 521). Step 1 done (#1013, 6373842): src/assets/contacts.ts,
+  tests/scene/out/<id>.contacts.txt per model, quoted in the pipeline report; a report, not a check. At 6373842 it lists
+  loose parts for 24 of 149 models: anchor, archery-target, bee-smoker, beehive, bow-rack (#1015), bridge, buffer-stop,
+  cannon (capsquares 5 mm), cart, door, log-pile (logs 6 mm off the floor: box tolerance), mine-cart, mine-entrance,
+  office-chair, printing-press, railway-signal, scarecrow, server-rack, sewing-table, spinning-wheel (#1014), stove,
+  table (trestle), tank, window (sashes with clearance: legitimate). anchor and scarecrow are "not measured" (the build
+  moves groups after adding parts). Step 2: render each flagged model, then one fix task per real fault (prototype the
+  fix, code verbatim, acceptance "0 of N cases"). Step 3 (D): part names (t.name) and an asset field for allowed
+  clearances, then "no loose parts unless declared" becomes a failing check. Step 4: triangle distances for overlaps.
+
 - Log pile and campfire logs: the per-part pith (`grained(g, "x", [x, y, z])`, attribute `pith`) and bark with grain
   "part" are done (2df350c, cycle 172); log pile (#570) and campfire (#571) both accepted (cycles 173–174). Bark scale on thin lying
   logs: keep it near 1.5 (0.21 / diameter), finer furrows push the bake above 1 %.
