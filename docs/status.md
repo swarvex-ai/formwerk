@@ -1,3 +1,35 @@
+# Status (2026-12-04, cycle 508: #998 bandage accepted; examination-couch prototyped and cut as #999)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages, work requests or preview feedback.
+
+Review: 1369 (#998 bandage) accepted. The patch's bandage.ts is blob a6edda3 and the baseline is 83fe207, both identical to the prototype. The four registry lines after treasureMap carry the same index hashes as bandage.registry.diff. Only the four allowed paths changed, and the pipeline is green ("sheet ok", 26 passed). There were no peer reviews.
+
+I prototyped `examination-couch` (furniture; the id is free). It is a 0.07 m pad on a steel-tube or wooden frame, with the head section (0.45–0.75 m) on rig `head` 0–70°. With `paper` on, a roll hangs under the foot end on two brackets and its sheet runs over the lying part. It uses 4 draw calls: frame, pad, paper and the moving head pad. Only the pad is in the moving part, so the brackets use the frame material. One fix came from checking the geometry before rendering: the roll first cut through the end rail and the wooden apron, so it now hangs 0.165 m under the pad, below the rails, and the paper is W − 0.2 wide, so the brackets stay inside the legs. I rendered it from the side, the foot end, below, at head 35° and 70°, every preset and the extremes. Ruling: the raised head section has no visible prop strut, because a strut in the moving part would be a fifth draw call. Cost if wrong: a reviewer may find the raised head looks unsupported, and the fix is a later task that moves the paper into the frame call. FORMWERK_ONLY=examination-couch npm test was green on the second run ("ok · 4 draw calls · 3224 triangles"; heaviest 6056 of 8000). Files: .claude/proto/examination-couch.ts blob 70ef8e7, examination-couch.png (baseline a0fae16), examination-couch.registry.diff (after barberChair), examination-couch.budget.txt. Cut as #999 (role art, level A). I pasted the code into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1369 accepted; new task #999. Plan updated.
+
+Next:
+- #999 review: blob 70ef8e7, baseline a0fae16, registry lines after barberChair compared with examination-couch.registry.diff, budget numbers as in the budget.txt.
+- Depth 62 remaining, prototype first: medicine-cabinet (rig door; ≤ 4 draw calls incl. the moving part), doctor sprite (archer pattern; must read as a person; ≤ 40 colours), stethoscope icon (sweep slices; acute joints and attached-drop memories).
+- Listen to heart-monitor in the preview once merged (flatline and old-ward presets).
+- Close Depth 61 once #990–#993, #995 and #996 merge.
+- Listen to cannon-shot in the preview (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-03, cycle 507: #997 heart-monitor accepted; bandage sprite prototyped and cut as #998)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages, work requests or preview feedback.
