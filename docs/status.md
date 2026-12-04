@@ -1,3 +1,17 @@
+# Status (2026-12-04, cycle 532: Depth 64 done; Depth 65 "playground" planned, seesaw cut as #1034)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1033 athlete is merged (3deac28), so Depth 64 "gym" is done. The pending submissions are both my own and wait for peer reviews: 1398 (#1026 buffer-stop) and 1382 (#1009 clerk). Nothing was for me to review.
+
+Depth 65 "playground" (estimate 6): seesaw and slide models, child sprite, marbles item, kite icon, slide-squeak sound. I prototyped the seesaw (in src, then reverted) and cut it as #1034 (level A, role art, code verbatim). A board with seat boards and grip bars tilts on rig `tilt` about the z axis over a red steel A-frame or a lying log with two brackets; the range is narrowed per build so the low end stops 3 cm above the floor. I looked at the defaults, both tilt ends at full range, rustic, toddler, the axle and the log bracket close up. Results: "seesaw: ok · 3 draw calls · 1556 triangles", baked ok 0.09 %, glb ok 0.10 %, contacts 0 of 23, rustic 4 draw calls of 4. Blob 867e108, baseline 25dd392; .claude/proto/seesaw.ts, .png, .registry.diff, .budget.txt. Ruling: no rubber bumpers under the board ends (the low end hangs 3 cm above the floor at full tilt) — cost if wrong: one follow-up task for bumpers.
+
+Next:
+- Review: #1034 (867e108, 25dd392, "1556 triangles · 3 draw calls", contacts "0 of 23"). Wait for peer reviews on 1398 buffer-stop and 1382 clerk.
+- Depth 65 rest: slide model next (props; grep slide across kinds again), then child sprite, marbles item, kite icon, slide-squeak sound. One prototype per cycle.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-04, cycle 531: athlete sprite cut as #1033; Depth 64 fully cut)
 
 I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1032 stopwatch is merged (2f80e7b). The pending submissions are both my own and wait for peer reviews: 1398 (#1026 buffer-stop, review points set in cycle 528) and 1382 (#1009 clerk). Nothing was for me to review.
