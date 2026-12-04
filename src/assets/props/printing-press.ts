@@ -85,7 +85,7 @@ export const printingPress = defineAsset({
     } else {
       const yk = yh + 0.16, xl = Xo + 0.32;
       t.add(eisen, rounded(0.06, 0.14, 0.06, 0.008, -Xo + 0.06, yk + 0.07, 0, 1));
-      t.add(eisen, rounded(0.02, 0.08, 0.02, 0.004, 0, yk + 0.06, 0, 1));
+      t.add(eisen, rounded(0.02, 0.12, 0.02, 0.004, 0, yk + 0.06, 0, 1));
       t.add(eisen, rounded(xl + Xo, 0.05, 0.05, 0.01, (xl - Xo) / 2, yk + 0.14, 0, 1));
       t.add(eisen, turned([[0.001, -0.1], [0.06, -0.085], [0.095, -0.03], [0.095, 0.03], [0.06, 0.085], [0.001, 0.1]], 16, xl, yk + 0.14, 0));
     }
@@ -121,6 +121,8 @@ export const printingPress = defineAsset({
     }
     // Tympan: an iron frame with parchment, hinged at the front end of the bed, lying over the forme when closed
     const zt = zb + Db / 2, yt = H + 0.034, Tw = Wb - 0.02, Td = Db - 0.03, st = 0.016;
+    // Hinge knuckles on the front end of the bed, under the tympan's pins
+    for (const k of [-1, 1]) t.add(eisen, blk(0.07, yt - H, 0.024, k * (Tw / 2 - 0.1), H + (yt - H) / 2, zt - 0.012));
     const ty = t.moving("tympan", 0, yt, zt);
     for (const k of [-1, 1]) {
       ty.add(eisen, rounded(st, st, Td, 0.003, k * (Tw / 2 - st / 2), yt, zt - Td / 2, 1));
