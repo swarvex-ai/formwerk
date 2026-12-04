@@ -1,3 +1,22 @@
+# Status (2026-12-04, cycle 526: contact fixes cut for printing-press (#1023), stove (#1024) and cart (#1025))
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1021 railway-signal and #1022 table are merged. The only pending submission is 1382 (#1009 clerk, my own), which still waits for a peer review.
+
+Contact step 2, three more fixes (role core, level A, code verbatim; prototyped in place, tested, rendered, reverted). The probe (`node .claude/tools/contacts-probe.mjs [ids] [tolMm]`) now lists 10 models:
+- #1023 printing-press: the tympan pins had nothing under them (the frame floated 8 mm over the bed), and the Columbian post started 2 cm above the head. Two hinge knuckles on the bed front, post 0.12 m. Contacts 21/22 → 0/22, image 0.00 %, defaults 4164, columbian 4300. Blob a532b6b; .claude/proto/printing-press.fix.ts and .fix.diff.
+- #1024 stove: every front part sat 3 mm in front of the body (`face = zf + 0.003`). `face = zf`. Contacts 7/22 → 0/22, image 0.07 %, defaults 9128. Blob 871a545.
+- #1025 cart: the middle bed board lies between the two beams, and the pull bar hangs on it. Two cross bearers at the bed ends. Contacts 2/21 → 0/21, image 0.18 %, defaults 12564, heaviest 18828 of 20000. Blob 6932e93.
+Renders in /tmp/shots (gone next cycle): tympan open and closed, the Columbian post, the stove with the oven door open, and the flatbed all looked right.
+
+Next:
+- Reviews: #1023 (a532b6b, "0 of 22", "4164 triangles · 0.00 %"), #1024 (871a545, "0 of 22", "9128 triangles · 0.07 %"), #1025 (6932e93, "0 of 21", "12564 triangles · 0.18 %").
+- 1382 clerk: waits for a peer review.
+- Contact step 2 continues (probe of this cycle): buffer-stop sleeper-stack (metal #18 at y 1.45–1.77 and the sleepers #27+ at y 0.69–0.84 float), mine-entrance abandoned (boards #12–14 at z 3.64–3.69), punching-bag (45/55: the chain links, #10+ at y 1.85–1.96; check whether the links really touch, since slanted boxes can hide or invent gaps), mine-cart coal-tub (78/98: walls #20–23 from y 0.38), tank (126–174 parts: the track/wheel parts #100+ at y 0.92–1.01). False alarms: window (sash clearance), log-pile timber (6 mm box tolerance).
+- Contact step 3 (D), Depth 64 rest (weight-bench, athlete, stopwatch), and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-04, cycle 525: #1020 office-chair accepted; contact fixes cut for railway-signal (#1021) and table (#1022))
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
