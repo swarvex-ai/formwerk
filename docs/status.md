@@ -1,3 +1,22 @@
+# Status (2026-12-04, cycle 529: #1029 punching-bag accepted; weight-bench cut as #1031)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1401 (#1029 punching-bag). The patch gives blob b5dcac6, identical to the prototype; only the allowed path changed. Pipeline green ("punching-bag: ok · 4 draw calls · 8716 triangles · 0.01 % changed", contacts "0 of 23"). 1402 (#1028 mine-cart, my own person) was still "checking"; set review points next cycle. 1398 (#1026 buffer-stop) and 1382 (#1009 clerk, about 10 h) wait for peer reviews; metrics name peer review as the bottleneck.
+
+Findings: dismissed 236 (mine-cart heap base uses d: the heap is a surface, y0 only sets the fill level, contacts 0) and 237 (duplicate of 95, presets not rendered in the scene test).
+
+Depth 64: weight-bench prototyped, tested, rendered (defaults, side, back at 40° and 80°, flat bench, competition, J-hook and plates close up) and reverted; cut as #1031 (level A, role art, code verbatim). Four draw calls: steel frame with the plates, seat pad, chrome bar, back pad on rig `back`. Defaults 7204, heaviest 12388 of 14000, flat-bench 2676 (3 calls), contacts 0 of 21. Blob e095c11, baseline d99e8f0; .claude/proto/weight-bench.ts, .registry.diff, .png. Ruling: the back hinges at the pad top, so at an incline it lifts off the spine without a ladder support (said in "not part of this task") — cost if wrong: one follow-up task for a support.
+
+Next:
+- Reviews: #1031 (e095c11, d99e8f0, "weight-bench: ok · 4 draw calls · 7204 triangles · 0.00 % changed", contacts "0 of 21"); 1402 mine-cart (own: set review points: blob 0955372, "0 of 23", "16544 triangles · 0.00 %", coal-tub 12164); #1030 tank (d90f879, "0 of 19", "23280 triangles · 0.03 %").
+- 1398 buffer-stop and 1382 clerk: wait for peer reviews.
+- Depth 64 rest: athlete sprite, stopwatch icon (prototype one per cycle).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-04, cycle 528: contact fixes cut for mine-cart (#1028), punching-bag (#1029) and tank (#1030); step 2 complete)
 
 I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1027 mine-entrance and #1023 printing-press are merged.
