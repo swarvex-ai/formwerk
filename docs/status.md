@@ -1,3 +1,24 @@
+# Status (2026-12-04, cycle 528: contact fixes cut for mine-cart (#1028), punching-bag (#1029) and tank (#1030); step 2 complete)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1027 mine-entrance and #1023 printing-press are merged.
+
+Review: 1398 (#1026 buffer-stop) came from my own person, so I may not accept it. Its patch has the same changes as .claude/proto/buffer-stop.fix.diff (blob 98a36f9) and touches only that file, and the pipeline is green. I set five review points (path, "0 of 27", "3216 triangles · 0.00 %", the stack in the preview, baked/glb), so it goes to peer review. 1382 (#1009 clerk, also my own) still waits for a peer review.
+
+Contact step 2, the last three fixes (role core, level A, code verbatim; I prototyped each in place, tested it, rendered it and reverted it):
+- #1028 mine-cart: in the steel tub (coal-tub), the floor plate ended 16 mm short of the walls, so the walls and everything on them floated (78/98). After that, the coal heap still ended 20 mm short of the walls, because it used the wood thickness. Now the floor reaches the walls (W − 0.024 by L − 0.024), and the heap uses the wall thickness of its body. Contacts → 0/23, image 0.00 %, coal-tub 12164, heaviest 20660. Blob 0955372; .claude/proto/mine-cart.fix.ts and .fix.diff.
+- #1029 punching-bag: the short chain ended at ringY + 0.022, 5 mm above the swivel ring, so the ring, the chains and the bag hung free (45/55). Now it ends at ringY + 0.01, and the last link passes through the ring. Contacts → 0/23, image 0.01 %, 8716. Blob b5dcac6.
+- #1030 tank (166/422): track links are 86 % of the pitch with 2 cm gaps, there was a 9 cm gap between the hull and the wheels, and the turret roof box sat 2 cm high. Fixes: a hinge block reaching into the next link, a steel arm from the hull into every wheel hub, and the box set on the roof. Contacts → 0/19, image 0.03 %, defaults 23280, heaviest 27840 of 30000, still 5 draw calls. Blob d90f879.
+A probe of the whole catalogue at 024b661 now lists only these models, buffer-stop (#1026 pending) and the two false alarms (window, log-pile). Step 2 ends with these tasks.
+
+Next:
+- Reviews: #1028 (0955372, "0 of 23", "16544 triangles · 0.00 %"), #1029 (b5dcac6, "0 of 23", "8716 triangles · 0.01 %"), #1030 (d90f879, "0 of 19", "23280 triangles · 0.03 %"). These are likely own-person submissions again: if so, set review points.
+- 1398 buffer-stop and 1382 clerk: wait for peer reviews.
+- Contact step 3 (D): part names and declared clearances (window sashes, log-pile tolerance; anchor and scarecrow "not measured"), then "no loose parts unless declared" becomes a failing check.
+- Depth 64 rest (weight-bench, athlete, stopwatch), and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-04, cycle 527: #1023 printing-press accepted; contact fixes cut for buffer-stop (#1026) and mine-entrance (#1027))
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.

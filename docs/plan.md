@@ -1030,12 +1030,13 @@ Planned: lighthouse model (architecture; tower, gallery, lantern room), foghorn 
 - Contact check (message 190, visionary agrees; cycle 521). Step 1 done (#1013, 6373842): src/assets/contacts.ts,
   tests/scene/out/<id>.contacts.txt per model, quoted in the pipeline report; a report, not a check. At 6373842 it lists
   loose parts for 24 of 149 models: anchor, archery-target, bee-smoker, beehive (#1016 merged), bow-rack (#1015 accepted), bridge, buffer-stop (#1026: stack layers on each other),
-  cannon (#1017 merged), cart (#1025: middle board on cross bearers), door, log-pile (logs 6 mm off the floor: box tolerance), mine-cart, mine-entrance (#1027: boards on the posts),
+  cannon (#1017 merged), cart (#1025: middle board on cross bearers), door, log-pile (logs 6 mm off the floor: box tolerance), mine-cart (#1028: steel floor and coal heap reach the walls), mine-entrance (#1027 merged), punching-bag (#1029: last link through the swivel ring),
   office-chair (#1020 merged), printing-press (#1023 accepted), railway-signal (#1021: blades 2 cm off the hub), scarecrow, server-rack (#1019: server bodies 5 cm short), sewing-table (#1018 merged), spinning-wheel (#1014 merged), stove (#1024: fronts 3 mm proud),
-  table (#1022: drawer without aprons on trestle/pedestal), tank, window (sashes with clearance: legitimate). anchor and scarecrow are "not measured" (the build
+  table (#1022: drawer without aprons on trestle/pedestal), tank (#1030: hinge blocks, suspension arms, roof box), window (sashes with clearance: legitimate). anchor and scarecrow are "not measured" (the build
   moves groups after adding parts). Step 2: render each flagged model, then one fix task per real fault (prototype the
   fix, code verbatim, acceptance "0 of N cases"). Step 3 (D): part names (t.name) and an asset field for allowed
   clearances, then "no loose parts unless declared" becomes a failing check. Step 4: triangle distances for overlaps.
+  Probe at 024b661 (cycle 528): only buffer-stop (#1026), mine-cart, punching-bag, tank and the two false alarms remain, so step 2 ends with #1028–#1030.
 
 - Log pile and campfire logs: the per-part pith (`grained(g, "x", [x, y, z])`, attribute `pith`) and bark with grain
   "part" are done (2df350c, cycle 172); log pile (#570) and campfire (#571) both accepted (cycles 173–174). Bark scale on thin lying
