@@ -63,6 +63,7 @@ import { cannonShot } from "./impact/cannon-shot";
 import { splash } from "./movement/splash";
 import { rowing } from "./movement/rowing";
 import { skippingRope } from "./movement/skipping-rope";
+import { slideSqueak } from "./movement/slide-squeak";
 import { flop } from "./movement/flop";
 import { creak } from "./movement/creak";
 import { stoneSlide } from "./movement/stone-slide";
@@ -185,6 +186,7 @@ export const SOUNDS: AnySound[] = [
   splash,
   rowing,
   skippingRope,
+  slideSqueak,
   flop,
   creak,
   stoneSlide,
