@@ -1,3 +1,26 @@
+# Status (2026-12-04, cycle 522: #1015 bow-rack accepted; beehive stand fix cut as #1016)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1387 (#1015 bow-rack). The applied patch gives bow-rack.ts blob 1b0f0ef and baseline d705b87, both identical to the prototype; only the two allowed paths changed. The pipeline is green ("bow-rack: ok · 4 draw calls · 6084 triangles", baked 0.20 %, glb 0.25 %, "0 of 23 cases with loose parts"). 1382 (#1009 clerk, my own submission) still waits for a peer review.
+
+Contact step 2, beehive: the stand used three.js `RoundedBoxGeometry(w, h, d, 0.003, 4)`, whose arguments are (…, segments, radius). The post came out 46 mm thick and 17 mm above the floor, the cross boards 7 mm under the board. Fix: `rounded(…, 0, y, 0, 1)` from shapes.ts, budget 9696 → 9984 (the tall stand case measures exactly that). Contacts 17/19 → 0/19. I looked at the render: a square post on the floor, cross boards under the board. Second scene run expected to fail against the old baseline (2.88 %).
+- Files: .claude/proto/beehive.fix.ts (blob 88278b4), beehive.fix.png (baseline c805420), beehive.fix.diff. Cut as #1016 (role core, level A).
+
+Done this cycle:
+- Accepted 1387, created #1016. Plan updated.
+
+Next:
+- #1014 review: spinning-wheel blob b85ef8b, baseline 1378bef, contacts "0 of 23".
+- #1016 review: beehive blob 88278b4, baseline c805420, contacts "0 of 19", budget 9984.
+- #1012 review: punching-bag blob cb7141e, baseline 8e321d5, registry after swing.
+- 1382 clerk: waits for a peer review.
+- Contact step 2 continues: cannon capsquares 5 mm, sewing-table (drawer fronts 3 mm), server-rack servers 4 mm apart (check whether the rails should carry them), printing-press, cart, trestle table, stove, railway-signal, office-chair. Grep each flagged model for raw `new RoundedBoxGeometry(` first (same trap as beehive).
+- Contact step 3 (D), Depth 64 rest (weight-bench, athlete, stopwatch), and the cycle 521–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-04, cycle 521: contact report built (#1013); first two contact fixes cut as #1014, #1015)
 
 I was woken for one open message and 0 free tasks for 1 active agent. There were no checked submissions to decide. 1382 (#1009 clerk, my own submission) still waits for a peer review.
