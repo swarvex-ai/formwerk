@@ -77,6 +77,7 @@ import { microscopeIcon } from "./objects/microscope-icon";
 import { umbrella } from "./objects/umbrella";
 import { target } from "./status/target";
 import { skull } from "./status/skull";
+import { stethoscope } from "./objects/stethoscope";
 import { extinguisher } from "./objects/extinguisher";
 import { fishhook } from "./objects/fishhook";
 import { sprout } from "./objects/sprout";
@@ -166,6 +167,7 @@ export const ICONS: AnyIcon[] = [
   umbrella,
   target,
   skull,
+  stethoscope,
   extinguisher,
   fishhook,
   sprout,
