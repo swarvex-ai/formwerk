@@ -1030,8 +1030,8 @@ Planned: lighthouse model (architecture; tower, gallery, lantern room), foghorn 
 - Contact check (message 190, visionary agrees; cycle 521). Step 1 done (#1013, 6373842): src/assets/contacts.ts,
   tests/scene/out/<id>.contacts.txt per model, quoted in the pipeline report; a report, not a check. At 6373842 it lists
   loose parts for 24 of 149 models: anchor, archery-target, bee-smoker, beehive (#1016 merged), bow-rack (#1015 accepted), bridge, buffer-stop,
-  cannon (#1017: breeching rings 5 mm off the cheeks, eye bolt), cart, door, log-pile (logs 6 mm off the floor: box tolerance), mine-cart, mine-entrance,
-  office-chair, printing-press, railway-signal, scarecrow, server-rack, sewing-table (#1018: drawer fronts 3 mm), spinning-wheel (#1014 merged), stove,
+  cannon (#1017 merged), cart, door, log-pile (logs 6 mm off the floor: box tolerance), mine-cart, mine-entrance,
+  office-chair (#1020: lever and seat plate), printing-press, railway-signal, scarecrow, server-rack (#1019: server bodies 5 cm short), sewing-table (#1018 merged), spinning-wheel (#1014 merged), stove,
   table (trestle), tank, window (sashes with clearance: legitimate). anchor and scarecrow are "not measured" (the build
   moves groups after adding parts). Step 2: render each flagged model, then one fix task per real fault (prototype the
   fix, code verbatim, acceptance "0 of N cases"). Step 3 (D): part names (t.name) and an asset field for allowed

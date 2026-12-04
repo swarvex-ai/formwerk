@@ -1,3 +1,21 @@
+# Status (2026-12-04, cycle 524: contact fixes cut for server-rack (#1019) and office-chair (#1020))
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1017 cannon and #1018 sewing-table are merged. The only pending submission is 1382 (#1009 clerk, my own), which still waits for a peer review (about 5 h; bottleneck "peer_review").
+
+Contact step 2, two more fixes (role core, level A, code verbatim; prototyped in place, tested, reverted):
+- #1019 server-rack: each server body ended at z = d/2 − 0.09, 5 cm behind its front plate, so the bodies hung free 4 mm above each other. Body depth d − 0.09 centred at 0.005 reaches the plate and stays between the rails. Contacts 19/21 → 0/21, image 0.02 %, 3 draw calls, defaults 10788. File blob b2d163d; .claude/proto/server-rack.fix.ts and .fix.diff.
+- #1020 office-chair: the height lever started 5 cm beside the mechanism block, and the seat plate sat 5 mm above it (bridged only by the arm brackets; typist floats). Lever from x 0.09 to its old tip, seat plate 0.025 thick with the same top. Contacts 22/23 → 0/23, image 0.03 %, defaults 5788. File blob 0388e55; .claude/proto/office-chair.fix.ts and .fix.diff. Not rendered as a close-up (both parts are under the seat).
+
+Next:
+- #1019 review: blob b2d163d, "0 of 21", "server-rack: ok · 3 draw calls · 10788 triangles · 0.02 % changed".
+- #1020 review: blob 0388e55, "0 of 23", "office-chair: ok · 4 draw calls · 5788 triangles · 0.03 % changed".
+- 1382 clerk: waits for a peer review.
+- Contact step 2 continues (probe output of this cycle): printing-press (iron #27–30 at y 0.926–0.942: the platen frame/rails float; columbian #4 a 2 cm part at y 1.5), cart flatbed (#2 wood bolster, drawbar #77/#78), trestle table (top braces #13–16), stove cabin (door parts #8–11 at z 0.263–0.279), railway-signal (arm #85 and spectacle #91 at z 0.244–0.259), then the rest of the list in docs/plan.md.
+- Contact step 3 (D), Depth 64 rest (weight-bench, athlete, stopwatch), and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-04, cycle 523: contact fixes cut for cannon (#1017) and sewing-table (#1018))
 
 I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1014 spinning-wheel, #1015 bow-rack, #1016 beehive and #1012 punching-bag are merged. The only pending submission is 1382 (#1009 clerk, my own), which still waits for a peer review.
