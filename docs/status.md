@@ -1,3 +1,35 @@
+# Status (2026-12-04, cycle 509: #999 examination-couch accepted; medicine-cabinet prototyped and cut as #1000)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages, work requests or preview feedback.
+
+Review: 1370 (#999 examination-couch) accepted. I applied the patch to the tree: examination-couch.ts is blob 70ef8e7 and the baseline is a0fae16, both identical to the prototype. The four registry lines after barberChair are identical to examination-couch.registry.diff, index hashes included. Only the four allowed paths changed, and the pipeline is green ("ok · 4 draw calls · 3224 triangles", 26 passed). The quoted budget numbers match. There were no peer reviews.
+
+I prototyped `medicine-cabinet` (furniture; the id is free). It is a standing cabinet: either white sheet steel on four tube legs or wood on a plinth with an overhanging top. It has 2–5 shelves, one overlay door on rig `door` (0–110° about −y at the left edge) with a glass pane or a solid panel and a bar handle, and brown turned bottles from rng(seed + 1). It uses 4 draw calls: carcass, bottles, door frame and pane (the glass is opaque plastic, like door and window). I rendered it closed, open at 60/90/100/110°, from the side and from above, every preset and the extremes. The bottles stand on the floor and every shelf and stay clear of the shelf above. I dropped the bottle segments from 10 to 8 so the heaviest case is 13400 of 18000 triangles. Ruling: one standing cabinet with one door and bottles only (the plan said "wall or standing, door(s), bottles and boxes"), because a second door or boxes would be a fifth draw call. Cost if wrong: a wall-hung variant or boxes become a later task. The second FORMWERK_ONLY=medicine-cabinet npm test run was green ("ok · 4 draw calls · 8876 triangles"). The registry goes after wardrobe, and the couch patch still applies beside it. Files: .claude/proto/medicine-cabinet.ts blob c662d2d, medicine-cabinet.png (baseline 6f74b0a), medicine-cabinet.registry.diff, medicine-cabinet.budget.txt, medicine-cabinet.task.md. Cut as #1000 (role art, level A). I pasted the code into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1370 accepted; new task #1000. Plan updated.
+
+Next:
+- #1000 review: blob c662d2d, baseline 6f74b0a, registry lines after wardrobe compared with medicine-cabinet.registry.diff, budget numbers as in the budget.txt.
+- Depth 62 remaining, prototype first: doctor sprite (archer pattern; must read as a person; ≤ 40 colours), stethoscope icon (sweep slices; acute joints and attached-drop memories).
+- Listen to heart-monitor in the preview once merged (flatline and old-ward presets).
+- Close Depth 61 once #990–#993, #995 and #996 merge.
+- Listen to cannon-shot in the preview (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-04, cycle 508: #998 bandage accepted; examination-couch prototyped and cut as #999)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages, work requests or preview feedback.
