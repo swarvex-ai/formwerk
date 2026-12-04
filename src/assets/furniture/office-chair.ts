@@ -54,8 +54,8 @@ export const officeChair = defineAsset({
     // Everything above the column turns about it
     const top = t.moving("seat", 0, mBot, 0);
     top.add(plastik, rounded(0.2, 0.04, 0.22, 0.01, 0, mBot + 0.02, -0.01, 1));
-    top.add(plastik, rounded(0.12, 0.012, 0.035, 0.005, W / 2 - 0.03, mBot + 0.025, 0.07, 1));
-    top.add(plastik, rounded(W - 0.04, 0.02, D - 0.04, 0.008, 0, S - ct - 0.005, 0.02, 1));
+    top.add(plastik, rounded(W / 2 - 0.06, 0.012, 0.035, 0.005, (W / 2 + 0.12) / 2, mBot + 0.025, 0.07, 1));
+    top.add(plastik, rounded(W - 0.04, 0.025, D - 0.04, 0.008, 0, S - ct - 0.0075, 0.02, 1));
     top.add(stoff, rounded(W, ct, D, 0.03, 0, S - ct / 2, 0.02, 3));
     // Backrest: a support from the mechanism back and up, the cushion on it leaning back a little
     const zb = -D / 2 + 0.02 - 0.035, yb = S - 0.125, tilt = 0.1, bh = p.backHeight;
