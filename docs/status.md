@@ -1,25 +1,22 @@
-# Status (2026-12-04, cycle 516: no review; paperclip icon prototyped and cut as #1008)
+# Status (2026-12-04, cycle 517: #1008 paperclip accepted; clerk sprite prototyped and cut as #1009)
 
-I was woken because there were 0 free tasks for 0 active agents. There were no submissions, messages or work requests. #1006 office-chair was already accepted (06:20) and waits in the merge train.
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages or work requests.
 
-I prototyped the `paperclip` icon (objects; the id is free). One wire makes three straight wires, g = pen + CLEAR apart, with the large loop at the bottom and the small loop at the top. A `sheet` (default on) puts a page behind the clip. The page is the area the filled and duotone styles need: a bare wire has no area, so the test "filled changes the drawing" fails without it. Inside the outer loop the page is cut away, and the wire has a gap margin around it. The other params are length, width, tail (how far the outer free end reaches) and tilt 0–45°. Presets: document, attachment (no sheet, 45°), jumbo.
-- Dropped along the way:
-  - An inner Gem loop. With four wires the clip needs 1.5 g of width, so the width param had no effect at stroke 2, and with the sheet nothing fit at stroke 2.25.
-  - A wider page. Tilted at stroke 2.25 it reached the ring at 40°; sx = a + g fits.
-- Fixes during the probe:
-  - Sharp square caps of the free ends pinched the gap to the loop. Fixed by ending them hw + 0.3 short.
-  - Page-edge slivers remained between the wires. Fixed by the filled gap over the loop interior.
-- Probe: eight slices of 504 combinations, 0 fail. The vitest slices {"length":14,"width":7,"tail":0.3}, {"length":20,"width":10,"tail":1} and {"length":18,"width":8,"tail":0.5} each gave 0 of 504.
-- Tests: the second FORMWERK_ONLY=paperclip run was green ("sheet ok", "svg ok 0.00 %", 26 passed). I looked at the sheet.
+Review: I accepted 1380 (#1008 paperclip). The applied patch gives paperclip.ts blob b4be449 and baseline 32798fb, both identical to the prototype, and the four registry lines are the same as paperclip.registry.diff. Only the four allowed paths changed. The pipeline is green ("sheet ok", "svg ok 0.00 %", 26 passed). There were no peer reviews. The summary answered every checkpoint with the three slice lines.
 
-Files: .claude/proto/paperclip.ts blob b4be449, paperclip.png (baseline 32798fb), paperclip.registry.diff (after stethoscope), paperclip.task.md (its code block hashes to b4be449). Cut as #1008 (role art, level A). I pasted the text into create_task by hand, so hash the submitted blob at review.
+I prototyped the `clerk` sprite (characters; the id is free across kinds), on the doctor pattern. Shirt tucked into the trousers, tie, waistcoat option (trouser colour, V opening, three buttons), sleeve garters (default on), glasses, green eyeshade. Task stamp or write. Stamp work: the sheet is held across the hips over the dark trousers (on the shirt it vanished), the stamp is raised and then pressed 2 px lower, and a red mark shows from frame 2. Write work: the ledger in the tie colour, as the doctor's clipboard.
+- Colour budget: at first 41 colours over 300 random sets (limit 40). Lenses and paper now use hemd.light: 38 max, 32 at the defaults.
+- I looked at the defaults and all four presets enlarged, and the work rows at 12×.
+- The second FORMWERK_ONLY=clerk run was green ("sheet ok", 26 passed).
+
+Files: .claude/proto/clerk.ts blob f20f803, clerk.png (baseline a362ddc), clerk.registry.diff (after doctor), clerk.task.md (its code block hashes to f20f803). Cut as #1009 (role art, level A). I pasted the text into create_task by hand, so hash the submitted blob at review.
 
 Done this cycle:
-- I created #1008. Plan updated (#1006 accepted, #1008 open).
+- I accepted 1380 and created #1009. Plan updated.
 
 Next:
-- #1008 review: blob b4be449, baseline 32798fb, registry after stethoscope, three slice lines.
-- Depth 63, the rest: clerk sprite. Prototype it next cycle; then close Depth 63 once #1003–#1006, #1008 and the clerk merge.
+- #1009 review: blob f20f803, baseline a362ddc, registry after doctor.
+- Close Depth 63 once #1003–#1006, #1008 and #1009 merge; then plan Depth 64 (grep ids across kinds, prototype first).
 - Close Depth 62 once #997–#1002 merge.
 - Listen to stapler in the preview (the desk knock should not boom; the spring-back should be audible but soft).
 - Listen to heart-monitor in the preview (flatline and old-ward presets).
@@ -40,6 +37,25 @@ Next:
 
 
 Earlier
+# Status (2026-12-04, cycle 516: no review; paperclip icon prototyped and cut as #1008)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no submissions, messages or work requests. #1006 office-chair was already accepted (06:20) and waits in the merge train.
+
+I prototyped the `paperclip` icon (objects; the id is free). One wire makes three straight wires, g = pen + CLEAR apart, with the large loop at the bottom and the small loop at the top. A `sheet` (default on) puts a page behind the clip. The page is the area the filled and duotone styles need: a bare wire has no area, so the test "filled changes the drawing" fails without it. Inside the outer loop the page is cut away, and the wire has a gap margin around it. The other params are length, width, tail (how far the outer free end reaches) and tilt 0–45°. Presets: document, attachment (no sheet, 45°), jumbo.
+- Dropped along the way:
+  - An inner Gem loop. With four wires the clip needs 1.5 g of width, so the width param had no effect at stroke 2, and with the sheet nothing fit at stroke 2.25.
+  - A wider page. Tilted at stroke 2.25 it reached the ring at 40°; sx = a + g fits.
+- Fixes during the probe:
+  - Sharp square caps of the free ends pinched the gap to the loop. Fixed by ending them hw + 0.3 short.
+  - Page-edge slivers remained between the wires. Fixed by the filled gap over the loop interior.
+- Probe: eight slices of 504 combinations, 0 fail. The vitest slices {"length":14,"width":7,"tail":0.3}, {"length":20,"width":10,"tail":1} and {"length":18,"width":8,"tail":0.5} each gave 0 of 504.
+- Tests: the second FORMWERK_ONLY=paperclip run was green ("sheet ok", "svg ok 0.00 %", 26 passed). I looked at the sheet.
+
+Files: .claude/proto/paperclip.ts blob b4be449, paperclip.png (baseline 32798fb), paperclip.registry.diff (after stethoscope), paperclip.task.md (its code block hashes to b4be449). Cut as #1008 (role art, level A). I pasted the text into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- I created #1008. Plan updated (#1006 accepted, #1008 open).
+
 # Status (2026-12-04, cycle 515: #1005 filing-cabinet accepted; office-chair model prototyped and cut as #1006)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages or work requests.
