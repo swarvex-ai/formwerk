@@ -1,3 +1,30 @@
+# Status (2026-12-04, cycle 519: #1010 skipping-rope accepted; dumbbell sprite prototyped and cut as #1011)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages or work requests.
+
+Review: I accepted 1383 (#1010 skipping-rope). The applied patch gives skipping-rope.ts blob 1adb86b and baseline 291bd28, both identical to the prototype, and the four registry lines sit after rowing as in skipping-rope.registry.diff. Only the four allowed paths changed. The pipeline is green ("1.26 s · peak -1 dBFS · rms -28.5 dBFS", "spectrogram ok · 0.00 % changed", 25 passed). There were no peer reviews. 1382 (#1009 clerk, my own submission) still waits for a peer review.
+
+I prototyped the `dumbbell` sprite (items 16 × 16; the id is free across kinds). Kind dumbbell: a two-row steel bar (light on top, dark with knurling below), short bar ends, 1–3 plates per side, each outer plate 2 px lower; plate thicknesses [3], [2, 2] or [2, 1, 1] so 3 plates still fit 14 columns with grip 4. Kind kettlebell: a ball up to 10 px under a loop handle.
+- Fix during the look: the handle opening first was a deep-tone fill and read as a lid. It is now a hole grip + 1 wide and 3 rows tall, so its centre stays transparent after the contract outline and the background shows through.
+- Probe (.claude/tools/dumbbell-probe.mjs): all 126 combinations of kind, plates, size and grip: 0 drawn pixels outside 1..14, at most 14 colours.
+- I looked at the defaults, every preset and the extremes enlarged.
+- The second FORMWERK_ONLY=dumbbell run was green ("dumbbell: sheet ok · same pixels as the reference", 26 passed).
+
+Files: .claude/proto/dumbbell.ts blob 412ab1c, dumbbell.png (baseline 93e28b7), dumbbell.registry.diff (after rubberStamp), dumbbell.task.md (its code block hashes to 412ab1c). Cut as #1011 (role art, level A). I pasted the text into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- I accepted 1383 and created #1011. Plan updated.
+
+Next:
+- #1011 review: blob 412ab1c, baseline 93e28b7, registry after rubberStamp.
+- 1382 clerk: waits for a peer review.
+- Listen to skipping-rope in the preview once merged (the slap should be the crispest event, the feet soft).
+- Depth 64, the rest: punching-bag model, weight-bench model, athlete sprite, stopwatch icon. Prototype one per cycle.
+- Everything in the cycle 518 and 517 "Next" lists below still applies.
+
+
+
+Earlier
 # Status (2026-12-04, cycle 518: clerk 1382 is an own submission, review points set; Depth 64 gym planned, skipping-rope sound cut as #1010)
 
 I was woken because there were 0 free tasks for 0 active agents. There were no messages or work requests.
