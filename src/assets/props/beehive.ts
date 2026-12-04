@@ -1,9 +1,8 @@
 import { CircleGeometry, CylinderGeometry, SphereGeometry, TorusGeometry } from "three";
-import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 import { rng } from "../../core/rng";
 import { material } from "../../materials";
 import { defineAsset, Parts } from "../define";
-import { roundBoards } from "../shapes";
+import { roundBoards, rounded } from "../shapes";
 
 export const beehive = defineAsset({
   id: "beehive", category: "props",
@@ -31,7 +30,7 @@ export const beehive = defineAsset({
     "tall-skep": { label: { de: "Hoher Korb", en: "Tall skep" }, values: { height: 0.58, radius: 0.2, coils: 15 } },
   },
   physics: { body: "static", collider: "hull" },
-  budget: { triangles: 9696, drawCalls: 4 },
+  budget: { triangles: 9984, drawCalls: 4 },
   build(p, seed) {
     const z = rng(seed), n = p.coils, base = p.stand;
     const straw = material("wood", p.colour, 1, undefined, { grain: "level" });
@@ -73,14 +72,14 @@ export const beehive = defineAsset({
       if (p.stand - 0.06 > 0.01) {
         // Kreuzbretter unter dem Brett, Pfosten vom Boden bis zu ihrer Unterseite
         const yb = boardUnter - 0.0005 - 0.015;
-        t.add(brett, new RoundedBoxGeometry(lang, 0.03, 0.04, 0.003, 4).translate(0, yb, 0));
-        t.add(brett, new RoundedBoxGeometry(0.04, 0.03, lang, 0.003, 4).translate(0, yb, 0));
+        t.add(brett, rounded(lang, 0.03, 0.04, 0.003, 0, yb, 0, 1));
+        t.add(brett, rounded(0.04, 0.03, lang, 0.003, 0, yb, 0, 1));
         const hStab = boardUnter - 0.0005 - 0.03 - 0.0005;
-        t.add(pfosten, new RoundedBoxGeometry(0.08, hStab, 0.08, 0.004, 6).translate(0, hStab / 2, 0));
+        t.add(pfosten, rounded(0.08, hStab, 0.08, 0.004, 0, hStab / 2, 0, 1));
       } else {
         // Kurzer Ständer: Pfosten vom Boden bis direkt unter das Brett
         const hStab = boardUnter - 0.0005;
-        t.add(pfosten, new RoundedBoxGeometry(0.08, hStab, 0.08, 0.004, 6).translate(0, hStab / 2, 0));
+        t.add(pfosten, rounded(0.08, hStab, 0.08, 0.004, 0, hStab / 2, 0, 1));
       }
     }
     const gruppe = t.group();
