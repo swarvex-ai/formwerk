@@ -7,6 +7,7 @@ import { make, type Asset } from "./assets/define";
 import { chair as chairAsset } from "./assets/furniture/chair";
 import { throne as throneAsset } from "./assets/furniture/throne";
 import { barberChair as barberChairAsset } from "./assets/furniture/barber-chair";
+import { officeChair as officeChairAsset } from "./assets/furniture/office-chair";
 import { examinationCouch as examinationCouchAsset } from "./assets/furniture/examination-couch";
 import { deckchair as deckchairAsset } from "./assets/furniture/deckchair";
 import { washstand as washstandAsset } from "./assets/furniture/washstand";
@@ -208,6 +209,7 @@ const bauer = <A extends Asset<any>>(a: A) => (values: Input<A> = {}, seed = 1):
 export const chair = bauer(chairAsset);
 export const throne = bauer(throneAsset);
 export const barberChair = bauer(barberChairAsset);
+export const officeChair = bauer(officeChairAsset);
 export const examinationCouch = bauer(examinationCouchAsset);
 export const deckchair = bauer(deckchairAsset);
 export const washstand = bauer(washstandAsset);
