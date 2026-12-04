@@ -47,6 +47,7 @@ import { fern } from "./nature/fern";
 import { bed } from "./furniture/bed";
 import { sofa } from "./furniture/sofa";
 import { wardrobe } from "./furniture/wardrobe";
+import { medicineCabinet } from "./furniture/medicine-cabinet";
 import { longcaseClock } from "./furniture/longcase-clock";
 import { desk } from "./furniture/desk";
 import { stove } from "./furniture/stove";
@@ -170,6 +171,7 @@ export const ASSETS: AnyAsset[] = [
   bed,
   sofa,
   wardrobe,
+  medicineCabinet,
   longcaseClock,
   desk,
   stove,
