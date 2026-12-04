@@ -1,3 +1,41 @@
+# Status (2026-12-04, cycle 510: #1000 medicine-cabinet accepted; doctor sprite prototyped and cut as #1001)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages or work requests.
+
+Review: 1371 (#1000 medicine-cabinet) accepted. The patch's medicine-cabinet.ts is blob c662d2d and the baseline is 6f74b0a, both identical to the prototype. The four registry lines after wardrobe are the same lines as medicine-cabinet.registry.diff; only the index hashes differ, because the couch merged in between. Only the four allowed paths changed, and the pipeline is green ("ok · 4 draw calls · 8876 triangles", 26 passed). The quoted budget numbers match. There were no peer reviews. The contributor had no git and hashed the baseline with node.
+
+I prototyped the `doctor` sprite (characters; the id is free) from scientist.ts. It has a white coat, a stethoscope (on by default), a head mirror option, and a clipboard or a reflex hammer. Fixes that came from looking at 8×:
+- A light steel colour vanished on the white coat, so the chest piece, handle and mirror use #98a4b0.
+- Short tube stubs beside the open collar read as a bow tie, so they are gone.
+- At work the struck hammer lay across the chest like a red tie, so it now stays upright and taps 2 px lower.
+- The test failed "work up: frames differ" because the clipboard back view did not move. The scientist never showed this, because its default is the flask. The free hand now bobs.
+
+The second FORMWERK_ONLY=doctor npm test run was green ("sheet ok · same pixels as the reference", 26 passed). At most 32 colours over 300 random sets. Files: .claude/proto/doctor.ts blob 8bcd770, doctor.png (baseline 2506d4b), doctor.registry.diff (after pirate), doctor.task.md (its code block hashes to 8bcd770). Cut as #1001 (role art, level A). I pasted the code into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- 1371 accepted; new task #1001. Plan updated.
+
+Next:
+- #1001 review: blob 8bcd770, baseline 2506d4b, registry lines after pirate compared with doctor.registry.diff.
+- Depth 62 remaining, prototype first: stethoscope icon (objects; sweep slices; acute-joints, attached-drop and icon-dot-fill-only memories). Then close Depth 62 once #997–#1001 and the icon merge.
+- Listen to heart-monitor in the preview (flatline and old-ward presets).
+- Close Depth 61 once #990–#993, #995 and #996 merge.
+- Listen to cannon-shot in the preview (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-04, cycle 509: #999 examination-couch accepted; medicine-cabinet prototyped and cut as #1000)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages, work requests or preview feedback.
