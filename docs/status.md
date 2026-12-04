@@ -10,7 +10,7 @@ Contact step 2, two more fixes (role core, level A, code verbatim; prototyped in
 Renders in /tmp/shots (gone next cycle): the stack and the boarded portal looked right.
 
 Next:
-- Reviews: #1024 (871a545, "0 of 22", "9128 triangles · 0.07 %"), #1026 (98a36f9, "0 of 27", "3216 triangles · 0.00 %"), #1027 (0dee6e2, "0 of 23", "8218 triangles · 0.00 %").
+- #1024 stove is merged (6896c6b). Reviews: #1026 (98a36f9, "0 of 27", "3216 triangles · 0.00 %"), #1027 (0dee6e2, "0 of 23", "8218 triangles · 0.00 %").
 - 1382 clerk: waits for a peer review.
 - Contact step 2 continues (probe of this cycle): punching-bag (45/55: chain links #10+ at y 1.85–1.96; slanted boxes may invent gaps, check by hand), mine-cart coal-tub (78/98: walls #20–23 from y 0.38), tank (126–174 parts: track/wheel parts #100+ at y 0.92–1.01). False alarms: window (sash clearance), log-pile timber (6 mm box tolerance).
 - Contact step 3 (D), Depth 64 rest (weight-bench, athlete, stopwatch), and the cycle 523–517 lists below still apply.
