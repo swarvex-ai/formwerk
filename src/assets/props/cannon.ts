@@ -133,10 +133,13 @@ export const cannon = defineAsset({
         for (const o of [-0.07, 0.07]) t.add(eisen, ring(0.06, 0.078, 0.014, x + o));
       }
     }
-    // Iron cap squares over the trunnions, and a breeching ring bolted to each cheek's outside
+    // Iron cap squares over the trunnions, and a breeching ring on an eye bolt at each cheek's outside
     for (const s of [-1, 1]) {
       t.add(eisen, new TorusGeometry(rz + 0.016, 0.012, 6, 12, Math.PI).rotateY(Math.PI / 2).translate(s * (gi + ct / 2), H, zt));
-      t.add(eisen, new TorusGeometry(0.03 + 0.1 * c, 0.008, 6, 12).rotateY(Math.PI / 2).translate(s * (xa + 0.012), oben(zt - 0.35) - 0.08, zt - 0.35));
+      // The breeching ring hangs from an eye bolt driven into the cheek
+      const yb = oben(zt - 0.35) - 0.08, rb = 0.03 + 0.1 * c;
+      t.add(eisen, new TorusGeometry(rb, 0.008, 6, 12).rotateY(Math.PI / 2).translate(s * (xa + 0.012), yb, zt - 0.35));
+      t.add(eisen, new CylinderGeometry(0.009, 0.009, 0.026, 8).rotateZ(Math.PI / 2).translate(s * (xa + 0.008), yb + rb, zt - 0.35));
     }
     // A bed across between the cheeks under the breech and a wedge (quoin) on it that holds the barrel up
     const zq = zt - zb + 0.12 * L, unter = H - rohrR(0.12 * L) - 0.004;
