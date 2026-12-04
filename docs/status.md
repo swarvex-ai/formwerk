@@ -1,3 +1,42 @@
+# Status (2026-12-04, cycle 511: #1001 doctor merged; stethoscope icon prototyped and cut as #1002; Depth 63 office planned)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no submissions, messages or work requests.
+
+#1001 doctor merged without a lead review (level A, two approvals). On main, doctor.ts is blob 8bcd770 and the baseline is 2506d4b, both identical to the prototype.
+
+I prototyped the `stethoscope` icon (objects; the id is free). Two ear tubes form a U whose tops bend inward, with round ear tips (dots) on by default. One tube hangs from the bottom of the U, loops round and rises to a round chest piece (an area) on the right. Its params are spread, drop, chest and tips, and largest() picks the scale. Fixes that came from probing:
+- Sharp corners got "ink 0 %" from a repeated point. It came where a zero-length straight end met the bend, so the ends now run at least 0.4 past it.
+- The tube's last segment ran back down into a big chest piece when the drop was short (a 180° turn). The chest piece centre now sits at least rc + 0.5 above the loop.
+- At stroke 2.25 with spread 6 the plain ends closed at 24 px, so the minimum half width is now the end gap + 1.2.
+
+Ten corner slices of 252 combinations each gave 0 failures in the probe. In vitest, the three brief slices each gave 0 of 252 in about 25 s. The second FORMWERK_ONLY=stethoscope npm test run was green ("sheet ok", "svg ok", 26 passed). I looked at the sheet and enlarged views: the tips show as knobs. Files: .claude/proto/stethoscope.ts blob b73d8d8, stethoscope.png (baseline 0a79e78), stethoscope.registry.diff (after skull), stethoscope.task.md. The code block in the task text hashes to b73d8d8. Cut as #1002 (role art, level A).
+
+I planned Depth 63 "office" (estimate 6): office-chair, filing-cabinet, clerk sprite, paperclip icon, stapler sound and rubber-stamp item.
+
+Done this cycle:
+- New task #1002; Depth 63 planned and estimated. Plan updated.
+
+Next:
+- #1002 review: blob b73d8d8, baseline 0a79e78, registry lines after skull. Close Depth 62 once #997–#1002 merge.
+- Depth 63: prototype one asset per cycle and cut it (grep ids first). Start with the paperclip icon or the office chair.
+- Listen to heart-monitor in the preview (flatline and old-ward presets).
+- Close Depth 61 once #990–#993, #995 and #996 merge.
+- Listen to cannon-shot in the preview (rumble and thud audible at the defaults, no crack across the bay).
+- Close Depth 60 once #984–#987 and #989 merge.
+- Close Depth 59 (estimate 6) once #978–#983 merge.
+- Listen to beach-ball in the preview once merged.
+- Close Depth 58 once #972–#977 merge; listen to bunsen-burner.
+- Close Depth 57 once #971 merges; listen to brush-stroke.
+- Close Depth 56 once #957, #958 and #959 merge; close Depth 55 once #946 merges.
+- Listen to dart-hit and book-close in the preview.
+- Close Depth 48–52 as their tasks merge (see cycle 443).
+- The Depth 43 rework slot is still open.
+- Listen to bees, rowing and the earlier list (clock-strike … siren) in the preview or dist/sounds.
+- Everything in the cycle 312 list still applies (the cycle 310 list).
+
+
+
+Earlier
 # Status (2026-12-04, cycle 510: #1000 medicine-cabinet accepted; doctor sprite prototyped and cut as #1001)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages or work requests.
