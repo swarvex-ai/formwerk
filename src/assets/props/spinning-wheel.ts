@@ -51,6 +51,8 @@ export const spinningWheel = defineAsset({
     // Flyer end on x = 0: a short pair of maidens holds the spindle lying along the bench, the bobbin hangs in the U of the flyer
     const yS = bt(zSp) + 0.075, hM = 0.105;
     for (const seite of [-1, 1]) for (const zM of [zSp - 0.05, zSp - 0.13]) t.add(holz, grained(turned([[0.017, 0], [0.017, 0.012], [0.012, 0.03], [0.012, hM - 0.03], [0.016, hM - 0.015], [0.016, hM - 0.004], [0.001, hM]], 12, seite * 0.055, bt(zSp) - 0.006, zM), "y"));
+    // A bearing across each pair of maidens carries the spindle
+    for (const zM of [zSp - 0.05, zSp - 0.13]) t.add(holz, grained(rounded(0.1, 0.012, 0.014, 0.003, 0, yS, zM), "x"));
     t.add(holz, grained(rounded(0.007, 0.007, 0.25, 0.002, 0, yS, zSp - 0.025), "z"));
     t.add(holz, grained(turned([[0.006, 0], [0.026, 0.006], [0.023, 0.02], [0.023, 0.07], [0.026, 0.084], [0.006, 0.09]], 12).rotateX(Math.PI / 2).translate(0, yS, zSp - 0.015), "z"));
     for (const seite of [-1, 1]) t.add(holz, grained(rounded(0.008, 0.008, 0.11, 0.002, seite * 0.06, yS, zSp + 0.035), "z"));
