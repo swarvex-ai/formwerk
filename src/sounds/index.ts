@@ -41,6 +41,7 @@ import { clang } from "./impact/clang";
 import { clockStrike } from "./impact/clock-strike";
 import { knock } from "./impact/knock";
 import { stamp } from "./impact/stamp";
+import { stapler } from "./impact/stapler";
 import { mailSlot } from "./impact/mail-slot";
 import { wedging } from "./impact/wedging";
 import { oreTip } from "./impact/ore-tip";
@@ -154,6 +155,7 @@ export const SOUNDS: AnySound[] = [
   clockStrike,
   knock,
   stamp,
+  stapler,
   mailSlot,
   wedging,
   oreTip,
