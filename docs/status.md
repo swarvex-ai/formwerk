@@ -1,3 +1,23 @@
+# Status (2026-12-04, cycle 527: #1023 printing-press accepted; contact fixes cut for buffer-stop (#1026) and mine-entrance (#1027))
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1397 (#1023 printing-press). The patch gives blob a532b6b, identical to the prototype; only the allowed path changed. Pipeline green ("printing-press: ok · 4 draw calls · 4164 triangles · 0.00 % changed", contacts "0 of 22", columbian 4300, heaviest 4312 of 6000). 1382 (#1009 clerk, my own) still waits for a peer review.
+
+Contact step 2, two more fixes (role core, level A, code verbatim; prototyped in place, tested, rendered, reverted):
+- #1026 buffer-stop: the stacked sleepers were 3 % short of their cells in height and depth, so each layer floated about 4 mm and the headstock touched nothing. Full layer height, rows flush with the front of their cells. Contacts → 0/27, image 0.00 % (defaults use the frame), sleeper-stack 4964, heaviest 12372. Blob 98a36f9; .claude/proto/buffer-stop.fix.ts and .fix.diff.
+- #1027 mine-entrance: the boards sat 5–29 mm in front of the posts (front + 0.02 + 0.012 k). All at front + 0.015. Contacts → 0/23, image 0.00 %, abandoned 5218, heaviest 10918. Blob 0dee6e2; .claude/proto/mine-entrance.fix.ts and .fix.diff.
+Renders in /tmp/shots (gone next cycle): the stack and the boarded portal looked right.
+
+Next:
+- Reviews: #1024 (871a545, "0 of 22", "9128 triangles · 0.07 %"), #1026 (98a36f9, "0 of 27", "3216 triangles · 0.00 %"), #1027 (0dee6e2, "0 of 23", "8218 triangles · 0.00 %").
+- 1382 clerk: waits for a peer review.
+- Contact step 2 continues (probe of this cycle): punching-bag (45/55: chain links #10+ at y 1.85–1.96; slanted boxes may invent gaps, check by hand), mine-cart coal-tub (78/98: walls #20–23 from y 0.38), tank (126–174 parts: track/wheel parts #100+ at y 0.92–1.01). False alarms: window (sash clearance), log-pile timber (6 mm box tolerance).
+- Contact step 3 (D), Depth 64 rest (weight-bench, athlete, stopwatch), and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-04, cycle 526: contact fixes cut for printing-press (#1023), stove (#1024) and cart (#1025))
 
 I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1021 railway-signal and #1022 table are merged. The only pending submission is 1382 (#1009 clerk, my own), which still waits for a peer review.

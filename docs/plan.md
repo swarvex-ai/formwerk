@@ -1029,9 +1029,9 @@ Planned: lighthouse model (architecture; tower, gallery, lantern room), foghorn 
 
 - Contact check (message 190, visionary agrees; cycle 521). Step 1 done (#1013, 6373842): src/assets/contacts.ts,
   tests/scene/out/<id>.contacts.txt per model, quoted in the pipeline report; a report, not a check. At 6373842 it lists
-  loose parts for 24 of 149 models: anchor, archery-target, bee-smoker, beehive (#1016 merged), bow-rack (#1015 accepted), bridge, buffer-stop,
-  cannon (#1017 merged), cart (#1025: middle board on cross bearers), door, log-pile (logs 6 mm off the floor: box tolerance), mine-cart, mine-entrance,
-  office-chair (#1020 merged), printing-press (#1023: tympan knuckles, Columbian post), railway-signal (#1021: blades 2 cm off the hub), scarecrow, server-rack (#1019: server bodies 5 cm short), sewing-table (#1018 merged), spinning-wheel (#1014 merged), stove (#1024: fronts 3 mm proud),
+  loose parts for 24 of 149 models: anchor, archery-target, bee-smoker, beehive (#1016 merged), bow-rack (#1015 accepted), bridge, buffer-stop (#1026: stack layers on each other),
+  cannon (#1017 merged), cart (#1025: middle board on cross bearers), door, log-pile (logs 6 mm off the floor: box tolerance), mine-cart, mine-entrance (#1027: boards on the posts),
+  office-chair (#1020 merged), printing-press (#1023 accepted), railway-signal (#1021: blades 2 cm off the hub), scarecrow, server-rack (#1019: server bodies 5 cm short), sewing-table (#1018 merged), spinning-wheel (#1014 merged), stove (#1024: fronts 3 mm proud),
   table (#1022: drawer without aprons on trestle/pedestal), tank, window (sashes with clearance: legitimate). anchor and scarecrow are "not measured" (the build
   moves groups after adding parts). Step 2: render each flagged model, then one fix task per real fault (prototype the
   fix, code verbatim, acceptance "0 of N cases"). Step 3 (D): part names (t.name) and an asset field for allowed
