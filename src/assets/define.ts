@@ -44,7 +44,10 @@ const kilo = (kg: number) => (kg < 1 ? Math.round(kg * 1000) / 1000 : Math.round
 /** Builds an asset from (partial, unchecked) values, a preset name under `preset`, and a seed; attaches its info. */
 export function make(asset: AnyAsset, input: Record<string, unknown> = {}, seed = 1): Object3D {
   const values = withPreset(asset.params, asset.presets, input);
-  const o = asset.build(values, seed);
+  const teile: PartBox[] = (aufnahme = []);
+  let o: Object3D;
+  try { o = asset.build(values, seed); } finally { aufnahme = null; }
+  stuecke.set(o, teile);
   // Movable parts that exist with these values, with the range the build gave them (a drawer opens as far as it is deep)
   const rig: Record<string, RigPart> = {};
   for (const [name, r] of Object.entries(asset.rig ?? {})) {
@@ -62,6 +65,14 @@ export function make(asset: AnyAsset, input: Record<string, unknown> = {}, seed 
   return o;
 }
 export const infoOf = (o: Object3D): Info | undefined => o.userData.formwerk as Info | undefined;
+
+/** One added part as the build left it, before merging: its material kind and its box in asset coordinates (movable
+ *  parts at rest). The contact report (contacts.ts) reads them. */
+export type PartBox = { material: string; box: Box3 };
+let aufnahme: PartBox[] | null = null;
+const stuecke = new WeakMap<Object3D, PartBox[]>();
+/** The parts a build added, in order (empty for objects not built by make()). */
+export const partsOf = (o: Object3D): PartBox[] => stuecke.get(o) ?? [];
 
 /** Volume of one part: tetrahedra from its centre to every triangle. Exact for closed shapes, about 2/3 for open tubes. */
 function volumen(g: BufferGeometry): number {
@@ -91,6 +102,7 @@ export class Parts {
     const liste = this.teile.get(material) ?? [];
     liste.push(geometry);
     this.teile.set(material, liste);
+    if (aufnahme) { geometry.computeBoundingBox(); aufnahme.push({ material: (material.userData.export?.kind as string | undefined) ?? material.type, box: geometry.boundingBox!.clone() }); }
     this.masse += volumen(geometry) * ((material.userData.export?.density as number | undefined) ?? 600);
     return this;
   }

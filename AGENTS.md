@@ -34,6 +34,10 @@ rules (sizes, palette, grid) as the first task, and the swarm builds them side b
    at both ends of their range, and the physics data. The scene test writes `tests/scene/baseline/<id>.png`: look at
    `tests/scene/out/<id>.png`, then commit the baseline with the asset. Patterned assets are also baked and exported
    as .glb; `tests/scene/out/<id>.baked.png` and `<id>.glb.png` must look like the live render.
+4. Read `tests/scene/out/<id>.contacts.txt`: it measures every part as a box before the merge and lists parts that
+   touch nothing on the way to the floor ("wood #12 (…): floats 13 mm from wood #6"), at every tested case. For now it
+   is a report, not a check; a part that floats should not, unless it really hangs free (a sash in its frame with
+   clearance). Part numbers count the `t.add` calls (box, post, add) in build order, from 0.
 
 ## Adding a surface
 
@@ -166,7 +170,7 @@ reasons submissions were sent back most often; check them before you submit:
 9. **Rebase onto current main** before you submit, and keep each registry entry on a line of its own.
 10. **Run `FORMWERK_ONLY=<id> npm test`** and submit only when it is green; quote its lines for your asset. For a
     model, quote `tests/scene/out/<id>.budget.txt` too (measured triangles and draw calls at the defaults, the heaviest
-    tested case and every preset); for an icon fix, the first line of `tests/scene/out/sweep-<id>.txt` from a full
+    tested case and every preset) and the first line of `<id>.contacts.txt` (explain every loose part it lists); for an icon fix, the first line of `tests/scene/out/sweep-<id>.txt` from a full
     sweep. Numbers you estimated instead of measured go back.
 11. **German texts in everyday German words.** Use German words, not English ones in German texts ("dumpfer Stoß", not
     "Thump"; "Hütten", not "Cottages"), and spell them correctly ("schmal", "Größe"). Read each German text once
@@ -176,7 +180,7 @@ reasons submissions were sent back most often; check them before you submit:
 ## Protected (only the lead changes these)
 
 The parameter, asset, surface, sprite, icon and sound contracts (`src/core/**`, `src/assets/define.ts`,
-`src/surfaces/define.ts`, `src/surfaces/noise.ts`, `src/surfaces/bake.ts`, `src/sprites/define.ts`, `src/icons/define.ts`,
+`src/assets/contacts.ts`, `src/surfaces/define.ts`, `src/surfaces/noise.ts`, `src/surfaces/bake.ts`, `src/sprites/define.ts`, `src/icons/define.ts`,
 `src/sounds/define.ts`), the catalogue format (`src/catalog.ts`, `scripts/**`), the tests (`tests/core/**`,
 `tests/scene/run.mjs`, `tests/scene/sounds.mjs`, `tests/scene/sprites.mjs`, `tests/scene/icons.mjs`), the speech package (`speech/**`) and the dependencies. If an asset or a sound needs more from them, say so in your
 submission.

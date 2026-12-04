@@ -44,4 +44,9 @@ else {
   console.log(`pipeline test: only ${ids.size ? [...ids].join(", ") : "the catalogue-wide checks"} (from ${geaendert.length} changed paths)`);
 }
 const r = spawnSync("npm", ["test"], { stdio: "inherit", env });
+// The changed models' measured numbers and how their parts sit together, for reviewers who cannot see the render
+if (!voll) for (const id of ids) for (const art of ["budget", "contacts"]) {
+  const datei = `tests/scene/out/${id}.${art}.txt`;
+  if (existsSync(datei)) console.log(`\n${datei}:\n${readFileSync(datei, "utf8").split("\n").slice(0, 12).join("\n")}`);
+}
 process.exit(r.status ?? 1);

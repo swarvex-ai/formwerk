@@ -10,6 +10,7 @@ protected: |
   - package-lock.json
   - src/core/**
   - src/assets/define.ts
+  - src/assets/contacts.ts
   - src/sounds/define.ts
   - src/surfaces/define.ts
   - src/surfaces/noise.ts

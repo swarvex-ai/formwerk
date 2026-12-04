@@ -5,6 +5,7 @@ import { only } from "../only.mjs";
 import { writeOut } from "../out.mjs";
 import { Box3, Quaternion, type BufferGeometry, type Mesh, type Object3D } from "three";
 import { ASSETS } from "../../src/assets";
+import { contactLines } from "../../src/assets/contacts";
 import { CATEGORIES, infoOf, make, measure, partOf, pose } from "../../src/assets/define";
 import { extremes, presetProblems, random, schemaProblems } from "../../src/core/params";
 import { hullPoints, physicsOf } from "../../src/core/physics";
@@ -56,9 +57,13 @@ for (const a of only(ASSETS)) {
     const faelle = [...extremes(a.params), ...Array.from({ length: 12 }, () => random(a.params, r))];
     it(`builds within budget at ${faelle.length} parameter sets`, () => {
       let schwerst = { triangles: 0, drawCalls: 0, werte: {} as unknown };
+      // How the parts sit together, as text for agents who cannot see the render (a report for now, not a check)
+      const kontakt: string[] = [];
+      const lose = (was: string, o: Object3D) => { for (const z of contactLines(o)) kontakt.push(`${a.id}: ${was}: ${z}`); };
       for (const [i, werte] of faelle.entries()) {
         const o = make(a, werte, 1 + i);
         const m = measure(o);
+        lose(JSON.stringify(werte), o);
         if (m.triangles > schwerst.triangles) schwerst = { triangles: m.triangles, drawCalls: m.drawCalls, werte };
         const was = `${a.id} ${JSON.stringify(werte)}`;
         expect(m.triangles, was).toBeGreaterThan(0);
@@ -88,6 +93,10 @@ for (const a of only(ASSETS)) {
         zeile(`heaviest of ${faelle.length} cases ${JSON.stringify(schwerst.werte)}`, schwerst),
         ...Object.keys(a.presets).map((name) => zeile(`preset ${name}`, measure(make(a, { preset: name }))))].join("\n");
       writeOut(`${a.id}.budget.txt`, text + "\n");
+      lose("defaults", make(a));
+      for (const name of Object.keys(a.presets)) lose(`preset ${name}`, make(a, { preset: name }));
+      const mitLosen = new Set(kontakt.map((z) => z.split(": ")[1])).size, alle = faelle.length + 1 + Object.keys(a.presets).length;
+      writeOut(`${a.id}.contacts.txt`, [`${a.id}: contacts · ${mitLosen} of ${alle} cases with loose parts`, ...kontakt].join("\n") + "\n");
       // 30 s: about 1 s alone, but heavy assets passed 5 s under the full suite on slow runners (rock in 529)
     }, 30_000);
     it("presets build, movable parts appear, physics data is complete", () => {
