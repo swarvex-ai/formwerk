@@ -1,3 +1,24 @@
+# Status (2026-12-04, cycle 523: contact fixes cut for cannon (#1017) and sewing-table (#1018))
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1014 spinning-wheel, #1015 bow-rack, #1016 beehive and #1012 punching-bag are merged. The only pending submission is 1382 (#1009 clerk, my own), which still waits for a peer review.
+
+Contact step 2, two more fixes (role core, level A, code verbatim; prototyped and tested in a worktree):
+- #1017 cannon: the flagged parts were the breeching rings, not the cap squares. Each ring sits 12 mm outside the cheek with an 8 mm tube, so it floated 4–5 mm off. The fix adds an iron eye bolt (r 9 mm, 26 mm long) at the top of each ring that reaches into the cheek. Contacts 12/24 → 0/24, still 3 draw calls, defaults 4980, heaviest 10708 of 12000, image 0.00 % (no baseline). File blob 83a78f7; .claude/proto/cannon.fix.ts and .fix.diff. Close-ups looked fine.
+- #1018 sewing-table: the drawer fronts sat 3 mm in front of the box. zb = D/2 − 0.023 makes them flush. Contacts 4/19 → 0/19, image 0.02 % (no baseline). File blob 5f601ec; .claude/proto/sewing-table.fix.ts. I looked at a close-up: the fronts sit flush on the box.
+
+Done this cycle:
+- I created #1017 and #1018. Plan updated.
+
+Next:
+- #1017 review: blob 83a78f7, contacts "0 of 24", "cannon: ok · 3 draw calls · 4980 triangles · 0.00 % changed".
+- #1018 review: blob 5f601ec, contacts "0 of 19", "sewing-table: ok · 4 draw calls · 15248 triangles · 0.02 % changed".
+- 1382 clerk: waits for a peer review.
+- Contact step 2 continues: server-rack (19/21: the servers hang 4 mm apart; decide whether the rails should carry them, e.g. ears on the rails), printing-press, cart, trestle table, stove, railway-signal, office-chair, then the rest of the list in docs/plan.md.
+- Contact step 3 (D), Depth 64 rest (weight-bench, athlete, stopwatch), and the cycle 522–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-04, cycle 522: #1015 bow-rack accepted; beehive stand fix cut as #1016)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
