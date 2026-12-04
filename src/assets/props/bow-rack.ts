@@ -62,7 +62,7 @@ export const bowRack = defineAsset({
     const n = Math.min(p.bows, Math.floor(innen / 0.12)), slot = innen / Math.max(1, n);
     if (n > 0) for (let k = 0; k <= n; k++) {
       const x = -innen / 2 + k * slot;
-      t.add(holz, grained(new CylinderGeometry(0.009, 0.009, 0.1, 8).rotateX(Math.PI / 2).translate(x, yt, 0.03), "z"));
+      t.add(holz, grained(new CylinderGeometry(0.009, 0.009, 0.13, 8).rotateX(Math.PI / 2).translate(x, yt, 0.015), "z"));
     }
     const L = Math.min(p.bow === "longbow" ? 1.8 : 1.62, yt + 0.12 - yb), lang = p.bow === "longbow";
     // Centre line in the bow's own plane: z backwards (−) as it bends; the string side is +z
