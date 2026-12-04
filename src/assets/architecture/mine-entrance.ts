@@ -146,7 +146,7 @@ export const mineEntrance = defineAsset({
       const r = rng(seed + 1), n = Math.max(2, Math.floor(h / 0.5));
       for (let k = 0; k < n; k++) {
         const y = 0.35 + ((h - 0.5) * (k + 0.5)) / n, tilt = (r() - 0.5) * 0.16;
-        add(holz, rounded(w + 0.3, 0.18, 0.03, 0.008, 0, 0, 0).rotateZ(tilt).translate((r() - 0.5) * 0.1, y, front + 0.02 + 0.012 * k));
+        add(holz, rounded(w + 0.3, 0.18, 0.03, 0.008, 0, 0, 0).rotateZ(tilt).translate((r() - 0.5) * 0.1, y, front + 0.015));
       }
     }
 
