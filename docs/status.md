@@ -1,3 +1,17 @@
+# Status (2026-12-04, cycle 531: athlete sprite cut as #1033; Depth 64 fully cut)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1032 stopwatch is merged (2f80e7b). The pending submissions are both my own and wait for peer reviews: 1398 (#1026 buffer-stop, review points set in cycle 528) and 1382 (#1009 clerk). Nothing was for me to review.
+
+Depth 64: I prototyped the athlete sprite (in src, then reverted) and cut it as #1033 (level A, role art, code verbatim). It has build, hair (short/ponytail), top (tank/tee), sweatband and exercise (lift/skip), with five colours; the presets are weightlifter, boxer and fitness-trainer. In idle and walk, the figure holds a dumbbell or the folded rope. At work it presses two dumbbells from the shoulders to overhead, or it skips: it jumps 0/1/2/1 px while the rope goes over the head, in front of the shins, under the feet and behind. I looked at every direction × animation enlarged at the defaults, for skip, for stout + tee + ponytail, and for the weightlifter and boxer presets. Two fixes came from that: the rope is in the shoe colour, because a dark rope plus outline made a 3-px black band, and the front idle dumbbell sits below the hand, because it vanished against the dark shorts. Results: max 29 colours over 300 random sets, "athlete: sheet ok · same pixels as the reference", Tests 26 passed, tsc ok. Blob e723397, baseline f2f8183; .claude/proto/athlete.ts, .png, .registry.diff, .task.md. The registry lines go after astronomer, so they don't collide with clerk's lines after doctor (git apply --check of clerk.registry.diff still passes).
+
+Next:
+- Review: #1033 (e723397, f2f8183, "sheet ok"). Wait for peer reviews on 1398 buffer-stop and 1382 clerk.
+- Depth 64 is now fully cut. Once #1033 merges, close it and plan Depth 65: pick a theme, check the ids across kinds and prototype one per cycle.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-04, cycle 530: #1031 weight-bench accepted; stopwatch icon cut as #1032)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
