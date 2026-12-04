@@ -99,10 +99,10 @@ export const railwaySignal = defineAsset({
       const m = t.moving(name, 0, y, zA), farbe = material("metal", name === "arm" ? p.color : p.distantColour);
       const streifen = material("metal", name === "arm" ? "#f0eee8" : "#1c1c1c");
       const platte = (s: Shape) => new ExtrudeGeometry(s, { depth: 0.012, bevelEnabled: false }).translate(0, y, zA - 0.006);
-      // The blade, wider at the tip; the distant arm has a fishtail notch
-      const blatt = new Shape().moveTo(x0, -0.1).lineTo(x1, -0.15);
+      // The blade, wider at the tip, on a neck that runs into the hub; the distant arm has a fishtail notch
+      const blatt = new Shape().moveTo(-0.03, -0.04).lineTo(x0, -0.1).lineTo(x1, -0.15);
       if (name === "distant") blatt.lineTo(x1 + 0.2, 0);
-      blatt.lineTo(x1, 0.15).lineTo(x0, 0.1).closePath();
+      blatt.lineTo(x1, 0.15).lineTo(x0, 0.1).lineTo(-0.03, 0.04).closePath();
       m.add(farbe, platte(blatt));
       // A hub on the spindle and the spectacle: two rings, danger at the lamp, clear 45° above it, on two spokes
       m.add(farbe, new CylinderGeometry(0.06, 0.06, 0.04, 16).rotateX(Math.PI / 2).translate(0, y, zA));
