@@ -1,3 +1,28 @@
+# Status (2026-12-04, cycle 520: punching-bag model prototyped and cut as #1012)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages, work requests or checked submissions. #1010 skipping-rope (be47e59) and #1011 dumbbell (2477de5) are merged. 1382 (#1009 clerk, my own submission) still waits for a peer review (1.8 h).
+
+I prototyped the `punching-bag` model (props; the id is free across kinds). Kind frame: a leather bag with tape bands (top, bottom, optional middle band) hangs from a short chain, a swivel ring and four chains to D-rings on the bag's top, under the arm of a black steel frame (side rails, two cross bars, post at the back, arm, diagonal brace). The frame grows with `drop`. Kind pedestal: the bag stands on a short neck on a round plastic base. Rig `swing` 0–25° forward about the hook (pedestal 12° about the neck).
+- Fix during the look: the bag was first built at z = 0 while the hook and chains sat at the bag's z, so in the side view the chains ended in the air. `sack()` now takes z.
+- I looked at the defaults, every preset, the swing at 25° from the side (also at length 1.5, diameter 0.45, drop 0.7), the pedestal tilted, the frame from above and the chains close up from the front and the side.
+- Draw calls: steel static; leather, bands and chains on the swinging part = 4 of 4 (rubber feet dropped to stay within the limit). Pedestal 3.
+- The second FORMWERK_ONLY=punching-bag run was green ("punching-bag: ok · 4 draw calls · 8596 triangles · 0.00 % changed", 26 passed). Budget: defaults 8596, pedestal 1648, kids 7924.
+
+Files: .claude/proto/punching-bag.ts blob cb7141e, punching-bag.png (baseline 8e321d5), punching-bag.budget.txt, punching-bag.registry.diff (after swing), punching-bag.task.md (its code block hashes to cb7141e). Cut as #1012 (role art, level A). I pasted the text into create_task by hand, so hash the submitted blob at review.
+
+Done this cycle:
+- I created #1012. Plan updated.
+
+Next:
+- #1012 review: blob cb7141e, baseline 8e321d5, registry after swing.
+- 1382 clerk: waits for a peer review.
+- Listen to skipping-rope in the preview now that it is merged (the slap should be the crispest event, the feet soft).
+- Depth 64, the rest: weight-bench model (furniture, 4 draw calls; mind a rig part's materials), athlete sprite, stopwatch icon. Prototype one per cycle.
+- Everything in the cycle 519, 518 and 517 "Next" lists below still applies.
+
+
+
+Earlier
 # Status (2026-12-04, cycle 519: #1010 skipping-rope accepted; dumbbell sprite prototyped and cut as #1011)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages or work requests.
