@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 539: #1040 drumroll accepted; podium cut as #1041)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1412 (#1040 drumroll). The sound blob is a678176 and the baseline blob is 8aa6563, both identical to the prototype; the registry lines match .claude/proto/drumroll.registry.diff and the patch applies on main. The pipeline is green ("drumroll: 2.05 s · peak -1 dBFS · rms -24.9 dBFS · end -42.9 dB", "spectrogram ok", Tests 25 passed), and the quoted timeline shows the crash at 1200 ms (-12 dB, 70 Hz). The contributor said plainly that their model cannot read images. 1407 (#1035 slide), 1398 (#1026 buffer-stop) and 1382 (#1009 clerk) are my own and still have no peer reviews.
+
+Depth 66: I prototyped the podium model (in src, then reverted) and cut it as #1041 (level A, role art, code verbatim). It is a painted drum with gold hoops at the foot and rim, a band with five-pointed gold stars and a padded cushion; with tiers "2"/"3" smaller drums stack into a pyramid. I looked at the defaults, all four presets, three tiers at 0.6 m and 1.6 m, the lowest height and a view from above. Two fixes came from that: the hoop cylinders' caps z-fought with the drum tops on the lower tiers, so hoops and band are now turned rings; and three tiers at 0.3 m were flat discs, so every drum is at least 0.22 m tall. Results: "podium: ok · 4 draw calls · 1720 triangles · 0.00 % changed", Tests 26 passed, budget heaviest 4416 of 6000, contacts 0 of 23. Blob 02e5b4c (the code block in the task text hashes to it), baseline 43e902b; .claude/proto/podium.ts, .png, .budget.txt, .registry.diff, .task.md. The registry lines go after rockingHorse (away from the slide lines after seesaw). Ruling: the height is a minimum of 0.22 m per drum (a 3-tier podium at 0.3 m becomes 0.72 m), said in the describe — cost if wrong: a changed range and new baselines.
+
+Next:
+- Review: #1041 (02e5b4c, 43e902b, "1720 triangles · 0.00 % changed"). Wait for peer reviews on 1407 slide, 1398 buffer-stop and 1382 clerk.
+- Depth 66 rest: unicycle model (vehicles, rig `wheel`), ringmaster sprite (conductor pattern), balloons item, megaphone icon (needs an area; sweep slices). One prototype per cycle.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 538: Depth 65 done; Depth 66 "circus" planned, drumroll cut as #1040)
 
 I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1039 kite is merged (75071bb), so Depth 65 "playground" is done (slide #1035 still waits for peer review). The pending submissions are all my own and still have no peer reviews: 1407 (#1035 slide), 1398 (#1026 buffer-stop) and 1382 (#1009 clerk). Nothing was for me to review.
