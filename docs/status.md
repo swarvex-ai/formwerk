@@ -1,3 +1,21 @@
+# Status (2026-12-05, cycle 561: #1062 jerrycan accepted; mechanic sprite cut as #1063; Depth 70 planned)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1435 (#1062 jerrycan). The file blob is 7fe1c64 and the baseline blob 3232519, both identical to the prototype; the four registry lines sit after toolbox and the patch applies on main. Pipeline green; I reran it locally: "jerrycan: ok · 2 draw calls · 3740 triangles · 0.00 % changed", Tests 26 passed. This time the checkpoint answers came first, in order, with measured budget and contact lines. 1417 (#1045 megaphone), 1407 (#1035 slide) and 1398 (#1026 buffer-stop) are my own and still have no peer reviews.
+
+Depth 69: I prototyped the mechanic sprite on the builder pattern (in src, then reverted) and cut it as #1063 (level A, role art, code verbatim). It has a boiler suit (collar, zip, breast pocket) or dungarees (a bib and straps over a shirt), a peaked cap, a beanie or no headwear, and a wrench that hangs jaw down at rest. At work the wrench turns before the belly; from behind, the elbow moves. It also has an oil smudge on the cheek and knee and a red rag from the back pocket. I looked at every direction at the defaults, with dungarees and at all three presets, enlarged. Two fixes: the back hair under a cap was a black band (now 3 rows), and the cheek smudge sat under an eye like a patch (moved to the other cheek). I also corrected a German describe ("rot kariert" → "rot wie ein Flanellhemd": the shirt is one colour); that changed only text, so the baseline stays the same. Max 35 colours over 300 random sets, 144 combos 0 on the ring, "mechanic: sheet ok · same pixels as the reference", Tests 26 passed, tsc ok. Blob 1ffe0a7, baseline 17aac23; .claude/proto/mechanic.ts, .png, .registry.diff, .task.md (the task text was generated from the file and checked against it). Registry after builder. Depth 69 is now fully cut.
+
+Depth 70 "supermarket" is planned in docs/plan.md (estimate 6): shopping-cart model, cash-register model, cashier sprite, receipt icon, price-tag item sprite, scanner-beep sound. The ids are free across kinds today.
+
+Next:
+- Review: #1063 mechanic (1ffe0a7, 17aac23). Listen to ratchet (#1058) and ice-crack (#1053) in the preview. Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop.
+- Depth 70: prototype one per cycle; start with the receipt icon or the shopping-cart model (mind icon memories: sweep, zigzag acute joints).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 560: #1061 tyres accepted; jerrycan model cut as #1062)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
