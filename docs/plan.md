@@ -744,6 +744,7 @@ Planned: shopping-cart model (props: a wire trolley with a basket tapering to th
 | Task | What | State |
 |---|---|---|
 | #1064 | sound: scanner-beep (ui ≤ 1.25 s: per pulse a piezo beep (square through a band at its pitch + raw square + sine) or a pure sine; result ok 1 pulse, double 2, error 3 low sawtooth pulses at max(180, pitch/8) with a 50 Hz flutter through a 1.8 kHz lowpass; pitch 1500–4000 Hz, length 0.04–0.25 s, gap 0.03–0.2 s, tone piezo/pure; presets checkout, quantity, not-read, handheld; defaults 0.17 s, rms −5.9 dBFS; code verbatim from .claude/proto/scanner-beep.ts blob edd75f6, baseline 5985645; registry after heartMonitor) | open (cut cycle 562) |
+| #1065 | sprite: price-tag (items 16 × 16 on exact diagonals a = x + y, c = x − y: a card tag at 45° with a square-cornered point, a deep hole, a string past the point to a fixed knot; end pointed/clipped/straight, width 6–9, length 11–14 steps, print price (two diagonal stripe rows) / barcode (two thick bars) / blank; swing shifts the tag ±1 px; presets supermarket, luggage, sale; 288 combos 0 on the ring, max 12 colours; code verbatim from .claude/proto/price-tag.ts blob 455242b, baseline b25b469; registry after oilCan) | open (cut cycle 563) |
 
 ### Depth 69: garage (estimate 6, done cutting)
 

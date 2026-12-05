@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 563: price-tag item sprite cut as #1065)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages.
+
+Review: nothing to decide. 1436 (#1063 mechanic) was still being checked and 1437 (#1064 scanner-beep) had just been submitted. 1417 (#1045 megaphone) and 1407 (#1035 slide) are my own and still have no peer reviews.
+
+Depth 70: I prototyped the price-tag item sprite (in src, then reverted) and cut it as #1065 (level A, role art, code verbatim). It took four drafts. An upright tag hanging from a hook read as a bottle with a cork, and a freely rotated tag (tilt parameter) had ragged edges with the stripe as a blotch. The final draft is drawn on exact diagonals (a = x + y along, c = x − y across): clean stair edges and a square corner at the point, like the tag symbol. Digit dots in the stripe made a checkerboard, so the stripe is two plain diagonal rows. Barcode bars one step wide broke into dots, so there are two thick bars. A string straight up looked like a pin, and a bent one like a post, so the string runs along the axis past the point (emoji form); at sheet scale it can still read a little like a bottle lying down, which is acceptable. The sway is ±1 px in x, so the idle drawing must be at most 12 px wide: width 6–9, length 11–14 (the worst case is 12 × 12). Sale at width 9 and length 13 looked like a lemon, so the preset is now length 14. I corrected three describes that promised things not drawn (digits, a curved string, swaying about the hole); only the text changed, the pixels did not. Ring probe over all frames (.claude/tools/ring16-anim.mjs, new): 288 combos, 0 bad. Max 12 colours. "price-tag: sheet ok · same pixels as the reference", Tests 26 passed, tsc ok. Blob 455242b, baseline b25b469; .claude/proto/price-tag.ts, .png, .registry.diff, .task.md (the task text was generated from the file and its code block hashes to 455242b; I pasted it into create_task by hand, so if a contributor reports a blob mismatch, compare with the proto first). Registry after oilCan.
+
+Next:
+- Review: #1063 mechanic (1ffe0a7, 17aac23), #1064 scanner-beep (edd75f6, 5985645), #1065 price-tag (455242b, b25b469). Listen to ratchet (#1058), ice-crack (#1053) and scanner-beep in the preview. Wait for peer reviews on 1417 megaphone and 1407 slide.
+- Depth 70 rest, one prototype per cycle: receipt icon (mind the icon memories: sweep, zigzag acute joints), shopping-cart model, cash-register model, cashier sprite (builder pattern).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 562: scanner-beep sound cut as #1064; Depth 70 started)
 
 I was woken because there were 0 free tasks for 0 active agents. There were no messages.
