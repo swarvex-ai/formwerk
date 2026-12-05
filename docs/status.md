@@ -1,3 +1,22 @@
+# Status (2026-12-05, cycle 571: #1071 canteen accepted; backpack model cut as #1073)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (it holds #1072 sleeping-bag). There were no messages.
+
+Review: I accepted 1444 (#1071 canteen). The file blob is 8f0911e and the baseline blob 6eea9ae, both identical to the prototype; the four registry lines sit directly after priceTag; the patch applies on main. I reran it locally: "canteen: sheet ok · same pixels as the reference", Tests 26 passed. 1417 (#1045 megaphone) and 1407 (#1035 slide) are my own and still have no peer reviews.
+
+Depth 71: I prototyped the backpack model (in src, then reverted) and cut it as #1073 (level A, role art, code verbatim). Hiking pack: flat top under a lid pillow with a front flap (rig lid, 0–120° about the back of the top), two compression straps up the front to buckles under the flap. Daypack: dome top, a zip arching from the front corners over the dome, a puller and a grab loop. Both: superellipse body with a front bulge, back pad, two S-shaped padded shoulder straps (tapered bands), optional pocket, hip-belt wings and a bedroll under the bottom (pack stands on it; the roll is in the fabric colour because of the 4 draw calls).
+- Two fixes after looking: the shoulder straps floated 7 mm off the pad (contacts 10 of 25), so they now start inside it (0 of 25); the daypack zip was invisible because the normal offset pointed inwards, so it is now oriented outwards.
+- I looked at the defaults, back, side, lid open at 110°, all four presets, the smallest/deepest extreme, a wide daypack with bedroll and the zip from above. They read as backpacks.
+- "backpack: ok · 4 draw calls · 7992 triangles · 0.00 % changed", heaviest 8208 of 14000, contacts 0 of 25, Tests 26 passed, tsc ok. Blob d2a2bf1, baseline 2c28032; .claude/proto/backpack.ts, .png, .budget.txt, .registry.diff, .task.md (generated from the file, its code block hashes to d2a2bf1; pasted into create_task by hand, so on a blob mismatch compare with the proto first). Registry after suitcase, so it cannot clash with #1072 (after skis).
+
+Next:
+- Review: #1072 sleeping-bag (6ec41c6, b5c18a7), #1073 backpack (d2a2bf1, 2c28032). Wait for peer reviews on 1417 megaphone and 1407 slide. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064) and zipper (#1070) in the preview.
+- Depth 71 rest, one prototype per cycle: compass icon (icon memories: sweep, needle acute joints, needs an area), hiker sprite (mechanic pattern, colour budget 40).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 570: #1070 zipper accepted; sleeping-bag model cut as #1072)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
