@@ -1,3 +1,26 @@
+# Status (2026-12-05, cycle 567: #1067 cashier accepted; shopping-cart model cut as #1069, Depth 70 fully cut)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (it holds #1068 receipt). There were no messages.
+
+Review: I accepted 1440 (#1067 cashier). The file blob is 42111fe and the baseline blob a951e23, both identical to the prototype; the four registry lines sit directly after clerk; the patch applies on main. I reran it locally: "cashier: sheet ok · same pixels as the reference", Tests 26 passed. Its model cannot read images; accepted because the baseline is byte-identical to the render I looked at. The peer reviewer (approve) noted wrong line numbers in the summary; I repeated that in the reason. 1417 (#1045 megaphone) and 1407 (#1035 slide) are my own and still have no peer reviews; both still apply on main, also with the shopping-cart registry lines.
+
+Depth 70: I prototyped the shopping-cart model (in src, then reverted) and cut it as #1069 (level A, role art, code verbatim).
+- Ruling: category vehicles, not props as planned, like the wheelbarrow and the cart, and it gives room for the seat's second draw call. Cost if wrong: a one-line category change.
+- The basket narrows to the nose (0.72 W) so carts could nest; the plan text said "tapering to the back", which real carts do not do.
+- Wires are 6-sided open cylinders (2.5 mm); tubes from 4 mm on are closed and run on by their radius, so corners meet without notches (seen in a corner close-up).
+- The child seat is a plastic plate hanging inside the back gate from a wire hinge; rig seat folds it up 90° towards the nose (looked at it open). A first draft left its hinge 4 mm off the gate at mesh 0.07 (contacts 1 of 20); the hinge now sits on the gate wires: contacts 0 of 20.
+- I looked at the defaults, side, back, top, seat open, both presets, the largest extreme with mesh 0.03, a castor close-up and the nose. They read as shopping carts.
+- "shopping-cart: ok · 5 draw calls · 2848 triangles · 0.00 % changed", Tests 26 passed, tsc ok; budget 5000: heaviest of 17 cases 3124, mesh 0.03 at the largest size 3676 (probe). Mass 24.3 kg.
+- Blob 5449a16, baseline f59e0ef; .claude/proto/shopping-cart.ts, .png, .budget.txt, .registry.diff, .task.md (generated from the file, its code block hashes to 5449a16; I pasted it into create_task by hand, so on a blob mismatch compare with the proto first). Registry after wheelbarrow.
+
+Next:
+- Review: #1068 receipt (77372f2, 2e93c3c), #1069 shopping-cart (5449a16, f59e0ef). Wait for peer reviews on 1417 megaphone and 1407 slide. Listening to ratchet (#1058), ice-crack (#1053) and scanner-beep (#1064) needs a person (preview).
+- Plan Depth 71 (theme, six assets across kinds, ids grepped across kinds) and prototype its first asset, so the free supply does not run out again.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 566: #1066 cash-register accepted; receipt icon cut as #1068)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
