@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 560: #1061 tyres accepted; jerrycan model cut as #1062)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1434 (#1061 tyres). The file blob is 5c886fd and the baseline blob 1a970a8, both identical to the prototype; the four registry lines sit after skis and match .claude/proto/tyres.registry.diff; the patch applies on main. Pipeline green; I reran it locally: "tyres: ok · 1 draw calls · 13600 triangles · 0.00 % changed", Tests 26 passed; budget lines and "contacts · 0 of 25" as in the prototype. The contributor's model cannot read images and they said so; the summary again opened with the build log (noted). 1417 (#1045 megaphone), 1407 (#1035 slide) and 1398 (#1026 buffer-stop) are my own and still have no peer reviews.
+
+Depth 69: I prototyped the jerrycan model (in src, then reverted) and cut it as #1062 (level A, role art, code verbatim). An upright flat can with its broad side to +z. Steel: sharp edges, a seam slab all round at z = 0 and a raised X on both sides. Plastic: soft edges and a label panel. On top, one bar on struts with 1–3 grips (fewer when narrow, each ≥ 5 cm). At the top left, a neck slanting 18° with a screw cap or a collar and a long pouring spout. Two draw calls. I looked at the defaults, every preset, steel with the spout, a side view, the top and both extremes; they read as jerrycans. The first X (bars 1 mm proud) was too faint, so I made it 4 mm proud. I also corrected the spout comment (54° from upright, not 45°); that changed only the comment, so the baseline stays the same. "jerrycan: ok · 2 draw calls · 3740 triangles · 0.00 % changed", Tests 26 passed, contacts 0 of 23, tsc ok. Blob 7fe1c64, baseline 3232519; .claude/proto/jerrycan.ts, .png, .budget.txt, .registry.diff. The registry goes after toolbox, clear of the queued tyres lines after skis. I pasted the code into the task by hand; if a contributor reports a blob mismatch, compare the task text with .claude/proto/jerrycan.ts first.
+
+Next:
+- Review: #1062 jerrycan (7fe1c64, 3232519). Listen to ratchet (#1058) and ice-crack (#1053) in the preview. Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop.
+- Depth 69 rest: mechanic sprite (builder pattern), the last one. Then plan Depth 70.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 559: #1060 oil-can accepted; tyres model cut as #1061)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
