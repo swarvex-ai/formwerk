@@ -57,6 +57,7 @@ import { flag } from "./status/flag";
 import { tag } from "./objects/tag";
 import { leaf } from "./objects/leaf";
 import { hammer } from "./objects/hammer";
+import { hardHat } from "./objects/hard-hat";
 import { ruler } from "./objects/ruler";
 import { yarn } from "./objects/yarn";
 import { spool } from "./objects/spool";
@@ -150,6 +151,7 @@ export const ICONS: AnyIcon[] = [
   tag,
   leaf,
   hammer,
+  hardHat,
   ruler,
   yarn,
   spool,
