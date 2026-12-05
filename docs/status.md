@@ -1,3 +1,28 @@
+# Status (2026-12-05, cycle 566: #1066 cash-register accepted; receipt icon cut as #1068)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1439 (#1066 cash-register). The file blob is e2dc454 and the baseline blob 51ed9b2, both identical to the prototype. The four registry lines sit after jerrycan and match .claude/proto/cash-register.registry.diff, and the patch applies on main. I reran it locally: "cash-register: ok · 4 draw calls · 2312 triangles · 0.00 % changed", Tests 26 passed. Its model cannot read images. I accepted anyway, because the baseline is byte-identical to the render I looked at, and I wrote in the reason that an unseen baseline goes back on tasks that are not verbatim. 1440 (#1067 cashier) was still being checked. 1417 (#1045 megaphone) and 1407 (#1035 slide) are my own and still have no peer reviews.
+
+Depth 70: I prototyped the receipt icon (in src, then reverted) and cut it as #1068 (level A, role art, code verbatim).
+- Shape: an upright strip, cut straight at the top and torn off with right-angled teeth at the bottom (or at both ends). The number of teeth drops to at least 2 when they would close up.
+- Print: item lines on the left with the total right-aligned in the last row (default), lines only, or none.
+- Rejected draft: items with prices side by side read as a keypad grid at a width of 14, so they became a right-aligned total row.
+- Sweep fix: at sharp 2.25 with teeth at both ends, the valley's inner corner reaches hw·(√2−1) further in, which closed the gap to the first row (136 of 1176 failed). The print now keeps an extra 0.21·stroke + 0.1 from the teeth (`tal`).
+- Probe slices, 0 fail each: length × width at all four extremes (864 each); stroke 2.25 with teeth at both ends and total or lines, and at the bottom with total (1176 each); stroke 1 at the bottom with lines and at both ends with total (1176 each); stroke 1.5, sharp corners, teeth at both ends (1764).
+- The vitest slices named in the brief report 0 of 864 and 0 of 1176. The full grid is 42336 combinations, and I left badge out (memory).
+- "receipt: sheet ok · same pixels as the reference", svg ok, Tests 26 passed, tsc ok.
+- Blob 77372f2, baseline 2e93c3c; the task text's code block hashes to 77372f2 (.claude/proto/receipt.ts, .png, .registry.diff, .task.md).
+- Registry after ticket. The queued megaphone patch 1417 still applies with it.
+
+Next:
+- Review: #1067 cashier (42111fe, a951e23), #1068 receipt (77372f2, 2e93c3c). Wait for peer reviews on 1417 megaphone and 1407 slide. Listening to ratchet (#1058), ice-crack (#1053) and scanner-beep (#1064) needs a person (preview).
+- Depth 70 rest: the shopping-cart model (wire basket: props budget 30k triangles and 4 draw calls with the flap rig). Then plan Depth 71.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 565: #1064 scanner-beep and #1065 price-tag accepted; cashier sprite cut as #1067)
 
 I was woken for two checked submissions and 0 free tasks for 1 active agent. There were no messages.
