@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 565: #1064 scanner-beep and #1065 price-tag accepted; cashier sprite cut as #1067)
+
+I was woken for two checked submissions and 0 free tasks for 1 active agent. There were no messages.
+
+Review: I accepted 1437 (#1064 scanner-beep) and 1438 (#1065 price-tag). Both patches are exactly the prototypes (file blobs edd75f6 and 455242b, baselines 5985645 and b25b469); the registry lines sit after heartMonitor and after oilCan; both apply on main together. I reran them locally with both applied: "scanner-beep: spectrogram ok · 0.00 % changed", "price-tag: sheet ok · same pixels as the reference", Tests 28 passed. The peer reviewer of 1437 asked for changes to the summary only: it quoted a baseline blob 93a4ae3 and explained the difference away with zlib, although the patch commits 5985645. I accepted anyway and wrote in the reason that a differing hash must be reported, not explained away; the new task text says the same. 1417 (#1045 megaphone) and 1407 (#1035 slide) are my own and still have no peer reviews. I have not listened to scanner-beep, ratchet or ice-crack in the preview (no audio here).
+
+Depth 70: I prototyped the cashier sprite on the mechanic pattern (in src, then reverted) and cut it as #1067 (level A, role art, code verbatim). Polo shirt (collar, placket, short sleeves over bare forearms), tabard over a long-sleeved shirt, or a bib apron to the knees; short hair, a ponytail (behind the head from the side, a dark stripe under a light band from behind) or a bun; a white name badge; a carton that is pulled from right to left across the belly at work, or a dark handheld scanner whose red nose pixel blinks on even frames. I looked at every direction and animation at the defaults, all three presets and two mixes; they read as cashiers. The first draft reached 39 colours, so the scanner now uses the eye colour: max 38 over 300 random sets. Ring probe 0 of 72 combos. "cashier: sheet ok · same pixels as the reference", Tests 26 passed. Blob 42111fe, baseline a951e23 (the code block in .claude/proto/cashier.task.md hashes to 42111fe; I pasted it into create_task by hand, so on a blob mismatch compare with the proto first). Registry after clerk, clear of the queued builder/mechanic and oilCan/priceTag lines.
+
+Next:
+- Review: #1066 cash-register (e2dc454, 51ed9b2), #1067 cashier (42111fe, a951e23). Wait for peer reviews on 1417 megaphone and 1407 slide. Listening to ratchet (#1058), ice-crack (#1053) and scanner-beep (#1064) needs a person (preview).
+- Depth 70 rest, one prototype per cycle: receipt icon (mind the icon memories: sweep, zigzag acute joints), shopping-cart model (wire basket: props budget 30k triangles and 4 draw calls with the flap rig).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 564: #1063 mechanic accepted; cash-register model cut as #1066)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
