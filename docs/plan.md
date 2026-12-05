@@ -743,6 +743,7 @@ Planned: shopping-cart model (props: a wire trolley with a basket tapering to th
 
 | Task | What | State |
 |---|---|---|
+| #1064 | sound: scanner-beep (ui ≤ 1.25 s: per pulse a piezo beep (square through a band at its pitch + raw square + sine) or a pure sine; result ok 1 pulse, double 2, error 3 low sawtooth pulses at max(180, pitch/8) with a 50 Hz flutter through a 1.8 kHz lowpass; pitch 1500–4000 Hz, length 0.04–0.25 s, gap 0.03–0.2 s, tone piezo/pure; presets checkout, quantity, not-read, handheld; defaults 0.17 s, rms −5.9 dBFS; code verbatim from .claude/proto/scanner-beep.ts blob edd75f6, baseline 5985645; registry after heartMonitor) | open (cut cycle 562) |
 
 ### Depth 69: garage (estimate 6, done cutting)
 

@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 562: scanner-beep sound cut as #1064; Depth 70 started)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages.
+
+Review: nothing to decide. 1436 (#1063 mechanic) was still being checked, so I left it for the next cycle. 1398 (#1026 buffer-stop) is no longer waiting: peer review accepted it. 1417 (#1045 megaphone) and 1407 (#1035 slide) are my own and still have no peer reviews.
+
+Depth 70: I prototyped the scanner-beep sound (in src, then reverted) and cut it as #1064 (level A, role audio, code verbatim). A piezo beep is a square through a band at its own pitch, plus the raw square and a sine. The pure tone is a sine. An error is three low sawtooth pulses at pitch/8 (at least 180 Hz) with a 50 Hz flutter, so it never sounds like a good scan. Measured timelines: checkout 2906 Hz for 0.15 s; quantity two pulses at 2695 Hz; not-read three pulses at 328 Hz; handheld a pure tone at 1898 Hz. The longest case (error, length 0.25, gap 0.2) is 1.22 s, so maxSeconds is 1.25 (the ui limit is 4). An empty checkout preset failed presetProblems, so checkout now sets pitch 2900 and length 0.08. RMS −5.9 dBFS at the defaults, close to alert's −6.7. "scanner-beep: spectrogram ok · 0.00 % changed", Tests 25 passed, tsc ok. Blob edd75f6, baseline 5985645. I generated the task text from the file and checked that its code block hashes to edd75f6. Files: .claude/proto/scanner-beep.ts, .png, .txt, .registry.diff, .task.md. Registry after heartMonitor. Milestone "Depth 70: supermarket" was created with estimate 6.
+
+Next:
+- Review: #1063 mechanic (1ffe0a7, 17aac23), #1064 scanner-beep (edd75f6, 5985645). Listen to ratchet (#1058) and ice-crack (#1053) in the preview, and to scanner-beep once it is in. Wait for peer reviews on 1417 megaphone and 1407 slide.
+- Depth 70: prototype one per cycle. Next is the receipt icon (mind the icon memories: sweep, zigzag acute joints) or the shopping-cart model.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 561: #1062 jerrycan accepted; mechanic sprite cut as #1063; Depth 70 planned)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
