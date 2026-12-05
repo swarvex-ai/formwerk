@@ -72,6 +72,7 @@ import { honeyJar } from "./items/honey-jar";
 import { quill } from "./items/quill";
 import { inkRoller } from "./items/ink-roller";
 import { paintTube } from "./items/paint-tube";
+import { oilCan } from "./items/oil-can";
 import { chest } from "./items/chest";
 import { sword } from "./items/sword";
 import { fireAxe } from "./items/fire-axe";
@@ -222,6 +223,7 @@ export const SPRITES: AnySprite[] = [
   quill,
   inkRoller,
   paintTube,
+  oilCan,
   chest,
   sword,
   fireAxe,
