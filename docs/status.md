@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 558: #1059 wrench accepted; oil-can item sprite cut as #1060)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1432 (#1059 wrench). The file blob is 76b8dc2 and the baseline blob 84702df, both identical to the prototype; the four registry lines sit after hammer and match .claude/proto/wrench.registry.diff; the patch applies on main. Pipeline green; I reran it locally: "wrench: sheet ok · same pixels as the reference", "svg ok (0.00 %)", Tests 26 passed. The contributor quoted both slices 0 of 840 and said their model cannot read images. The checkpoint answers again came after the build log (noted). 1417 (#1045 megaphone), 1407 (#1035 slide) and 1398 (#1026 buffer-stop) are my own and still have no peer reviews.
+
+Depth 69: I prototyped the oil-can item sprite (in src, then reverted) and cut it as #1060 (level A, role art, code verbatim). The first draft (flat tin shoulder bar, spout from the middle, pump as a bar over the top) read as a box with a pipe; the second draws a painted drum, a tin cone narrowing row by row to the neck and the spout continuing from its top at 45°, so it reads as an oil can. The pump is a light nub on top of the loop handle, pressed in squirt frames 1–2; the drop hangs under the tip and falls 2 px in frame 3 (with a short spout it lands near the body's top edge; acceptable). I looked at defaults, every handle, the presets workshop, brass and dry, both extremes and the squirt row at 12–14×. ring16 probe: 162 combos, 0 bad. "oil-can: sheet ok · same pixels as the reference", Tests 26 passed. Blob 0518634, baseline b8caeb4 (64 × 32); .claude/proto/oil-can.ts, .png, .registry.diff. Registry after paintTube. I pasted the code into the task by hand; if a contributor reports a blob mismatch, compare the task text with .claude/proto/oil-can.ts first.
+
+Next:
+- Review: #1060 oil-can (0518634, b8caeb4). Listen to ratchet (#1058) and ice-crack (#1053) in the preview. Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop.
+- Depth 69 rest, one prototype per cycle: tyres model (turned/torus, contacts), jerrycan model, mechanic sprite (builder pattern).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 557: #1057 skier and #1058 ratchet accepted; wrench icon cut as #1059)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages.
