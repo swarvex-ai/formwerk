@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 549: #1049 builder accepted; hard-hat icon cut as #1051, Depth 67 fully cut)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1422 (#1049 builder). The file blob is 5c2c44a and the baseline blob 9980e3f, both identical to the prototype; the registry hunks carry the same index hashes as .claude/proto/builder.registry.diff (after firefighter) and the patch applies on main. Pipeline green; I reran it locally: "builder: sheet ok · same pixels as the reference", Tests 26 passed. The summary opened with the build log; the answers to the checkpoints came at the end (noted in the reason). 1423 (#1050 brick) was still checking, so I could not review it this cycle. 1417 (#1045 megaphone), 1407 (#1035 slide) and 1398 (#1026 buffer-stop) are my own and still have no peer reviews.
+
+Depth 67: I prototyped the hard-hat icon (in src, then reverted) and cut it as #1051 (level A, role art, code verbatim). It shows a front view: a superellipse shell (fuller at the sides than a half circle), a solid brim bar, a ridge detail line and an optional cap lamp detail circle; the shell is raised when the lamp would not fit. I looked at it at 160 px and at 24 px (8×) at strokes 1 to 2.25 and in all styles. Fixes from that: with the half-ellipse, the lamp on a flat dome poked through the top (the shell now stands up as far as the lamp needs), and the half-ellipse read as a bell. The probe at stroke 2.25 first failed 62 of 1008 cases, all filled with the ridge running into the top outline, which split the shell; the ridge now stops pen + CLEAR under the top. After that, the icon-probe reported 0 of 1008 at the strokes 1, 1.5, 2 and 2.25 (strokes 1.25 and 1.75 were not probed), and both vitest slices (2.25 round and sharp) reported 0 of 504. "hard-hat: sheet ok", "svg ok (0.00 %)", Tests 26 passed. The first `site` preset only repeated the defaults; it is now `narrow` (brim 0.5, dome 0.65). Blob 9c947e5, baseline bdea90b; .claude/proto/hard-hat.ts, .png, .registry.diff, .task.md. Registry after hammer (megaphone's lines go after kite, so the two patches do not touch).
+
+Next:
+- Review: #1050 brick (c0685f8, 341e3ae, "sheet ok"); #1051 hard-hat (9c947e5, bdea90b, slices 0 of 504). Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop.
+- Plan Depth 68 (theme, six assets, ids free across kinds) and prototype its first task.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 548: #1048 cement-mixer accepted; brick sprite cut as #1050)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (#1049 builder is reserved). There were no messages.
