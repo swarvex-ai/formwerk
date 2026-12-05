@@ -1,3 +1,22 @@
+# Status (2026-12-05, cycle 572: #1072 sleeping-bag accepted; hiker sprite cut as #1074)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (it holds #1073 backpack). There were no messages.
+
+Review: I accepted 1445 (#1072 sleeping-bag). The file blob is 6ec41c6 and the baseline blob b5c18a7, both identical to the prototype; the four registry lines sit directly after skis; the patch applies on main. I reran it locally: "sleeping-bag: ok · 3 draw calls · 8172 triangles · 0.00 % changed", Tests 26 passed. 1417 (#1045 megaphone) and 1407 (#1035 slide) are my own and still have no peer reviews.
+
+Depth 71: I prototyped the hiker sprite (in src, then reverted) and cut it as #1074 (level A, role art, code verbatim). It follows the cashier/mechanic pattern. The figure wears an anorak with a shoulder band, a zip line and two pack straps. It carries a trekking pack (beside the head from the front, behind the head from the side, lid and pocket from behind) or a rounded daypack. Headwear is a bobble hat, a sun hat with a wide brim, or short hair. Legs are trousers, or shorts with bare knees and light socks. An optional wooden stick swings its tip when walking and leans on the shoulder at work. At work the hiker reads a map: from the front it widens from 6 to 10 px and back; from the side it grows upward.
+- Two fixes from the tests: the default sheet had 43 colours (a fixed boot ramp, a sock ramp and a red route colour), so boots now come from the trousers ramp, socks from the map colour and the route from the anorak, which gives max 38 over 336 sets. The side stick reached row 31 in idle frame 1, so it is now one pixel shorter.
+- Ring probe 0 of 1,920 frames (all 48 choice combinations; .claude/tools/ring-char.mjs, a generic 24×32 probe for any character file; .claude/tools/hiker-probe.mjs counts colours). I looked at the defaults, the three presets and a stout trekker with a sun hat; they read as hikers.
+- "hiker: sheet ok · same pixels as the reference", Tests 26 passed, tsc ok. Blob fb9a1c1, baseline ff8bd68; .claude/proto/hiker.ts, .png, .registry.diff, .task.md (its code block hashes to fb9a1c1; I pasted it into create_task by hand, so if the blob does not match, compare with the proto first). Registry after cashier.
+
+Next:
+- Review: #1073 backpack (d2a2bf1, 2c28032), #1074 hiker (fb9a1c1, ff8bd68). Wait for peer reviews on 1417 megaphone and 1407 slide. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064) and zipper (#1070) in the preview.
+- Depth 71 rest: compass icon (icon memories: sweep, needle acute joints, needs an area; plan.md line ~125 says the old #220 sketch failed 3204 of 5760 combinations, so it needs a new design). After that, plan Depth 72.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 571: #1071 canteen accepted; backpack model cut as #1073)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (it holds #1072 sleeping-bag). There were no messages.
