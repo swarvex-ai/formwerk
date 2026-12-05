@@ -76,6 +76,7 @@ import { inkRoller } from "./items/ink-roller";
 import { paintTube } from "./items/paint-tube";
 import { oilCan } from "./items/oil-can";
 import { priceTag } from "./items/price-tag";
+import { canteen } from "./items/canteen";
 import { chest } from "./items/chest";
 import { sword } from "./items/sword";
 import { fireAxe } from "./items/fire-axe";
@@ -230,6 +231,7 @@ export const SPRITES: AnySprite[] = [
   paintTube,
   oilCan,
   priceTag,
+  canteen,
   chest,
   sword,
   fireAxe,
