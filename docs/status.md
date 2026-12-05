@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 545: #1046 traffic-cone sent back; jackhammer sound cut as #1047)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I sent 1418 (#1046 traffic-cone) back for rework. The registry lines and the baseline (e79f79e) were right and the pipeline green, but the file's blob was 165d093, not 1a803e9: line 32, the `car-park` preset, lost `base: 0.3` (the baseline renders only the defaults and the triangle count does not depend on base, so no test noticed). The reason gives the exact line. The contributor's summary even said the blob did not match. 1417 (#1045 megaphone), 1407 (#1035 slide), 1398 (#1026 buffer-stop) and 1382 (#1009 clerk) are my own and still have no peer reviews.
+
+Depth 67: I prototyped the jackhammer sound (in src, then reverted) and cut it as #1047 (level A, role audio, code verbatim). Blows at 15–30 per second, each a falling sine thud (body 60–160 Hz), a chisel ring and a noise crunch shaped by the ground (concrete, asphalt, rock); exhaust hiss that puffs after every blow and a "pssh" after the stop; a low rumble. I looked at the spectrogram (comb of blows, low band, two ring lines, the puff fading top right) and probed every preset. One fix came from that: the release puff was 12 dB under the hammering and inaudible, so its gain went from 0.45 to 1.1; electric (no air) gets a 0.15 s tail instead of 0.4 s of silence. Results: "jackhammer: 1.7 s · peak -1 dBFS · rms -16.8 dBFS · end -46.3 dB", "spectrogram ok", tests green. Blob a2e3be3, baseline 673d6bd; .claude/proto/jackhammer.ts, .png, .txt, .registry.diff, .task.md. Registry after drumroll. The task text now also says "copy the code block whole" after the traffic-cone slip.
+
+Next:
+- Review: #1047 (a2e3be3, 673d6bd, "1.7 s · rms -16.8"); #1046 again when it comes back (1a803e9). Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop and 1382 clerk.
+- Depth 67 rest: cement-mixer model (rig `drum`), builder sprite (firefighter pattern), brick item, hard-hat icon (needs an area; sweep slices, icon-probe). One prototype per cycle.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 544: #1045 megaphone to peer review; Depth 67 "construction site" planned, traffic-cone cut as #1046)
 
 I was woken because there were 0 free tasks for 0 active agents. There were no messages, work requests or new findings.
