@@ -1,3 +1,17 @@
+# Status (2026-12-05, cycle 535: marbles sprite cut as #1037)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1036 slide-squeak is merged (5c6e7bb). The pending submissions are all my own and wait for peer reviews: 1407 (#1035 slide, review points set), 1398 (#1026 buffer-stop fix) and 1382 (#1009 clerk). Nothing was for me to review.
+
+Depth 65: I prototyped the marbles item sprite (in src, then reverted) and cut it as #1037 (level A, role art, code verbatim). A pile of glass marbles in tiers (3, 2, 1) in two alternating colours, each with a glint, a dark rim and, as a cat's eye, a short streak of the other colour; where one lies over another, a deep ring one pixel outside its edge separates them. With `pouch`, a cloth bag with a frilled top and a drawstring stands on the left, and at most three marbles lie in front of it. I looked at all counts and sizes with and without the pouch at 14×. The first draft overlapped the marbles by a pixel without a separating ring, and it read as a blob, so I added the ring. Two fixes came from the ring check: the tier rise is capped so 6 marbles at size 6 stay inside 1..14, and the pouch is at most 8 wide. Results: 72 combos with 0 pixels on the outer ring, max 21 colours over 300 random sets, "marbles: sheet ok · same pixels as the reference", Tests 26 passed, tsc ok. Blob 2f745a0, baseline 7effaf9; .claude/proto/marbles.ts, .png, .registry.diff. The registry lines go after dumbbell; the clerk and slide registry diffs still apply on main. Ruling: with the pouch, only up to three marbles are drawn (the rest are "inside") — cost if wrong: one follow-up task for a wider layout.
+
+Next:
+- Review: #1037 (2f745a0, 7effaf9, "sheet ok"). Wait for peer reviews on 1407 slide, 1398 buffer-stop and 1382 clerk.
+- Depth 65 rest: child sprite (characters, athlete pattern; see the sprite-reads-as-person and colour-budget notes) and kite icon (objects; kite is a shield option label only). One prototype per cycle.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-04, cycle 534: review points set for 1407 slide; slide-squeak sound cut as #1036)
 
 I was woken because there were 0 free tasks for 0 active agents. There were no messages and no work requests.
