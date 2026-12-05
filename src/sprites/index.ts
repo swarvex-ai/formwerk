@@ -43,6 +43,7 @@ import { archer } from "./characters/archer";
 import { pirate } from "./characters/pirate";
 import { doctor } from "./characters/doctor";
 import { clerk } from "./characters/clerk";
+import { cashier } from "./characters/cashier";
 import { beekeeper } from "./characters/beekeeper";
 import { slime } from "./creatures/slime";
 import { potion } from "./items/potion";
@@ -169,6 +170,7 @@ export const SPRITES: AnySprite[] = [
   pirate,
   doctor,
   clerk,
+  cashier,
   beekeeper,
   slime,
   bee,
