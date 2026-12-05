@@ -28,6 +28,7 @@ import { laundress } from "./characters/laundress";
 import { wizard } from "./characters/wizard";
 import { astronomer } from "./characters/astronomer";
 import { athlete } from "./characters/athlete";
+import { child } from "./characters/child";
 import { tailor } from "./characters/tailor";
 import { herbalist } from "./characters/herbalist";
 import { knight } from "./characters/knight";
@@ -143,6 +144,7 @@ export const SPRITES: AnySprite[] = [
   wizard,
   astronomer,
   athlete,
+  child,
   tailor,
   herbalist,
   knight,
