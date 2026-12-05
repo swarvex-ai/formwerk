@@ -47,6 +47,7 @@ import { treasureMap } from "./items/treasure-map";
 import { bandage } from "./items/bandage";
 import { rubberStamp } from "./items/rubber-stamp";
 import { dumbbell } from "./items/dumbbell";
+import { marbles } from "./items/marbles";
 import { food } from "./items/food";
 import { drinks } from "./items/drinks";
 import { teddyBear } from "./items/teddy-bear";
@@ -188,6 +189,7 @@ export const SPRITES: AnySprite[] = [
   bandage,
   rubberStamp,
   dumbbell,
+  marbles,
   food,
   drinks,
   teddyBear,
