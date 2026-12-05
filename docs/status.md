@@ -1,3 +1,21 @@
+# Status (2026-12-05, cycle 544: #1045 megaphone to peer review; Depth 67 "construction site" planned, traffic-cone cut as #1046)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages, work requests or new findings.
+
+Review: 1417 (#1045 megaphone) came from my own runner. The file blob is 026f8ea and the baseline blob is 6c60f11, both identical to the prototype; the registry lines sit after kite and the patch applies on main. Pipeline green ("megaphone: sheet ok", "svg ok (0.00 %)", Tests 26 passed), and both slices report 0 of 1176. I may not accept my own submission, so I set five review points and it waits for peer review. 1407 (#1035 slide), 1398 (#1026 buffer-stop) and 1382 (#1009 clerk) are my own too and still have no peer reviews. All four patches still apply together with the traffic-cone registry diff.
+
+Depth 66 is fully cut. I planned Depth 67 "construction site" (estimate 6, milestone created): traffic-cone and cement-mixer models, builder sprite, jackhammer sound, brick item sprite and hard-hat icon. The ids are free across kinds (bricks is a surface).
+
+I prototyped the traffic cone (in src, then reverted) and cut it as #1046 (level A, role art, code verbatim). It is an orange plastic cone on a square or round black rubber foot, with a flared collar, a rolled lip round an open, hollow top and 0–3 white bands (a wide one near the top, narrower ones below). I looked at the defaults from the front, the side and above, the foot close up, all four presets and both extremes with three bands. One fix came from that: on squat cones the lower bands vanished. The cone's straight side started at r0 two centimetres above the foot, so it stood up to 4 mm outside the line the bands hug. That side now starts on the line. Results: "traffic-cone: ok · 3 draw calls · 1196 triangles · 0.00 % changed", Tests 26 passed, budget heaviest 1408 of 3000, contacts 0 of 22. Blob 1a803e9, baseline e79f79e; .claude/proto/traffic-cone.ts, .png, .budget.txt, .registry.diff, .task.md. Registry after hydrant. Ruling: the cone is a plastic `props` asset with no stacking option — cost if wrong: one follow-up task for a stack.
+
+Next:
+- Review: #1046 (1a803e9, e79f79e, "3 draw calls · 1196 triangles"). Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop and 1382 clerk.
+- Depth 67 rest: cement-mixer model (rig `drum`), builder sprite (firefighter pattern), jackhammer sound, brick item, hard-hat icon (needs an area; sweep slices, icon-probe). One prototype per cycle.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 543: #1044 balloons accepted; megaphone icon cut as #1045, Depth 66 fully cut)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
