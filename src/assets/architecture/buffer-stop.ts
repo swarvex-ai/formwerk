@@ -111,13 +111,14 @@ export const bufferStop = defineAsset({
       // A cross tie between the strut feet
       t.add(eisen, rounded(pw, pw, G + rk, 0.01, hinten - pw / 2, oben + pw / 2, 0));
     } else {
-      // Sleepers stacked crosswise from the sleeper tops to the beam top, the rails run into the stack
+      // Sleepers stacked crosswise from the sleeper tops to the beam top, the rails run into the stack; each layer
+      // lies on the one below, the first row leans on the beam, narrow joints between the rows
       const unten = liegt + sh, top = yb + hb / 2;
       const lagen = Math.max(1, Math.round((top - unten) / sh)), lh = (top - unten) / lagen;
       const reihen = Math.max(1, Math.round((hinten - (xf + db)) / sb)), rb = (hinten - (xf + db)) / reihen;
       for (let j = 0; j < lagen; j++) for (let i = 0; i < reihen; i++) {
-        const g = beton ? rounded(rb * 0.97, lh * 0.97, sl, 0.012) : grained(rounded(rb * 0.97, lh * 0.97, sl, 0.008, 0, 0, 0, 1), "z");
-        t.add(schwelle, g.translate(xf + db + (i + 0.5) * rb, unten + (j + 0.5) * lh, 0));
+        const g = beton ? rounded(rb * 0.97, lh, sl, 0.012) : grained(rounded(rb * 0.97, lh, sl, 0.008, 0, 0, 0, 1), "z");
+        t.add(schwelle, g.translate(xf + db + (i + 0.485) * rb, unten + (j + 0.5) * lh, 0));
       }
     }
 
