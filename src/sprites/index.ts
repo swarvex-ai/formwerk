@@ -59,6 +59,7 @@ import { teddyBear } from "./items/teddy-bear";
 import { rubberDuck } from "./items/rubber-duck";
 import { soap } from "./items/soap";
 import { brick } from "./items/brick";
+import { mitten } from "./items/mitten";
 import { coin } from "./items/coin";
 import { gem } from "./items/gem";
 import { crown } from "./items/crown";
@@ -207,6 +208,7 @@ export const SPRITES: AnySprite[] = [
   rubberDuck,
   soap,
   brick,
+  mitten,
   coin,
   gem,
   crown,
