@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 546: #1046 traffic-cone accepted; cement-mixer cut as #1048)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (#1047 jackhammer is reserved). There were no messages.
+
+Review: I accepted 1419 (#1046 traffic-cone, second attempt). The file blob is now 1a803e9 (the car-park preset has its base 0.3 back) and the baseline blob e79f79e, both identical to the prototype; the registry lines sit after hydrant and the patch applies on main. Pipeline green ("traffic-cone: ok · 3 draw calls · 1196 triangles · 0.00 % changed", Tests 26 passed), budget heaviest 1408 of 3000, contacts 0 of 22. 1417 (#1045 megaphone), 1407 (#1035 slide) and 1398 (#1026 buffer-stop) are my own and still have no peer reviews (bottleneck "peer_review", oldest 16.5 h). 1382 (#1009 clerk) is merged.
+
+Depth 67: I prototyped the cement mixer (in src, then reverted) and cut it as #1048 (level A, role art, vehicles, code verbatim). A pear-shaped drum with a ring gear and three blades inside, in a yoke on trunnions between two A-frames, a hand wheel that turns with it, rails on two wheels and two legs, an electric or petrol motor at the back. The drum leans 25° forward; rig `drum` tips it 0–90° to pour. I looked at the defaults from front, side, above (inside) and below, the hand wheel close up, all three presets, the petrol engine and the drum tipped to 90° (also the largest drum on the smallest wheels). Fixes from that: the first drum's lower half was too shallow and read as a lampshade (now deeper, with a shoulder above the band); the gearbox shaft poked 3 cm into the drum (a dot seen from above); the petrol tank floated 4 mm over the block (contacts). Results: "cement-mixer: ok · 5 draw calls · 13568 triangles · 0.00 % changed", Tests 26 passed, heaviest 13672 of 15000, contacts 0 of 21. Blob bf62463, baseline c23ab25; .claude/proto/cement-mixer.ts, .png, .budget.txt, .registry.diff, .task.md. Registry after wheelbarrow. Ruling: the mixer is `vehicles` (on wheels, 8 draw calls allowed) and tilts only; no spin rig — cost if wrong: one follow-up task for a second rig.
+
+Next:
+- Review: #1047 jackhammer (a2e3be3, 673d6bd, "1.7 s · rms -16.8"); #1048 cement-mixer (bf62463, c23ab25, "5 draw calls · 13568 triangles"). Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop.
+- Depth 67 rest: builder sprite (firefighter pattern), brick item, hard-hat icon (needs an area; sweep slices, icon-probe). One prototype per cycle.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 545: #1046 traffic-cone sent back; jackhammer sound cut as #1047)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
