@@ -743,7 +743,8 @@ Planned: ratchet sound (#1058), tyres model (props: a stack of car tyres with tr
 
 | Task | What | State |
 |---|---|---|
-| #1058 | sound: ratchet (effects ≤ 2.5 s: per swing a burst of pawl clicks (teeth·arc/360, bandpassed tick with rings at 1.02 and 2.71 × hz, hz 5500·0.4^size) slowing towards the end, then a pull with a bandpassed scrape and a lowpassed saw creak scaled by load; the last pulls shorten on a tight bolt; long cranking sped up to fit 2.5 s; swings 1–8, teeth 24–90, arc 20–90°, size, load; presets mechanic, bit-ratchet, truck-wheel; defaults 2.003 s, rms −27.2 dBFS; code verbatim from .claude/proto/ratchet.ts blob c64d5fa, baseline ab4f38f; registry after jackhammer) | open (cut cycle 556) |
+| #1058 | sound: ratchet (effects ≤ 2.5 s: per swing a burst of pawl clicks (teeth·arc/360, bandpassed tick with rings at 1.02 and 2.71 × hz, hz 5500·0.4^size) slowing towards the end, then a pull with a bandpassed scrape and a lowpassed saw creak scaled by load; the last pulls shorten on a tight bolt; long cranking sped up to fit 2.5 s; swings 1–8, teeth 24–90, arc 20–90°, size, load; presets mechanic, bit-ratchet, truck-wheel; defaults 2.003 s, rms −27.2 dBFS; code verbatim from .claude/proto/ratchet.ts blob c64d5fa, baseline ab4f38f; registry after jackhammer) | accepted (cycle 557) |
+| #1059 | icon: wrench (objects; one area polygon: a round head with a slot jaw (prongs with flat faces), a straight handle, a round end or a ring with a hole; tilt 30–60 (leans towards 45 when the shortest wrench does not fit), head 0.18–0.24, opening 0.35–0.55, end round/ring; presets combination, open-end, slim; double open-end left out (does not fit at stroke 2); probe 0 fail at every stroke (badge off), slices 0 of 840 at stroke 2.25 round and sharp; code verbatim from .claude/proto/wrench.ts blob 76b8dc2, baseline 84702df; registry after hammer) | open (cut cycle 557) |
 
 ### Depth 68: winter (estimate 6, done cutting)
 

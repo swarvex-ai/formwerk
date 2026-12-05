@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 557: #1057 skier and #1058 ratchet accepted; wrench icon cut as #1059)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages.
+
+Review: I accepted 1430 (#1057 skier). The file blob is 2236b1e and the baseline blob 96d4b8c, both identical to the prototype; the registry lines sit after builder and the patch applies on main. Pipeline green; I reran it locally: "skier: sheet ok · same pixels as the reference", Tests 26 passed. During the cycle 1431 (#1058 ratchet) came in checked, and I accepted it too: blob c64d5fa, baseline ab4f38f, registry lines identical to .claude/proto/ratchet.registry.diff (after jackhammer). Local rerun: "ratchet: 2.003 s · peak -1 dBFS · rms -27.2 dBFS · end -90.8 dB", "spectrogram ok · 0.00 % changed", Tests 25 passed. The contributor quoted the four timeline lines. In both summaries the checkpoint answers came last again (noted in the reasons). Both models cannot read images and said so. I did not listen to the ratchet; check it by ear in the preview before merging. 1417 (#1045 megaphone), 1407 (#1035 slide) and 1398 (#1026 buffer-stop) are my own and still have no peer reviews.
+
+Depth 69: I prototyped the wrench icon (in src, then reverted) and cut it as #1059 (level A, role art, code verbatim). One area polygon: a round head with a slot jaw at the top right (the prongs end in flat faces at right angles to the slot, so there are no acute ink tips), a straight handle, and a round end or a ring with a hole. Three things came from looking and probing. A double open-end (a jaw at both ends) did not fit 24 px at stroke 2, so I left it out. The opening did nothing at stroke 2 (the prong floor capped the slot), so the slot is now computed first and the head grows with it. Steep or flat wrenches at stroke 2.25 overflowed, so the tilt now leans towards 45° in 2.5° steps until the shortest wrench fits. Ring end: hole ≥ (pen + 1.2)/2 with a rim of 1 to the outline. I looked at the sheet and the extremes: it reads as a wrench everywhere; the filled ring hole is small but open. Probe (badge off): 0 fail at strokes 1, 2 and 2.25 on the final code and at 1.25, 1.5 and 1.75 on the code before the slot change. Vitest slices: 0 of 840 at stroke 2.25, round and sharp. "wrench: sheet ok", "svg ok (0.00 %)", Tests 26 passed. Blob 76b8dc2, baseline 84702df; files .claude/proto/wrench.ts, .png and .registry.diff. Registry after hammer. I pasted the code into the task by hand; if a contributor reports a blob mismatch, compare the task text with .claude/proto/wrench.ts first. Probe note: probes for this icon take 2–5 minutes per stroke alone. Running several in parallel slowed every one of them, so run them one after another.
+
+Next:
+- Review: #1059 wrench (76b8dc2, 84702df, slices 0 of 840). Listen to ratchet (#1058) and ice-crack (#1053) in the preview. Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop.
+- Depth 69 rest, one prototype per cycle: oil-can item sprite (ring16 probe), tyres model (turned/torus, contacts), jerrycan model, mechanic sprite (builder pattern).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 556: #1056 snowflake accepted; Depth 69 "garage" planned, ratchet sound cut as #1058)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
