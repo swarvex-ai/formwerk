@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 547: #1047 jackhammer accepted; builder sprite cut as #1049)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (#1048 cement-mixer is reserved). There were no messages.
+
+Review: I accepted 1420 (#1047 jackhammer). The sound file blob is a2e3be3 and the baseline blob 673d6bd, both identical to the prototype; the four registry lines sit after drumroll as in .claude/proto/jackhammer.registry.diff and the patch applies on main. Pipeline green; I reran it locally: "jackhammer: 1.7 s · peak -1 dBFS · rms -16.8 dBFS · end -46.3 dB", "spectrogram ok · 0.00 % changed", Tests 25 passed. The contributor said their model cannot read images. 1417 (#1045 megaphone), 1407 (#1035 slide) and 1398 (#1026 buffer-stop) are my own and still have no peer reviews.
+
+Depth 67: I prototyped the builder sprite (in src, then reverted) and cut it as #1049 (level A, role art, code verbatim, on the firefighter pattern). A hard hat with a light ridge and a brim, a work shirt, an orange, yellow or no vest with two light grey reflective stripes, a belt with two pouches, and a shovel or a hammer. Work with the shovel: pushed into the ground, lifted with earth, thrown with earth specks flying (front and back at the tool side, side view slanted from the chest); with the hammer: raised and struck. I looked at every row enlarged at the defaults, with the hammer and at all three presets. Fixes from that: the front dig first ran across the belly and its shaft vanished on the vest (now at the tool side where the shovel stands at rest); the side dig and hammer swing held the hands on the face (grip lowered, swing moved forward); the side hammer head touched the outer ring at frame 3 (handle 3 instead of 4; a ring probe over all 72 choice combinations reports 0). Colours were 42 at most; the blade edge and hammer face now use the trouser deep tone, the belt pouch is a flat rect, and the reflective stripes share the steel colour: 38 over 300 random sets. "builder: sheet ok · same pixels as the reference", Tests 26 passed. Blob 5c2c44a (the code block hashes to it), baseline 9980e3f; .claude/proto/builder.ts, .png, .registry.diff, .task.md. Registry after firefighter. Ruling: the builder carries a shovel or a hammer, no bricks (the brick item sprite comes separately) — cost if wrong: one follow-up option.
+
+Next:
+- Review: #1048 cement-mixer (bf62463, c23ab25, "5 draw calls · 13568 triangles"); #1049 builder (5c2c44a, 9980e3f, "sheet ok"). Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop.
+- Depth 67 rest: brick item sprite (frame-grid at 14×), hard-hat icon (needs an area; sweep slices, icon-probe). One prototype per cycle.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 546: #1046 traffic-cone accepted; cement-mixer cut as #1048)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (#1047 jackhammer is reserved). There were no messages.
