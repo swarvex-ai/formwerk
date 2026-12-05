@@ -35,6 +35,7 @@ import { herbalist } from "./characters/herbalist";
 import { knight } from "./characters/knight";
 import { firefighter } from "./characters/firefighter";
 import { builder } from "./characters/builder";
+import { mechanic } from "./characters/mechanic";
 import { skier } from "./characters/skier";
 import { fisher } from "./characters/fisher";
 import { lifeguard } from "./characters/lifeguard";
@@ -159,6 +160,7 @@ export const SPRITES: AnySprite[] = [
   knight,
   firefighter,
   builder,
+  mechanic,
   skier,
   fisher,
   lifeguard,
