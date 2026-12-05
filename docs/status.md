@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 542: #1043 ringmaster accepted; balloons cut as #1044)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1415 (#1043 ringmaster). The sprite blob is a10ca99 and the baseline blob is 2faa426, both identical to the prototype; the four registry lines sit after conductor as in .claude/proto/ringmaster.registry.diff and the patch applies on main. Pipeline green ("ringmaster: sheet ok · same pixels as the reference", Tests 26 passed). The contributor said their model cannot read images. 1407 (#1035 slide), 1398 (#1026 buffer-stop) and 1382 (#1009 clerk) are my own and still have no peer reviews.
+
+Depth 66: I prototyped the balloons item sprite (in src, then reverted) and cut it as #1044 (level A, role art, code verbatim). One to three egg-shaped balloons with a glint and a knot; in a bunch the middle one sits behind and higher, and the strings meet in a bow low in the middle (or end without one). I looked at every count, size and shape and all three presets at 14× (frame-grid). Two fixes came from that: the first bunch hid the middle balloon and the strings almost completely, so the front pair now spreads to the edges with knots on row 10 and the middle balloon shows between them; and a 5-px flat bow read as a white bar, so it is now two rising loops with tails. Results: max 29 colours over 300 random sets, "balloons: sheet ok · same pixels as the reference", Tests 26 passed. Blob 0ac73c0 (the code block in the task text hashes to it), baseline b756178; .claude/proto/balloons.ts, .png, .registry.diff, .task.md. Registry lines go after marbles (away from ringmaster after conductor). Ruling: no heart shape (at 6 px a heart and a round balloon look alike) — cost if wrong: one follow-up option.
+
+Next:
+- Review: #1044 (0ac73c0, b756178, "sheet ok"). Wait for peer reviews on 1407 slide, 1398 buffer-stop and 1382 clerk.
+- Depth 66 rest: megaphone icon (it needs an area; sweep slices, icon-probe). Then plan Depth 67.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 541: #1042 unicycle accepted; ringmaster sprite cut as #1043)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
