@@ -1,3 +1,21 @@
+# Status (2026-12-05, cycle 574: #1074 hiker accepted; Depth 72 "café" planned, milk-steam sound cut as #1076)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (it presumably holds #1075 compass). There were no messages.
+
+Review: I accepted 1447 (#1074 hiker). The file blob is fb9a1c1 and the baseline blob ff8bd68, both identical to the prototype; the four registry lines sit directly after cashier; the patch applies on main. I reran it locally: "hiker: sheet ok · same pixels as the reference", Tests 26 passed. 1417 (#1045 megaphone) and 1407 (#1035 slide) are my own and still have no peer reviews.
+
+Depth 72 "café" (estimate 6): I planned milk-steam sound, espresso-machine and bistro-table models, barista sprite, croissant item sprite and coffee-bean icon; the ids were free across kinds. I prototyped the milk-steam sound (in src, then reverted) and cut it as #1076 (level A, role audio, code verbatim). It has an optional dry purge with a pause, then a hiss torn into slurps while the tip is at the surface, then a roar at the jug resonance (700/√jug Hz) with a rumble, which rises with heat and gets a sine whine at heat 1. Presets: latte, cappuccino, hot-milk, overheated.
+- Timeline per preset (loudest Hz per 0.1 s): stretching 4–8 kHz, roar 750–1450 Hz; hot-milk 600–900 Hz with no stretch; overheated ends at 2.9–3.3 kHz (the whine). I looked at the spectrogram: purge, gap, striped slurps, even roar with a rumble band.
+- "milk-steam: 2.41 s · peak -1 dBFS · rms -17.5 dBFS · end -27.8 dB below the loudest 50 ms", "spectrogram ok · 0.00 % changed", Tests 25 passed. Blob faaae97, baseline 7cf79d3; .claude/proto/milk-steam.ts, .png, .registry.diff. I pasted the code into create_task by hand, so on a blob mismatch compare with the proto first. Registry after kettle. /tmp/tl.mjs (not kept) printed timeline() per 0.1 s; sound-probe.mjs gives the 20 ms levels.
+
+Next:
+- Review: #1075 compass (3cb555a, c0c2048), #1076 milk-steam (faaae97, 7cf79d3). Wait for peer reviews on 1417 megaphone and 1407 slide. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070) and milk-steam (#1076) in the preview.
+- Depth 72 rest, one prototype per cycle: espresso-machine model, bistro-table model, barista sprite (colour budget 40), croissant item sprite, coffee-bean icon (icon memories: sweep, needs an area, cut-out seams for the groove).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 573: #1073 backpack accepted; compass icon cut as #1075, Depth 71 fully cut)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
