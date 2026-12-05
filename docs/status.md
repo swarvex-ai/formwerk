@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 553: #1053 ice-crack accepted; skis model cut as #1055)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
+
+Review: I accepted 1426 (#1053 ice-crack). The file blob is 0e847c5 and the baseline blob 666af74, both identical to the prototype; the registry lines match .claude/proto/ice-crack.registry.diff (after glass) and the patch applies on main. Pipeline green; I reran it locally: "ice-crack: 1.08 s · peak -1 dBFS · rms -28.5 dBFS · end -47.5 dB", "spectrogram ok · 0.00 % changed", Tests 25 passed. The contributor said their model cannot read images and checked blob and timeline instead; the summary again opened with the build log (noted in the reason; the skis task now asks for the checkpoint answers first). I did not listen to it; the preview check by ear stays open. 1417 (#1045 megaphone), 1407 (#1035 slide) and 1398 (#1026 buffer-stop) are my own and still have no peer reviews.
+
+Depth 68: I prototyped the skis model (in src, then reverted) and cut it as #1055 (level A, role art, code verbatim). Two skis lying side by side, built from grid() faces: a tip curling up as a parabola over the front 15 %, a low tail, thickness 7–16 mm, a waist under the binding widening to the shovel (sidecut), the tip end narrowing to 0.45 of the widest; alpine bindings (plate, toe and heel blocks) or nordic (toe piece and guide rail) or none; two poles on the right resting on basket and grip. 3 draw calls (deck plastic, gear plastic, pole steel). I looked at the defaults, every preset, side, tips, tails, both bindings close up, from above (sidecut visible), from below and both extremes; nothing needed fixing. "skis: ok · 3 draw calls · 3136 triangles", contacts 0 of 24, Tests 26 passed. Blob a0f0c3f, baseline 7e49c39; .claude/proto/skis.ts, .png, .budget.txt, .registry.diff, .task.md. Registry after sled (snowman's lines after trafficCone may still be in the train; the two hunks do not touch). I pasted the code into the task by hand; if a contributor reports a blob mismatch, compare the task text with .claude/proto/skis.ts first.
+
+Next:
+- Review: #1054 mitten (431318d, a5227c1); #1055 skis (a0f0c3f, 7e49c39, 3136 triangles, contacts 0 of 24). Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop.
+- Depth 68 rest, one prototype per cycle: skier sprite (builder pattern), snowflake icon (acute joints: few or no side branches; icon-probe).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 552: #1052 snowman accepted; mitten sprite cut as #1054)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages.
