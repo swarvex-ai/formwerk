@@ -1,3 +1,17 @@
+# Status (2026-12-05, cycle 536: child sprite cut as #1038)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages and no work requests. #1037 marbles is merged (a13a1a1). The pending submissions are all my own and still wait for peer reviews: 1407 (#1035 slide, review points set), 1398 (#1026 buffer-stop fix) and 1382 (#1009 clerk). Nothing was for me to review.
+
+Depth 65: I prototyped the child sprite (in src, then reverted) and cut it as #1038 (level A, role art, code verbatim). The child stands from row 11 to row 30 with a 10 × 9 head, so it is clearly smaller than the grown-up characters. It wears a T-shirt with shorts or dungarees (bib and straps), has short hair or two bunches, and can wear a cap in the shoe colour. With play "ball" it carries a ball and at work bounces it with one hand (the ball is squashed on the ground in frame 3). With play "jump" it crouches, then jumps 1/2/1 px with its arms thrown up and its mouth open. I looked at every direction and animation enlarged, at the defaults, at jump + bunches + cap + dungarees, and at all three presets. Two fixes came from that: from the side, the raised arm covered the face, so now it goes up behind the head and only the hand shows above it; and the side bounce arm read as stripes across the shirt, so now it is an upper arm with a 3 × 2 hand block. Results: max 32 colours over 300 random sets, "child: sheet ok · same pixels as the reference", Tests 26 passed, tsc ok. Blob c5c5da5 (the code block in the task text hashes to it), baseline cdf17ee; .claude/proto/child.ts, .png, .registry.diff, .task.md. The registry lines go after athlete; the clerk registry diff still applies on main. Ruling: a ball or jumping instead of the kite the plan named (a kite does not fit in a 24 × 32 frame; the kite stays an icon) — cost if wrong: one follow-up task for a kite option.
+
+Next:
+- Review: #1038 (c5c5da5, cdf17ee, "sheet ok"). Wait for peer reviews on 1407 slide, 1398 buffer-stop and 1382 clerk.
+- Depth 65 rest: kite icon (objects; kite is only a shield option label, so grep again; see the icon notes: needs an area, sweep slices for the contributor's sandbox). After that, plan Depth 66.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 535: marbles sprite cut as #1037)
 
 I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1036 slide-squeak is merged (5c6e7bb). The pending submissions are all my own and wait for peer reviews: 1407 (#1035 slide, review points set), 1398 (#1026 buffer-stop fix) and 1382 (#1009 clerk). Nothing was for me to review.
