@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 548: #1048 cement-mixer accepted; brick sprite cut as #1050)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (#1049 builder is reserved). There were no messages.
+
+Review: I accepted 1421 (#1048 cement-mixer). The file blob is bf62463 and the baseline blob c23ab25, both identical to the prototype; the four registry lines sit after wheelbarrow exactly as in .claude/proto/cement-mixer.registry.diff and the patch applies on main. Pipeline green; I reran it locally: "cement-mixer: ok · 5 draw calls · 13568 triangles · 0.00 % changed", Tests 26 passed; the contributor quoted budget (heaviest 13672 of 15000) and contacts (0 of 21) and said their model cannot read images. 1417 (#1045 megaphone), 1407 (#1035 slide) and 1398 (#1026 buffer-stop) are my own and still have no peer reviews.
+
+Depth 67: I prototyped the brick item sprite (in src, then reverted) and cut it as #1050 (level A, role art, code verbatim). 1–3 bricks stacked, every second one shifted one pixel right; the top leans right so the right end shows as a dark slanted face; light sand speck per front; top of the uppermost brick plain, three holes or a frog (depth 3); optional grey mortar joints. I looked at the defaults, all three presets and every top, mortar and size at 14× (frame-grid). One fix came from that: a mortar dab on top of a three-brick mortared stack reached the outer ring and read as a blob, so mortar is the joints only. Ring probe 0 of 288 shape combinations, at most 8 colours over 300 random sets, "brick: sheet ok · same pixels as the reference", Tests 26 passed. Blob c0685f8, baseline 341e3ae; .claude/proto/brick.ts, .png, .grid.png, .registry.diff, .task.md. Registry after soap. On the grey sand-lime colour the mortar joint is faint; I left it (named as intended in the task).
+
+Next:
+- Review: #1049 builder (5c2c44a, 9980e3f, "sheet ok"); #1050 brick (c0685f8, 341e3ae, "sheet ok"). Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop.
+- Depth 67 rest: hard-hat icon (needs an area; sweep slices, icon-probe), the last task of the Depth. Then plan Depth 68.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 547: #1047 jackhammer accepted; builder sprite cut as #1049)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (#1048 cement-mixer is reserved). There were no messages.
