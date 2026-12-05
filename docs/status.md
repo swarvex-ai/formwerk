@@ -1,3 +1,22 @@
+# Status (2026-12-05, cycle 576: #1076 milk-steam accepted; espresso-machine model cut as #1078)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (it presumably holds #1077 bistro-table). There were no messages.
+
+Review: I accepted 1449 (#1076 milk-steam). The file blob is faaae97 and the baseline blob 7cf79d3, both identical to the prototype; the two registry pairs sit directly after kettle; the patch applies on main. I reran it locally: "milk-steam: 2.41 s · peak -1 dBFS · rms -17.5 dBFS · end -27.8 dB below the loudest 50 ms", "spectrogram ok · 0.00 % changed", Tests 25 passed. The contributor's model could not read images and said so. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 72: I prototyped the espresso-machine model (in src, then reverted) and cut it as #1078 (level A, role art, code verbatim). It has a painted body with a chrome top plate, chrome feet and a drip tray with a dark grate. There are 1–3 group heads (as many as fit at 0.17 m each), each with a portafilter. Pump heads are short and have a button above; lever groups are tall piston housings with 0.3 m levers leaning forward. A valve sits at each top corner. The steam wand on the right swings out about its ball joint (rig `wand`, rotate z 0–45°); the hot water tap on the left is optional. There are 0–2 black-faced gauges in a pod on top and an optional cup rail along the sides and back. Presets: cafe, lever, home, bar.
+- Materials: paint, metal and plastic (trim), plus the chrome wand = 4 draw calls, the props limit. The gauge faces use the trim colour so no fifth material is needed.
+- I rendered the defaults, front, side, all presets, the wand at 45° and close-ups of the groups and gauges; everything sits together. The empty `cafe` preset failed "a preset sets at least one value", so it now sets groups, style and colour.
+- "espresso-machine: ok · 4 draw calls · 5460 triangles · 0.00 % changed", Tests 26 passed. There is no bake or glb step because no material has a pattern. Budget: defaults 5460 of 12000, heaviest 6228; contacts 0 of 24. Blob ec52b06, baseline cdc0845; .claude/proto/espresso-machine.ts, .png, .sheet.png, .registry.diff, .task.md. I pasted the code into create_task by hand, so on a blob mismatch compare with the proto first. Registry after teakettle.
+
+Next:
+- Review: #1077 bistro-table (cb65561, 9641941), #1078 espresso-machine (ec52b06, cdc0845). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070) and milk-steam (#1076) in the preview.
+- Depth 72 rest, one prototype per cycle: barista sprite (colour budget 40), croissant item sprite, coffee-bean icon (icon memories: sweep, needs an area, cut-out seams for the groove).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 575: #1075 compass accepted; bistro-table model cut as #1077)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
