@@ -78,6 +78,7 @@ import { engine } from "./effects/engine";
 import { heartbeat } from "./effects/heartbeat";
 import { schoolBell } from "./effects/school-bell";
 import { kettle } from "./effects/kettle";
+import { milkSteam } from "./effects/milk-steam";
 import { steamWhistle } from "./effects/steam-whistle";
 import { guardWhistle } from "./effects/guard-whistle";
 import { rain } from "./ambience/rain";
@@ -211,6 +212,7 @@ export const SOUNDS: AnySound[] = [
   heartbeat,
   schoolBell,
   kettle,
+  milkSteam,
   steamWhistle,
   guardWhistle,
   effort,
