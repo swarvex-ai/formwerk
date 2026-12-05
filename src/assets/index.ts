@@ -135,6 +135,7 @@ import { shoppingCart } from "./vehicles/shopping-cart";
 import { cementMixer } from "./vehicles/cement-mixer";
 import { sled } from "./vehicles/sled";
 import { skis } from "./props/skis";
+import { sleepingBag } from "./props/sleeping-bag";
 import { tyres } from "./props/tyres";
 import { unicycle } from "./vehicles/unicycle";
 import { anchor } from "./props/anchor";
@@ -299,6 +300,7 @@ export const ASSETS: AnyAsset[] = [
   cementMixer,
   sled,
   skis,
+  sleepingBag,
   tyres,
   unicycle,
   anchor,
