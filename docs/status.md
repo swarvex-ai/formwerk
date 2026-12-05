@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 541: #1042 unicycle accepted; ringmaster sprite cut as #1043)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1414 (#1042 unicycle). The model blob is 293cd25 and the baseline blob is d41ce7c, both identical to the prototype; the four registry lines sit after sled as in .claude/proto/unicycle.registry.diff and the patch applies on main. Pipeline green ("unicycle: ok · 7 draw calls · 5380 triangles · 0.00 % changed", Tests 26 passed), budget heaviest 7500 of 10000 at 8 of 8 draw calls, contacts 0 of 21. The contributor said their model cannot read images. 1407 (#1035 slide), 1398 (#1026 buffer-stop) and 1382 (#1009 clerk) are my own and still have no peer reviews.
+
+Depth 66: I prototyped the ringmaster sprite (in src, then reverted) and cut it as #1043 (level A, role art, code verbatim). It follows the conductor pattern: a red tailcoat that ends at the waist in front, with tails behind, a white shirt front with a bow tie, gold buttons, white trousers, tall boots and a top hat. The animation announce raises a whip (the lash rises with a gold spark) or a cane. I looked at every direction and animation enlarged, at the defaults and at all three presets. Three fixes came from that: the first hat was rounded and wide and read as a bowler, so the crown is now square and 6 px wide; the moustache with curled-up tips read as a grin from the front, so it is now a straight bar 8 px wide; and the whip spark sat on row 0 (in the outline ring), so it is now on the tip of the lash. The showman preset keeps the black hat, because a red one read as a fez. Results: max 38 colours over 300 random sets (defaults 37, limit 40), "ringmaster: sheet ok · same pixels as the reference", Tests 26 passed. Blob a10ca99 (the code block in the task text hashes to it), baseline 2faa426; .claude/proto/ringmaster.ts, .png, .registry.diff, .task.md. The registry lines go after conductor, and the clerk registry diff still applies with them in place. Ruling: whip or cane instead of the megaphone the plan named (the megaphone is its own icon in this Depth) — cost if wrong: one follow-up task for a megaphone prop.
+
+Next:
+- Review: #1043 (a10ca99, 2faa426, "sheet ok"). Wait for peer reviews on 1407 slide, 1398 buffer-stop and 1382 clerk.
+- Depth 66 rest: balloons item sprite (16 × 16; frame-grid check at 14×), megaphone icon (it needs an area; sweep slices). One prototype per cycle.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 540: unicycle model cut as #1042)
 
 I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1041 podium is merged (cfda88c). The pending submissions are all my own and still have no peer reviews: 1407 (#1035 slide), 1398 (#1026 buffer-stop) and 1382 (#1009 clerk). Nothing was for me to review.
