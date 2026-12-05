@@ -72,6 +72,7 @@ import { boot } from "./objects/boot";
 import { pickaxeIcon } from "./objects/pickaxe-icon";
 import { postage } from "./objects/postage";
 import { ticket } from "./objects/ticket";
+import { receipt } from "./objects/receipt";
 import { train } from "./objects/train";
 import { milk } from "./objects/milk";
 import { telescopeIcon } from "./objects/telescope-icon";
@@ -168,6 +169,7 @@ export const ICONS: AnyIcon[] = [
   pickaxeIcon,
   postage,
   ticket,
+  receipt,
   train,
   milk,
   telescopeIcon,
