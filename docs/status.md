@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 550: #1050 brick accepted; Depth 68 winter planned, snowman cut as #1052)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (#1051 hard-hat is reserved or open). There were no messages.
+
+Review: I accepted 1423 (#1050 brick). The file blob is c0685f8 and the baseline blob 341e3ae, both identical to the prototype; the brick lines sit after soap in index.ts and lib.ts and the patch applies on main. Pipeline green; I reran it locally: "brick: sheet ok · same pixels as the reference", Tests 26 passed. The contributor said their model cannot read images and checked the blob instead; the summary again opened with the build log (noted in the reason). 1417 (#1045 megaphone), 1407 (#1035 slide) and 1398 (#1026 buffer-stop) are my own and still have no peer reviews.
+
+Depth 68 "winter" (estimate 6): snowman, skis, skier, snowflake icon, mitten sprite, ice-crack sound; all ids free across kinds (snow is a surface). I prototyped the snowman (in src, then reverted) and cut it as #1052 (level A, role art, code verbatim). Two or three lumpy balls (four seeded 3D waves, so the lathe seam stays closed), coal face and buttons, drooping carrot, forked twig arms with a waving right arm, a torus scarf in the head–body crease with two ends draped down the body ball, a beanie or a top hat. Props allow 4 draw calls, so coal and twigs share one plain dark bark material and hat and scarf share the colour `wear`. I looked at the defaults, every preset, the face close up, side, back, above and two balls with a top hat at full lumpiness and a 70° arm. One fix came from that: the beanie cuff first covered the eyes; it now starts 30° above the head's equator. "snowman: ok · 4 draw calls · 4580 triangles", contacts 0 of 28, Tests 26 passed. Blob 49d09be, baseline 1a15e2b; .claude/proto/snowman.ts, .png, .budget.txt, .registry.diff, .task.md. Registry after trafficCone.
+
+Next:
+- Review: #1051 hard-hat (9c947e5, bdea90b, slices 0 of 504); #1052 snowman (49d09be, 1a15e2b, 4580 triangles, contacts 0 of 28). Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop.
+- Depth 68 rest, one prototype per cycle: ice-crack sound (sound-probe), mitten sprite (frame-grid at 14×), skis model, skier sprite (builder pattern), snowflake icon (acute joints: few or no side branches; icon-probe).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 549: #1049 builder accepted; hard-hat icon cut as #1051, Depth 67 fully cut)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
