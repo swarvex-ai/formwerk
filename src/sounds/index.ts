@@ -36,6 +36,7 @@ import { wind } from "./ambience/wind";
 import { typing } from "./ui/typing";
 import { page } from "./ui/page";
 import { glass } from "./impact/glass";
+import { iceCrack } from "./impact/ice-crack";
 import { appleBite } from "./impact/apple-bite";
 import { clang } from "./impact/clang";
 import { clockStrike } from "./impact/clock-strike";
@@ -154,6 +155,7 @@ export const SOUNDS: AnySound[] = [
   hit,
   explosion,
   glass,
+  iceCrack,
   appleBite,
   clang,
   clockStrike,
