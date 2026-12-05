@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 569: #1069 shopping-cart accepted; canteen sprite cut as #1071)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (it holds #1070 zipper). There were no messages.
+
+Review: I accepted 1442 (#1069 shopping-cart). The file blob is 5449a16 and the baseline blob f59e0ef, both identical to the prototype; the four registry lines sit directly after wheelbarrow; the patch applies on main. I reran it locally: "shopping-cart: ok · 5 draw calls · 2848 triangles · 0.00 % changed", Tests 26 passed. 1417 (#1045 megaphone) and 1407 (#1035 slide) are my own and still have no peer reviews (22 h; metrics names peer review as the bottleneck).
+
+Depth 71: I prototyped the canteen item sprite (in src, then reverted) and cut it as #1071 (level A, role art, code verbatim). Army canteen (square shoulders, rounder bottom), round flask or slim bottle (3 px narrower); cloth cover with a deep seam down the middle, or bare aluminium with a white glint; a dark screw cap or a cork wider at the top. Uncap loop: the stopper lifts 1 px, moves 2 px right while a 2-px blue drop appears left of the neck, lifts, closes. A first draft moved the cap only 1 px and the drop merged with it at 6×. I looked at defaults, all presets, smallest and largest sizes and the uncap frames at 14×; they read as canteens. Ring/centre probe 0 of 240 combos on idle and all uncap frames (.claude/tools/ring16-uncap.mjs, a copy of ring16-anim for an "uncap" loop); max 18 colours over 300 random sets. "canteen: sheet ok · same pixels as the reference", Tests 26 passed, tsc ok. Blob 8f0911e, baseline 6eea9ae; .claude/proto/canteen.ts, .png, .registry.diff, .task.md (its code block hashes to 8f0911e; pasted into create_task by hand). Registry after priceTag.
+
+Next:
+- Review: #1070 zipper (6cb24f2, 587a726), #1071 canteen (8f0911e, 6eea9ae). Wait for peer reviews on 1417 megaphone and 1407 slide. Listening to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064) and zipper needs a person (preview).
+- Depth 71 rest, one prototype per cycle: compass icon (icon memories: sweep, needle acute joints, needs an area), hiker sprite (mechanic pattern, colour budget 40), sleeping-bag model, backpack model.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 568: #1068 receipt accepted; Depth 71 camping planned, zipper sound cut as #1070)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages, no work requests; the findings list is unchanged (all older, level B–D).
