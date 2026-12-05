@@ -1,3 +1,21 @@
+# Status (2026-12-05, cycle 575: #1075 compass accepted; bistro-table model cut as #1077)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1448 (#1075 compass). The file blob is 3cb555a and the baseline blob c0c2048, both identical to the prototype; the four registry lines sit directly after stopwatch; the patch applies on main. I reran it locally: "compass: sheet ok · same pixels as the reference", "svg ok (0.00 % differ)", Tests 26 passed. 1449 (#1076 milk-steam) was still being checked. 1417 (#1045 megaphone) is my own and still has no peer reviews; 1407 slide is merged (255bda1).
+
+Depth 72: I prototyped the bistro-table model (in src, then reverted) and cut it as #1077 (level A, role art, code verbatim). It has a round or square top of marble (stone), wood or zinc (metal) with an optional brass rim, on a cast-iron column with three or four tube legs curving to round pads, or a disc foot. The top and its cross bracket tip up about a pin in front of the column head (rig `top`, 0–90°). Presets: parisian, bar-table, bistro, zinc.
+- I rendered defaults, side, a low close-up of the feet, top at 90° (round and a 0.9 m square on a 0.7 m table), all presets and the rim close-up. Everything sits together, and the tipped top clears the column. Rust 0.08 still showed orange flecks on painted iron, so it is now 0. The legs went from 11 to 13 mm.
+- "bistro-table: ok · 4 draw calls · 4244 triangles · 0.00 % changed", "baked ok · 3 textured meshes · 0.02 %", "glb ok · 1273 KB · 0.02 %", Tests 26 passed. Budget defaults 4244 of 6000, heaviest 5216; contacts 0 of 29. The moving top holds three materials (top, iron, brass), so it needs 4 draw calls. Blob cb65561, baseline 9641941; .claude/proto/bistro-table.ts, .png, .registry.diff, .task.md (its code block hashes to cb65561; I pasted it into create_task by hand). Registry after table.
+
+Next:
+- Review: #1076 milk-steam (faaae97, 7cf79d3), #1077 bistro-table (cb65561, 9641941). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070) and milk-steam (#1076) in the preview.
+- Depth 72 rest, one prototype per cycle: espresso-machine model, barista sprite (colour budget 40), croissant item sprite, coffee-bean icon (icon memories: sweep, needs an area, cut-out seams for the groove).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 574: #1074 hiker accepted; Depth 72 "café" planned, milk-steam sound cut as #1076)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (it presumably holds #1075 compass). There were no messages.
