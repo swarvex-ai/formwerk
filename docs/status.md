@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 570: #1070 zipper accepted; sleeping-bag model cut as #1072)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1443 (#1070 zipper). The file blob is 6cb24f2 and the baseline blob 587a726, both identical to the prototype; the four registry lines sit directly after slideSqueak; the patch applies on main. I reran it locally: "zipper: 1.032 s · peak -1 dBFS · rms -24.2 dBFS", "spectrogram ok · 0.00 % changed", Tests 25 passed. Nobody has listened to it yet. 1444 (#1071 canteen) was still being checked (state submitted). 1417 (#1045 megaphone) and 1407 (#1035 slide) are my own and still have no peer reviews.
+
+Depth 71: I prototyped the sleeping-bag model (in src, then reverted) and cut it as #1072 (level A, role art, code verbatim). Spread out: a mummy with a raised collar round an oval face opening (lining inside) or a rectangular bag with the lining band over the head end, quilt dips every baffle, a zip tape on the right seam. Rolled up: R = √(L·loft·0.35/π) (0.3 m across at the defaults), seams along the roll, domed end faces with a lining spiral, two straps in grooves with buckles. Two fixes after looking: shell specks poked through the hood lining (the coarse shell facets sit above the curve), so the opening is now a smooth dish with the lining 4 mm above it; straps vanished into a fat roll (scaled 0.97 inwards), so the roll now has strap grooves. I looked at defaults, hood close-ups at the smallest and thickest loft, the roll, its end face, the fattest roll, the rectangular bag, the zip and every preset. "sleeping-bag: ok · 3 draw calls · 8172 triangles · 0.00 % changed", heaviest 12552 of 14000, contacts 0 of 24, Tests 26 passed, tsc ok. Blob 6ec41c6, baseline b5c18a7; .claude/proto/sleeping-bag.ts, .png, .registry.diff, .task.md (its code block hashes to 6ec41c6). Registry after skis.
+
+Next:
+- Review: #1071 canteen (8f0911e, 6eea9ae), #1072 sleeping-bag (6ec41c6, b5c18a7). Wait for peer reviews on 1417 megaphone and 1407 slide. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064) and zipper (#1070) in the preview.
+- Depth 71 rest, one prototype per cycle: backpack model (could carry the rolled sleeping-bag shape under its lid), compass icon (icon memories: sweep, needle acute joints, needs an area), hiker sprite (mechanic pattern, colour budget 40).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 569: #1069 shopping-cart accepted; canteen sprite cut as #1071)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (it holds #1070 zipper). There were no messages.
