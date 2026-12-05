@@ -1,3 +1,22 @@
+# Status (2026-12-05, cycle 573: #1073 backpack accepted; compass icon cut as #1075, Depth 71 fully cut)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1446 (#1073 backpack). The file blob is d2a2bf1 and the baseline blob 2c28032, both identical to the prototype; the four registry lines sit directly after suitcase; the patch applies on main. I reran it locally: "backpack: ok · 4 draw calls · 7992 triangles · 0.00 % changed", Tests 26 passed. 1447 (#1074 hiker) was still being checked. 1417 (#1045 megaphone) and 1407 (#1035 slide) are my own and still have no peer reviews.
+
+Depth 71: I designed the compass icon anew (the old #220 sketch failed 3204 of 5760) and cut it as #1075 (level A, role art, code verbatim). Round case, optional ring on top, a needle as one polygon (a kite with blunt tips; the south half is solid or a thin bar), and cardinal dots that are left out where the needle comes close. Presets: pocket, north, plain.
+- Three fixes from the probe. Sharp kite tips broke apart at 24 px, so the tips are now cut blunt at half-width 0.6. Two cut-outs along a shared edge, and square shoulders where the bar meets the needle, left stray pixels, so the needle is now one polygon that narrows into the bar at 45°. The dots needed the real kite edges and a gap of 1 (at CLEAR none fit beside the default needle, so `marks` would not have changed the drawing).
+- Full sweep: "compass: 0 of 10080 combinations fail" (136 s); the probe over all 24 headings at strokes 1, 2 and 2.25 also gave 0. Brief slices: 0 of 1680 (stroke 2) and 0 of 840 (stroke 2.25, tail line). "compass: sheet ok", "svg ok (0.00 % differ)", Tests 26 passed. I looked at the sheet; all four rows read as compasses. Blob 3cb555a, baseline c0c2048; .claude/proto/compass.ts, .png, .registry.diff, .task.md (its code block hashes to 3cb555a). Registry after stopwatch. .claude/tools/icon-probe-all.mjs is icon-probe with every value of `heading`.
+- Plan: #1072/#1073 marked accepted, the missing #1074 row added, #1075 added; Depth 71 is fully cut.
+
+Next:
+- Review: #1074 hiker (fb9a1c1, ff8bd68), #1075 compass (3cb555a, c0c2048). Wait for peer reviews on 1417 megaphone and 1407 slide. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064) and zipper (#1070) in the preview.
+- Plan Depth 72 (six assets, one per kind plus one, grep the ids across all kinds) and prototype its first asset; the backlog is empty apart from #1075.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 572: #1072 sleeping-bag accepted; hiker sprite cut as #1074)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (it holds #1073 backpack). There were no messages.
