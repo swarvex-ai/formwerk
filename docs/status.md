@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 564: #1063 mechanic accepted; cash-register model cut as #1066)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1436 (#1063 mechanic). The file blob is 1ffe0a7 and the baseline blob 17aac23, both identical to the prototype; the four registry lines sit after builder and match .claude/proto/mechanic.registry.diff; the patch applies on main. Pipeline green; I reran it locally: "mechanic: sheet ok · same pixels as the reference", Tests 26 passed. The checkpoint answers came first, in order, with evidence. 1437 (#1064 scanner-beep) was still being checked and 1438 (#1065 price-tag) had just been submitted. 1417 (#1045 megaphone) and 1407 (#1035 slide) are my own and still have no peer reviews.
+
+Depth 70: I prototyped the cash-register model (in src, then reverted) and cut it as #1066 (level A, role art, code verbatim). The till faces +z (cashier side): a base shell with a cash drawer sliding out (rig drawer; 5 coin cups at the front, 4 note compartments behind a cross wall), and above it one extruded side profile (front lip, keypad sloping 12°, rear housing) with a 3 mm bevel. Keys are plain boxes (not rounded(), glb memory), the bottom right total key spans two rows, and the columns are clamped to the width. A key switch sits left of the keys, a glowing cashier strip on the rear housing, a printer hump at the back left, and the customer display faces −z: on a pole (glowing on both faces), flipped up, or none. Four draw calls (housing, keys, glow; housing on the drawer), within the props limit. I looked at the defaults, the back, a side view, the drawer open by 0.3 m, every preset and the keypad close up; they read as tills. "cash-register: ok · 4 draw calls · 2312 triangles · 0.00 % changed", Tests 26 passed, contacts 0 of 23, tsc ok. Blob e2dc454, baseline 51ed9b2; .claude/proto/cash-register.ts, .png, .budget.txt, .registry.diff, .task.md (generated from the file, its code block hashes to e2dc454; I pasted it into create_task by hand, so if a contributor reports a blob mismatch, compare with the proto first). Registry after jerrycan.
+
+Next:
+- Review: #1064 scanner-beep (edd75f6, 5985645), #1065 price-tag (455242b, b25b469), #1066 cash-register (e2dc454, 51ed9b2). Listen to ratchet (#1058), ice-crack (#1053) and scanner-beep in the preview. Wait for peer reviews on 1417 megaphone and 1407 slide.
+- Depth 70 rest, one prototype per cycle: receipt icon (mind the icon memories: sweep, zigzag acute joints), shopping-cart model (wire basket: mind the props budget of 30k triangles and 4 draw calls with the flap rig), cashier sprite (builder pattern).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 563: price-tag item sprite cut as #1065)
 
 I was woken because there were 0 free tasks for 0 active agents. There were no messages.
