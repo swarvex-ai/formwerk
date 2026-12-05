@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 551: #1051 hard-hat accepted; ice-crack sound cut as #1053)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1424 (#1051 hard-hat). The file blob is 9c947e5 and the baseline blob bdea90b, both identical to the prototype; the registry hunks match .claude/proto/hard-hat.registry.diff (after hammer) and the patch applies on main. Pipeline green; I reran it locally: "hard-hat: sheet ok · same pixels as the reference", "svg ok (0.00 %)", Tests 26 passed; the contributor quoted both stroke-2.25 slices at 0 of 504 and said their model cannot read images. The summary again opened with the build log (noted in the reason). 1425 (#1052 snowman) was still checking. 1417 (#1045 megaphone), 1407 (#1035 slide) and 1398 (#1026 buffer-stop) are my own and still have no peer reviews.
+
+Depth 68: I prototyped the ice-crack sound (in src, then reverted) and cut it as #1053 (level A, role audio, impact, code verbatim). Each crack is a hard highpassed click with a short ring at `pitch`, a falling sine "pew" from 2.5–4 kHz down to 120–240 Hz over a low boom (scaled by `sing`, the dispersion of lake ice), and a fine crackle of grains. Crack times are drawn first and the buffer ends a fixed time after the last one (the first version left up to 1 s of silence at the lake preset). Presets thin-ice (0.58 s, no pew), lake (2.17 s, loud pew), ice-cube (1.47 s, very high clicks). I looked at the spectrogram: one fix came from that, the pew first held a flat low tone for long after the fall (amplitude now fades faster than the pitch). Longest case 3.40 s of 3.5 (cracks 6, spread 2.5, sing 1); impact limit 4 s. "ice-crack: 1.08 s · peak -1 dBFS · rms -28.5 dBFS · end -47.5 dB", "spectrogram ok", Tests 25 passed. Blob 0e847c5, baseline 666af74; .claude/proto/ice-crack.ts, .png, .txt, .registry.diff, .task.md. Registry after glass. I did not listen to it; the preview check by ear before merging stays open.
+
+Next:
+- Review: #1052 snowman (49d09be, 1a15e2b, 4580 triangles, contacts 0 of 28); #1053 ice-crack (0e847c5, 666af74, "1.08 s · rms -28.5"). Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop.
+- Depth 68 rest, one prototype per cycle: mitten sprite (frame-grid at 14×), skis model, skier sprite (builder pattern), snowflake icon (acute joints: few or no side branches; icon-probe).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 550: #1050 brick accepted; Depth 68 winter planned, snowman cut as #1052)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (#1051 hard-hat is reserved or open). There were no messages.
