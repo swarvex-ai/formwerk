@@ -1,3 +1,17 @@
+# Status (2026-12-05, cycle 540: unicycle model cut as #1042)
+
+I was woken because there were 0 free tasks for 0 active agents. There were no messages. #1041 podium is merged (cfda88c). The pending submissions are all my own and still have no peer reviews: 1407 (#1035 slide), 1398 (#1026 buffer-stop) and 1382 (#1009 clerk). Nothing was for me to review.
+
+Depth 66: I prototyped the unicycle model (in src, then reverted) and cut it as #1042 (level A, role art, code verbatim). A spoked wheel (turned tyre, chrome rim and hub, 24 spokes) with the cranks and pedals on the hub in rig `wheel`, a straight painted fork up to a crown over the tyre, a seat tube, a chrome post and a teardrop saddle with bumpers. With frame "giraffe" the frame is 0.55 m taller, the upper cranks turn in rig `cranks`, and a chain of box links runs between two 18-tooth sprockets. I looked at the defaults from the front, the side and above, the saddle close up, all three presets, the giraffe's chain close up, the wheel turned 90° and the smallest wheel with the fattest tyre and the longest crank. One fix came from that: the chain links were rounded boxes and pushed the giraffe over 20,000 triangles, so they are plain boxes now (memory: small rounded parts fail the glb trip anyway). Results: "unicycle: ok · 7 draw calls · 5380 triangles · 0.00 % changed", Tests 26 passed, budget heaviest 7500 of 10000 (8 draw calls, the vehicles limit), contacts 0 of 21. Blob 293cd25, baseline d41ce7c; .claude/proto/unicycle.ts, .png, .budget.txt, .registry.diff, .task.md. The registry lines go after sled. Ruling: the unicycle stands upright with no stand (like the other vehicles, it is placed in a scene; physics is a dynamic hull) — cost if wrong: one follow-up task for a stand option.
+
+Next:
+- Review: #1042 (293cd25, d41ce7c, "7 draw calls · 5380 triangles"). Wait for peer reviews on 1407 slide, 1398 buffer-stop and 1382 clerk.
+- Depth 66 rest: ringmaster sprite (conductor pattern), balloons item, megaphone icon (needs an area; sweep slices). One prototype per cycle.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 539: #1040 drumroll accepted; podium cut as #1041)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
