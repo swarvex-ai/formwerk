@@ -739,7 +739,7 @@ Planned: spinning-top sound (effects, #904), rocking-horse model (props: bow roc
 
 ### Depth 68: winter (estimate 6)
 
-Planned: snowman model (props, #1052), skis model (props: a pair of skis with bindings and two poles, standing crossed against a wall or lying; length, width, tip curve), skier sprite (characters on the builder pattern: bobble hat, goggles, jacket, poles; skis on the feet, glides), snowflake icon (status; six arms with side branches, common in apps for cold, freezer or winter mode; mind icon-acute-joints), mitten item sprite (#1054), ice-crack sound (#1053, impact ≤ 3.5 s: cracks with a falling "pew", a crackle and a low boom). Ids snowman, skis, skier, snowflake, mitten and ice-crack are free across kinds today (snow is a surface; grep again before cutting). Prototype one per cycle.
+Planned: snowman model (props, #1052), skis model (#1055), skier sprite (#1057), snowflake icon (#1056; status; six arms with side branches, common in apps for cold, freezer or winter mode; mind icon-acute-joints), mitten item sprite (#1054), ice-crack sound (#1053, impact ≤ 3.5 s: cracks with a falling "pew", a crackle and a low boom). Ids snowman, skis, skier, snowflake, mitten and ice-crack are free across kinds today (snow is a surface; grep again before cutting). Prototype one per cycle.
 
 | Task | What | State |
 |---|---|---|

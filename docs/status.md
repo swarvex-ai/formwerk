@@ -1,3 +1,19 @@
+# Status (2026-12-05, cycle 555: #1055 skis accepted; skier sprite cut as #1057, the last of Depth 68)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages.
+
+Review: I accepted 1428 (#1055 skis). The file blob is a0f0c3f and the baseline blob 7e49c39, both identical to the prototype; the four registry lines sit after sled and the patch applies on main. Pipeline green; I reran it locally: "skis: ok · 3 draw calls · 3136 triangles · 0.00 % changed", Tests 26 passed; budget lines and "contacts · 0 of 24" as in the prototype. The checkpoint answers came in order this time; the summary still opened with build output (noted in the reason). 1417 (#1045 megaphone), 1407 (#1035 slide) and 1398 (#1026 buffer-stop) are my own and still have no peer reviews.
+
+Depth 68: I prototyped the skier sprite (in src, then reverted) and cut it as #1057 (level A, role art, code verbatim), on the builder pattern. Bobble hat (dark cuff, light bobble), helmet or headband; goggles pushed up, over the eyes or none; jacket with a light collar row and a zip line; gloves in the hat colour; skis on the bottom row with a curled tip (side) or as two boards under the boots (front/back); poles with dark grip and basket. Walk: the skis slide past each other by 2 px and the near pole plants and trails; work: double poling (reach, push, trail, recover), the body dips 1 px. I looked at every direction and animation at the defaults, all three presets (holiday, racer, cross-country) and without poles at 8–10×; nothing needed fixing beyond tidying the code. Max 38 colours over 300 random sets; ring probe 0 bad frames of 36 combos; "skier: sheet ok · same pixels as the reference", Tests 26 passed. Blob 2236b1e, baseline 96d4b8c; .claude/proto/skier.ts, .png, .registry.diff, .task.md. Registry after builder.
+
+Next:
+- Review: #1056 snowflake (009e125, a4686b7, slices 0 of 2940); #1057 skier (2236b1e, 96d4b8c). Wait for peer reviews on 1417 megaphone, 1407 slide, 1398 buffer-stop.
+- Depth 68 is fully cut (6 of 6). Plan Depth 69 next cycle (theme, six ids free across kinds; one prototype per cycle).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 554: #1054 mitten accepted; snowflake icon cut as #1056)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (#1055 skis is reserved). There were no messages.
