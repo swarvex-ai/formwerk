@@ -131,6 +131,7 @@ import { tank } from "./vehicles/tank";
 import { wheelbarrow } from "./vehicles/wheelbarrow";
 import { cementMixer } from "./vehicles/cement-mixer";
 import { sled } from "./vehicles/sled";
+import { skis } from "./props/skis";
 import { unicycle } from "./vehicles/unicycle";
 import { anchor } from "./props/anchor";
 import { candlestick } from "./props/candlestick";
@@ -290,6 +291,7 @@ export const ASSETS: AnyAsset[] = [
   wheelbarrow,
   cementMixer,
   sled,
+  skis,
   unicycle,
   anchor,
   candlestick,
