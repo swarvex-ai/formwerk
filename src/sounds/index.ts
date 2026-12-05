@@ -125,6 +125,7 @@ import { pencilSharpener } from "./effects/pencil-sharpener";
 import { reel } from "./effects/reel";
 import { spinningTop } from "./effects/spinning-top";
 import { drumroll } from "./effects/drumroll";
+import { jackhammer } from "./effects/jackhammer";
 import { writing } from "./effects/writing";
 import { brushStroke } from "./effects/brush-stroke";
 import { winding } from "./effects/winding";
@@ -265,6 +266,7 @@ export const SOUNDS: AnySound[] = [
   reel,
   spinningTop,
   drumroll,
+  jackhammer,
   writing,
   brushStroke,
   winding,
