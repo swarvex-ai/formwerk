@@ -82,6 +82,7 @@ import { beehive } from "./props/beehive";
 import { beeSmoker } from "./props/bee-smoker";
 import { lampPost } from "./props/lamp-post";
 import { hydrant } from "./props/hydrant";
+import { trafficCone } from "./props/traffic-cone";
 import { barberPole } from "./props/barber-pole";
 import { bench } from "./props/bench";
 import { swing } from "./props/swing";
@@ -238,6 +239,7 @@ export const ASSETS: AnyAsset[] = [
   beeSmoker,
   lampPost,
   hydrant,
+  trafficCone,
   barberPole,
   bench,
   swing,
