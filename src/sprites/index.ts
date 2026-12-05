@@ -50,6 +50,7 @@ import { bandage } from "./items/bandage";
 import { rubberStamp } from "./items/rubber-stamp";
 import { dumbbell } from "./items/dumbbell";
 import { marbles } from "./items/marbles";
+import { balloons } from "./items/balloons";
 import { food } from "./items/food";
 import { drinks } from "./items/drinks";
 import { teddyBear } from "./items/teddy-bear";
@@ -194,6 +195,7 @@ export const SPRITES: AnySprite[] = [
   rubberStamp,
   dumbbell,
   marbles,
+  balloons,
   food,
   drinks,
   teddyBear,
