@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 584: #1085 cat-tree accepted; bird-cage model cut as #1086)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1458 (#1085 cat-tree). The file blob is a2ac658 and the baseline blob 48c9916, both identical to the prototype; the four registry lines are the same as .claude/proto/cat-tree.registry.diff (after yarnBasket); the patch applies on main. I reran it locally: "cat-tree: ok · 4 draw calls · 9320 triangles · 0.00 % changed", baked 0.63 %, glb 0.69 %, Tests 26 passed. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 73: I prototyped the bird-cage model (in src, then reverted) and cut it as #1086 (level A, role art, code verbatim). Bars are hand-built 5-sided wire tubes (with uv, so Parts merges them), upright and then curving in to a turned finial with a hanging ring; the outline is a circle or a superellipse (rounded square), sampled by arc length so square cages get even bars. Rings are broken over the doorway; the door is a wire frame set just outside the cage, hinged on its left edge (rig door, axis −y, 0–110°). Perches at alternating depths, cut to the outline; an optional swing from a hook under the finial; a painted tray with a lip. Presets classic, budgie (square), canary, victorian.
+- Renders of all presets, top, side, door close-up, door at 45/70/90/110° and extremes (0.6 m square at 0.3 m tall with 12 bars, 0.2 m wide at 0.9 m with 48 bars), live and baked, looked right. The first draft snapped the door to whole bar spaces, so a wide cage with 12 bars got a 0.38 m door; now the door is 0.09–0.16 m with its own bar spacing. Weak spot I accepted: with few bars the door sits in a gap between two bars instead of replacing bars.
+- "bird-cage: ok · 4 draw calls · 7692 triangles · 0.00 % changed", baked 0.09 %, glb 0.09 % (453 KB), Tests 26 passed; budget 7692 of 14000, heaviest 11192; contacts 0 of 23. Blob 36f7c69, baseline f9e687d; .claude/proto/bird-cage.ts, .png, .sheet.png, .budget.txt, .registry.diff, .task.md (its code block hashes to 36f7c69). I pasted it into create_task by hand, so on a blob mismatch compare with the proto first. Registry after dogKennel (away from cat-tree's lines after yarnBasket).
+
+Next:
+- Review: #1086 bird-cage (36f7c69, f9e687d). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076) and meow (#1082) in the preview.
+- Depth 73 rest: paw icon (icon memories: sweep, needs an area, dot fill only), the last of six; then plan Depth 74.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 583: #1084 dog-kennel accepted; cat-tree model cut as #1085)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
