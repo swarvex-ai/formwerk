@@ -34,6 +34,7 @@ import { gear } from "./objects/gear";
 import { mail } from "./objects/mail";
 import { basket } from "./objects/basket";
 import { shirt } from "./objects/shirt";
+import { laundry } from "./objects/laundry";
 import { chart } from "./objects/chart";
 import { sliders } from "./objects/sliders";
 import { puzzle } from "./objects/puzzle";
@@ -134,6 +135,7 @@ export const ICONS: AnyIcon[] = [
   mail,
   basket,
   shirt,
+  laundry,
   chart,
   sliders,
   puzzle,
