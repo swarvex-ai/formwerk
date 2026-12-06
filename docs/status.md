@@ -1,3 +1,22 @@
+# Status (2026-12-06, cycle 579: #1079 barista and #1080 croissant accepted; coffee-bean icon cut as #1081)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages.
+
+Review: I accepted 1452 (#1079 barista). The file blob is 1f49e84 and the baseline blob 61ac126, both identical to the prototype; the four registry lines sit directly after hiker; the patch applies on main. I reran it locally: "barista: sheet ok · same pixels as the reference", Tests 26 passed. During the cycle 1453 (#1080 croissant) came in checked, with one peer approval. I accepted it too: blob fc5d83c, baseline 8add128, the registry lines after mitten, it applies on main with 1452 on top, and my rerun gave "croissant: sheet ok", Tests 26 passed. Its model could not read images and said so. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 72: I prototyped the coffee-bean icon (in src, then reverted) and cut it as #1081 (level A, role art, code verbatim). It is one oval bean, or two side by side across their width, tilted 0–60°, with a groove that is a flat S, straight, or left out. Presets: roasted, pair, upright. This finishes cutting Depth 72.
+- The first draft failed 54 of 1080 at stroke 2.25: all were pairs with sharp corners, where the square caps of the groove came too close to the narrow ends. The groove now shrinks in 0.1 steps until every point is hw + CLEAR + cap + 0.15 from the outline polygon, and it is left out below 0.5. At stroke 2.25 the pair therefore has no grooves; the describe says so. An S of 0.2 b read as the letter S, and the pair's short grooves looked like keyholes, so the S is now min(0.125 b, 0.08 g).
+- Probe (icon-probe, badge off): all six slices passed, covering every combination (6480). Strokes 2.25, 2 and 1 gave 0 of 1080 each on the final code, and the pair at 1.25–1.75 gave 0 of 540 each on the draft before the S change. The vitest slices in the brief gave 0 of 270 ({"stroke":2.25,"beans":"2","corners":"sharp"}, 41 s) and 0 of 90 ({"stroke":1,"beans":"2","width":0.55}, 19 s).
+- "coffee-bean: sheet ok", "svg ok (0.00 %)", Tests 26 passed. Blob d644676, baseline 1356383; .claude/proto/coffee-bean.ts, .png, .registry.diff, .task.md (its code block hashes to d644676). I pasted it into create_task by hand, so on a blob mismatch compare with the proto first. Registry after compass.
+
+Next:
+- Review: #1081 coffee-bean (d644676, 1356383). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070) and milk-steam (#1076) in the preview.
+- Plan Depth 73 (interview-free: pick a theme other projects can use, six assets across kinds) and cut its first prototype, so the agent has work after #1081.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 578: #1078 espresso-machine accepted; croissant sprite cut as #1080)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (it presumably holds #1079 barista). There were no messages.
