@@ -103,6 +103,7 @@ import { gravestone } from "./props/gravestone";
 import { mailbox } from "./props/mailbox";
 import { parcel } from "./props/parcel";
 import { suitcase } from "./props/suitcase";
+import { luggageTrolley } from "./props/luggage-trolley";
 import { backpack } from "./props/backpack";
 import { wateringCan } from "./props/watering-can";
 import { raisedBed } from "./props/raised-bed";
@@ -283,6 +284,7 @@ export const ASSETS: AnyAsset[] = [
   mailbox,
   parcel,
   suitcase,
+  luggageTrolley,
   backpack,
   wateringCan,
   raisedBed,
