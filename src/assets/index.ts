@@ -145,6 +145,7 @@ import { skis } from "./props/skis";
 import { sleepingBag } from "./props/sleeping-bag";
 import { tyres } from "./props/tyres";
 import { unicycle } from "./vehicles/unicycle";
+import { bicycle } from "./vehicles/bicycle";
 import { anchor } from "./props/anchor";
 import { candlestick } from "./props/candlestick";
 import { metronome } from "./props/metronome";
@@ -318,6 +319,7 @@ export const ASSETS: AnyAsset[] = [
   sleepingBag,
   tyres,
   unicycle,
+  bicycle,
   anchor,
   candlestick,
   metronome,
