@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 586: #1087 paw accepted; Depth 74 bicycle shop planned, bike-bell sound cut as #1088)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1460 (#1087 paw). The file blob is 415f055 and the baseline blob 3e6a151, both identical to the prototype; the four registry lines are the same as .claude/proto/paw.registry.diff (after yarn); the patch applies on main. I reran it locally: "paw: sheet ok · same pixels as the reference", "paw: svg ok … 0.00 %", Tests 26 passed. Depth 73 is fully cut and accepted. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 74 "bicycle shop" (estimate 6, set): bike-bell sound, bicycle model, bike-rack model, cyclist sprite, helmet item sprite, bicycle icon (id `bicycle-icon`, the model takes `bicycle`). Ids grepped free across kinds today.
+- I prototyped the bike-bell sound (in src, then reverted) and cut it as #1088 (level A, role audio, code verbatim). A small dome with four inharmonic partials, each doubled a few hertz apart for the wobble (0.6/0.4 weights; equal weights beat to full silence and sounded like tremolo); lever "ding" or rotary bursts. Probe lengths: classic 1.05 s, rotary 1.27, child 0.80, city-bike 1.45; rotary with 4 rings at 1.5 s ring is damped at the 2.5 s budget. Spectrogram looked right (two strikes, main tone long, uppers shorter).
+- "bike-bell: 1.05 s · peak -1 dBFS · rms -18.4 dBFS · end -62.9 dB …", "spectrogram ok", Tests 25 passed. Blob 5506069, baseline a40a1d1; .claude/proto/bike-bell.ts, .png, .registry.diff, .task.md (its code block hashes to 5506069). Pasted into create_task by hand; on a blob mismatch compare with the proto first. Registry after shipBell.
+
+Next:
+- Review: #1088 bike-bell (5506069, a40a1d1). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082) and bike-bell (#1088) in the preview.
+- Depth 74 rest, one prototype per cycle: bicycle model (vehicles; tubes as grid/turned tubes, spokes as few merged thin boxes, check the vehicles draw-call limit and budget first; rig steer and wheels), bike-rack, cyclist sprite (hiker pattern), helmet item sprite, bicycle-icon (icon memories: sweep, needs an area, clearance budget for two wheels).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 585: #1086 bird-cage accepted; paw icon cut as #1087)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
