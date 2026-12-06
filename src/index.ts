@@ -18,6 +18,7 @@ import { filingCabinet as filingCabinetAsset } from "./assets/furniture/filing-c
 import { barCounter as barCounterAsset } from "./assets/furniture/bar-counter";
 import { piano as pianoAsset } from "./assets/furniture/piano";
 import { table as tableAsset } from "./assets/furniture/table";
+import { bistroTable as bistroTableAsset } from "./assets/furniture/bistro-table";
 import { shelf as shelfAsset } from "./assets/furniture/shelf";
 import { breadRack as breadRackAsset } from "./assets/furniture/bread-rack";
 import { workbench as workbenchAsset } from "./assets/furniture/workbench";
@@ -236,6 +237,7 @@ export const filingCabinet = bauer(filingCabinetAsset);
 export const barCounter = bauer(barCounterAsset);
 export const piano = bauer(pianoAsset);
 export const table = bauer(tableAsset);
+export const bistroTable = bauer(bistroTableAsset);
 export const shelf = bauer(shelfAsset);
 export const breadRack = bauer(breadRackAsset);
 export const workbench = bauer(workbenchAsset);
