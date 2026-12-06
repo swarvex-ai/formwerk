@@ -91,6 +91,7 @@ import { palette } from "./objects/palette";
 import { honeycomb } from "./objects/honeycomb";
 import { stopwatch } from "./objects/stopwatch";
 import { compass } from "./objects/compass";
+import { coffeeBean } from "./objects/coffee-bean";
 import { upload } from "./actions/upload";
 import { share } from "./actions/share";
 import { link } from "./actions/link";
@@ -189,6 +190,7 @@ export const ICONS: AnyIcon[] = [
   honeycomb,
   stopwatch,
   compass,
+  coffeeBean,
   upload,
   share,
   link,
