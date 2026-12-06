@@ -1,3 +1,23 @@
+# Status (2026-12-06, cycle 606: #1107 reception-desk accepted; luggage-trolley model cut as #1108)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1480 (#1107 reception-desk). The file blob is ee501bf and the baseline blob 084e268, both identical to the prototype. The four registry lines sit after barCounter, and the patch applies on main. I reran it locally: "reception-desk: ok · 4 draw calls · 3772 triangles · 0.00 % changed", baked 0.09 %, glb 0.10 %, Tests 26 passed. The contributor's model cannot read images and said so. The summary opened with leftover shell output, which I noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 77: I prototyped the luggage-trolley model (in src, then reverted) and cut it as #1108 (level A, role art, props, code verbatim).
+- The design: a wooden deck with a carpet and a black rubber bumper on four swivel castors (fork, wheel, hub and axle). Above it a 25 mm tube frame on flanges: `frame` arch (half circles at both ends with a hanging rail crown to crown), square (end frames with corner balls and a rail) or handle (a push handle at the left end only). There are 4 draw calls (carpet, tube, rubber, deck), which is the props limit.
+- The first render showed flanges at the right end without uprights in the handle frame. Flanges are now placed only under real uprights, and the wheels got hubs.
+- I looked at the defaults, every preset, a castor close up, the side view, the smallest/widest case and the arch crown: all read right.
+- "luggage-trolley: ok · 4 draw calls · 2872 triangles · 0.00 % changed", baked 0.00 %, glb 0.00 %, contacts 0 of 22 loose, 29.9 kg, Tests 26 passed. Blob bb7b9dd, baseline b49685b; .claude/proto/luggage-trolley.ts, .png, .registry.diff, .task.md (code block hashes to bb7b9dd; the task text was pasted by hand, so on a blob mismatch compare with the proto first). Registry after suitcase.
+
+Next:
+- Review: #1108 luggage-trolley (bb7b9dd, b49685b). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099) and service-bell (#1105).
+- Depth 77 rest, one prototype per cycle: bellhop sprite (usher pattern; reads as a person, colour budget), bed icon (id `bed-icon`; needs an area; sweep slices).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 605: #1106 room-key accepted; reception-desk model cut as #1107)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
