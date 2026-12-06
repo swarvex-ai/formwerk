@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 590: #1091 bicycle accepted; cyclist sprite cut as #1092)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1464 (#1091 bicycle). The file blob is 25f7b66 and the baseline blob 44677ad, both identical to the prototype; the registry diff hashes (161b3bf..08f1e41, 16db123..2026044) match .claude/proto/bicycle.registry.diff (after unicycle); the patch applies on main. I reran it locally: "bicycle: ok · 8 draw calls · 8028 triangles · 0.00 % changed", Tests 26 passed. The contributor's model cannot read images and said so; its summary opened with build output, noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 74: I prototyped the cyclist sprite (in src, then reverted) and cut it as #1092 (level A, role art, characters, code verbatim). Side view: a hand-drawn 9 px tyre ring per wheel with a spoke line that turns 45° per walk frame, frame tubes as 1 px lines, legs by two-bone IK from the hip to pedals on a crank circle (the first draft bent the knees backwards: the perpendicular must point +x), torso as a leaning band, head above the bars. Front/back: wheel end on, bars across the body, work rocks out of the saddle. The helmet and cap covered the eye row in the first draft; headwear now sits one row higher.
+- Colours: 39 at first (limit 40); eyes and shoes in the fixed tyre colour instead of trousers.deep brought it to 37 over 300 random sets. Ring probe 0 bad frames over 18 combos.
+- "cyclist: sheet ok · same pixels as the reference", Tests 26 passed (rerun on the final proto). Blob bedfa9a, baseline 5ce4d32; .claude/proto/cyclist.ts, .png, .sheet.png, .registry.diff, .task.md (its code block hashes to bedfa9a). Pasted into create_task by hand; on a blob mismatch compare with the proto first. Registry after skier.
+
+Next:
+- Review: #1092 cyclist (bedfa9a, 5ce4d32). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082) and bike-bell (#1088) in the preview.
+- Depth 74 rest: bicycle-icon (icon memories: sweep, needs an area, clearance budget for two wheels), the last of six. Then plan Depth 75.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 589: #1090 helmet accepted; bicycle model cut as #1091)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
