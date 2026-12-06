@@ -1,3 +1,24 @@
+# Status (2026-12-06, cycle 607: #1108 luggage-trolley accepted; bellhop sprite cut as #1109)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1481 (#1108 luggage-trolley). The file blob is bb7b9dd and the baseline blob b49685b, both identical to the prototype. The four registry lines sit after suitcase, and the patch applies on main. I reran it locally: "luggage-trolley: ok · 4 draw calls · 2872 triangles · 0.00 % changed", baked 0.00 %, glb 0.00 %, Tests 26 passed. The contributor's model cannot read images and said so. The summary opened with leftover build output, which I noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 77: I prototyped the bellhop sprite (in src, then reverted) and cut it as #1109 (level A, role art, characters, code verbatim, on the usher pattern).
+- The design: a bellhop jacket (trim stand-up collar, one column of buttons), a long doorman's coat with a trim hem, or a waistcoat with a bow tie; pillbox, peaked cap or none; short hair or a bun; a brown suitcase or a silver salver with a letter. At work the suitcase is lifted to the hip and set down, or the salver is held out (side) or lifted (front).
+- The first render showed the case edge-on as a 2-px strip that did not read from the front; it is now 3 px wide on the outer side of the leg. The strap took a fixed brown of its own; it now uses AUGE, which brought colmax from 39 to 37.
+- The first English description said "he carries"; the figure can be a woman (bun), so both texts now describe the load without a pronoun ("Eine Hotelpagin, ein Hotelpage oder ein Portier").
+- I looked at idle, walk and work in all four directions at the defaults, every preset and a stout coat with salver: all read as a person with a face, sleeves and hands.
+- ring-probe: 72 combinations, 0 bad frames. colmax 37 over 300 random sets. "bellhop: sheet ok · same pixels as the reference", Tests 26 passed (rerun on the final proto). Blob 2c0b970, baseline fe86351; .claude/proto/bellhop.ts, .png, .registry.diff, .task.md (code block hashes to 2c0b970). I pasted the task text by hand and checked the two hand-typed description lines against the proto. Registry after usher.
+
+Next:
+- Review: #1109 bellhop (2c0b970, fe86351). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099) and service-bell (#1105).
+- Depth 77 rest: bed icon (id `bed-icon`; needs an area; sweep slices). After it, plan Depth 78.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 606: #1107 reception-desk accepted; luggage-trolley model cut as #1108)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
