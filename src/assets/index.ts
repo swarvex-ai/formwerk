@@ -161,6 +161,7 @@ import { microscope } from "./props/microscope";
 import { cauldron } from "./props/cauldron";
 import { teakettle } from "./props/teakettle";
 import { espressoMachine } from "./props/espresso-machine";
+import { popcornMachine } from "./props/popcorn-machine";
 import { gramophone } from "./props/gramophone";
 import { milkChurn } from "./props/milk-churn";
 import { honeyExtractor } from "./props/honey-extractor";
@@ -338,6 +339,7 @@ export const ASSETS: AnyAsset[] = [
   cauldron,
   teakettle,
   espressoMachine,
+  popcornMachine,
   gramophone,
   milkChurn,
   honeyExtractor,
