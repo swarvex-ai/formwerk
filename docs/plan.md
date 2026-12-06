@@ -743,7 +743,8 @@ Planned: service-bell sound (#1105, ui), luggage-trolley model (props: a brass b
 
 | Task | What | State |
 |---|---|---|
-| #1105 | sound: service-bell (ui ≤ 4 s; per strike a bandpass 900–1200 Hz button clack 12 ms before and a softer one 90 ms after (press 0–1), five dome partials 1/2.32/4.25/6.63/9.2 each doubled 1–3.5 Hz apart (scaled by pitch/2300) for a slow beat, upper partials die faster, brightness lifts them and the hammer tick; strikes 1–4 with gap 0.12–0.6 s and timing jitter from rng(seed + 1); pitch 1200–3500, ring 0.4–3 s; presets hotel, impatient, order-up, old-brass; defaults 1.92 s, rms −23.8 dBFS; code verbatim from .claude/proto/service-bell.ts blob 087fd72, baseline 6b8b78d; registry after scannerBeep) | open |
+| #1105 | sound: service-bell (ui ≤ 4 s; per strike a bandpass 900–1200 Hz button clack 12 ms before and a softer one 90 ms after (press 0–1), five dome partials 1/2.32/4.25/6.63/9.2 each doubled 1–3.5 Hz apart (scaled by pitch/2300) for a slow beat, upper partials die faster, brightness lifts them and the hammer tick; strikes 1–4 with gap 0.12–0.6 s and timing jitter from rng(seed + 1); pitch 1200–3500, ring 0.4–3 s; presets hotel, impatient, order-up, old-brass; defaults 1.92 s, rms −23.8 dBFS; code verbatim from .claude/proto/service-bell.ts blob 087fd72, baseline 6b8b78d; registry after scannerBeep) | accepted (1478) |
+| #1106 | sprite: room-key (items 16 × 16; a key across the top, bow on the right with a 2 × 2 hole, teeth up at its left end; under the bow a pear, oblong or diamond fob 6–9 px long, half width 2–3, a hole at the top, an optional cream plate with a dark number stroke, a glint down the left side in `shine`; presets grand-hotel, motel, inn; 144 combinations clear of the ring and centred; code verbatim from .claude/proto/room-key.ts blob f8f1d6c, baseline 06c416b; registry after coatHanger) | open |
 
 ### Depth 76: cinema (estimate 6, all accepted)
 

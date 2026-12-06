@@ -1,3 +1,22 @@
+# Status (2026-12-06, cycle 604: #1105 service-bell accepted; room-key sprite cut as #1106)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1478 (#1105 service-bell). The file blob is 087fd72 and the baseline blob 6b8b78d, both identical to the prototype; the four registry lines sit after scannerBeep; the patch applies on main. I reran it locally: "service-bell: 1.92 s · peak -1 dBFS · rms -23.8 dBFS · end -61.6 dB", spectrogram ok 0.00 %, Tests 25 passed. The summary opened with build output, noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 77: I prototyped the room-key sprite (in src, then reverted) and cut it as #1106 (level A, role art, items, code verbatim).
+- Drafts: a ring with the key and fob hanging side by side merged into one grey mass at 16 px, and a two-digit plate read as a pair of eyes. A diagonal key overflowed the frame. What works: the key lies across the top (bow drawn as a 4 × 4 pixel ring with a 2 × 2 hole, because `ellipse` centres on pixel edges and lost the hole), teeth point up, the fob hangs under the bow, and the number is one dark stroke on a light plate.
+- Fob length 6–9 (10 and more overflows with the teeth row). ring16: 144 combinations, 0 bad.
+- "room-key: sheet ok · same pixels as the reference", Tests 26 passed (rerun on the final proto). Blob f8f1d6c, baseline 06c416b; .claude/proto/room-key.ts, .png, .registry.diff, .task.md (code block hashes to f8f1d6c; the task text was pasted by hand, so on a blob mismatch compare with the proto first). Registry after coatHanger.
+
+Next:
+- Review: #1106 room-key (f8f1d6c, 06c416b). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099) and service-bell (#1105).
+- Depth 77 rest, one prototype per cycle: luggage-trolley model (castors, brass tubes; props limit 4 draw calls), reception-desk model, bellhop sprite (usher pattern; reads as a person, colour budget), bed icon (id `bed-icon`; needs an area; sweep slices).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 603: #1104 clapperboard accepted, Depth 76 done; Depth 77 hotel planned, service-bell sound cut as #1105)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
