@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 577: #1077 bistro-table accepted; barista sprite cut as #1079)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
+
+Review: I accepted 1450 (#1077 bistro-table). The file blob is cb65561 and the baseline blob 9641941, both identical to the prototype; the three registry lines sit directly after table; the patch applies on main, and 1451 (#1078 espresso-machine, still being checked) applies on top of it. I reran it locally: "bistro-table: ok · 4 draw calls · 4244 triangles · 0.00 % changed", "baked ok · 3 textured meshes · 0.02 %", "glb ok · 1273 KB · 0.02 %", Tests 26 passed. The contributor's model could not read images and said so. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 72: I prototyped the barista sprite (in src, then reverted) and cut it as #1079 (level A, role art, code verbatim, on the cashier pattern). It has rolled sleeves, a bib or waist apron, short hair, a ponytail or a bun, no hat, a cap or a beanie in the apron colour, and a cup or a steel jug. At work the cup rises before the bib or slides forward; the jug tips and pours a 2-px stream into the cup in the free hand.
+- I looked at the defaults and all presets enlarged (work rows at 9×). Two fixes came from that: the cup sat on the white shirt and vanished, so it now rises before the bib (hy 21); and the back of the head showed too much skin under long hair, so the hair now covers 6 rows. A black waist apron on black trousers did not read, so coffee-bar uses a brown apron.
+- Ring probe: 0 bad frames over 72 combinations; colmax max 38 over 300 sets (limit 40). "barista: sheet ok · same pixels as the reference", Tests 26 passed. Blob 1f49e84, baseline 61ac126; .claude/proto/barista.ts, .png, .registry.diff, .task.md. I pasted the code by hand, so on a blob mismatch compare with the proto first. Registry after hiker. New tool: .claude/tools/rows-sheet.mjs <file> <export> <out> <json> <rows> [scale] renders chosen sheet rows enlarged.
+
+Next:
+- Review: #1078 espresso-machine (ec52b06, cdc0845), #1079 barista (1f49e84, 61ac126). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070) and milk-steam (#1076) in the preview.
+- Depth 72 rest, one prototype per cycle: croissant item sprite (frame-grid at 14×), coffee-bean icon (icon memories: sweep, needs an area, cut-out seams for the groove).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-05, cycle 576: #1076 milk-steam accepted; espresso-machine model cut as #1078)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (it presumably holds #1077 bistro-table). There were no messages.
