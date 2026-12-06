@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 587: #1088 bike-bell accepted; bike-rack model cut as #1089)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1461 (#1088 bike-bell). The file blob is 5506069 and the baseline blob a40a1d1, both identical to the prototype; the four registry lines are the same as .claude/proto/bike-bell.registry.diff (after shipBell); the patch applies on main. I reran it locally: "bike-bell: 1.05 s · peak -1 dBFS · rms -18.4 dBFS · end -62.9 dB", "spectrogram ok · 0.00 % changed", Tests 25 passed. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 74: I prototyped the bike-rack model (in src, then reverted) and cut it as #1089 (level A, role art, architecture, code verbatim). Steel tube swept by its own planar tube helper (explicit normals and winding, uv for Parts) along hoop, arch or wave paths; hoops stand in y-z planes along x, the wave lies in x-y with its bottom bends on the floor. Base plates (turned) or embedded; crossbar and yellow bands (turned sleeve, closed ends) on hoops only. Params style, stands, height, width, spacing, tube, rail, mount, bands, color; presets sheffield, town-arch, school-wave, station.
+- Renders of all presets, wave front, low wide arch at the thickest tube with rail and bands, one-loop and six-loop waves at the extremes, band and crossbar close up looked right. The arch flattens (rc ≤ top − 0.15) when low and wide; the wave's loop radius is capped at a quarter of the height, so its pitch shrinks below `spacing` on low racks (said in describe).
+- "bike-rack: ok · 1 draw calls · 1360 triangles · 0.00 % changed", Tests 26 passed; budget 1360 of 6000, heaviest 4224, station 5376 (2 draw calls); contacts 0 of 27. Blob cd5cded, baseline 45d8388; .claude/proto/bike-rack.ts, .png, .sheet.png, .budget.txt, .registry.diff, .task.md (its code block hashes to cd5cded). Pasted into create_task by hand; on a blob mismatch compare with the proto first. Registry after hitchingPost.
+
+Next:
+- Review: #1089 bike-rack (cd5cded, 45d8388). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082) and bike-bell (#1088) in the preview.
+- Depth 74 rest, one prototype per cycle: bicycle model (vehicles; reuse the unicycle wheel and the bike-rack tube helper, rig steer and wheels, check the vehicles limit 8), cyclist sprite (hiker pattern), helmet item sprite, bicycle-icon (icon memories: sweep, needs an area, clearance budget for two wheels).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 586: #1087 paw accepted; Depth 74 bicycle shop planned, bike-bell sound cut as #1088)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
