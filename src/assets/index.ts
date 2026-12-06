@@ -127,6 +127,7 @@ import { campfire } from "./props/campfire";
 import { anvil } from "./props/anvil";
 import { spinningWheel } from "./props/spinning-wheel";
 import { yarnBasket } from "./props/yarn-basket";
+import { catTree } from "./props/cat-tree";
 import { dressForm } from "./props/dress-form";
 import { well } from "./props/well";
 import { cart } from "./vehicles/cart";
@@ -297,6 +298,7 @@ export const ASSETS: AnyAsset[] = [
   anvil,
   spinningWheel,
   yarnBasket,
+  catTree,
   dressForm,
   well,
   cart,
