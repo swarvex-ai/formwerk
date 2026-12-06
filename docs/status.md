@@ -1,3 +1,22 @@
+# Status (2026-12-06, cycle 589: #1090 helmet accepted; bicycle model cut as #1091)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1463 (#1090 helmet). The file blob is b0f7f97 and the baseline blob 5f03d9f, both identical to the prototype; the registry diff hashes (fa6edcc..418ccdc, 87e6a4e..e79ef2f) are the same as .claude/proto/helmet.registry.diff (after bone); the patch applies on main. I reran it locally: "helmet: sheet ok · same pixels as the reference", Tests 26 passed. It is merged as 0721d39. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 74: I prototyped the bicycle model (in src, then reverted) and cut it as #1091 (level A, role art, vehicles, code verbatim). Frame tubes as closed cylinders between points plus the planar tube helper from bike-rack for the step-through tube and the bars; the steer axis runs along the head tube through the front hub, so turning about it keeps the wheel on or above the floor (a rotation about the hub never lowers the tyre). Nested moving parts are not possible (Parts.group() expects meshes), so the front wheel turns with the steering but does not spin; only the rear wheel spins. 8 draw calls, the vehicles limit.
+- Ruling: no front-wheel spin and no crank rig — why: 8 draw calls are the vehicles limit (3 fixed, 2 rear wheel, 3 steering) and parts cannot nest — cost if wrong: a follow-up can add a front-wheel rig once define.ts allows nested parts (level D).
+- Renders: defaults, side, front, top, every preset, steer 35° and 40°, drive side, swept and drop bars close up, both mudguards with the fattest tyre and the rack, the saddle, and both extremes (0.4 m wheels with a 0.6 m frame and drop bars; 0.74 m wheels with a 0.3 m step-through frame). All read as bicycles.
+- "bicycle: ok · 8 draw calls · 8028 triangles · 0.00 % changed", Tests 26 passed; budget 8028 of 12000, heaviest 9508, presets town 9372, road 8796, mountain 8028, kids 8940; contacts 0 of 27. Blob 25f7b66, baseline 44677ad; .claude/proto/bicycle.ts, .png, .sheet.png, .budget.txt, .registry.diff, .task.md (its code block hashes to 25f7b66). Pasted into create_task by hand; on a blob mismatch compare with the proto first. Registry after unicycle.
+
+Next:
+- Review: #1091 bicycle (25f7b66, 44677ad). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082) and bike-bell (#1088) in the preview.
+- Depth 74 rest, one prototype per cycle: cyclist sprite (hiker pattern; it can wear the helmet shape from #1090; memories sprite-reads-as-person, sprite-template-rows), bicycle-icon (icon memories: sweep, needs an area, clearance budget for two wheels).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 588: #1089 bike-rack accepted; helmet item sprite cut as #1090)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
