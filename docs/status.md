@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 603: #1104 clapperboard accepted, Depth 76 done; Depth 77 hotel planned, service-bell sound cut as #1105)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1477 (#1104 clapperboard). The file blob is 8efcc32 and the baseline blob d7ef256, both identical to the prototype. The four registry lines sit after laundry, and the patch applies on main. I reran it locally: "clapperboard: sheet ok · same pixels as the reference", svg ok 0.00 %, Tests 26 passed. The contributor's sweep slice {"corner":1} gave 0 of 2016. Their model cannot read images and said so. The summary opened with build output, which I noted in the reason. Depth 76 cinema is now fully accepted. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 77 "hotel" (estimate 6, set): service-bell sound, luggage-trolley model, reception-desk model, bellhop sprite, room-key item sprite, bed icon (id `bed-icon`). On 6 Dec none of these ids was in use in any kind.
+- I prototyped the service-bell sound (in src, then reverted) and cut it as #1105 (level A, role audio, ui, code verbatim). It is a desk bell: a button clack, then five brass-dome partials, each doubled a few hertz apart for a slow beat. I lowered the beat depth from 0.55/0.45 to 0.65/0.35, because the deeper setting pumped the level by about 20 dB. Strikes 1–4, gap, pitch, ring, press, brightness; presets hotel, impatient, order-up, old-brass.
+- "service-bell: 1.92 s · peak -1 dBFS · rms -23.8 dBFS · end -61.6 dB", spectrogram ok, Tests 25 passed (rerun on the final proto). The spectrogram shows five partial lines and the strike tick. Blob 087fd72, baseline 6b8b78d; .claude/proto/service-bell.ts, .png, .registry.diff. I pasted the code block by hand, so on a blob mismatch compare it with the proto first. Registry after scannerBeep.
+
+Next:
+- Review: #1105 service-bell (087fd72, 6b8b78d). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099) and service-bell (#1105).
+- Depth 77 rest, one prototype per cycle: luggage-trolley model (castors, brass tubes; props limit 4 draw calls), reception-desk model, bellhop sprite (usher pattern; reads as a person, colour budget), room-key sprite (item frame grid), bed icon (needs an area; sweep slices).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 602: #1103 usher accepted; clapperboard icon cut as #1104, the last of Depth 76)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
