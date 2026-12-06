@@ -102,6 +102,7 @@ import { millstone } from "./ambience/millstone";
 import { spinning } from "./ambience/spinning";
 import { sewingMachine } from "./ambience/sewing-machine";
 import { pottersWheel } from "./ambience/potters-wheel";
+import { spinCycle } from "./ambience/spin-cycle";
 import { domeTurn } from "./ambience/dome-turn";
 import { drip } from "./ambience/drip";
 import { bubbling } from "./ambience/bubbling";
@@ -250,6 +251,7 @@ export const SOUNDS: AnySound[] = [
   spinning,
   sewingMachine,
   pottersWheel,
+  spinCycle,
   domeTurn,
   drip,
   bubbling,
