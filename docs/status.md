@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 594: #1095 laundry-basket accepted; clothesline model cut as #1096)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1468 (#1095 laundry-basket). The file blob is c1b71dd and the baseline blob acb561d, both identical to the prototype; the registry hashes (08f1e41..cffeefb, 2026044..251d7e9) put the lines after ladder; the patch applies on main. I reran it locally: "laundry-basket: ok · 3 draw calls · 13928 triangles · 0.00 % changed", Tests 26 passed, contacts 0 of 19. The contributor's model cannot read images and said so; its summary opened with leftover shell commands, noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 75: I prototyped the clothesline model (in src, then reverted) and cut it as #1096 (level A, role art, props, code verbatim). Two T-posts (`posts`: wood with 45° braces and wooden pegs, or metal pipe with a sleeve and metal pegs), 1–4 lines as parabolic TubeGeometry resting on the cross arms, washing per line drawn at random (towel, T-shirt, trousers, socks, a sheet folded over the line) up to `fill` of the free length and spread evenly; cloth cards with both faces follow the line's curve, kept 0.15 m above the floor. Four draw calls (posts+pegs, line, two cloth colours), static, box collider, 18.8 kg.
+- Renders: defaults, every preset, front, side, back, from above, both post kinds close up, washing close up, both extremes. All read as a clothesline.
+- "clothesline: ok · 4 draw calls · 6164 triangles · 0.00 % changed", baked ok and glb ok (0.06 %), Tests 26 passed (rerun on the final proto); budget defaults 6164 of 20000, heaviest 15688, presets garden 6788, yard 2208, empty 4320 (2 calls); contacts 0 of 21. Blob c8d38a3, baseline bfaad7a; .claude/proto/clothesline.ts, .png, .sheet.png, .budget.txt, .registry.diff, .task.md. Registry after washboard (clear of the queued laundry-basket lines after ladder).
+
+Next:
+- Review: #1096 clothesline (c8d38a3, bfaad7a). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088) and spin-cycle (#1093) in the preview.
+- Depth 75 rest, one prototype per cycle: coat-hanger item sprite (frame-grid at 14×), laundry icon (a front view: square body, round door; icon memories: needs an area, sweep slices).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 593: #1094 washing-machine accepted; laundry-basket model cut as #1095)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
