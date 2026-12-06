@@ -1,3 +1,23 @@
+# Status (2026-12-06, cycle 599: #1100 popcorn accepted; popcorn-machine model cut as #1101)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1473 (#1100 popcorn). The file blob is 008d690 and the baseline blob df795cf, both identical to the prototype; the four registry lines sit after coatHanger; the patch applies on main. I reran it locally: "popcorn: sheet ok · same pixels as the reference", Tests 26 passed. The contributor's model cannot read images and said so; its summary opened with shell output, noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 76: I prototyped the popcorn-machine model (in src, then reverted) and cut it as #1101 (level A, role art, props, code verbatim). A show case without glass (painted square posts, steel kick rail), a lumpy popcorn heap with puffs, a steel kettle in a yoke that tips forward (rig `kettle` about x, 0–110°), a sign or peak roof, on a cart with spoked wheels or a counter plinth.
+- 4 draw calls (paint, steel, popcorn, kettle) = the props limit; no glass material exists, so the glass is left out (said in the description).
+- The contact report caught a misplaced wheel axle (28–65 mm off); fixed, now 0 of 23. At fill 1 in a low wide case the heap touched the kettle; the heap height is now capped under the kettle. Puffs kept clear of the heap's dropped edge cell.
+- Renders: defaults, presets, kettle at 60° and 110° from the side (opening turns to +z), heap close up, fill 0, tall narrow, wheel, back.
+- "popcorn-machine: ok · 4 draw calls · 10320 triangles · 0.00 % changed", Tests 26 passed, contacts 0 of 23, 54.7 kg (rerun on the final proto). Blob 84b86b6, baseline 6e5a115; .claude/proto/popcorn-machine.ts, .png, .registry.diff, .task.md (its code block hashes to 84b86b6; the task text was pasted by hand, so on a blob mismatch compare with the proto first). Registry after espressoMachine.
+
+Next:
+- Review: #1101 popcorn-machine (84b86b6, 6e5a115). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093) and film-projector (#1099) in the preview.
+- Depth 76 rest, one prototype per cycle: cinema-seats model (rig seat; moving-part draw calls, furniture limit 4), clapperboard icon (needs an area; sweep slices), usher sprite (reads as a person).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 598: #1099 film-projector accepted; popcorn sprite cut as #1100)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
