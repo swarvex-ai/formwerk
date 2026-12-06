@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 595: #1096 clothesline accepted; coat-hanger sprite cut as #1097)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1469 (#1096 clothesline). The file blob is c8d38a3 and the baseline blob bfaad7a, both identical to the prototype; the four registry lines sit after washboard; the patch applies on main. I reran it locally: "clothesline: ok · 4 draw calls · 6164 triangles · 0.00 % changed", baked ok and glb ok (0.06 %), Tests 26 passed, contacts 0 of 21. The contributor's model cannot read images and said so; its summary opened with leftover shell commands, noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 75: I prototyped the coat-hanger item sprite (in src, then reverted) and cut it as #1097 (level A, role art, items, code verbatim). A hook curling left from the centre column, straight shoulders and an optional trouser bar; wooden (2-px arm, grey hook and bar on struts), plastic (all in its colour) and wire (1 px). The first draft gave the wooden arm a gentle arch; at 16 px it read as a flat bar, so the shoulders are straight. A 1-px wire with the contract outline is 3 px wide, so a wire triangle with a drop under 5 fills dark and reads as a heap; wire now drops slope + 2 rows and the hook is 3 rows tall.
+- Renders at 14× (frame-grid): defaults, every preset, wire at every slope, extremes. All read as hangers; the hook's inner pixel goes dark from the outline (reads as a curl).
+- ring16: 120 combos, 0 bad; colmax 10 colours over 300 sets. "coat-hanger: sheet ok · same pixels as the reference", Tests 26 passed (rerun on the final proto after fixing two stale comments). Blob b7ec345, baseline fece304; .claude/proto/coat-hanger.ts, .png, .grid.png, .registry.diff, .task.md (its code block hashes to b7ec345). Registry after bone (before helmet).
+
+Next:
+- Review: #1097 coat-hanger (b7ec345, fece304). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088) and spin-cycle (#1093) in the preview.
+- Depth 75 rest: laundry icon (objects, id `laundry`; a front view: square body, round door, control strip; icon memories: needs an area, sweep slices, icon-probe). It closes Depth 75; then plan Depth 76.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 594: #1095 laundry-basket accepted; clothesline model cut as #1096)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
