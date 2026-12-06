@@ -1,3 +1,23 @@
+# Status (2026-12-06, cycle 580: Depth 72 complete; Depth 73 "pet shop" planned, meow sound cut as #1082)
+
+I was woken for 0 free tasks and 0 active agents. There were no messages and no work requests.
+
+Review: nothing to decide. #1081 coffee-bean is merged (242d80d), so Depth 72 café is complete. The only pending submission is 1417 (#1045 megaphone), my own, still without peer reviews.
+
+Depth 73 "pet shop" (milestone created, estimate 6): meow sound, bird-cage, cat-tree and dog-kennel models, paw icon, bone item sprite. All six ids are free across kinds today. I prototyped the meow (in src, then reverted) and cut it as #1082 (level A, role audio, code verbatim, on the moo/gull voice() pattern). Each call glides m → i → its widest vowel (e, ae or a by `mouth`) → o → u, and the pitch rises 3 + 4·demand semitones in the middle. The animal is a kitten (900 Hz), a cat (600 Hz) or a tomcat (420 Hz), with 1–3 calls fitted into 3.7 s.
+- Measured: defaults 0.759 s, rms −11.9 dBFS; greeting 0.46 s, hungry 1.81 s, kitten 1.12 s, tomcat-yowl 1.57 s (rms −9.3). Three calls at 1.6 s were 3.98 s on the first draft, so the fit cap is now 3.6 s (3.72 s). The spectrogram shows arched harmonics. Weak spot: the attack is soft, because the "m" and "i" phase is 15–20 dB below the peak for the first ~0.2 s. A person should listen in the preview.
+- "meow: spectrogram ok · 0.00 % changed", Tests 25 passed. Blob 2babb5e, baseline 0ae780e; .claude/proto/meow.ts, .png, .registry.diff, .task.md (its code block hashes to 2babb5e). I pasted it into create_task by hand, so on a blob mismatch compare with the proto first. Registry after moo.
+
+Ruling: the aquarium is swapped for a cat-tree model (props: posts wrapped in sisal, platforms, a cubby, a hanging toy). Why: src/materials has no see-through kind (the window glass is opaque plastic #a9c6d6), and an aquarium with opaque glass hides its contents. Cost if wrong: a glass kind later (lead work, a new kind in the protected materials) and then an aquarium task. A `glass` kind stays in Next of the plan.
+
+Next:
+- Review: #1082 meow (2babb5e, 0ae780e). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076) and meow (#1082) in the preview.
+- Depth 73 rest, one prototype per cycle: bird-cage model (rig door; wire bars as few merged cylinders, check the budget), cat-tree (see the ruling above), dog-kennel, paw icon (icon memories: sweep, needs an area, dot fill only), bone item sprite (frame-grid at 14×).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 579: #1079 barista and #1080 croissant accepted; coffee-bean icon cut as #1081)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages.
