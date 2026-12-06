@@ -1,3 +1,23 @@
+# Status (2026-12-06, cycle 592: #1093 spin-cycle accepted; washing-machine model cut as #1094)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1466 (#1093 spin-cycle). The file blob is 4d02fb4 and the baseline blob f2bf24e, both identical to the prototype; the registry hashes (583647d..7cc9292, dc8081e..2f3e3de) put the lines after pottersWheel; the patch applies on main. I reran it locally: "spin-cycle: 8 s loop · peak -1 dBFS · rms -18.2 dBFS · end -17.6 dB below the loudest 50 ms", "spectrogram ok · 0.00 % changed", Tests 25 passed. The summary opened with build output, noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 75: I prototyped the washing-machine model (in src, then reverted) and cut it as #1094 (level A, role art, furniture, code verbatim). The front is an ExtrudeGeometry plate with a round hole (bevelOffset −bevel, as in bread-oven), lined by a steel drum cup with three ribs; the gasket bead and the door (ring, grip, dark glass dome bulging into the drum) hinge on the left (axis [0, −1, 0], 0–120°). Lathe profiles for surfaces seen from inside (the drum cup) must run from the axis outwards, or their faces point away and the cup is invisible.
+- Ruling: only the door moves; the detergent drawer is fixed — why: paint + steel fixed and ring + glass in the door are 4 draw calls, the furniture limit — cost if wrong: no drawer rig until the limit or nesting changes.
+- Glass is opaque tinted plastic (#3d4c57); there is no transparent material. Mass 78 kg via paint density 220.
+- Renders: defaults, front, door at 100° and 110° close up (drum, ribs, gasket), control strip close up, side with the door at 60°, laundromat, slim, extreme (0.55 × 1 × 0.4 m, door 0.52 clamped, 5 cm feet, coin box, graphite, door 120°). All read as a washing machine.
+- "washing-machine: ok · 4 draw calls · 7224 triangles · 0.00 % changed", Tests 26 passed (rerun on the final proto); budget defaults 7224 of 12000, heaviest 8124 (coin box), presets kitchen 7224, laundromat 8124, slim 7224; contacts 0 of 22. Blob b3fbf16, baseline f67933f; .claude/proto/washing-machine.ts, .png, .sheet.png, .budget.txt, .registry.diff, .task.md. Pasted into create_task by hand; on a blob mismatch compare with the proto first. Registry after washstand.
+
+Next:
+- Review: #1094 washing-machine (b3fbf16, f67933f). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088) and spin-cycle (#1093) in the preview.
+- Depth 75 rest, one prototype per cycle: clothesline model, laundry-basket model, coat-hanger item sprite (frame-grid at 14×), laundry icon (a front view: square body, round door; icon memories: needs an area, sweep slices).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 591: #1092 cyclist accepted; bicycle icon deferred; Depth 75 laundromat opened with spin-cycle #1093)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
