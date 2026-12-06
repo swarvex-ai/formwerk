@@ -12,6 +12,7 @@ import { examinationCouch as examinationCouchAsset } from "./assets/furniture/ex
 import { weightBench as weightBenchAsset } from "./assets/furniture/weight-bench";
 import { deckchair as deckchairAsset } from "./assets/furniture/deckchair";
 import { washstand as washstandAsset } from "./assets/furniture/washstand";
+import { washingMachine as washingMachineAsset } from "./assets/furniture/washing-machine";
 import { lectern as lecternAsset } from "./assets/furniture/lectern";
 import { cardCatalogue as cardCatalogueAsset } from "./assets/furniture/card-catalogue";
 import { filingCabinet as filingCabinetAsset } from "./assets/furniture/filing-cabinet";
@@ -237,6 +238,7 @@ export const examinationCouch = bauer(examinationCouchAsset);
 export const weightBench = bauer(weightBenchAsset);
 export const deckchair = bauer(deckchairAsset);
 export const washstand = bauer(washstandAsset);
+export const washingMachine = bauer(washingMachineAsset);
 export const lectern = bauer(lecternAsset);
 export const cardCatalogue = bauer(cardCatalogueAsset);
 export const filingCabinet = bauer(filingCabinetAsset);
