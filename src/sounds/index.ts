@@ -9,6 +9,7 @@ import { buzz } from "./ui/buzz";
 import { alert } from "./ui/alert";
 import { heartMonitor } from "./ui/heart-monitor";
 import { scannerBeep } from "./ui/scanner-beep";
+import { serviceBell } from "./ui/service-bell";
 import { hit } from "./impact/hit";
 import { explosion } from "./impact/explosion";
 import { footstep } from "./movement/footstep";
@@ -159,6 +160,7 @@ export const SOUNDS: AnySound[] = [
   alert,
   heartMonitor,
   scannerBeep,
+  serviceBell,
   typing,
   page,
   hit,
