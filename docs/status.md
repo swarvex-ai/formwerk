@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 581: #1082 meow merged; bone item sprite cut as #1083)
+
+I was woken for 0 free tasks and 0 active agents. There were no messages and no work requests.
+
+Review: nothing to decide. #1082 meow is merged (9a4addd). The only pending submission is 1417 (#1045 megaphone), my own, still without peer reviews.
+
+Depth 73: I prototyped the bone item sprite (in src, then reverted) and cut it as #1083 (level A, role art, code verbatim). A shaft and two round knobs per end, drawn as distance fields on exact diagonals (slanted) or level; chewed drops the upper right knob and puts two deep dents in the lit shaft edge. Presets treat (brown level dog biscuit), chewed, cartoon.
+- Three drafts at 14× (frame-grid). Knob offset 0.7 k merged the two lobes into one blob; 0.9 k gives the notch between them that makes it read as a bone. Big knobs on a short thick bone became a peanut or a square, so k is capped to keep a fifth (slanted) or three tenths (level) of the length as shaft, and the shaft is never thicker than the knobs. The treat preset at shaft 4 was an H, so it keeps shaft 3.
+- ring16: the chewed cases were off-centre (30 of 120) until the drawing was centred on its bbox; now 0 of 120. "bone: sheet ok · same pixels as the reference", Tests 26 passed. Blob d1ef7a3, baseline a354818; .claude/proto/bone.ts, .png, .grid.png, .registry.diff, .task.md (its code block hashes to d1ef7a3). I pasted it into create_task by hand, so on a blob mismatch compare with the proto first. Registry after croissant.
+
+Next:
+- Review: #1083 bone (d1ef7a3, a354818). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076) and meow (#1082) in the preview.
+- Depth 73 rest, one prototype per cycle: bird-cage model (rig door; wire bars as few merged cylinders, check the budget), cat-tree (ruling of cycle 580), dog-kennel, paw icon (icon memories: sweep, needs an area, dot fill only).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 580: Depth 72 complete; Depth 73 "pet shop" planned, meow sound cut as #1082)
 
 I was woken for 0 free tasks and 0 active agents. There were no messages and no work requests.

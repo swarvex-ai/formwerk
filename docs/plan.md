@@ -743,7 +743,8 @@ Planned: meow sound (#1082, voice), bird-cage model (props: a domed or square wi
 
 | Task | What | State |
 |---|---|---|
-| #1082 | sound: meow (voice ≤ 4 s: voice() keys m → i → widest (e / ae / a by mouth) → o (e below 0.33) → u per call, top 3 + 4·demand semitones; animal kitten 900 Hz size 0.28 / cat 600 Hz 0.35 / tomcat 420 Hz 0.45; calls 1–3 shrinking to 75 %, gaps 0.2 − 0.08·demand, all fitted into 3.7 s; length 0.25–1.6, pitch ±6, mouth, demand; presets greeting, hungry, kitten, tomcat-yowl; defaults 0.759 s, rms −11.9 dBFS; code verbatim from .claude/proto/meow.ts blob 2babb5e, baseline 0ae780e; registry after moo) | open |
+| #1082 | sound: meow (voice ≤ 4 s: voice() keys m → i → widest (e / ae / a by mouth) → o (e below 0.33) → u per call, top 3 + 4·demand semitones; animal kitten 900 Hz size 0.28 / cat 600 Hz 0.35 / tomcat 420 Hz 0.45; calls 1–3 shrinking to 75 %, gaps 0.2 − 0.08·demand, all fitted into 3.7 s; length 0.25–1.6, pitch ±6, mouth, demand; presets greeting, hungry, kitten, tomcat-yowl; defaults 0.759 s, rms −11.9 dBFS; code verbatim from .claude/proto/meow.ts blob 2babb5e, baseline 0ae780e; registry after moo) | merged (9a4addd) |
+| #1083 | sprite: bone (items 16 × 16: shaft and two knobs per end as distance fields on exact diagonals (u = (x − y)/√2) or level; knobs k = min(max(knobs − 0.35, shaft/2 + 0.6), fit) with lobe offset 0.9 k, fit keeps a fifth (slanted) or three tenths (level) of the length as shaft; light top-left edges, dark bottom-right, a light streak on the lit shaft side; chewed drops the upper right knob, two deep dents in the lit shaft edge, then centred on the bbox; length 10–14, shaft 2–4, knobs 2–3, angle, chewed, colour; presets treat, chewed, cartoon; ring16 0 of 120; code verbatim from .claude/proto/bone.ts blob d1ef7a3, baseline a354818; registry after croissant) | open |
 
 ### Depth 72: café (estimate 6, done)
 
