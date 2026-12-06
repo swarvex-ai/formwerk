@@ -1,3 +1,23 @@
+# Status (2026-12-06, cycle 600: #1101 popcorn-machine accepted; cinema-seats model cut as #1102)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1474 (#1101 popcorn-machine). The file blob is 84b86b6 and the baseline blob 6e5a115, both identical to the prototype; the four registry lines sit after espressoMachine; the patch applies on main. I reran it locally: "popcorn-machine: ok · 4 draw calls · 10320 triangles · 0.00 % changed", contacts 0 of 23, Tests 26 passed. The contributor's model cannot read images and said so; its summary opened with build output, noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 76: I prototyped the cinema-seats model (in src, then reverted) and cut it as #1102 (level A, role art, furniture, code verbatim). One to four seats between n + 1 standards (classic: extruded cast-iron silhouette with a round opening, wooden arms and back shells; modern: plastic panels and wide arms), optional turned cup holders, backs leaning back 0.2 rad, all seat cushions in one rig part `seats` (axis [-1, 0, 0], 0–90°, hinge y 0.4, z −0.16).
+- 4 draw calls (upholstery, standards, arms/shells, seats) = the furniture limit; modern shares one plastic (3). The moving part holds one material only.
+- Folded at 90° the cushions stand 2 cm in front of the backs (side render). Backs are sw + 0.01 wide so they sit in the standards; hinge pins join seats and standards: contacts 0 of 22.
+- Renders: defaults, presets, folded 90° front and side, side down, back, single wide seat at 45°, cup holder close up, modern folded side.
+- "cinema-seats: ok · 4 draw calls · 6028 triangles · 0.00 % changed", baked ok 0.03 %, glb ok 1940 KB 0.04 %, Tests 26 passed, 103.6 kg (rerun on the final proto). Blob f2dc668, baseline a4faa52; .claude/proto/cinema-seats.ts, .png, .registry.diff, .task.md (its code block hashes to f2dc668; the task text was pasted by hand, so on a blob mismatch compare with the proto first). Registry after officeChair.
+
+Next:
+- Review: #1102 cinema-seats (f2dc668, a4faa52). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093) and film-projector (#1099) in the preview.
+- Depth 76 rest, one prototype per cycle: clapperboard icon (needs an area; sweep slices), usher sprite (reads as a person).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 599: #1100 popcorn accepted; popcorn-machine model cut as #1101)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
