@@ -1,3 +1,22 @@
+# Status (2026-12-06, cycle 585: #1086 bird-cage accepted; paw icon cut as #1087)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1459 (#1086 bird-cage). The file blob is 36f7c69 and the baseline blob f9e687d, both identical to the prototype; the four registry lines are the same as .claude/proto/bird-cage.registry.diff (after dogKennel); the patch applies on main. I reran it locally: "bird-cage: ok · 4 draw calls · 7692 triangles · 0.00 % changed", baked 0.09 %, glb 0.09 % (453 KB), Tests 26 passed. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 73: I prototyped the paw icon (in src, then reverted) and cut it as #1087 (level A, role art, code verbatim), the last of six. A pad (round, or lobed with two dents in its bottom edge) and four toes on an arc; the arc grows by bisection until each toe keeps 2hw + CLEAR from the pad and its neighbour, toes get slimmer at a narrow spread, and toes narrower than hw + 0.8 become solid dots (most cases at the usual stroke). Params toes, length, spread, angle, pad; presets cat, dog, puppy.
+- Ruling: I dropped the planned "trail of two prints" option — why: four toes with stroke clearances need ~17 grid units per print at stroke 2.25, so 954 of 1050 cases overflowed or closed gaps — cost if wrong: a follow-up task can add a trail icon with three-toe prints.
+- The first threshold (hw + 0.6) split slim long toes' inner holes at strokes 1–1.5 (4 and 6 fails); hw + 0.8 fixes it. Probe slices on the final code: 0 of 1260 at stroke 2.25 lobed angle 30 and round angle −15 (before the threshold change, which only turns more toes into dots), 0 of 1260 at stroke 1 lobed toes 0.3, and the four 420-slices quoted in the task (one through vitest, 84 s). The full grid (75,600) is not swept.
+- "paw: sheet ok · same pixels as the reference", "paw: svg ok … 0.00 %", Tests 26 passed. Blob 415f055, baseline 3e6a151; .claude/proto/paw.ts, .png, .registry.diff, .task.md (its code block hashes to 415f055). I pasted it into create_task by hand, so on a blob mismatch compare with the proto first. Registry after yarn (away from megaphone's lines after kite).
+
+Next:
+- Review: #1087 paw (415f055, 3e6a151). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076) and meow (#1082) in the preview.
+- Depth 73 is fully cut; plan Depth 74 (theme, six assets across kinds, ids grepped across kinds) and estimate it.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 584: #1085 cat-tree accepted; bird-cage model cut as #1086)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
