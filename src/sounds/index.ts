@@ -28,6 +28,7 @@ import { creature } from "./voice/creature";
 import { rooster } from "./voice/rooster";
 import { whinny } from "./voice/whinny";
 import { moo } from "./voice/moo";
+import { meow } from "./voice/meow";
 import { crow } from "./voice/crow";
 import { gull } from "./voice/gull";
 import { croak } from "./voice/croak";
@@ -221,6 +222,7 @@ export const SOUNDS: AnySound[] = [
   rooster,
   whinny,
   moo,
+  meow,
   crow,
   gull,
   croak,
