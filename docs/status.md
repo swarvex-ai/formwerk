@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 593: #1094 washing-machine accepted; laundry-basket model cut as #1095)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1467 (#1094 washing-machine). The file blob is b3fbf16 and the baseline blob f67933f, both identical to the prototype; the registry hashes (08f1e41..f417fc1, 2026044..4522bee) put the lines after washstand; the patch applies on main. I reran it locally: "washing-machine: ok · 4 draw calls · 7224 triangles · 0.00 % changed", Tests 26 passed; budget and contacts (0 of 22) as briefed. The summary was a catalogue dump from the shell, noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 75: I prototyped the laundry-basket model (in src, then reverted) and cut it as #1095 (level A, role art, props, code verbatim). A plastic basket on a superellipse plan (corners 2–5), closed wall pieces (foot band, solid ends with hand holes, long sides with 0–4 rows of slots), a lip that widens over the hand holes, a crumpled laundry heap with ridged folds and three pieces in a second colour on top. The first draft placed slots by interpolating the superellipse angle; on the straight sides that left one wide solid post in the middle (seen only straight from the front at corners 5). Positions are now interpolated along arc length (memory superellipse-arc-length). The first heap was a smooth dome; ridged waves (0.5 − |sin|) made it read as cloth.
+- Renders: defaults, every preset, front and back at the largest size, from above, hand hole close up, empty inside, denim laundry, both extremes. All read as laundry baskets.
+- "laundry-basket: ok · 3 draw calls · 13928 triangles · 0.00 % changed", Tests 26 passed (rerun on the final proto); budget 13928 of 18000, heaviest 15496, presets full 13928, empty 8828 (1 call), oval-tub 10488; contacts 0 of 19; 9.6 kg. Blob c1b71dd, baseline acb561d; .claude/proto/laundry-basket.ts, .png, .sheet.png, .budget.txt, .registry.diff, .task.md (its code block hashes to c1b71dd). Pasted into create_task by hand; on a blob mismatch compare with the proto first. Registry after ladder (clear of the queued washing-machine lines after washstand).
+
+Next:
+- Review: #1095 laundry-basket (c1b71dd, acb561d). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088) and spin-cycle (#1093) in the preview.
+- Depth 75 rest, one prototype per cycle: clothesline model, coat-hanger item sprite (frame-grid at 14×), laundry icon (a front view: square body, round door; icon memories: needs an area, sweep slices).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 592: #1093 spin-cycle accepted; washing-machine model cut as #1094)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
