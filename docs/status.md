@@ -1,3 +1,22 @@
+# Status (2026-12-06, cycle 578: #1078 espresso-machine accepted; croissant sprite cut as #1080)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (it presumably holds #1079 barista). There were no messages.
+
+Review: I accepted 1451 (#1078 espresso-machine). The file blob is ec52b06 and the baseline blob cdc0845, both identical to the prototype; the four registry lines sit directly after teakettle; the patch applies on main. I reran it locally: "espresso-machine: ok · 4 draw calls · 5460 triangles · 0.00 % changed", Tests 26 passed. The summary quoted budget.txt per preset and contacts 0 of 24. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 72: I prototyped the croissant item sprite (in src, then reverted) and cut it as #1080 (level A, role art, code verbatim). Rolls lie along a circular arc through both tips; each roll keeps one height so the outline steps down, and the tip rolls taper. Each roll has a light crown and dark creases. Toppings: none, sugar, almonds or chocolate tips; it can be bitten (top right, crumb rim). Curve straight, crescent or horseshoe. Presets: butter, almond, breakfast.
+- It took six drafts at 14× (frame-grid). Overlapping ellipses and a thick parabola read as a bun or a hat. What worked: thickness 4–6 instead of 5–7, so the inside stays open, and a deep curve (D = 0.85c). Shading the crown in the middle of each roll with creases at both edges made the rolls read. A horseshoe bulged past the frame (96 of 1080 clipped in a widened-loop probe), so c now shrinks until the half width is ≤ 6.95, and the drawing is centred on its bbox. ring16 gives 0 of 1080; the clip probe gives 0.
+- Weak spots I accepted: short thick horseshoes with rolls 1 look a bit like a stool. The breakfast preset therefore uses the crescent.
+- "croissant: sheet ok · same pixels as the reference", Tests 26 passed. Blob fc5d83c, baseline 8add128; .claude/proto/croissant.ts, .png, .registry.diff, .task.md (its code block hashes to fc5d83c). I pasted it into create_task by hand, so on a blob mismatch compare with the proto first. Registry after mitten.
+
+Next:
+- Review: #1079 barista (1f49e84, 61ac126), #1080 croissant (fc5d83c, 8add128). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070) and milk-steam (#1076) in the preview.
+- Depth 72 rest: the coffee-bean icon (icon memories: sweep, needs an area, cut-out seams for the groove). After it, plan Depth 73.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 577: #1077 bistro-table accepted; barista sprite cut as #1079)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages.
