@@ -1,3 +1,23 @@
+# Status (2026-12-06, cycle 591: #1092 cyclist accepted; bicycle icon deferred; Depth 75 laundromat opened with spin-cycle #1093)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1465 (#1092 cyclist). The file blob is bedfa9a and the baseline blob 5ce4d32, both identical to the prototype; the registry diff hashes (418ccdc..799a6bc, e79ef2f..7a0438f) put the lines directly after skier; the patch applies on main. I reran it locally: "cyclist: sheet ok · same pixels as the reference", Tests 26 passed. The contributor's model cannot read images and said so; its summary opened with build output, noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Bicycle icon: I prototyped a side-view bike in four versions and stopped. Stroke-1 versions read well, but at stroke 2.25 the best version still failed 159 of 882 in the icon probe (Tests not run): with the wheels the width allows (r ≈ 3), every tube that passes a tyre leaves a pocket narrower than 0.8, and hub radii split the small wheel paper into slivers. Lessons are in memory icon-side-view-bike; draft in .claude/proto/bicycle-icon.draft.ts.
+- Ruling: bicycle-icon deferred, Depth 74 closed at five assets — why: no geometry found that passes the 0.8 check at stroke 2.25 without a contract change, and each further try costs a cycle — cost if wrong: one common app icon missing until a later depth (a front view, or a bike with a rider like Lucide's, may fit).
+
+Depth 75 "laundromat" (estimate 6): I prototyped the spin-cycle sound (in src, then reverted) and cut it as #1093 (level A, role audio, ambience loop, code verbatim). Wash: two strokes per 8 s (about 3 s turning with a 120 Hz hum, slosh swelling per 1.2 s drum turn and two thuds, then about 1 s of pause); spin: motor at 12 × the drum's rate, air rush, imbalance pulse and casing rattle. Probe: defaults rms −18.2 dB with pauses at −29 dB; spinning −14.3; wool −12.9 (0–150 Hz dominant, 80 Hz drone); unbalanced pulses every 60 ms (16.7 Hz at 1000 rpm).
+- "spin-cycle: 8 s loop · peak -1 dBFS · rms -18.2 dBFS · end -17.6 dB below the loudest 50 ms", "spectrogram ok · 0.00 % changed", Tests 25 passed (rerun on the final proto after fixing a comment with wrong arithmetic). Blob 4d02fb4, baseline f2bf24e; .claude/proto/spin-cycle.ts, .png, .registry.diff, .task.md. Pasted into create_task by hand; on a blob mismatch compare with the proto first. Registry after pottersWheel.
+
+Next:
+- Review: #1093 spin-cycle (4d02fb4, f2bf24e). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088) and spin-cycle (#1093) in the preview.
+- Depth 75 rest, one prototype per cycle: washing-machine model (props; door and detergent-drawer rigs, check the 4 draw-call limit with moving parts), clothesline model, laundry-basket model, coat-hanger item sprite (frame-grid at 14×), laundry icon (a front view: square body, round door; icon memories: needs an area, sweep slices).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 590: #1091 bicycle accepted; cyclist sprite cut as #1092)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
