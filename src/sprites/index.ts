@@ -66,6 +66,7 @@ import { soap } from "./items/soap";
 import { brick } from "./items/brick";
 import { mitten } from "./items/mitten";
 import { croissant } from "./items/croissant";
+import { bone } from "./items/bone";
 import { coin } from "./items/coin";
 import { gem } from "./items/gem";
 import { crown } from "./items/crown";
@@ -224,6 +225,7 @@ export const SPRITES: AnySprite[] = [
   brick,
   mitten,
   croissant,
+  bone,
   coin,
   gem,
   crown,
