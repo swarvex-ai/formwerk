@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 583: #1084 dog-kennel accepted; cat-tree model cut as #1085)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1457 (#1084 dog-kennel). The file blob is 90da092 and the baseline blob 78aa55b, both identical to the prototype; the four registry lines sit directly after beehive; the patch applies on main. I reran it locally: "dog-kennel: ok · 4 draw calls · 2660 triangles · 0.00 % changed", baked 0.05 %, glb 0.16 %, Tests 26 passed, contacts 0 of 26. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 73: I prototyped the cat-tree model (in src, then reverted) and cut it as #1085 (level A, role art, code verbatim). A carpeted base board; 2–4 carpeted platforms (square rounded or round) alternating left and right; sisal posts as turned profiles with one ridge per rope turn, standing on the base, on the cubby (level 2) or on the platform two below; a cubby with a round black entrance under level 2; a pompom on a string under level 1. Carpet is `stone` plain (roughness 0.86, density 150), because `paint` is too glossy for plush. Presets classic, tower, kitten, lounger.
+- Renders of all presets, the side, the top, a cubby close-up and extremes (0.6 m with 4 levels and thick posts, 1.8 m with 2 levels) looked right. The first draft hung the ball into the post on small platforms; it now hangs at 45° front-outside, 5 mm clear of the thickest post at the smallest platform. Weak spot I accepted: the sisal is rings, not a helix.
+- "cat-tree: ok · 4 draw calls · 9320 triangles · 0.00 % changed", baked 0.63 %, glb 0.69 %, Tests 26 passed; budget 9320 of 20000, heaviest 16504; contacts 0 of 24. Blob a2ac658, baseline 48c9916; .claude/proto/cat-tree.ts, .png, .sheet.png, .registry.diff, .task.md (its code block hashes to a2ac658). I pasted it into create_task by hand, so on a blob mismatch compare with the proto first. Registry after yarnBasket (away from dog-kennel's lines after beehive, so the two patches do not touch).
+
+Next:
+- Review: #1085 cat-tree (a2ac658, 48c9916). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076) and meow (#1082) in the preview.
+- Depth 73 rest, one prototype per cycle: bird-cage model (rig door; wire bars as few merged cylinders, check the budget), paw icon (icon memories: sweep, needs an area, dot fill only).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 582: #1083 bone accepted; dog-kennel model cut as #1084)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
