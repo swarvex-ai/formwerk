@@ -70,6 +70,7 @@ import { mitten } from "./items/mitten";
 import { croissant } from "./items/croissant";
 import { bone } from "./items/bone";
 import { coatHanger } from "./items/coat-hanger";
+import { roomKey } from "./items/room-key";
 import { popcorn } from "./items/popcorn";
 import { helmet } from "./items/helmet";
 import { coin } from "./items/coin";
@@ -234,6 +235,7 @@ export const SPRITES: AnySprite[] = [
   croissant,
   bone,
   coatHanger,
+  roomKey,
   popcorn,
   helmet,
   coin,
