@@ -120,6 +120,7 @@ import { paintPots } from "./props/paint-pots";
 import { globe } from "./props/globe";
 import { testTubeRack } from "./props/test-tube-rack";
 import { ladder } from "./props/ladder";
+import { laundryBasket } from "./props/laundry-basket";
 import { peel } from "./props/peel";
 import { dryingRack } from "./props/drying-rack";
 import { netRack } from "./props/net-rack";
@@ -295,6 +296,7 @@ export const ASSETS: AnyAsset[] = [
   globe,
   testTubeRack,
   ladder,
+  laundryBasket,
   peel,
   dryingRack,
   netRack,
