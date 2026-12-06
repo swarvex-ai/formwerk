@@ -1,3 +1,23 @@
+# Status (2026-12-06, cycle 602: #1103 usher accepted; clapperboard icon cut as #1104, the last of Depth 76)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1476 (#1103 usher). The file blob is 20ccea0 and the baseline blob 6f124d3, both identical to the prototype; the four registry lines sit after cashier; the patch applies on main. I reran it locally: "usher: sheet ok · same pixels as the reference", Tests 26 passed. The summary opened with leftover build output, noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 76: I prototyped the clapperboard icon (in src, then reverted) and cut it as #1104 (level A, role art, objects, code verbatim). A slate with writing lines or plain, a striped stick tilted 0–30° about its left end, 2–5 slanted stripes.
+- Drafts: a stick hinged on the slate's corner left an acute paper wedge (slivers in filled); the stick now floats 2·inkRadius + CLEAR above the slate. A striped bar on the slate read poorly and failed most cases; dropped for lines/plain. Slanted stripes pinched paper specks at their acute corners and at the end pieces: the end pieces now keep full width at their narrow side, and each acute paper corner is chamfered by 0.5 (slant 0.4; 0.6 still fails).
+- Filled: erasing the stripes left fat end blocks and slivers; now the stripes are dots (ink in every style) and filled erases the stick's inside first (uses p.style like book and bulb).
+- At the default stroke only 2 stripes fit at a 1.6 minimum, so "stripes changes the drawing" failed; slate 0.56 w and a 1.4 minimum show 3.
+- icon-probe: 14112 of 14112 combinations pass (seven corner slices of 2016, badge off). Vitest slice {"corner":1}: 0 of 2016 (37 s). "clapperboard: sheet ok", svg ok 0.00 %, Tests 26 passed (rerun on the final proto). Blob 8efcc32, baseline d7ef256; .claude/proto/clapperboard.ts, .png, .registry.diff, .task.md (code block pasted by hand; on a blob mismatch compare with the proto first). Registry after laundry.
+
+Next:
+- Review: #1104 clapperboard (8efcc32, d7ef256). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093) and film-projector (#1099) in the preview.
+- Depth 76 is fully cut. Plan Depth 77 (theme, six assets across kinds, grep ids across kinds), then prototype one per cycle.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 601: #1102 cinema-seats accepted; usher sprite cut as #1103)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
