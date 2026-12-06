@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 597: #1098 laundry accepted; Depth 76 cinema planned, film-projector sound cut as #1099)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1471 (#1098 laundry). The file blob is d395abc and the baseline blob 82179b9, both identical to the prototype; the registry lines sit after shirt; the patch applies on main. I reran it locally: "laundry: sheet ok · same pixels as the reference", "svg ok · 0.00 % differ", Tests 26 passed. The summary ended in build output, noted in the reason. Depth 75 is fully reviewed. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 76 "cinema" (estimate 6, set with estimate_milestone): film-projector sound, popcorn-machine model, cinema-seats model, clapperboard icon, popcorn item sprite, usher sprite. All six ids grepped free across kinds. I prototyped the film-projector sound (in src, then reverted) and cut it as #1099 (level A, role audio, ambience, code verbatim): per frame a claw tick and a gate clack, wear jitters the frames and adds double clatters, a motor hum with a fan band, a reel rub once per turn with a creak.
+- The 20 ms probe shows the frame rhythm at every preset and both extremes; the spectrogram is evenly striped, no gaps.
+- "film-projector: 8 s loop · peak -1 dBFS · rms -17 dBFS · end -2.1 dB below the loudest 50 ms", "spectrogram ok · 0.00 % changed", Tests 25 passed (rerun on the final proto). Blob a12fd20 (the code block of .claude/proto/film-projector.task.md hashes to it; the task text was pasted by hand, so on a blob mismatch compare with the proto first), baseline 89c4ac2; .claude/proto/film-projector.ts, .png, .registry.diff, .task.md. Registry after spinCycle.
+
+Next:
+- Review: #1099 film-projector (a12fd20, 89c4ac2). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093) and film-projector (#1099) in the preview.
+- Depth 76 rest, one prototype per cycle: popcorn-machine model, cinema-seats model (rig seat; moving-part draw calls, furniture limit 4), clapperboard icon (needs an area; sweep slices), popcorn item sprite (frame-grid at 14×), usher sprite (reads as a person).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 596: #1097 coat-hanger accepted; laundry icon cut as #1098)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
