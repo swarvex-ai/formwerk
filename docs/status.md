@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 605: #1106 room-key accepted; reception-desk model cut as #1107)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1479 (#1106 room-key). The file blob is f8f1d6c and the baseline blob 06c416b, both identical to the prototype; the four registry lines sit after coatHanger; the patch applies on main. I reran it locally: "room-key: sheet ok · same pixels as the reference", Tests 26 passed. The contributor's model cannot read images and said so; the summary opened with build output, noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 77: I prototyped the reception-desk model (in src, then reverted) and cut it as #1107 (level A, role art, furniture, code verbatim, on the bar-counter pattern). Guest side: a tall front (panels, fluted reeds or plain) under a ledge of wood or marble (`top`, stone material) with a brass rail; staff side: a lower work top on stepped end panels, an upstand, a bottom shelf, three drawers with brass knobs; optional brass service bell on the ledge. 4 draw calls (wood, top, paint, brass).
+- Looked at the defaults, every preset, the staff side, the side view and the bell close up: all read right.
+- "reception-desk: ok · 4 draw calls · 3772 triangles · 0.00 % changed", baked 0.09 %, glb 0.10 %, contacts 0 of 25 loose, heaviest 4732, 236.9 kg, Tests 26 passed. Blob ee501bf, baseline 084e268; .claude/proto/reception-desk.ts, .png, .registry.diff (task text pasted by hand; on a blob mismatch compare with the proto first). Registry after barCounter.
+
+Next:
+- Review: #1107 reception-desk (ee501bf, 084e268). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099) and service-bell (#1105).
+- Depth 77 rest, one prototype per cycle: luggage-trolley model (castors, brass tubes; props limit 4 draw calls), bellhop sprite (usher pattern; reads as a person, colour budget), bed icon (id `bed-icon`; needs an area; sweep slices).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 604: #1105 service-bell accepted; room-key sprite cut as #1106)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
