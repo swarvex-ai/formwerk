@@ -29,6 +29,7 @@ import { cobblersBench as cobblersBenchAsset } from "./assets/furniture/cobblers
 import { stairs as stairsAsset } from "./assets/architecture/stairs";
 import { fence as fenceAsset } from "./assets/architecture/fence";
 import { hitchingPost as hitchingPostAsset } from "./assets/architecture/hitching-post";
+import { bikeRack as bikeRackAsset } from "./assets/architecture/bike-rack";
 import { column as columnAsset } from "./assets/architecture/column";
 import { battlement as battlementAsset } from "./assets/architecture/battlement";
 import { bridge as bridgeAsset } from "./assets/architecture/bridge";
@@ -252,6 +253,7 @@ export const cobblersBench = bauer(cobblersBenchAsset);
 export const stairs = bauer(stairsAsset);
 export const fence = bauer(fenceAsset);
 export const hitchingPost = bauer(hitchingPostAsset);
+export const bikeRack = bauer(bikeRackAsset);
 export const column = bauer(columnAsset);
 export const battlement = bauer(battlementAsset);
 export const bridge = bauer(bridgeAsset);
