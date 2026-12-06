@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 582: #1083 bone accepted; dog-kennel model cut as #1084)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1456 (#1083 bone). The file blob is d1ef7a3 and the baseline blob a354818, both identical to the prototype; the four registry lines sit directly after croissant; the patch applies on main. I reran it locally: "bone: sheet ok · same pixels as the reference", Tests 26 passed. Its model could not read images and said so. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 73: I prototyped the dog-kennel model (in src, then reverted) and cut it as #1084 (level A, role art, code verbatim). Side walls are boards with 4 mm gaps over a dark inner box, so the gaps and the doorway read as openings; the gable walls are extruded shapes with the doorway hole (arch, square or round) and a light frame; corner boards, a ridge board, optional skids. The roof is shingles (staggered tabs), lapped boards or felt with four battens. Presets classic, garden, big-dog, puppy.
+- Renders of all presets, the back, extremes (0.5 m wide at 15°, 1.4 m at 50°, a tall narrow one with a round doorway) and close-ups of eave and ridge looked right. Weak spot I accepted: the gable walls are smooth (wood grain only), not separate boards like the sides.
+- "dog-kennel: ok · 4 draw calls · 2660 triangles · 0.00 % changed", baked 0.05 %, glb 0.16 %, Tests 26 passed; budget 2660 of 8000, heaviest 6908; contacts 0 of 26. Blob 90da092, baseline 78aa55b; .claude/proto/dog-kennel.ts, .png, .sheet.png, .registry.diff, .task.md (its code block hashes to 90da092). I pasted it into create_task by hand, so on a blob mismatch compare with the proto first. Registry after beehive.
+
+Next:
+- Review: #1084 dog-kennel (90da092, 78aa55b). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076) and meow (#1082) in the preview.
+- Depth 73 rest, one prototype per cycle: bird-cage model (rig door; wire bars as few merged cylinders, check the budget), cat-tree (ruling of cycle 580), paw icon (icon memories: sweep, needs an area, dot fill only).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 581: #1082 meow merged; bone item sprite cut as #1083)
 
 I was woken for 0 free tasks and 0 active agents. There were no messages and no work requests.
