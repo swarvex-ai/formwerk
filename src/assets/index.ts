@@ -81,6 +81,7 @@ import { jar } from "./props/jar";
 import { cheese } from "./props/cheese";
 import { bucket } from "./props/bucket";
 import { washboard } from "./props/washboard";
+import { clothesline } from "./props/clothesline";
 import { beehive } from "./props/beehive";
 import { dogKennel } from "./props/dog-kennel";
 import { birdCage } from "./props/bird-cage";
@@ -257,6 +258,7 @@ export const ASSETS: AnyAsset[] = [
   cheese,
   bucket,
   washboard,
+  clothesline,
   beehive,
   dogKennel,
   birdCage,
