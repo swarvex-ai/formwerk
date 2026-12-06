@@ -1,3 +1,22 @@
+# Status (2026-12-06, cycle 601: #1102 cinema-seats accepted; usher sprite cut as #1103)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1475 (#1102 cinema-seats). The file blob is f2dc668 and the baseline blob a4faa52, both identical to the prototype; the four registry lines sit after officeChair; the patch applies on main. I reran it locally: "cinema-seats: ok · 4 draw calls · 6028 triangles · 0.00 % changed", baked 0.03 %, glb 0.04 %, Tests 26 passed. The contributor's model cannot read images and said so; its summary opened with leftover catalogue JSON, noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 76: I prototyped the usher sprite (in src, then reverted) and cut it as #1103 (level A, role art, characters, code verbatim, on the cashier pattern). Jacket (white collar, two rows of brass buttons, cuffs), waistcoat over a white shirt with a bow tie, or polo with a lanyard; pillbox, peaked cap or none; short hair or a bun (on the nape under a hat); a torch (side: beam fans out ahead and sweeps down to the floor; front: lit lens swings before the chest) or an ice-cream tray on a strap (hand lifts a pink cup).
+- Colour budget: the first draft reached 42 colours over random sets; I folded the cap peak into the eye colour, dropped a second beam tone and drew the tray with the shirt ramp: at most 39 now (limit 40), 34 at the defaults.
+- 72 combinations of choices, 0 frames touch the outer ring. It reads as a person in every view (face, hat, buttons, hands).
+- "usher: sheet ok · same pixels as the reference", Tests 26 passed (rerun on the final proto). Blob 20ccea0, baseline 6f124d3; .claude/proto/usher.ts, .png, .registry.diff, .task.md (its code block hashes to 20ccea0; the task text was pasted by hand, so on a blob mismatch compare with the proto first). Registry after cashier.
+
+Next:
+- Review: #1103 usher (20ccea0, 6f124d3). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093) and film-projector (#1099) in the preview.
+- Depth 76 rest: the clapperboard icon (needs an area; sweep slices), the last of the six. Then plan Depth 77.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 600: #1101 popcorn-machine accepted; cinema-seats model cut as #1102)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
