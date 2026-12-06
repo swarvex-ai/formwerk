@@ -1,3 +1,23 @@
+# Status (2026-12-06, cycle 596: #1097 coat-hanger accepted; laundry icon cut as #1098)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1470 (#1097 coat-hanger). The file blob is b7ec345 and the baseline blob fece304, both identical to the prototype; the four registry lines sit after bone; the patch applies on main. I reran it locally: "coat-hanger: sheet ok · same pixels as the reference", Tests 26 passed. The contributor's model cannot read images and said so; its summary opened with build output, noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews; it still applies on main.
+
+Depth 75: I prototyped the laundry icon (in src, then reverted) and cut it as #1098 (level A, role art, objects, code verbatim). The last Depth 75 piece. A washer from the front: rounded body, a controls row under the top edge (dial + display bar, three buttons, a strip, or none), a door ring below with a filled glass disc.
+- The first draft put a strip line and knobs inside it: at stroke 2 the door shrank to r 3.3 and the glass vanished at the defaults ("glass changes the drawing" failed). The controls now sit in one row without a separate line; "strip" is its own option.
+- `detail(shape, true)` is fill only (no pen ink), like `dot`; I had sized the knobs as if stroked. Memory icon-dot-fill-only extended.
+- Round corners 4 pinched the controls against the corner arc (364 of 2016 failed); an inset that follows the arc (`innen`) fixed it.
+- Sweep: all nine corner slices, 2016 each, 0 fail (18144, the full grid). "laundry: sheet ok", "svg ok · 0.00 %", Tests 26 passed (rerun on the final proto). Badge not swept (contract gap, memory icon-badge-probe). Blob d395abc, baseline 82179b9; .claude/proto/laundry-icon.ts, .png, .registry.diff, .task.md. Registry after shirt (clear of the queued megaphone lines after kite).
+
+Next:
+- Review: #1098 laundry (d395abc, 82179b9). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088) and spin-cycle (#1093) in the preview.
+- Depth 75 is fully cut. Plan Depth 76 next cycle (theme, six ids grepped across kinds, one prototype per cycle), and estimate it with estimate_milestone.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 595: #1096 clothesline accepted; coat-hanger sprite cut as #1097)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
