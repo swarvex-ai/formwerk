@@ -122,6 +122,7 @@ import { fizz } from "./effects/fizz";
 import { blowOut } from "./effects/blow-out";
 import { waves } from "./ambience/waves";
 import { shipBell } from "./effects/ship-bell";
+import { bikeBell } from "./effects/bike-bell";
 import { horn } from "./effects/horn";
 import { foghorn } from "./effects/foghorn";
 import { siren } from "./effects/siren";
@@ -269,6 +270,7 @@ export const SOUNDS: AnySound[] = [
   blowOut,
   waves,
   shipBell,
+  bikeBell,
   horn,
   foghorn,
   siren,
