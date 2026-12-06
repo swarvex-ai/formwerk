@@ -1,3 +1,21 @@
+# Status (2026-12-06, cycle 588: #1089 bike-rack accepted; helmet item sprite cut as #1090)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1462 (#1089 bike-rack). The file blob is cd5cded and the baseline blob 45d8388, both identical to the prototype; the registry diff hashes (0b7c2b3..161b3bf, 0a32dbe..16db123) are the same as .claude/proto/bike-rack.registry.diff (after hitchingPost); the patch applies on main. I reran it locally: "bike-rack: ok · 1 draw calls · 1360 triangles · 0.00 % changed", Tests 26 passed. The contributor said plainly that its model cannot read images. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 74: I prototyped the helmet item sprite (in src, then reverted) and cut it as #1090 (level A, role art, code verbatim). Five geometric drafts read as a slime, bell, UFO or speech bubble; the final draft uses hand-drawn template rows (round 12 wide, road 14 wide) with one stretch column for `length`, vents 1–4 as digits, visor and V strap with buckle as optional letters (memory sprite-template-rows).
+- Looked at the defaults, every preset and the extremes at 14× and at 3× real size; ring16: 120 combos, 0 bad; colmax 13.
+- "helmet: sheet ok · same pixels as the reference", Tests 26 passed. Blob b0f7f97, baseline 5f03d9f; .claude/proto/helmet.ts, .png, .grid.png, .registry.diff, .task.md (its code block hashes to b0f7f97). Pasted into create_task by hand; on a blob mismatch compare with the proto first. Registry after bone.
+
+Next:
+- Review: #1090 helmet (b0f7f97, 5f03d9f). Wait for peer reviews on 1417 megaphone. A person needs to listen to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082) and bike-bell (#1088) in the preview.
+- Depth 74 rest, one prototype per cycle: bicycle model (vehicles; reuse the unicycle wheel and the bike-rack tube helper, rig steer and wheels, check the vehicles limit 8), cyclist sprite (hiker pattern; it can wear the helmet shape from #1090), bicycle-icon (icon memories: sweep, needs an area, clearance budget for two wheels).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 587: #1088 bike-bell accepted; bike-rack model cut as #1089)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
