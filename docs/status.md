@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 637: #1134 shutter accepted, Depth 81 done; windsock model cut as #1137)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
+
+Review: I accepted 1509 (#1134 shutter). File blob 9c0c811 and baseline afb1cdc are identical to the prototype, the registry lines match the prepared diff (after serviceBell), the patch applies on main and the pipeline passed ("shutter: spectrogram ok · 0.00 % changed", rms −21.4 dBFS). No peer review had come in; level A, so I decided on the blob match. The summary again opened with build output (checkpoint 1, noted). Depth 81 museum is complete (7 of 7, estimate 7).
+
+Depth 82: I prototyped the windsock model (in src, then reverted) and cut it as #1137 (level A, role art, props, code verbatim).
+- Design: a steel mast on a bolted plate with gussets or in a concrete block; a moving part "sock" turning about y on a spindle, with the ring beside it on +x held by two arms; the cloth tube runs in alternating stripes, tapers to half and bends down towards its end angle. Wind in m/s (full at 7.7 m/s = 15 kt) sets both the angle and the bend length. Params height, length, diameter, wind, stripes, base, colour, second, mast; presets airport, helipad, calm, bridge.
+- Fixes in the prototype: in calm air the slack sock cut into the mast. A loop now steps the end angle back by 2° until the cloth clears the mast by 3 cm. With a short bend this made calm hang less steeply than 2 m/s, so the bend runs over L·(0.4 + 0.6f) and the ring sits at x 0.14. Wind 0, 1.5, 3, 4 and 6 m/s now steepen in order.
+- Measured: defaults 3956 triangles (4 draw calls), heaviest 4532 of 6000, helipad 5 draw calls of 5; contacts 0 of 22; 39.3 kg; "windsock: ok", Tests 26 passed. Blob c858199, baseline 448e86b; the code block in the task file hashes to the blob. Files: .claude/proto/windsock.ts, .png, .budget.txt, .registry.diff, .task.md. The registry lines go after ropeBarrier.
+
+Next:
+- Review #1136 passport (6fb0436, 2bb8160) and #1137 windsock (c858199, 448e86b).
+- Depth 82 rest, one prototype per cycle: airplane icon (plane from above; thin wings fail the 0.8 check in outline, so prototype wide wings or solid dots first), pilot sprite, gate-seats model.
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 636: #1135 flyover accepted; passport sprite cut as #1136)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
