@@ -136,6 +136,7 @@ import { netRack } from "./props/net-rack";
 import { sawhorse } from "./props/sawhorse";
 import { rockingHorse } from "./props/rocking-horse";
 import { podium } from "./props/podium";
+import { ropeBarrier } from "./props/rope-barrier";
 import { campfire } from "./props/campfire";
 import { anvil } from "./props/anvil";
 import { spinningWheel } from "./props/spinning-wheel";
@@ -324,6 +325,7 @@ export const ASSETS: AnyAsset[] = [
   sawhorse,
   rockingHorse,
   podium,
+  ropeBarrier,
   campfire,
   anvil,
   spinningWheel,
