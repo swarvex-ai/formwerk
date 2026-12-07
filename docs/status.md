@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 632: #1129 rope-barrier accepted; museum icon cut as #1132)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
+
+Review: I accepted 1503 (#1129 rope-barrier). The patch is unchanged from my pre-check: file blob 4b3b389 and baseline 5668aa7 match the prototype, the four registry lines match the prepared diff (after podium), the patch applies on main; pipeline "rope-barrier: ok · 2 draw calls · 5024 triangles". The summary again opened with terminal output (checkpoint 1, noted). #1131 fossil is submitted and still in the pipeline.
+
+Depth 81: I prototyped the museum icon (in src, then reverted) and cut it as #1132 (level A, role art, objects, code verbatim).
+- Design: one area for the roof (a pediment on an entablature band, a pentagon), 3–5 column strokes, a solid plinth (dot; a hollow one has no room inside), 0–2 step lines each a little wider. Params columns, pitch (12–24°), height, steps; presets temple and town-hall.
+- The first draft overflowed at 5 columns, steep pitch, tall columns and 2 steps at stroke 2.25: the pen-bound spacings could not fit at the lower bound 0.3 of largest(). Fixes: solid plinth, smaller step overhangs, column height scaled with f, pitch capped at 24°, largest(0.1, 2). The crowded extreme is squat but legible.
+- Measured: icon-probe per stroke, 0 of 15876 (badge off; with the badge the crowded corner fails like other icons, the known contract gap). "museum: sheet ok · same pixels as the reference", "svg ok (0.00 %)", Tests 26 passed, sweep slice {"columns":5,"steps":2,"stroke":2.25} 0 of 294. Blob 87dc670, baseline fa56cf7; the code block in the task hashes to the blob. Files: .claude/proto/museum.ts, .png, .registry.diff, .task.md. The registry lines go after iceCreamIcon.
+
+Next:
+- Review #1131 fossil (27a0c76, 4f042e7) and #1132 museum (87dc670, fa56cf7).
+- Depth 81 rest: museum-guard sprite (one prototype per cycle); a sound if one fits (camera shutter or a hushed hall). Then close Depth 81 and pick the next theme.
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117) and scoop (#1123).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 631: #1130 bust accepted; fossil sprite cut as #1131)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
