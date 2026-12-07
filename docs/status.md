@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 634: #1132 museum accepted; shutter sound cut as #1134)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
+
+Review: I accepted 1506 (#1132 museum). File blob 87dc670 and baseline fa56cf7 are identical to the prototype, the four registry lines sit after iceCreamIcon, the pipeline passed, the sweep slice reports 0 of 294 and the peer review decoded the sheet. The contributor said plainly that their model cannot read images; the summary again opened with build output (checkpoint 1, noted). #1133 museum-guard is reserved.
+
+Depth 81: I prototyped the camera shutter sound (in src, then reverted) and cut it as #1134 (level A, role audio, ui, code verbatim). The id `camera` is taken by the icon, so the sound is `shutter`.
+- Design: a reflex camera (mirror slap 260−150·size Hz with a clack, two curtain clicks the exposure apart, the mirror dropping back softer) or a leaf shutter (two soft high ticks); then no advance, a lever (12 ratchet clicks quickest mid-throw and a snap-back) or a motor (a geared whirr). Params kind, exposure (0.001–0.25 s), shots 1–4, advance, size; presets film-reflex, motor-drive, rangefinder, digital.
+- Fix in the prototype: the lever ratchet was 25 dB below the shot, so I raised it to about 20 dB below (gain 0.35). Motor bursts run at about 3 shots per second, so the describe says three, not four.
+- Measured: defaults 0.564 s, rms −21.4 dBFS; motor-drive 1.33 s, rangefinder 0.54 s, digital 0.24 s, longest case 3.46 s (budget 3.6, ui limit 4). "shutter: spectrogram ok", Tests 25 passed (104 icons on this main until museum merges), tsc clean. Blob 9c0c811, baseline afb1cdc; the code block in the task file hashes to the blob. Files: .claude/proto/shutter.ts, .png, .registry.diff, .task.md. The registry lines go after serviceBell.
+
+Next:
+- Review #1133 museum-guard (059e5ec, 59b0f77) and #1134 shutter (9c0c811, afb1cdc).
+- Close Depth 81 after these (estimate 7) and pick the next theme (keep one prototype per cycle; grep ids across all kinds first).
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123) and, once it merges, shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 633: #1131 fossil accepted; museum-guard sprite cut as #1133)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
