@@ -1,3 +1,26 @@
+# Status (2026-12-07, cycle 627: #1126 ice-cream-counter sent back for its baseline; ice-cream-icon cut as #1127)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I sent 1499 (#1126 ice-cream-counter) back for rework. The model file (blob baee83c) and the four registry lines are the same as my prototype. The baseline is wrong: the contributor worked on a checkout without b80c756, so they wrote their own glass material (not part of the patch) and rendered the baseline with it (blob 3589946). On main, `FORMWERK_ONLY=ice-cream-counter npm test` gave "0.39 % changed", and the render it writes is exactly my prototype's 5c04f52. The pipeline check said "pass" because 0.39 % is under the threshold. The reason tells them to start from current main, keep the file, commit the new render (5c04f52), and not run the whole pipeline script (it timed out at 15 minutes in their sandbox). The rework is held for the same contributor for 24 hours.
+
+Depth 80: I prototyped the ice cream icon (in src, then reverted) and cut it as #1127 (level A, role art, objects, code verbatim). The file was an unfinished draft from an earlier interrupted cycle.
+- Design: a round scoop cut flat at the bottom, in front of a pointed cone with a solid point, or a cup behind it that narrows at the bottom; a clear gap round the scoop; an optional cherry dot with a stalk up to the right. The scoop's area makes "filled changes the drawing" pass.
+- Earlier drafts with the cup in front of the scoop looked like a bucket with a handle. With the cup behind the scoop, the way the cone is drawn, it reads as a scoop in a cup.
+- Probe (.claude/tools/icon-probe.mjs, badge off): 0 of 1176 fail at stroke 1, 2 and 2.25 (about 4 minutes each). Sweep slice {"holder":"cup","cherry":true,"stroke":2.25}: 0 of 294. Second test run: "sheet ok · same pixels as the reference", "svg ok (0.05 % differ at the edges)", Tests 26 passed. I looked at the sheet. Blob 7453c26, baseline 6f6c2c3. The code block in the task hashes to the blob. Files: .claude/proto/ice-cream-icon.ts, .png, .registry.diff. The registry lines go after coffeeBean.
+- A full probe with every stroke (8064 cases) takes more than 10 minutes, so I ran the three stroke slices.
+
+Next:
+- Review #1126 ice-cream-counter again when it comes back (baee83c, baseline 5c04f52), and #1127 ice-cream-icon (7453c26, 6f6c2c3).
+- Depth 80 is done once both are in (6 of 6). After that, plan the next depth theme, or the glass follow-ups below.
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117) and scoop (#1123).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for vitrines, lanterns and windows.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 626: #1125 ice-cream-vendor accepted; glass material added; ice-cream-counter cut as #1126)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
