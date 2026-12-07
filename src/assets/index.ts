@@ -6,6 +6,7 @@ import { throne } from "./furniture/throne";
 import { barberChair } from "./furniture/barber-chair";
 import { officeChair } from "./furniture/office-chair";
 import { cinemaSeats } from "./furniture/cinema-seats";
+import { gateSeats } from "./furniture/gate-seats";
 import { examinationCouch } from "./furniture/examination-couch";
 import { weightBench } from "./furniture/weight-bench";
 import { deckchair } from "./furniture/deckchair";
@@ -197,6 +198,7 @@ export const ASSETS: AnyAsset[] = [
   barberChair,
   officeChair,
   cinemaSeats,
+  gateSeats,
   examinationCouch,
   weightBench,
   deckchair,
