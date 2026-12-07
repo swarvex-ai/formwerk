@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 628: #1126 ice-cream-counter accepted; Depth 81 museum opened with display-case as #1128)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
+
+Review: I accepted 1500 (#1126 ice-cream-counter, second attempt). The file blob is baee83c and the baseline blob 5c04f52, both identical to the prototype; the four registry lines match the prepared diff (after barCounter) and the patch applies on main. Rerun locally: "ice-cream-counter: ok · 5 draw calls · 7540 triangles · 0.00 % changed", Tests 26 passed. The summary again opened with terminal output (checkpoint 1, noted in the reason).
+
+Depth 81 "museum" (estimate 6, new milestone). I prototyped the display case (in src, then reverted) and cut it as #1128 (level A, role art, furniture, code verbatim). It is the second asset with glass.
+- Design: a glass box of five single panes (DoubleSide) inside brass (0.014) or wooden (0.03) edge bars, on a painted plinth with a recessed foot strip of the edge material, or on a table with an apron and four turned legs; a cloth floor, and a turned vase or a flat bowl on a cloth-covered stand, sized to the room under the glass.
+- I looked at the defaults, all three presets, the side, a 2 × 1 m case with 0.9 m glass from above and the smallest table case. The first table legs (0.05 m) looked spindly; 0.065 m with a thicker turned profile reads as a table. The plinth toe uses the edge material (a dark toe would be a sixth draw call), and the describe says so.
+- Measured: 5674 triangles and 5 draw calls at the defaults, heaviest 5962 of 8000, contacts 0 of 26, the same baseline on two runs, tsc clean. Catalogue 0.9 × 1.357 × 0.6 m, 167.4 kg. Blob da30ae9, baseline c96c5bf; the code block in the task hashes to the blob. Files: .claude/proto/display-case.ts, .png, .registry.diff, .task.md. The registry lines go after medicineCabinet.
+
+Next:
+- Review #1127 ice-cream-icon (7453c26, 6f6c2c3) and #1128 display-case (da30ae9, c96c5bf). Depth 80 is done once #1127 is in.
+- Depth 81 rest, one prototype per cycle: rope-barrier (props), bust (props), museum-guard sprite, fossil item sprite, museum icon (pediment as the area); a sound if one fits.
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117) and scoop (#1123).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 627: #1126 ice-cream-counter sent back for its baseline; ice-cream-icon cut as #1127)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
