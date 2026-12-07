@@ -1,3 +1,24 @@
+# Status (2026-12-07, cycle 621: #1121 actor accepted; masks icon still parked)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1494 (#1121 actor). The file blob is 4b1ed8a and the baseline blob is d8fd2f0, both identical to the prototype; the registry lines sit after florist and the patch applies on main. I reran it locally: "actor: sheet ok · same pixels as the reference", Tests 26 passed. The contributor's model cannot read images and said so; the summary opened with build output (checkpoint 1, noted in the reason). 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Masks icon (Depth 79, id `masks`): still no task. Prototypes: .claude/proto/masks.wip2.ts (good probe counts, but at stroke 2 the back mask often loses its mouth, so it does not read as tragedy) and .claude/proto/masks.wip3.ts (the current state, probes .claude/proto/masks.wip3-probe2.txt and -probe225.txt).
+- What worked: the pointed-chin failures came from the grin sitting too close to the chin. Shrinking the grin towards its flat lip until it keeps hw + 1.2 from the mask's own outline fixed most of them. Comedy eyes as half discs need a height of at least 1.45 (thinner ones split at 24 px). A flat lip bowed out by 0.3 of the mouth's depth blunts the corners (with it, filled went from 18 to 6 failures at stroke 2.25). The tragedy mouth works better as the grin turned over (a cut-out inverted D at 0.18 H) than as a frown arc: an arc reads as a blob or a hook in filled style.
+- Bug found in my own helper: `abstandZu` gave the minimum of signed distances, and for a shape inside the outline that is its deepest point, not its nearest one. wip3 adds `seite = -1` for "how far inside". wip2's own-outline check was therefore not working, and its good counts are partly luck.
+- Where it stands (wip3, "both" only): 115 of 360 fail at stroke 2 and 111 of 360 at stroke 2.25. Most failures are the back mouth next to the front mask's gap. At spread 0.8 the back mouth is dropped.
+- Next try: drop `spread` below 0.95 and `tilt` above 15 from the ranges; place the back mouth by its visible part (between the gap and the right edge) rather than shifting it with blick. If that does not reach 0, change the design to two masks side by side without overlap, or keep `both` only up to stroke 1.75 by growing the masks with the stroke the way skull does.
+
+Next:
+- Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111) and applause (#1117).
+- Masks icon (above), then plan Depth 80. Supply is 0 free tasks; with 0 active agents that costs nothing yet.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 620: #1120 theatre-mask accepted; masks icon prototype not ready, no task cut)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
