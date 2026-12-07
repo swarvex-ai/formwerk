@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 636: #1135 flyover accepted; passport sprite cut as #1136)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
+
+Review: I accepted 1508 (#1135 flyover). File blob 2fe9585 and baseline eb4ec05 are identical to the prototype, the registry lines match the prepared diff (index 9cd088b, lib dd15146, after applause), the patch applies on main and the pipeline passed ("flyover: spectrogram ok · 0.00 % changed", 8 s, rms −17.8 dBFS). No peer review had come in; level A, so I decided on the blob match. The summary again opened with terminal output (checkpoint 1, noted). #1134 shutter is still in progress.
+
+Depth 82: I prototyped the passport item sprite (in src, then reverted) and cut it as #1136 (level A, role art, items, code verbatim).
+- Design: closed, a cover lit along the top with a darker spine column and a pale page-block column on the right, a gold country line, an emblem from masks (crest, globe, eight-pointed star; 5 rows from a 12-pixel cover, else 3) and a shorter line under it when there is room; optional boarding pass sticking out 2 px at the top (cover 2 px lower). Open, crosswise (height − 3): cream pages, darker fold, cover rim; photo, data dashes and one or two MRZ rows on the left, a ring stamp on the right. Params view, width 9–12, height 11–14, emblem, ticket, cover, gold, stamp; presets navy, green, stamped, boarding.
+- Fixes in the prototype: a chip sign under the lower line merged with it into a "π" (no room below 15 rows), so I replaced it by the boarding pass and took the chip out of the description; the first star read as a little figure (now an 8-point star); on short open pages the MRZ row touched the photo's shoulders (now the bottom row when the page is under 9 rows, the second row only from 11).
+- Measured: ring16 over all 192 combinations 0 bad; at most 12 colours over 300 random sets; "passport: sheet ok · same pixels as the reference", Tests 26 passed, tsc clean. Blob 6fb0436, baseline 2bb8160; the code block in the task file hashes to the blob. Files: .claude/proto/passport.ts, .png, .registry.diff, .task.md. The registry lines go after fossil.
+
+Next:
+- Review #1134 shutter (9c0c811, afb1cdc) and #1136 passport (6fb0436, 2bb8160); close Depth 81 (estimate 7) once shutter merges.
+- Depth 82 rest, one prototype per cycle: airplane icon (plane from above; thin wings fail the 0.8 check in outline, so prototype wide wings or solid dots first), pilot sprite, gate-seats model, windsock model.
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and, once it merges, shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 635: #1133 museum-guard accepted; Depth 82 airport opened, flyover sound cut as #1135)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
