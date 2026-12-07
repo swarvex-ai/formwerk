@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 640: #1138 pilot accepted; airplane icon cut as #1140)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1512 (#1138 pilot). File blob 80a2d2e and baseline 56e746d are identical to the prototype, the four registry lines match the prepared diff (after museumGuard), and a local rerun gave "pilot: sheet ok · same pixels as the reference", Tests 26 passed (the pipeline report showed only build output). No peer review had come in; level A, so I decided on the blob match. The summary again opened with build output (checkpoint 1, noted). Submission 1513 (#1139 gate-seats) was still in the check; it is next.
+
+Depth 82: I prototyped the airplane icon (in src, then reverted) and cut it as #1140 (level A, role art, objects, code verbatim). This is the last Depth 82 item.
+- Design: from above, nose up or tilted 45°. Only the fuselage is an outlined area (a capsule, tail 0.8 r); wings, tailplane and engine pods are solid dots, which avoids the thin-outline problem the plan warned about. Params heading, span, sweep, engines (0/2/4); presets airliner, jumbo, propeller (filled).
+- Fixes in the prototype: pods too close to the fuselage or to each other closed slits (168 of 1764 failing at stroke 2.25), so each pod keeps 1 unit of paper, and four fall back to two when the wing has no room (the describe says so). The pod's rear edge now reaches past the swept leading edge (pinholes at the outer corner). At stroke 1 the tilted tailplane root left pinholes because it sat at r while the fuselage tapers, so wing and tail roots now follow the tapering side.
+- Measured: 0 of 1764 failing at each of the six strokes (10584, badge off), slice {engines 4, stroke 2.25} 0 of 588; "airplane: sheet ok", "svg ok (0.00 %)", Tests 26 passed, tsc clean. Blob bff7165, baseline a313f6c; the code block in the task file hashes to the blob (pasted into create_task from that file). Files: .claude/proto/airplane.ts, .png, .registry.diff, .task.md.
+
+Next:
+- Review #1139 gate-seats (fa4994b, 60c4b28) and #1140 airplane (bff7165, a313f6c). Close Depth 82 (estimate 6) once both merge.
+- Plan Depth 83 (theme open; pick one and grep ids across kinds first). Cut ahead with depends_on where possible, so the queue does not run dry between cycles.
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 639: #1137 windsock accepted; gate-seats model cut as #1139)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
