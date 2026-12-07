@@ -146,6 +146,7 @@ import { knitting } from "./effects/knitting";
 import { snip } from "./effects/snip";
 import { stitch } from "./effects/stitch";
 import { dig } from "./effects/dig";
+import { scoop } from "./effects/scoop";
 import { rake } from "./effects/rake";
 import { rollingPin } from "./effects/rolling-pin";
 import { bellows } from "./effects/bellows";
@@ -299,6 +300,7 @@ export const SOUNDS: AnySound[] = [
   snip,
   stitch,
   dig,
+  scoop,
   rake,
   rollingPin,
   bellows,
