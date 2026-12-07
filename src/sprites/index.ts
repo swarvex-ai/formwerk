@@ -46,6 +46,7 @@ import { doctor } from "./characters/doctor";
 import { clerk } from "./characters/clerk";
 import { cashier } from "./characters/cashier";
 import { usher } from "./characters/usher";
+import { bellhop } from "./characters/bellhop";
 import { hiker } from "./characters/hiker";
 import { barista } from "./characters/barista";
 import { beekeeper } from "./characters/beekeeper";
@@ -184,6 +185,7 @@ export const SPRITES: AnySprite[] = [
   clerk,
   cashier,
   usher,
+  bellhop,
   hiker,
   barista,
   beekeeper,
