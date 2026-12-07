@@ -90,6 +90,7 @@ import { paperclip } from "./objects/paperclip";
 import { extinguisher } from "./objects/extinguisher";
 import { fishhook } from "./objects/fishhook";
 import { sprout } from "./objects/sprout";
+import { flower } from "./objects/flower";
 import { music } from "./objects/music";
 import { palette } from "./objects/palette";
 import { honeycomb } from "./objects/honeycomb";
@@ -193,6 +194,7 @@ export const ICONS: AnyIcon[] = [
   extinguisher,
   fishhook,
   sprout,
+  flower,
   music,
   palette,
   honeycomb,
