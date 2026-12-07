@@ -1,3 +1,29 @@
+# Status (2026-12-07, cycle 626: #1125 ice-cream-vendor accepted; glass material added; ice-cream-counter cut as #1126)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1498 (#1125 ice-cream-vendor). The file blob is 2264249 and the baseline blob 9eb83af, both identical to the prototype. The registry diff is the same as the prepared one (after barista), and the patch applies on main. Rerun locally: "ice-cream-vendor: sheet ok · same pixels as the reference", Tests 26 passed. The summary again opened with build output (checkpoint 1, noted in the reason).
+
+Ruling: glass material added as my own contract work, and furniture and props may now use 5 draw calls instead of 4 — glass is its own transparent draw call, and a vitrine with 4 would have no room for its contents — cost if wrong: future furniture and props may be one draw call heavier; it is easy to set back in tests/core/assets.test.ts (commit b80c756).
+- `glass` in src/materials: roughness 0.05, metalness 0, density 2500, transparent with opacity 0.25 and no depth write, no pattern. exportMaterial now keeps transparent, opacity and depthWrite, so a glb gets alphaMode BLEND.
+- AGENTS.md: build each pane as one surface (grid, ShapeGeometry) and set side = DoubleSide; a closed box looks twice as tinted. Gallery filter label "Glas / Glass".
+- tsc is clean and test:core passes (1651 passed). The scene test compares glb only for patterned materials, so the glass glb export is not covered by a test yet.
+
+Depth 80: I prototyped the ice cream display counter (in src, then reverted) and cut it as #1126 (level A, role art, furniture, code verbatim).
+- Design: a painted cabinet on a steel plinth, two rows of 3–8 tubs with heaps in two flavours in a chequerboard, a curved or slanted glass front, glass ends, a glass shelf with a steel rail and two posts at the server's side.
+- I looked at the defaults, the front, the back, the side of both glass shapes, both presets, the smallest counter with 8 tubs and the baked render. The ice cream shows clearly through the glass. Measured: 7540 triangles and 5 draw calls at the defaults, heaviest case 8940 (budget 12000), contacts 0 of 20 cases loose, the baseline the same on two runs. Catalogue size 1.624 × 1.257 × 0.92 m, mass 286 kg (static). Blob baee83c, baseline 5c04f52. Files: .claude/proto/ice-cream-counter.ts, .png, .registry.diff, .task.md. The registry lines go after barCounter.
+
+Next:
+- Review #1126 ice-cream-counter (baee83c, 5c04f52).
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117) and scoop (#1123).
+- Depth 80 rest: the ice cream icon (id `ice-cream-icon`; needs an area). That is the last of 6.
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for vitrines, lanterns and windows (the lantern and window could gain real panes).
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 625: #1124 ice-cream-cart accepted; ice-cream-vendor sprite cut as #1125)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
