@@ -62,6 +62,7 @@ import { stove } from "./furniture/stove";
 import { sewingTable } from "./furniture/sewing-table";
 import { bathtub } from "./furniture/bathtub";
 import { door } from "./architecture/door";
+import { stageCurtain } from "./architecture/stage-curtain";
 import { windowAsset } from "./architecture/window";
 import { bush } from "./nature/bush";
 import { flowers } from "./nature/flowers";
@@ -240,6 +241,7 @@ export const ASSETS: AnyAsset[] = [
   kiln,
   mineEntrance,
   door,
+  stageCurtain,
   windowAsset,
   tree,
   rock,
