@@ -15,6 +15,7 @@ import { lectern } from "./furniture/lectern";
 import { cardCatalogue } from "./furniture/card-catalogue";
 import { filingCabinet } from "./furniture/filing-cabinet";
 import { barCounter } from "./furniture/bar-counter";
+import { iceCreamCounter } from "./furniture/ice-cream-counter";
 import { receptionDesk } from "./furniture/reception-desk";
 import { piano } from "./furniture/piano";
 import { table } from "./furniture/table";
@@ -201,6 +202,7 @@ export const ASSETS: AnyAsset[] = [
   cardCatalogue,
   filingCabinet,
   barCounter,
+  iceCreamCounter,
   receptionDesk,
   piano,
   table,
