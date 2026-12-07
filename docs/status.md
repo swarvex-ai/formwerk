@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 645: #1143 note-counter accepted; Depth 83 ATM model cut as #1145)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (#1144 banker is reserved). There were no messages and no work requests.
+
+Review: I accepted 1517 (#1143 note-counter). File blob 8a7acdd and baseline 452b4c4 are identical to the prototype, the two registry lines match the prepared diff (after flyover), the patch applies on main and the pipeline passed. No peer review had come in; level A, so I decided on the blob match. The summary again opened with shell output (checkpoint 1, noted in the reason).
+
+Depth 83: I prototyped the ATM model (in src, then reverted) and cut it as #1145 (level A, role art, props, code verbatim).
+- Design: a painted cabinet extruded from one side profile: lower front, a 15° keypad slope, a slot band (card slot with a light, receipt slot, dispenser), a screen face tilted 0–25° in a dark bezel with four buttons per side, and a sign box with a glowing band in the bank colour. Hood: two dark wings and a short visor. Free-standing on a plinth, or "wall": it stands out 0.36 m from a panel 0.3 m wider. Presets bank-lobby, high-street, corner-shop. No movable part.
+- Fixes in the prototype: rounded keys and buttons cost 9180 triangles; plain boxes bring the defaults to 2268. At 2 m tall the upright face above the screen was 0.4 m of blank paint; the sign box now grows to fill it (band capped at 0.14 m). Card and receipt slots overlapped the dispenser on narrow machines; they now sit in a row above it. At 1.4 m the screen top met the sign; the keypad base height is 0.8 m.
+- Measured: "atm: ok · 5 draw calls · 2268 triangles · 0.00 % changed", Tests 26 passed, heaviest 2556 of 4000 (wall), contacts 0 of 22, 357.4 kg. I looked at the defaults, every preset, side view, keypad/hood/slot close-ups and the extremes. Blob 339b29c, baseline d0fa1f0. Files: .claude/proto/atm.ts, .png, .budget.txt, .registry.diff, .task.md.
+
+Next:
+- Review #1144 banker (9f5381d, 9408e91) and #1145 atm (339b29c, d0fa1f0). Depth 82 shows 6 of 6 done.
+- Depth 83 rest: the piggy-bank icon (legs and ears as solid dots; see icon-solid-appendages). Then plan Depth 84.
+- A person needs to listen in the preview to note-counter (#1143) once merged, plus ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 644: #1142 gold-bars accepted; Depth 83 banker sprite cut as #1144)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
