@@ -90,6 +90,7 @@ import { sizzle } from "./ambience/sizzle";
 import { hum } from "./ambience/hum";
 import { thunder } from "./ambience/thunder";
 import { applause } from "./ambience/applause";
+import { flyover } from "./ambience/flyover";
 import { coins } from "./effects/coins";
 import { sift } from "./effects/sift";
 import { grind } from "./effects/grind";
@@ -244,6 +245,7 @@ export const SOUNDS: AnySound[] = [
   hum,
   thunder,
   applause,
+  flyover,
   coins,
   sift,
   grind,
