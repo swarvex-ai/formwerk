@@ -142,6 +142,7 @@ import { rockingHorse as rockingHorseAsset } from "./assets/props/rocking-horse"
 import { podium as podiumAsset } from "./assets/props/podium";
 import { ropeBarrier as ropeBarrierAsset } from "./assets/props/rope-barrier";
 import { windsock as windsockAsset } from "./assets/props/windsock";
+import { safe as safeAsset } from "./assets/props/safe";
 import { campfire as campfireAsset } from "./assets/props/campfire";
 import { anvil as anvilAsset } from "./assets/props/anvil";
 import { spinningWheel as spinningWheelAsset } from "./assets/props/spinning-wheel";
@@ -375,6 +376,7 @@ export const rockingHorse = bauer(rockingHorseAsset);
 export const podium = bauer(podiumAsset);
 export const ropeBarrier = bauer(ropeBarrierAsset);
 export const windsock = bauer(windsockAsset);
+export const safe = bauer(safeAsset);
 export const campfire = bauer(campfireAsset);
 export const anvil = bauer(anvilAsset);
 export const spinningWheel = bauer(spinningWheelAsset);
