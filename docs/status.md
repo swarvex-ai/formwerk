@@ -1,3 +1,22 @@
+# Status (2026-12-07, cycle 608: #1109 bellhop accepted; bed icon cut as #1110, Depth 77 fully cut)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1482 (#1109 bellhop). The file blob is 2c0b970 and the baseline blob fe86351, both identical to the prototype. The four registry lines sit after usher, and the patch applies on main. I reran it locally: "bellhop: sheet ok · same pixels as the reference", Tests 26 passed. The contributor's model cannot read images and said so; the summary opened with build output again, which I noted in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 77: I prototyped the bed icon (in src, then reverted) and cut it as #1110 (level A, role art, objects, code verbatim, id `bed-icon`, export `bedIcon`).
+- The design: one closed outline (headboard post on the left down to the bottom, a mattress block to the right, optional low or high footboard), a rounded pillow floating one gap above the mattress and right of the headboard, two stroke legs. Own params head (0.5–4 above the pillow), foot, pillow, legs.
+- Drafts that failed: a tall bed (head as a share of the length, thick mattress) and a low footboard by default read as a sofa; the long flat proportions and no footboard by default read as a bed. A pillow sharing edges with the mattress merged into a stepped block in the filled style, so it floats. Two pillows did not fit at stroke 2.25 with a footboard (the ring overflowed and `largest` fell to its minimum), so the choice is pillow or none.
+- icon-probe over all 12096 combinations (12 stroke × corner slices): 0 fail. Vitest slice {"head":1}: 0 of 1512, 56 s. "bed-icon: sheet ok", "svg ok (0.00 %)", Tests 26 passed. Blob 133dcb0, baseline 31c7655; .claude/proto/bed-icon.ts, .png, .registry.diff, .task.md (code block hashes to 133dcb0). Registry after clapperboard.
+
+Next:
+- Review: #1110 bed-icon (133dcb0, 31c7655). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099) and service-bell (#1105).
+- Depth 77 is fully cut (6 of 6). Plan Depth 78 (grep ids across all kinds first) and prototype its first asset.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-06, cycle 607: #1108 luggage-trolley accepted; bellhop sprite cut as #1109)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
