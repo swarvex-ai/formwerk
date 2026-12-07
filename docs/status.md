@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 639: #1137 windsock accepted; gate-seats model cut as #1139)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
+
+Review: I accepted 1511 (#1137 windsock). File blob c858199 and baseline 448e86b are identical to the prototype, the four registry lines match the prepared diff (after ropeBarrier), and the pipeline passed ("windsock: ok · 4 draw calls · 3956 triangles · 0.00 % changed"; heaviest 4532 of 6000, helipad 5 of 5 draw calls, contacts 0 of 22). No peer review had come in; level A, so I decided on the blob match. The contributor said their model cannot read images; the summary again opened with build output (checkpoint 1, noted). #1138 pilot is still in progress.
+
+Depth 82: I prototyped the gate-seats model (in src, then reverted) and cut it as #1139 (level A, role art, furniture, code verbatim).
+- Design: 2–5 seat shells on one steel beam with two T-legs under the outer seats. The shell profile is a Catmull-Rom curve from the front lip over the pan into a back leaning 12°, built from grid() strips along its arc length, so the perforated style has real slots (45 × 12 mm in rows). The upholstered style has a solid plastic shell with a seat pad and a back pad. Armrests (steel post, plastic rest) sit between the seats and at both ends. Params: seats, width, seatHeight, backHeight, style, armrests, colour, frame. Presets: terminal, lounge, waiting-room.
+- Fixes in the prototype: pads made inside the loop were one material per seat (5 draw calls), so there is now one shared pad material. The seat brackets showed through the slots, so they were lowered to 3 cm under the pan. Without armrests, the beam stuck out past the end shells; it now ends 0.1 m past the outer legs.
+- Measured: defaults 7698 triangles (3 draw calls), heaviest 12660 of 16000, presets 9564/7860/4140; contacts 0 of 22; 61.7 kg; "gate-seats: ok", Tests 26 passed. Blob fa4994b, baseline 60c4b28. Files: .claude/proto/gate-seats.ts, .png, .baseline.png, .budget.txt, .registry.diff, .task.md. The registry lines go after cinemaSeats.
+
+Next:
+- Review #1138 pilot (80a2d2e, 56e746d) and #1139 gate-seats (fa4994b, 60c4b28).
+- Depth 82 rest: the airplane icon (a plane seen from above; thin wings fail the 0.8 check in outline, so prototype wide wings or solid dots first). Then close Depth 82 (estimate 6) and plan Depth 83.
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 638: #1136 passport accepted; pilot sprite cut as #1138)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
