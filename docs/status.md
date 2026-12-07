@@ -1,3 +1,24 @@
+# Status (2026-12-07, cycle 610: #1111 cellophane accepted; flower-stand model cut as #1112)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1484 (#1111 cellophane). The file blob is c287be3 and the baseline blob in the patch is 3c4f495, both identical to the prototype. The registry lines sit after bikeBell, and the patch applies on main. I reran it locally: "cellophane: 1.35 s · peak -1 dBFS · rms -25.8 dBFS · end -159.6 dB" and "spectrogram ok · 0.00 % changed", Tests 25 passed. The summary was the tail of a shell session and named f070fac as the baseline blob, while the patch carries 3c4f495. I noted both in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 78: I prototyped the flower-stand model (in src, then reverted) and cut it as #1112 (level A, role art, props, code verbatim).
+- The design: a stepped wooden staging (legs at every step edge, bearers, three boards, a front lath and a rail; middle legs over 1.3 m) with a row of turned zinc buckets per tier. The buckets hold fanned stems with tulip cups, rose heads or daisy rings (mixed by default), or sprays of leaves (greenery share). There are 4 draw calls: wood, zinc, plain leaf and blossom paint. So the blooms of one stand share one colour, and the shape varies instead.
+- The first render had blooms too small and stems too long and bare ("matchsticks"). Blooms are now 3.4–4 cm, the default stem length is 0.32 m, the default is 8 stems, and the stems fill more of the opening.
+- The first catalogue mass was 334 kg, because the solid buckets counted as solid metal. Zinc now has an effective density of 600 (sheet plus water), which gives 104.5 kg.
+- An all-daisy worst case (3 tiers × 6 buckets × 10 stems) measured 31884 triangles over the 30000 props limit. Daisies now use 10 petals and a 6-segment button, which gives 28008. The heaviest case the test samples is 17348.
+- I looked at the defaults, the side view, every preset and a bloom close-up. "flower-stand: ok · 4 draw calls · 13068 triangles · 0.00 % changed", baked 0.04 %, glb 0.06 %, contacts 0 of 23 loose, Tests 26 passed. Blob 982db4a, baseline 78ed5a2; .claude/proto/flower-stand.ts, .png, .registry.diff, .task.md (the code block hashes to 982db4a). Registry after luggageTrolley.
+
+Next:
+- Review: #1112 flower-stand (982db4a, 78ed5a2). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105) and cellophane (#1111).
+- Depth 78 rest, one prototype per cycle: hanging-basket model (chains, no nested moving parts), bouquet sprite (items 16 px, frame-grid), florist sprite (reads as a person, colour budget), flower icon (needs an area; acute leaf joints; sweep slices).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 609: #1110 bed-icon accepted; Depth 78 florist planned, cellophane sound cut as #1111)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.

@@ -743,7 +743,8 @@ Planned: cellophane sound (#1111, effects), flower-stand model (props: a tiered 
 
 | Task | What | State |
 |---|---|---|
-| #1111 | sound: cellophane (effects ≤ 2.5 s; 1–4 squeezes, each a sin² swish band 900 + 1600 st − 400 sheet Hz, two grain layers (mid 2.2–4 kHz, bright 5–9 kHz, bell-shaped) and round((1 + 4 crackle) st lang 2) highpass snaps from rng(seed + 1); duration 0.3–2.2, stiffness, crackle, sheet; presets bouquet, sweet-wrapper, tissue-paper, crumple; defaults 1.35 s, rms −25.8 dBFS; code verbatim from .claude/proto/cellophane.ts blob c287be3, baseline 3c4f495; registry after bikeBell) | open |
+| #1111 | sound: cellophane (effects ≤ 2.5 s; 1–4 squeezes, each a sin² swish band 900 + 1600 st − 400 sheet Hz, two grain layers (mid 2.2–4 kHz, bright 5–9 kHz, bell-shaped) and round((1 + 4 crackle) st lang 2) highpass snaps from rng(seed + 1); duration 0.3–2.2, stiffness, crackle, sheet; presets bouquet, sweet-wrapper, tissue-paper, crumple; defaults 1.35 s, rms −25.8 dBFS; code verbatim from .claude/proto/cellophane.ts blob c287be3, baseline 3c4f495; registry after bikeBell) | accepted (cycle 610, 1484; identical to the prototype), waits for the merge train |
+| #1112 | model: flower-stand (props, 4 draw calls (wood, zinc at an effective density of 600, plain leaf, blossom paint); stepped staging of 1–3 tiers 0.34 m deep, rise 0.15–0.4 m, width 0.6–2 m (middle legs over 1.3 m), 1–6 turned zinc buckets per tier, 3–10 fanned stems per bucket, bloom tulip/rose/daisy/mixed, greenery share; presets tulip-stand, rose-bench, market-staging; defaults 13068 triangles, heaviest tested 17348, all-daisy worst 28008 of 30000, 104.5 kg; code verbatim from .claude/proto/flower-stand.ts blob 982db4a, baseline 78ed5a2; registry after luggageTrolley) | open |
 
 ### Depth 77: hotel (estimate 6, all accepted)
 
