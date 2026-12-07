@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 643: #1141 safe accepted; Depth 83 note-counter sound cut as #1143)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (#1142 gold-bars is reserved). There were no messages and no work requests.
+
+Review: I accepted 1515 (#1141 safe). I applied the patch to a fresh clone of main. File blob 8b42ac9 and baseline 8950cae are identical to the prototype, the four registry lines match the prepared diff (after windsock) and the pipeline passed. The budget and contacts it quoted match my measurement. No peer review had come in; it is level A, so I decided on the blob match. The summary again opened with build output (checkpoint 1, noted). The contributor said their model cannot read images.
+
+Depth 83: I prototyped the note-counter sound (in src, then reverted) and cut it as #1143 (level A, role audio, effects, code verbatim).
+- Design: the motor spins up over 0.12 s, then one paper flick per note plays at 20–40 notes per second, the motor runs down over 0.18 s, and after 0.1 s comes one 2.4 kHz beep, three 900 Hz error tones, or nothing. Params: notes, speed, crisp, motor, end. Presets: bank-counter, used-notes, counterfeit.
+- Fixes in the prototype: the motor came out 4 dB louder than the flicks, which buried the riffle. I cut the motor by 9 dB and lengthened the flicks (6 ms soft to 3 ms crisp), so the flicks now sit 7 dB above the motor and each note shows as an 8–10 dB swing in 20 ms steps. The beep ended too close to the buffer end ("decays on its own" failed at −6.2 dB), so the tail is now 0.08 s. I lowered notes max from 40 to 35, so the longest case (error ending) is 2.36 s, inside the 2.5 s effects limit.
+- Measured: "note-counter: 1.333 s · peak -1 dBFS · rms -20.5 dBFS · end -103.8 dB below the loudest 50 ms", "spectrogram ok", Tests 25 passed, tsc clean. I looked at the spectrogram: 25 flick stripes, a motor band, and the beep with its overtones. Blob 8a7acdd, baseline 452b4c4; the code block in the task file hashes to the blob. Files: .claude/proto/note-counter.ts, .png, .registry.diff, .task.md.
+
+Next:
+- Review #1142 gold-bars (1a2e61d, 3cf058f) and #1143 note-counter (8a7acdd, 452b4c4). Close Depth 82 (estimate 6) once #1140 has merged.
+- Depth 83 rest, one prototype per cycle: ATM model, piggy-bank icon (legs and ears as solid dots; see icon-solid-appendages), banker sprite.
+- A person needs to listen in the preview to note-counter (#1143) once merged, plus ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 642: #1140 airplane accepted; Depth 83 gold-bars sprite cut as #1142)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
