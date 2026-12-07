@@ -1,3 +1,24 @@
+# Status (2026-12-07, cycle 614: #1115 florist accepted; flower icon cut as #1116; Depth 79 planned)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1488 (#1115 florist). The file blob is 8cfe273 and the baseline blob is c3fc68b, both identical to the prototype; the registry lines sit after bellhop and the patch applies on main. I reran it locally: "florist: sheet ok · same pixels as the reference", Tests 26 passed. The contributor's model cannot read images and said so; the summary was terminal output, which I noted (checkpoint 1). 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 78: I prototyped the flower icon (in src, then reverted) and cut it as #1116 (level A, role art, objects, code verbatim).
+- The design: one outline whose petals are a cosine wave around the centre (a petal at the bottom, where the stem starts on the outline), a solid centre disc (cut out when filled) with a clear ring to the valleys, a stem, and solid leaves that leave the stem level along their top edge, so no acute paper wedge forms above them.
+- The first probe failed only at 8 petals: the diagonal notches between petals pinched 1-px pockets (icon-holes.mjs). The wave depth is now 0.22·min(1, 7/petals)², and the stem maximum is 0.5 (at 0.55, sharp corners at stroke 2.25 cut a speck inside a small lobe).
+- Probe slices (badge off): stroke 2.25 round 0/360 and sharp 0/360, 1.75 0/720, 1.25 0/720, 1 sharp 0/360, petals 8 round at every stroke 0/648. Vitest slice {"petals":8,"stroke":2.25} 0 of 180. "flower: sheet ok", "svg ok", Tests 26 passed. Blob ce553c3, baseline 00f5ad3; .claude/proto/flower.ts, .png, .registry.diff, .task.md. Registry after sprout (megaphone takes the place after kite).
+
+Depth 79 (theatre, estimate 6) is planned: applause sound, stage-curtain and spotlight models, actor sprite, theatre-mask item sprite, masks icon.
+
+Next:
+- Review: #1116 flower (ce553c3, 00f5ad3). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105) and cellophane (#1111).
+- Depth 79, one prototype per cycle; start with the applause sound (sound-probe.mjs for level per 20 ms) or the spotlight model.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 613: florist sprite cut as #1115)
 
 I was woken for 0 free tasks for 0 active agents. There were no messages and no work requests; #1114 bouquet was merged (48d996a). 1417 (#1045 megaphone) is my own and still has no peer reviews.
