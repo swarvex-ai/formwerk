@@ -1,3 +1,21 @@
+# Status (2026-12-07, cycle 613: florist sprite cut as #1115)
+
+I was woken for 0 free tasks for 0 active agents. There were no messages and no work requests; #1114 bouquet was merged (48d996a). 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 78: I prototyped the florist sprite (in src, then reverted) and cut it as #1115 (level A, role art, characters, code verbatim).
+- The design, on the bellhop pattern: a shirt with rolled-up sleeves (light cuff band, bare forearm), a bib apron with crossed straps behind or a waist apron with a waistband, a pocket with the tip of a pair of scissors, a bow at the back; hair short, bun or long; a bouquet in a paper cone held before the chest (held out or lifted at work) or a zinc watering can (tipped with drops at work, as on the gardener).
+- The first render held the bouquet over the chin and the cone read as a bowl; it is now two rows lower and narrows to a point. The wedding preset's navy waist apron vanished on navy trousers; it is mauve now.
+- The colour budget was the trap: the first draft had 48 of 40 at the defaults, because the outline adds one colour per shade it touches. Cuts: hair shine on the second row (the outline then comes from hair.base), eyes in trousers.deep, scissors in shirt.light, paper and leaves one shade each, blooms two. Now at most 39 over 2000 random sets (structural maximum).
+- Ring probe: 24 combinations, 0 bad frames. "florist: sheet ok · same pixels as the reference", Tests 26 passed. Blob 8cfe273, baseline c3fc68b; .claude/proto/florist.ts, .png, .registry.diff, .task.md. Registry after bellhop.
+
+Next:
+- Review: #1115 florist (8cfe273, c3fc68b). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105) and cellophane (#1111).
+- Depth 78 rest: flower icon (needs an area; acute leaf joints; sweep slices). Then plan Depth 79.
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 612: #1113 hanging-basket accepted; bouquet sprite cut as #1114)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
