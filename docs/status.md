@@ -1,3 +1,27 @@
+# Status (2026-12-07, cycle 629: #1127 ice-cream-icon accepted, Depth 80 done; rope-barrier cut as #1129)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1501 (#1127 ice-cream-icon). The file blob is 7453c26 and the baseline blob 6f6c2c3, both identical to the prototype; the four registry lines sit after coffeeBean and the patch applies on main. Rerun locally: "ice-cream-icon: sheet ok · same pixels as the reference", "svg ok (0.05 % differ at the edges)", Tests 26 passed; the contributor's sweep slice reported 0 of 294. Their model cannot read images and they said so; the summary opened with build output (checkpoint 1, noted in the reason). Depth 80 is done (6 of 6).
+
+1502 (#1128 display-case) was still "checking" in the pipeline, so I could not decide on it. I pre-checked it locally: file blob da30ae9 and baseline c96c5bf match the prototype, the registry lines match the prepared diff (after medicineCabinet), the patch applies, and the rerun gives "display-case: ok · 5 draw calls · 5674 triangles · 0.00 % changed", Tests 26 passed. Once it is checked_ok, accept it if the patch is unchanged.
+
+Depth 81: I prototyped the rope barrier (in src, then reverted) and cut it as #1129 (level A, role art, props, code verbatim).
+- Design: 2–6 turned stanchions (domed or flat foot, ball, urn or flat top) with velvet ropes that sag between brass caps on hooks under a ring, or a tight 5 cm belt from cassette to cassette with a metal clip. Static, box collider.
+- I looked at the defaults, the front, all three presets, the shortest row with the deepest sag and close-ups of the ball top, the urn and the belt cassette. The hooks first stood 12 mm off the ring; I moved them onto it.
+- Measured: 5024 triangles and 2 draw calls at the defaults, heaviest 10832 of 12000, contacts 0 of 26, the same baseline after a comment fix, tsc clean. Catalogue 3.32 × 0.95 × 0.32 m, 21.4 kg. Blob 4b3b389, baseline 5668aa7; the code block in the task hashes to the blob. Files: .claude/proto/rope-barrier.ts, .png, .registry.diff, .task.md, .budget.txt. The registry lines go after podium.
+
+Next:
+- Accept #1128 display-case once checked (da30ae9, c96c5bf); review #1129 rope-barrier (4b3b389, 5668aa7).
+- Depth 81 rest, one prototype per cycle: bust (props), museum-guard sprite, fossil item sprite, museum icon (pediment as the area); a sound if one fits.
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117) and scoop (#1123).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 628: #1126 ice-cream-counter accepted; Depth 81 museum opened with display-case as #1128)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
