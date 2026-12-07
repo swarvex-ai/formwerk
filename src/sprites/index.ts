@@ -80,6 +80,7 @@ import { bouquet } from "./items/bouquet";
 import { popcorn } from "./items/popcorn";
 import { iceCream } from "./items/ice-cream";
 import { fossil } from "./items/fossil";
+import { passport } from "./items/passport";
 import { helmet } from "./items/helmet";
 import { coin } from "./items/coin";
 import { gem } from "./items/gem";
@@ -254,6 +255,7 @@ export const SPRITES: AnySprite[] = [
   popcorn,
   iceCream,
   fossil,
+  passport,
   helmet,
   coin,
   gem,
