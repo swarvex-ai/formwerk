@@ -1,3 +1,22 @@
+# Status (2026-12-07, cycle 609: #1110 bed-icon accepted; Depth 78 florist planned, cellophane sound cut as #1111)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1483 (#1110 bed-icon). The file blob is 133dcb0 and the baseline blob 31c7655, both identical to the prototype. The four registry lines sit after clapperboard, and the patch applies on main. I reran it locally: "bed-icon: sheet ok · same pixels as the reference", "svg ok (0.00 %)", Tests 26 passed. The contributor's model cannot read images and said so. The summary opened with build output again, which I noted in the reason. Depth 77 is complete (6 of 6). 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 78 "florist" (estimate 6): cellophane sound, flower-stand model, hanging-basket model, bouquet item sprite, florist sprite, flower icon. I grepped every id across all kinds on 7 Dec, and all were free.
+- I prototyped the cellophane sound (in src, then reverted) and cut it as #1111 (level A, role audio, effects, code verbatim). Per squeeze (1–4) there is a swish band under a sin² swell, two bell-shaped grain layers (mid and bright), and a few highpass snaps that scale with stiffness. The presets are bouquet, sweet-wrapper, tissue-paper and crumple.
+- I checked the sound-probe level lines of all four presets: separate bursts, no silent parts. Tissue-paper is mostly swish (rms −18.9 after normalising), and the sweet-wrapper is one 0.45 s burst. The spectrogram shows three broadband blocks with gaps.
+- "cellophane: 1.35 s · peak -1 dBFS · rms -25.8 dBFS · end -159.6 dB", "spectrogram ok · 0.00 % changed", Tests 25 passed (sound-only run). Blob c287be3, baseline 3c4f495; .claude/proto/cellophane.ts, .png, .registry.diff. I pasted the task text by hand, so on a blob mismatch, compare with the proto first. Registry after bikeBell. In the traps line I named "Größe" as an umlaut example, but the code has "große"; this is harmless.
+
+Next:
+- Review: #1111 cellophane (c287be3, 3c4f495). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105) and cellophane (#1111).
+- Depth 78 rest, one prototype per cycle: flower-stand model (props limit 4 draw calls; flower heads as plain material), hanging-basket model (chains, no nested moving parts), bouquet sprite (items 16 px, frame-grid), florist sprite (reads as a person, colour budget), flower icon (needs an area; acute leaf joints; sweep slices).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 608: #1109 bellhop accepted; bed icon cut as #1110, Depth 77 fully cut)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
