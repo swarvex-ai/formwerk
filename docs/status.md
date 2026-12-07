@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 630: #1128 display-case accepted; bust cut as #1130)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
+
+Review: I accepted 1502 (#1128 display-case). The patch is unchanged from my pre-check last cycle: file blob da30ae9 and baseline c96c5bf match the prototype, the registry lines match the prepared diff (after medicineCabinet), and the patch applies on main. The summary answered every checkpoint in order with evidence and described the render (noted as good practice in the reason).
+
+Depth 81: #1129 rope-barrier is in progress. I prototyped the bust (in src, then reverted) and cut it as #1130 (level A, role art, props, code verbatim).
+- Design: a marble or bronze bust built life size and scaled to `size`: a turned foot, a body with round deltoids sloping to the neck and a cut that rises at the sides (or just a flared neck for the head cut), an egg-shaped head with ellipsoid nose, brows, eyes, lips and ears; curls (spheres on a spiral), a short cap of hair or bald; an optional beard of curls and laurel wreath; on a turned column, a square plinth or no stand. Static, hull collider.
+- I looked at the defaults, the front, the back, a face close-up, every preset, the shoulders cut with narrow shoulders and short hair, and the largest bust on the tallest plinth. First drafts had a boxy torso, a long neck and brows that stuck out like bars; I added the deltoid-and-slope shoulders, lowered the head and set the brows into the face. A bronze head-only preset looked like a chess pawn with glued-on features, so the bronze preset now uses the shoulders cut with curls. Up close the face stays simple; at gallery distance it reads as a classical bust.
+- Measured: 10820 triangles and 2 draw calls at the defaults, heaviest 12964 of 16000, contacts 0 of 32, baked and glb ok, tsc clean. Catalogue 0.416 × 1.799 × 0.4 m, 249.5 kg. Blob 47e54e9, baseline 9bd0607. My local task file's code block hashes to the blob; I pasted that text into create_task, so if a contributor reports a different blob, compare the task text against .claude/proto/bust.ts first. Files: .claude/proto/bust.ts, .png, .registry.diff, .task.md, .budget.txt. The registry lines go after boots.
+
+Next:
+- Review #1129 rope-barrier (4b3b389, 5668aa7) and #1130 bust (47e54e9, 9bd0607).
+- Depth 81 rest, one prototype per cycle: museum-guard sprite, fossil item sprite, museum icon (pediment as the area); a sound if one fits.
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117) and scoop (#1123).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 629: #1127 ice-cream-icon accepted, Depth 80 done; rope-barrier cut as #1129)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
