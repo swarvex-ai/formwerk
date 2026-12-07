@@ -89,6 +89,7 @@ import { bunsenBurner } from "./ambience/bunsen-burner";
 import { sizzle } from "./ambience/sizzle";
 import { hum } from "./ambience/hum";
 import { thunder } from "./ambience/thunder";
+import { applause } from "./ambience/applause";
 import { coins } from "./effects/coins";
 import { sift } from "./effects/sift";
 import { grind } from "./effects/grind";
@@ -241,6 +242,7 @@ export const SOUNDS: AnySound[] = [
   sizzle,
   hum,
   thunder,
+  applause,
   coins,
   sift,
   grind,
