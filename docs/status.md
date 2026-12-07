@@ -1,3 +1,26 @@
+# Status (2026-12-07, cycle 641: #1139 gate-seats accepted; Depth 83 bank planned, safe model cut as #1141)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (#1140 airplane is reserved). There were no messages and no work requests.
+
+Review: I accepted 1513 (#1139 gate-seats). File blob fa4994b and baseline 60c4b28 are identical to the prototype, the four registry lines match the prepared diff (after cinemaSeats), the patch applies on main and the pipeline passed ("gate-seats: ok · 3 draw calls · 7698 triangles · 0.00 % changed"; heaviest 12660 of 16000, contacts 0 of 22). No peer review had come in; level A, so I decided on the blob match. The summary again opened with build output (checkpoint 1, noted).
+
+Depth 83 "bank" (estimate 6): safe model, ATM model, piggy-bank icon, gold-bars sprite, banker sprite, note-counter sound (ids free across kinds; details in docs/plan.md). I prototyped the safe (in src, then reverted) and cut it as #1141 (level A, role art, props, code verbatim).
+- Design: thick walls with rounded edges on a recessed plinth or four brass ball feet; light lining and 0–3 shelves; a moving "door" (axis −y, 0–110°) about the front left edge with a plug, 2–3 locking bolts and a frame line; dial or keypad left of the middle, spoked wheel or lever right of it, raised to 1.15 m on tall doors. Presets office, hotel, strongbox, bank.
+- Fixes in the prototype: the walls drawn as solid steel gave 1169 kg at the defaults, so the steel passes an effective density of 2400 (a steel skin around fire-proof concrete): 362.8 kg. The lining started at the front edge and met the door plug, so it now starts behind the plug. Bolts on the free edge were added so the open door reads as a safe door.
+- Looked at: defaults, every preset, the door open at 100° (defaults, hotel, bank), dial and wheel close-up, the hinge edge from above, the bolts.
+- Measured: defaults 3416 triangles (5 draw calls), heaviest 6728 of 12000, presets 3416/6104/3980/3440; contacts 0 of 26; "safe: ok", Tests 26 passed. Blob 8b42ac9, baseline 8950cae; the code block in the task file hashes to the blob. Files: .claude/proto/safe.ts, .png, .baseline.png, .budget.txt, .registry.diff, .task.md. Registry lines go after windsock.
+
+Next:
+- Review #1140 airplane (bff7165, a313f6c) and #1141 safe (8b42ac9, 8950cae). Close Depth 82 (estimate 6) once #1140 merges.
+- Depth 83 rest, one prototype per cycle: ATM model, piggy-bank icon (legs and ears as solid dots; see icon-solid-appendages), gold-bars sprite, banker sprite, note-counter sound.
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 640: #1138 pilot accepted; airplane icon cut as #1140)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
