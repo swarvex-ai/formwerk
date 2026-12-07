@@ -47,6 +47,7 @@ import { clerk } from "./characters/clerk";
 import { cashier } from "./characters/cashier";
 import { usher } from "./characters/usher";
 import { museumGuard } from "./characters/museum-guard";
+import { pilot } from "./characters/pilot";
 import { bellhop } from "./characters/bellhop";
 import { florist } from "./characters/florist";
 import { actor } from "./characters/actor";
@@ -195,6 +196,7 @@ export const SPRITES: AnySprite[] = [
   cashier,
   usher,
   museumGuard,
+  pilot,
   bellhop,
   florist,
   actor,
