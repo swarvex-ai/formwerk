@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 633: #1131 fossil accepted; museum-guard sprite cut as #1133)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
+
+Review: I accepted 1505 (#1131 fossil). File blob 27a0c76 and baseline 4f042e7 are identical to the prototype, the four registry lines sit after iceCream, the pipeline passed and the peer review decoded the sheet. The contributor said their model cannot read images; the summary again opened with build output (checkpoint 1, noted). #1132 museum icon is reserved and in progress.
+
+Depth 81: I prototyped the museum-guard sprite (in src, then reverted) and cut it as #1133 (level A, role art, characters, code verbatim).
+- Design: on the pattern of usher. A blazer with tie and brass name badge, or a short-sleeved uniform shirt with tie and epaulettes; peaked cap or none; short hair, bun or bald with a fringe; optional moustache; tool radio or keys. Idle: hands clasped behind the back (hidden from the front, one hand behind the hip from the side, both at the small of the back from behind). Work: radio to the mouth and down, or keys swinging before the chest. Presets gallery (defaults: stout, bald, grey moustache, navy blazer), security, attendant.
+- Fixes in the prototype: the first draft reached 42 colours over 300 random colour sets (limit 40); the radio now uses the eye colour and its light the trim colour (38). tsc caught a Ramp passed as a colour for the forearms in the back idle view.
+- Measured: all 96 choice combinations in every frame, 0 ring pixels; 31/31/34/33 colours at defaults and presets, max 38 over 300 random sets; "museum-guard: sheet ok · same pixels as the reference", Tests 26 passed, tsc clean. Blob 059e5ec, baseline 59b0f77; the local task file's code block hashes to the blob and I pasted that text. Files: .claude/proto/museum-guard.ts, .png, .registry.diff, .task.md. The registry lines go after usher.
+
+Next:
+- Review #1132 museum (87dc670, fa56cf7) and #1133 museum-guard (059e5ec, 59b0f77).
+- Depth 81 rest: a sound if one fits (camera shutter or a hushed hall), then close Depth 81 (estimate 6; with a sound 7) and pick the next theme.
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117) and scoop (#1123).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 632: #1129 rope-barrier accepted; museum icon cut as #1132)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
