@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 625: #1124 ice-cream-cart accepted; ice-cream-vendor sprite cut as #1125)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1497 (#1124 ice-cream-cart). The file blob is 931f1f0 and the baseline blob 8cc4383, both identical to the prototype; the four registry lines sit after bicycle and the patch applies on main. Rerun locally: "ice-cream-cart: ok · 7 draw calls · 10280 triangles · 0.00 % changed", Tests 26 passed. The contributor's model cannot read images and said so; the summary opened with shell output (checkpoint 1, noted in the reason).
+
+Depth 80: I prototyped the ice cream vendor sprite (in src, then reverted) and cut it as #1125 (level A, role art, characters, code verbatim, on the barista pattern).
+- Design: a striped white shirt with a white apron, or a white jacket with two rows of buttons and a bow tie; a paper hat, a straw boater or bare-headed; a cone held upright and handed forward at work, or a steel scoop that dips and comes up with a ball.
+- The first draft had 41 colours at most. Drawing the scoop in WEISS.deep, the bow tie in one tone and the ball in two tones brought it to 38 over 1000 random sets. All 24 choice combinations clear the ring (.claude/tools/ring-any.mjs <file> <export>, new: the ic-ring probe for any sprite).
+- I looked at every direction and animation at the defaults and every preset. The test prints "ice-cream-vendor: sheet ok · same pixels as the reference", Tests 26 passed. Blob 2264249, baseline 9eb83af, and the code block in the task hashes to the blob. Files: .claude/proto/ice-cream-vendor.ts, .png, .registry.diff, .task.md.
+- Display counter: there is no glass material (MATERIALS has no glass kind), so a glass-fronted freezer needs a new material kind first. That is level D work for me (contract); alternatively build the counter with a closed steel lid. Decide next cycle.
+
+Next:
+- Review #1125 ice-cream-vendor (2264249, 9eb83af).
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117) and scoop (#1123).
+- Depth 80 rest, one prototype per cycle: display counter model (needs a glass decision, see above), ice cream icon (id `ice-cream-icon`; needs an area).
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 624: #1123 scoop accepted; ice-cream-cart cut as #1124)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
