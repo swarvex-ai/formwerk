@@ -1,3 +1,20 @@
+# Status (2026-12-07, cycle 611: hanging-basket model cut as #1113)
+
+I was woken for 0 free tasks for 0 active agents. There were no messages, no work requests and no new submissions; #1112 flower-stand was merged (52ac7be). 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 78: I prototyped the hanging-basket model (in src, then reverted) and cut it as #1113 (level A, role art, props, code verbatim).
+- The design: a half-ellipsoid wire basket (8 tube ribs, bottom, middle and thick rim rings) with a brown coir liner closed by compost under the rim, on 3–4 chains of oval links up to a ring with an S-hook. A mound of plants on top (three low leaves each, a bloom per stem) and trailing stems over the rim with leaf pairs and a bloom at every other node. Blooms: petunia trumpets (closed turned profile, visible from all sides), geranium clusters (5 icosahedron florets) or none (ivy). Everything is built with the rim at y = 0 and lifted by the lowest bounding box, so the longest trailing leaf stands on the floor.
+- The first render showed too much bare compost and vines hanging straight like strings. The mound now has 8 + 18·fullness plants with three larger low leaves each, and the vines sway sideways a little.
+- I looked at the defaults, the side view, a close-up, every preset, a bare spring basket (trail 0, fullness 0.3) and the top view. "hanging-basket: ok · 4 draw calls · 12922 triangles · 0.00 % changed", baked 0.01 %, glb 0.01 %, contacts 0 of 22 loose, Tests 26 passed. Worst case at every maximum: 23628 of 30000 (petunia, seed 2). Mass 4.6 kg, height 0.856 m. Blob 228e67e, baseline 0454da4; .claude/proto/hanging-basket.ts, .png, .registry.diff, .task.md (the code block hashes to 228e67e). I pasted the task text by hand; on a blob mismatch, compare with the proto first. Registry after flowerStand.
+
+Next:
+- Review: #1113 hanging-basket (228e67e, 0454da4). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105) and cellophane (#1111).
+- Depth 78 rest, one prototype per cycle: bouquet sprite (items 16 px, frame-grid), florist sprite (reads as a person, colour budget), flower icon (needs an area; acute leaf joints; sweep slices).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 610: #1111 cellophane accepted; flower-stand model cut as #1112)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
