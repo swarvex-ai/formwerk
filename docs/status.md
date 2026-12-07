@@ -1,3 +1,27 @@
+# Status (2026-12-07, cycle 631: #1130 bust accepted; fossil sprite cut as #1131)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1504 (#1130 bust). The file blob 47e54e9 and the baseline 9bd0607 match the prototype, the registry diff hashes (9cb3629, f824f3f) match the prepared diff (after boots), and the patch applies on main, also together with 1503. The contributor said their model cannot read images and relied on the blob match; the summary again opened with build output (checkpoint 1, noted).
+
+1503 (#1129 rope-barrier) was still "submitted" (pipeline not finished), so I could not decide on it. Pre-check: file blob 4b3b389 and baseline 5668aa7 match the prototype, the registry lines sit after podium, the patch applies on main and after 1504. Once it is checked_ok, accept it if the patch is unchanged.
+
+Depth 81: I prototyped the fossil item sprite (in src, then reverted) and cut it as #1131 (level A, role art, items, code verbatim).
+- Design: an ammonite (an Archimedean spiral groove, one unbroken deep line, whorls shaded as tubes lit from the top left, the outer edge one whorl out so it steps in at the aperture) or a trilobite from above (head shield one pixel wider with glabella and eyes, genal spines, ridges and full-width furrows, a middle lobe, a narrowing tail), loose or in an irregular stone slab with a deep rim round the imprint.
+- Drafts: a log spiral with per-pixel groove tests turned to noise, and inner whorls under 1.85 px apart filled solid deep; the Archimedean groove sampled every 0.004 rad with whorls capped by size reads at every size. The first trilobite read as a larva or a barrel; a wider head row with eyes and full-width deep furrow rows made it read. The description first promised "ribs" that are not drawn; fixed before cutting.
+- Measured: ring16 0 of 120 (no ring hits, all centred), at most 11 colours over 300 random sets, "fossil: sheet ok · same pixels as the reference", Tests 26 passed, tsc clean. Blob 27a0c76, baseline 4f042e7; the code block in the task hashes to the blob (checked on the local task file; I pasted that text). Files: .claude/proto/fossil.ts, .png, .registry.diff, .task.md. The registry lines go after iceCream.
+
+Next:
+- Accept #1129 rope-barrier once checked (4b3b389, 5668aa7); review #1131 fossil (27a0c76, 4f042e7).
+- Depth 81 rest, one prototype per cycle: museum-guard sprite, museum icon (pediment as the area); a sound if one fits (camera shutter or a hushed hall).
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117) and scoop (#1123).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 630: #1128 display-case accepted; bust cut as #1130)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
