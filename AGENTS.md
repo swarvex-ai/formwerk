@@ -133,6 +133,9 @@ rules (sizes, palette, grid) as the first task, and the swarm builds them side b
   faces, along x on lying ones; "level": lying along every face, for slats, aprons and rails; "rings": upright with the pith on the asset's y axis, round rings on a cut face; "part": each part's own axis from `grained(geometry, "x" | "y" | "z")` in `src/materials`, so rails and stiles of one wood share a draw call, and parts without it follow "auto"; `grained(g, "x", [x, y, z])` also gives a lying log its pith, so its cut ends show round rings about that point; `bark` takes "part" too, with its furrows along each part's axis), `rust` (iron, 0 bare to 1; default 0.45), `moss` (stone, 0 to 1 on upward faces),
   `plain` (one colour without pattern and bake, e.g. leaf cards). Use `metal` for clean or painted metal, `iron` for
   forged or cast iron that rusts. Pass a larger `scale` to shrink a pattern on a small object (the lantern uses 4).
+  `glass` is a clear pane tinted by its colour (vitrines, display counters, windows): build each pane as one surface
+  (`grid`, `ShapeGeometry`) and set `side = DoubleSide` on the glass material; a closed box looks twice as tinted.
+  Glass is its own draw call; furniture and props may use 5 draw calls.
 - **Realistic shapes** (style guide): build from real parts with `src/assets/shapes.ts`: `stave` (barrel and tub
   staves), `rounded` (boxes with rounded edges), `turned` (lathe profiles for legs, spindles, finials), `roundBoards`
   (a round lid from boards), `grid` (any surface from a function, with sharp edges between faces). The five reference

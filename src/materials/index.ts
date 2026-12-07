@@ -13,7 +13,7 @@ import {
   mx_worley_noise_float, normalize, normalLocal, positionLocal, pow, select, sin, smoothstep, transformNormalToView, vec2, vec3,
 } from "three/tsl";
 
-export const MATERIALS = ["wood", "metal", "iron", "paint", "stone", "plastic", "bark", "leaf", "glow"] as const;
+export const MATERIALS = ["wood", "metal", "iron", "paint", "stone", "plastic", "bark", "leaf", "glow", "glass"] as const;
 export type MaterialKind = (typeof MATERIALS)[number];
 /** The axis the wood fibres run along, in the asset's coordinates; "level": lying, along the face (slats, aprons);
  *  "rings": upright with the pith on the asset's y axis, so a cut face shows round growth rings (stumps, logs);
@@ -51,11 +51,14 @@ const PBR: Record<MaterialKind, { roughness: number; metalness: number }> = {
   wood: { roughness: 0.66, metalness: 0 }, metal: { roughness: 0.4, metalness: 0.6 }, iron: { roughness: 0.55, metalness: 0.7 },
   paint: { roughness: 0.5, metalness: 0 }, stone: { roughness: 0.86, metalness: 0 }, plastic: { roughness: 0.45, metalness: 0 },
   bark: { roughness: 0.92, metalness: 0 }, leaf: { roughness: 0.8, metalness: 0 }, glow: { roughness: 0.4, metalness: 0 },
+  glass: { roughness: 0.05, metalness: 0 },
 };
 
 // Effective densities in kg/m³ for the way assets are modelled: metal parts are drawn solid but are mostly tubes and
 // sheets in reality, plastic is hollow, foliage clusters are mostly air. Good for an estimate, not for engineering.
-const DICHTE: Record<MaterialKind, number> = { wood: 600, metal: 2500, iron: 2500, paint: 600, stone: 2500, plastic: 300, bark: 800, leaf: 30, glow: 1000 };
+const DICHTE: Record<MaterialKind, number> = { wood: 600, metal: 2500, iron: 2500, paint: 600, stone: 2500, plastic: 300, bark: 800, leaf: 30, glow: 1000, glass: 2500 };
+/** How much a glass pane covers what lies behind it (0 clear, 1 opaque). */
+const GLASS_OPACITY = 0.25;
 const MUSTER: MaterialKind[] = ["wood", "iron", "stone", "bark", "leaf"];
 
 /** How much of a detail survives at this pixel: 1 while one period of `x` (a noise argument) spans more than about four
@@ -270,6 +273,9 @@ export function material(kind: MaterialKind, hex: string, scale = 1, density?: n
     backen.set(m, { color: p.color, roughness: p.roughness, metalness: p.metalness, normal });
   } else if (kind === "glow") { m.colorNode = base; m.emissiveNode = base.mul(2); }
   else m.colorNode = base;
+  // Glass lets the inside show through: a clear pane tinted by its colour. Build a pane as one surface and set the
+  // material's side to DoubleSide; a closed box would show both its faces and look twice as tinted
+  if (kind === "glass") { m.transparent = true; m.opacity = GLASS_OPACITY; m.depthWrite = false; }
   if ((kind === "wood" || kind === "bark") && opts.grain === "part" && !opts.plain) m.userData.grainPart = true;
   m.userData.export = { kind, color: hex, emissive: kind === "glow" ? hex : "#000000", ...PBR[kind], density: density ?? DICHTE[kind], pattern: !opts.plain && MUSTER.includes(kind) };
   return m;
@@ -282,5 +288,6 @@ export const exportInfo = (m: Material): ExportInfo | undefined => m.userData.ex
 export function exportMaterial(m: Material): MeshStandardMaterial {
   const e = (m.userData.export ?? { color: "#cccccc", emissive: "#000000", roughness: 0.6, metalness: 0 }) as { color: string; emissive: string; roughness: number; metalness: number };
   // Keeps the side: a tent cloth or a banner is seen from both sides (glTF "doubleSided")
-  return new MeshStandardMaterial({ color: e.color, emissive: e.emissive, roughness: e.roughness, metalness: e.metalness, flatShading: Boolean((m as { flatShading?: boolean }).flatShading), side: m.side });
+  return new MeshStandardMaterial({ color: e.color, emissive: e.emissive, roughness: e.roughness, metalness: e.metalness, flatShading: Boolean((m as { flatShading?: boolean }).flatShading), side: m.side,
+    transparent: m.transparent, opacity: m.opacity, depthWrite: m.depthWrite });
 }

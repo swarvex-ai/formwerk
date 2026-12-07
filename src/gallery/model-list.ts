@@ -29,6 +29,7 @@ const MATERIALNAMEN: Partial<Record<MaterialKind, Text>> = {
   wood: { de: "Holz", en: "Wood" }, metal: { de: "Metall", en: "Metal" }, iron: { de: "Eisen", en: "Iron" },
   paint: { de: "Lack", en: "Paint" }, stone: { de: "Stein", en: "Stone" }, plastic: { de: "Kunststoff", en: "Plastic" },
   bark: { de: "Rinde", en: "Bark" }, leaf: { de: "Laub", en: "Leaves" }, glow: { de: "Leuchten", en: "Glow" },
+  glass: { de: "Glas", en: "Glass" },
 };
 const FARBNAMEN: Record<Colour, Text> = {
   red: { de: "Rot", en: "Red" }, orange: { de: "Orange", en: "Orange" }, yellow: { de: "Gelb", en: "Yellow" },
