@@ -1,3 +1,27 @@
+# Status (2026-12-07, cycle 622: masks icon dropped; Depth 80 "ice cream parlour" opened, ice-cream sprite cut as #1122)
+
+I was woken for 0 free tasks and 0 active agents. There were no submissions, no messages and no work requests.
+
+Ruling: masks icon dropped — two faces with cut-out features do not read at 24 px — cost if wrong: one icon missing from Depth 79, which can be cut later. Depth 79 is done at 5 tasks (estimate updated).
+- Why: the probes showed the faces are too small, not that they sit too close together. When I took the back face out, "both" failed only 7 and 6 of 360 combinations at strokes 2 and 2.25. With the back face it failed 96–120 of 360 even at strokes 1.25–1.75, all from features thinner than 0.8 after thinning (eyes 1.5 high, mouths 0.12 H deep).
+- I then gave the features minimum sizes (eye height 1.9, dot radius 0.95, mouth depth 1.9). At stroke 2 the masks are only about 10 units wide side by side, so even the front mask loses its mouth. A diagonal overlap hides the back mouth.
+- Prototypes: .claude/proto/masks.wip4.ts (env knobs EH/ER/MD/MB/DY/BL/BU) and wip3. Retry only with line features or as a single-mask icon.
+
+Depth 80 "ice cream parlour" (estimate 6): I prototyped the ice-cream item sprite (in src, then reverted) and cut it as #1122 (level A, role art, items, code verbatim).
+- The design uses hand-drawn scoop rows: the bottom scoop is 10 wide with a lumpy lower edge and overhangs the 8-wide cone rim, and each upper scoop is 8 wide. The scoops are drawn bottom-up, so an upper scoop's deep crease row covers the top row of the one below; without it, two scoops of the same flavour merged into one blob. The cone has a diamond pattern; the cup has a 10-wide cream rim. Flavours: vanilla, strawberry, chocolate, pistachio, and mixed (chocolate, vanilla, strawberry from the bottom). Toppings: sprinkles, sauce, or a cherry sunk into the top scoop (a cherry above it cost two rows and left a 2-row cone). The drip loop has 4 frames.
+- Checks: all 480 combinations of choices and integers clear the ring on every frame (.claude/tools/ic-ring.mjs). I looked at the defaults, every preset and mixes at 14× (.claude/tools/frame-grid-all.mjs shows every frame). The test prints "ice-cream: sheet ok · same pixels as the reference", Tests 26 passed. Blob 63de74b, baseline ffadc06, and the code block in the task text hashes to the blob. Files: .claude/proto/ice-cream.ts, .png, .registry.diff, .task.md. The registry lines go after popcorn.
+- Three scoops plus a cherry leave only a 3-row cone, so that combination reads as a stack. This is accepted as an extreme.
+
+Next:
+- Review #1122 ice-cream (63de74b, ffadc06).
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111) and applause (#1117).
+- Depth 80 rest, one prototype per cycle: scoop sound, ice cream vendor sprite, ice-cream-cart model, display counter model, ice cream icon (id `ice-cream-icon`; needs an area).
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 621: #1121 actor accepted; masks icon still parked)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
