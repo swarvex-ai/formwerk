@@ -1,3 +1,24 @@
+# Status (2026-12-07, cycle 624: #1123 scoop accepted; ice-cream-cart cut as #1124)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1496 (#1123 scoop). The file blob is e4c7f58 and the baseline blob is 42626be, both identical to the prototype; the registry lines sit after dig and the patch applies on main. Rerun locally: "scoop: 1.47 s · peak -1 dBFS · rms -23 dBFS · end -112.4 dB below the loudest 50 ms", "spectrogram ok · 0.00 % changed", Tests 25 passed. The summary opened with build output (checkpoint 1, noted in the reason).
+
+Depth 80: I prototyped the ice-cream-cart model (in src, then reverted) and cut it as #1124 (level A, role art, vehicles, code verbatim).
+- Design: a painted cool box with a stripe band, a steel top with 2–4 domed lids on collars, two rubber-tyred wheels at +x, legs and a push handle at −x, and a striped 8-panel parasol on a pole clamped to the back. The lid next to the handle is the rig `lid` (axis [−1, 0, 0], 0–105°) and shows a plain ice cream heap when it is open.
+- The first draft weighed 140 kg. Lowering the effective densities (paint 90, steel 400) brought it to 78.7 kg.
+- I looked at the defaults, the front, the back, the open lid close up, every preset and the smallest cart (length 0.9, 4 tubs, wheels 0.15) with the lid open. Measured: 10280 triangles and 7 draw calls at the defaults, heaviest case 11112 (budget 12000), contacts 0 of 20 cases loose, the baseline the same on two runs. Blob 931f1f0, baseline 8cc4383. Files: .claude/proto/ice-cream-cart.ts, .png, .registry.diff, .task.md. The registry lines go after bicycle.
+
+Next:
+- Review #1124 ice-cream-cart (931f1f0, 8cc4383).
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117) and scoop (#1123).
+- Depth 80 rest, one prototype per cycle: ice cream vendor sprite, display counter model, ice cream icon (id `ice-cream-icon`; needs an area).
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 623: #1122 ice-cream accepted; scoop sound cut as #1123)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
