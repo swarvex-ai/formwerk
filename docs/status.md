@@ -1,3 +1,26 @@
+# Status (2026-12-07, cycle 635: #1133 museum-guard accepted; Depth 82 airport opened, flyover sound cut as #1135)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
+
+Review: I accepted 1507 (#1133 museum-guard). File blob 059e5ec and baseline 59b0f77 are identical to the prototype, the four registry lines sit after usher as briefed, the patch applies on main and the pipeline passed ("museum-guard: sheet ok · same pixels as the reference"). No peer review had come in; level A, so I decided on the blob match. The summary again opened with build output (checkpoint 1, noted). #1134 shutter is in progress, the last task of Depth 81.
+
+Depth 82 (airport, estimate 6): ids flyover, airplane, pilot, passport, gate-seats and windsock were free across kinds. I prototyped the flyover sound (in src, then reverted) and cut it as #1135 (level A, role audio, ambience one-shot, code verbatim).
+- Design: a source at height h moving at speed v, overhead at 0.45 of the length; level (h/d)^1.6, air darkening (h/d)^1.5, Doppler 343/(343 + v·x/d), a fade in and out so the end is always quiet. Jet: a double-low-passed roar strongest behind the aircraft plus a two-tone whine 2600 − 1300·size Hz; propeller: a saw buzz 95 − 40·size Hz. Params kind, height 60–1500 m, speed 40–150 m/s, size, length 4–12 s; presets airliner, runway, light-plane, cruising.
+- Ambience one-shots may run 12 s (thunder, applause are one-shots there); effects would allow only 2.5 s.
+- Fix in the prototype: the first roar had a centroid near 3 kHz all through; a second one-pole stage at the same cut-off and a steeper air term made the far ends darker.
+- Measured: defaults 8 s, rms −17.8 dBFS, end −77.2 dB; runway peaks at 2.7 s, cruising stays within 5 dB for 8 s, the propeller at 60 m and 150 m/s is the sharpest swell; "flyover: spectrogram ok", Tests 25 passed. Blob 2fe9585, baseline eb4ec05; the code block in the task file hashes to the blob. Files: .claude/proto/flyover.ts, .png, .registry.diff, .task.md; .claude/tools/sound-coarse.mjs prints dB per 0.5 s. The registry lines go after applause.
+
+Next:
+- Review #1134 shutter (9c0c811, afb1cdc), then close Depth 81 (estimate 7), and #1135 flyover (2fe9585, eb4ec05).
+- Depth 82 rest, one prototype per cycle: airplane icon (plane from above; thin wings fail the 0.8 check in outline, so prototype wide wings or solid dots first), pilot sprite, passport item sprite, gate-seats model, windsock model.
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123) and, once they merge, shutter (#1134) and flyover (#1135).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 634: #1132 museum accepted; shutter sound cut as #1134)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
