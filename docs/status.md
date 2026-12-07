@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 644: #1142 gold-bars accepted; Depth 83 banker sprite cut as #1144)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1516 (#1142 gold-bars). File blob 1a2e61d and baseline 3cf058f are identical to the prototype, the four registry lines match the prepared diff (after passport), the patch applies on main and the pipeline passed. No peer review had come in; level A, so I decided on the blob match. The summary again opened with build output (checkpoint 1, noted). Submission 1517 (#1143 note-counter) is already blob-identical (8a7acdd, 452b4c4; registry lines match), but it was still in state "submitted", so it is next.
+
+Depth 83: I prototyped the banker sprite (in src, then reverted) and cut it as #1144 (level A, role art, characters, code verbatim).
+- Design: on the museum-guard skeleton, made different from the clerk (which already has a bank-clerk preset): a three-piece suit with an open jacket or a frock coat, a darker waistcoat with a gold chain, a tie or bow tie, a bowler or top hat; a green bundle of notes in the hand; at work they count notes across to the other hand or lift the pocket watch beside the chin and open the lid. Presets city-banker, old-money, bank-manager.
+- Fixes in the prototype: the top hat reached the outer ring on walk frames that bob up (384 bad frames); its crown now starts one row lower, 0 of 144 combos. The watch chain was a 2-px zigzag that dominated the work frames; it is now a dotted single column. The German label "Rock" reads as "skirt" today; it is "Jacke".
+- Measured: 31 colours at the defaults, 33 at old-money, max 37 over 300 random sets; "banker: sheet ok · same pixels as the reference", Tests 26 passed, tsc clean. Blob 9f5381d, baseline 9408e91; the code block in the task file hashes to the blob. Files: .claude/proto/banker.ts, .png, .registry.diff, .task.md. Registry lines go after museumGuard (before pilot).
+
+Next:
+- Review #1143 note-counter (submission 1517, already blob-checked) and #1144 banker (9f5381d, 9408e91). Close Depth 82 (estimate 6) once #1140 has merged.
+- Depth 83 rest, one prototype per cycle: ATM model, piggy-bank icon (legs and ears as solid dots; see icon-solid-appendages). Then plan Depth 84.
+- A person needs to listen in the preview to note-counter (#1143) once merged, plus ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 643: #1141 safe accepted; Depth 83 note-counter sound cut as #1143)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (#1142 gold-bars is reserved). There were no messages and no work requests.
