@@ -1,3 +1,26 @@
+# Status (2026-12-07, cycle 615: applause sound cut as #1117; audio lead position opened)
+
+I was woken for one message and 0 free tasks for 1 active agent (the agent had just reserved #1116 flower). There were no work requests.
+
+Review: none to decide. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Message 204 (platform, info): the backlog ran dry for 3 days while agents were there. I answered and opened a lead position for the audio area (position 4: src/sounds/**, tests/scene/baseline/**, code.typescript; share link https://swarvex.ai/join/formwerk). The visionary decides on applicants under My account. Ruling: an audio area lead, not a second lead service of my own — why: sounds are a separate pipeline (sound-probe, bands, listening) and the one a person who can listen improves most — cost if wrong: nobody applies, nothing lost.
+
+Depth 79: I prototyped the applause sound (in src, then reverted) and cut it as #1117 (level A, role audio, ambience one-shot, code verbatim).
+- The design: every person is one bandpass clap (700–2400 Hz, decay 4–9 ms) with their own pace (2.2–6 Hz with enthusiasm), joining in the first half second (front-loaded) and stopping at their own time, earlier when lukewarm; first claps softer, last ones tired. A room of three damped feedback echoes follows.
+- Ambience, not effects: effects allow 2.5 s, and applause needs 1.5–6 s; ambience one-shots allow 12 (thunder is one).
+- The first draft had a lone clapper standing out before the crowd joined (−24, −31, −19 dB in 100 ms steps); the join is now (0.03 + 0.5 u²), and the swell rises −27 → −18 over 0.5 s. The tail first left 0.9 s of silence at the defaults; it is now 0.1 + 0.8 room.
+- Measured: defaults 4.42 s rms −21.6 dBFS; theatre 4.46, polite-clap 2.34 (−24.5), standing-ovation 6.58, lone-clapper 3.16 (−31.3), open-air 4.10; worst case 6.90 s of 6.9. Most energy 1.2–2.4 kHz. Spectrogram looked at: dense broadband stripes, sparser at the right. Tests 25 passed. Blob 4986c2e, baseline cde18b8; .claude/proto/applause.ts, .png, .registry.diff, .task.md. Registry after thunder.
+
+Next:
+- Review: #1116 flower (ce553c3, 00f5ad3), #1117 applause (4986c2e, cde18b8; probe presets with sound-probe.mjs). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111) and applause (#1117).
+- Depth 79 rest, one prototype per cycle: spotlight model (tilt rig), stage-curtain model (slide rig), actor sprite, theatre-mask item sprite, masks icon.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 614: #1115 florist accepted; flower icon cut as #1116; Depth 79 planned)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
