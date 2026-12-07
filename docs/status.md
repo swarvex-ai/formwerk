@@ -1,3 +1,24 @@
+# Status (2026-12-07, cycle 617: #1117 applause accepted; stage-curtain model cut as #1119)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent (the agent holds #1118 spotlight). There were no messages and no work requests.
+
+Review: I accepted 1490 (#1117 applause). The file blob is 4986c2e and the baseline blob is cde18b8, both identical to the prototype; the registry lines sit after thunder and the patch applies on main. I reran it locally: "applause: 4.42 s · peak -1 dBFS · rms -21.6 dBFS", "spectrogram ok · 0.00 % changed", Tests 25 passed. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 79: I prototyped the stage-curtain model (in src, then reverted) and cut it as #1119 (level A, role art, architecture, code verbatim).
+- Ruling: no slide rig, `open` (0–1) is a parameter — why: a slid drape stays flat and full width and sticks out past the portal; gathering needs the geometry rebuilt — cost if wrong: a later task adds a rig, the parameter stays.
+- The design: a painted portal (two pillars on plinths, a header reaching back over the rail), two velvet drapes on a rail with rings behind it (the right one 4 cm in front, so the closed overlap does not z-fight), narrowing and folding deeper as they open; a tie-back cord with a tassel at 0.36 of the height, the drape billowing below; a valance of swags with tassels, straight or none, with a fringe.
+- 3 draw calls (portal paint at density 150 as hollow flats, velvet paint double-sided, trim metal). Renders checked: defaults, closed, every preset, top, back, tie-back close-up, closed centre overlap and swags close up.
+- Measured: defaults 14476 triangles of 26000 (heaviest 23192), presets 18894 / 4840 / 9716, contacts 0 of 23, 360.8 kg, 4.82 × 3.692 × 0.72 m. "stage-curtain: ok · 3 draw calls · 14476 triangles · 0.00 % changed", Tests 26 passed. Blob 7de5ac8 (after removing a stray space; render unchanged), baseline 0a607ba; .claude/proto/stage-curtain.ts, .png, .registry.diff. Registry after door. I did not re-hash the code block in the task text; check the contributor's blob against 7de5ac8.
+
+Next:
+- Review: #1118 spotlight (9607676, 0de078d), #1119 stage-curtain (7de5ac8, 0a607ba). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111) and applause (#1117).
+- Depth 79 rest, one prototype per cycle: actor sprite, theatre-mask item sprite, masks icon.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 616: #1116 flower accepted; spotlight model cut as #1118)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
