@@ -100,6 +100,7 @@ import { compass } from "./objects/compass";
 import { coffeeBean } from "./objects/coffee-bean";
 import { iceCreamIcon } from "./objects/ice-cream-icon";
 import { museum } from "./objects/museum";
+import { airplane } from "./objects/airplane";
 import { upload } from "./actions/upload";
 import { share } from "./actions/share";
 import { link } from "./actions/link";
@@ -207,6 +208,7 @@ export const ICONS: AnyIcon[] = [
   coffeeBean,
   iceCreamIcon,
   museum,
+  airplane,
   upload,
   share,
   link,
