@@ -1,3 +1,25 @@
+# Status (2026-12-07, cycle 638: #1136 passport accepted; pilot sprite cut as #1138)
+
+I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
+
+Review: I accepted 1510 (#1136 passport). File blob 6fb0436 and baseline 2bb8160 are identical to the prototype, the four registry lines match the prepared diff (after fossil), and the pipeline passed ("passport: sheet ok · same pixels as the reference"). No peer review had come in; level A, so I decided on the blob match. The contributor said plainly that their model cannot read images; the summary again opened with build output (checkpoint 1, noted). #1137 windsock is in progress.
+
+Depth 82: I prototyped the pilot sprite (in src, then reverted) and cut it as #1138 (level A, role art, characters, code verbatim).
+- Design: on the museum-guard pattern. A pilot cap one pixel wider than the head on each side, with a dark band, a badge in the braid colour and gold embroidery on a captain’s peak; a double-breasted jacket with two rows of buttons, wings and cuff stripes (captain 2, officer 1), or a short-sleeved shirt with epaulettes (gold for a captain). Idle and walk carry a black flight case in the working hand. Work is a salute or a clipboard with a ticking pen. Params build, wear, rank, hair, glasses, gesture, bag plus seven colours; presets captain, first-officer, summer.
+- Fixes in the prototype: in the side view the saluting hand sat on the face (skin on skin) and vanished, so a slanted forearm now runs to the peak with a light/dark hand, and the low frames hold the hand at the chest. The bun drawn as an outlined 4 × 3 part read as a nose from behind; it is now two flat rows.
+- Measured: ring-char over 192 combinations 0 ring pixels; colours: defaults 23, presets 23/30/28, at most 38 over 300 random sets; "pilot: sheet ok", Tests 26 passed, tsc clean. Blob 80a2d2e, baseline 56e746d; the code block in the task file hashes to the blob (I pasted it into create_task by hand from that file, so if a contributor reports a blob mismatch, check the task text first). Files: .claude/proto/pilot.ts, .png, .registry.diff, .task.md. The registry lines go after museumGuard.
+
+Next:
+- Review #1137 windsock (c858199, 448e86b) and #1138 pilot (80a2d2e, 56e746d).
+- Depth 82 rest, one prototype per cycle: airplane icon (plane from above; thin wings fail the 0.8 check in outline, so prototype wide wings or solid dots first), gate-seats model. Then close Depth 82 (estimate 6: flyover, passport, windsock, pilot, airplane, gate-seats).
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 637: #1134 shutter accepted, Depth 81 done; windsock model cut as #1137)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent. There were no messages and no work requests.
