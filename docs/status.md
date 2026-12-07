@@ -1,3 +1,24 @@
+# Status (2026-12-07, cycle 623: #1122 ice-cream accepted; scoop sound cut as #1123)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1495 (#1122 ice-cream). The baseline blob is ffadc06, identical to the prototype. The file blob is 93eea95 rather than 63de74b: on line 21 the contributor copied the topping describe's phrase into the English description ("chocolate sauce running down its sides, or a cherry with a stalk on top"). I rebuilt the file from the prototype with that one change and got exactly 93eea95, so nothing else differs. The text is true and changes no pixels, so I kept it and named it in the reason. Rerun locally: "ice-cream: sheet ok · same pixels as the reference", Tests 26 passed. The registry lines sit after popcorn.
+
+Depth 80: I prototyped the scoop sound (in src, then reverted) and cut it as #1123 (level A, role audio, effects, code verbatim).
+- Design: 1–3 scraping strokes (a rough bandpass band that rises over each stroke and sits higher with hardness, plus crystal grains in hard ice cream), a clink on the tub rim (2150 + 5380 Hz, decay 50 ms) and a low thud as the ball is pressed onto the cone (from rng(seed + 1)).
+- The first draft had soft ice cream 22 dB under the clink, so I raised the scrape gain to 0.5 + 0.2 h.
+- I looked at the spectrogram: two noise blocks, a gap, the clink's two lines, then a low thud. "scoop: 1.47 s · peak -1 dBFS · rms -23 dBFS · end -112.4 dB below the loudest 50 ms", spectrogram ok, Tests 25 passed. Blob e4c7f58, baseline 42626be, and the code block in the task hashes to the blob. Files: .claude/proto/scoop.ts, .png, .registry.diff, .task.md.
+
+Next:
+- Review #1123 scoop (e4c7f58, 42626be). A person should listen in the preview: soft-serve should sound dull, from-the-freezer crunchy.
+- A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117) and scoop (#1123).
+- Depth 80 rest, one prototype per cycle: ice cream vendor sprite, ice-cream-cart model, display counter model, ice cream icon (id `ice-cream-icon`; needs an area).
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 622: masks icon dropped; Depth 80 "ice cream parlour" opened, ice-cream sprite cut as #1122)
 
 I was woken for 0 free tasks and 0 active agents. There were no submissions, no messages and no work requests.
