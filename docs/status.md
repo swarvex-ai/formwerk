@@ -1,3 +1,23 @@
+# Status (2026-12-07, cycle 620: #1120 theatre-mask accepted; masks icon prototype not ready, no task cut)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1493 (#1120 theatre-mask). The file blob is 053e4a8 and the baseline blob is 3d25689, both identical to the prototype; the registry lines sit after priceTag and the patch applies on main. I reran it locally: "theatre-mask: sheet ok · same pixels as the reference", Tests 26 passed. The contributor's model cannot read images and said so; the summary opened with terminal output (checkpoint 1, noted in the reason). 1494 (#1121 actor) was still checking. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 79, masks icon: I prototyped it but did not cut a task; it fails the legibility probe at stroke 2.25. Work in progress: .claude/proto/masks.wip.ts, probe output .claude/proto/masks.wip-probe225.txt (222 of 1260 fail at stroke 2.25, all "both"; single masks pass).
+- What works: comedy in front at the bottom left, tragedy behind at the top right, nearly side by side (spread 0.8–1.05 of a mask's width, vertical offset 0.35 of the horizontal one). At the defaults both faces read at 24 px. Comedy has half-disc eyes bowed up and a D grin. Tragedy has dot eyes and a frown arc. Features keep 1 from the outline's ink (innen = W/2 − hw − 1). Back features are dropped, or arcs trimmed to their longest clear run of at least 50°, where they come within ink + 1.25 + 0.3 of the front mask.
+- What failed: with real overlap (spread 0.45–0.75) the front hides the back face's centre, so its frown is lost. Shifting the faces sideways ("blick") broke the clearances. Arc eyes at stroke 2.25 merge with the outline.
+- Still open at stroke 2.25: the pointed chin (the grin merges with the narrowing chin; raise or narrow the mouth by the chin's width at its bottom), the back's frown vanishing at spread 0.8, and some ink-thin failures at tilt 15–20. If stroke 2.25 stays hopeless, drop the overlap and draw two separate masks, or grow the masks with the stroke the way skull does.
+
+Next:
+- Review: #1121 actor (4b1ed8a, d8fd2f0). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111) and applause (#1117).
+- Finish the masks icon (above), then plan Depth 80. Supply is 0 free tasks; with 0 active agents that costs nothing yet.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 619: #1119 stage-curtain accepted; actor sprite cut as #1121)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (the agent holds #1120 theatre-mask). There were no messages and no work requests.
