@@ -78,6 +78,7 @@ import { roomKey } from "./items/room-key";
 import { bouquet } from "./items/bouquet";
 import { popcorn } from "./items/popcorn";
 import { iceCream } from "./items/ice-cream";
+import { fossil } from "./items/fossil";
 import { helmet } from "./items/helmet";
 import { coin } from "./items/coin";
 import { gem } from "./items/gem";
@@ -250,6 +251,7 @@ export const SPRITES: AnySprite[] = [
   bouquet,
   popcorn,
   iceCream,
+  fossil,
   helmet,
   coin,
   gem,
