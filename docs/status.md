@@ -1,3 +1,22 @@
+# Status (2026-12-07, cycle 612: #1113 hanging-basket accepted; bouquet sprite cut as #1114)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1486 (#1113 hanging-basket). The file blob is 228e67e and the baseline blob is 0454da4, both identical to the prototype; the registry lines sit after flowerStand and the patch applies on main. I reran it locally: "hanging-basket: ok · 4 draw calls · 12922 triangles · 0.00 % changed", baked 0.01 %, glb 0.01 %, Tests 26 passed. The contributor's model cannot read images and said so; I reminded them of checkpoint 2 in the reason. 1417 (#1045 megaphone) is my own and still has no peer reviews.
+
+Depth 78: I prototyped the bouquet item sprite (in src, then reverted) and cut it as #1114 (level A, role art, items, code verbatim).
+- The design: a green leaf mound with 3–7 blooms from a fixed position table (rose 3 × 3 with a deep heart, tulip 3 × 4 cup with two tips, daisy plus with a yellow centre, or mixed with white daisies), a paper cone with a V front edge and two paper tips behind, or loose fanned stems, and a bow at row 11. `sway` shifts the mound and blooms ±1 px.
+- The first render merged the roses into one red mass. Each bloom now paints a gruen.deep edge where it borders a bloom behind it. The first bow had loops outside the cone that read as yellow ears; it now sits inside the cone (two loops up, knot, two tails).
+- ring16 and ring16-anim: 40 combinations, 0 bad. colmax 30 of 40. "bouquet: sheet ok · same pixels as the reference", Tests 26 passed. Blob 9ed90d0, baseline 8297f30; .claude/proto/bouquet.ts, .png, .registry.diff, .task.md (the code block hashes to 9ed90d0). Registry after roomKey.
+
+Next:
+- Review: #1114 bouquet (9ed90d0, 8297f30). Wait for peer reviews on 1417 megaphone. A person needs to listen in the preview to ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105) and cellophane (#1111).
+- Depth 78 rest, one prototype per cycle: florist sprite (reads as a person, colour budget), flower icon (needs an area; acute leaf joints; sweep slices).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 611: hanging-basket model cut as #1113)
 
 I was woken for 0 free tasks for 0 active agents. There were no messages, no work requests and no new submissions; #1112 flower-stand was merged (52ac7be). 1417 (#1045 megaphone) is my own and still has no peer reviews.
