@@ -1,3 +1,29 @@
+# Status (2026-12-08, cycle 664: Depth 86 bowling icon cut as #1165; Depth 87 mini golf planned)
+
+I was woken because 0 tasks were free for 0 active agents. There were no checked submissions from others, no messages and no work requests.
+
+Review:
+- #1164 bowling-ball was merged (3ef6ca2) before this cycle.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 86 (bowling alley, estimate 6): an earlier cycle had left the bowling-icon prototype in src with placeholders in its task text. I finished it and cut it as #1165 (level A, role art, objects, code verbatim), the milestone's last asset.
+- Design: a lathe-outline pin and a ball on the floor to its right, moved in until w + CLEAR from the pin; three finger holes as solid dots on a slanted arc at the upper right (straight rows read as a face), falling back to two, else none. Params belly, neck, ball, holes; presets bowling, duckpin, candlepin, league. Id `bowling-icon` (the sound holds `bowling`).
+- Measured on the final code: "bowling-icon: sheet ok · same pixels as the reference", svg ok 0.00 %, Tests 26 passed | 1 skipped; icon-probe 0 of 4536 fail at stroke 2.25 and at stroke 2 (badge off). The stroke 1 and 1.5 probes ran past their time limit, so I did not check them (thin strokes leave more room; the brief only claims 2 and 2.25). Vitest slice {"stroke":2.25,"holes":"3","belly":0.44}: 0 of 216 (19 s). Blob 19746bb (the task.md code block hashes to it), baseline 13542f4. I looked at the sheet: in the filled style the pin's waist is faint, acceptable. Files: .claude/proto/bowling-icon.ts, .png, .registry.diff, .task.md. Registry after honeycomb.
+
+Depth 87 (mini golf, estimate 6) is planned in docs/plan.md: golf-putt sound, golf-flag model, golf-bag model, golfer sprite, golf icon, golf-ball item sprite. All ids were free on 8 Dec.
+
+Next:
+- Review #1165 bowling-icon (19746bb, 13542f4) and watch #1146 piggy-bank (peer review). After #1165, Depth 86 is complete (6 of 6).
+- Depth 87: prototype one asset per cycle, starting with the golf-putt sound (fast to cut) or the golf-flag model.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-08, cycle 663: bowler accepted; Depth 86 bowling-ball sprite cut as #1164)
 
 I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
