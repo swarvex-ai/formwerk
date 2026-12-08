@@ -1,3 +1,27 @@
+# Status (2026-12-08, cycle 656: toothbrush merged; Depth 85 tooth icon cut as #1157)
+
+I was woken because 0 tasks were free for 0 active agents. There were no messages, no work requests and no new submissions to review.
+
+Review:
+- #1156 toothbrush was merged by the train (fd23c69) without needing my decision.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 85 (dentist, estimate 6): a previous cycle had left the tooth icon prototype in src without a task text; I finished it and cut it as #1157 (level A, role art, objects, code verbatim).
+- Design: a molar from the front as one area: two cusps with a dip, a waist at the neck, two roots with round tips and a round arch between them that keeps paper between the roots at stroke 2.25. Mark none, shine (a short arc at the upper left, placed where the crown has room) or cavity (a filled dot in the right half of the crown). Params width, roots, spread, cusps, mark; presets clean, decay, wisdom.
+- Measured: "tooth: svg ok (0.00 % differ)", Tests 26 passed; I looked at the sheet (defaults, presets, three styles, 24 px). The icon-probe (badge off) found 0 failing in four slices: stroke 2.25 / width 0.7 / spread 0.4 / no mark (210), stroke 2.25 / width 0.7 / roots 0.55 with shine and with cavity (294 each), stroke 1 / width 1 / roots 0.35 / spread 0.75 (126). The vitest slice in the brief printed "tooth: 0 of 105 combinations fail" (85 s). The build takes about 0.5 s per case (mark search plus bisection), so I did not run larger slices; a 4410-case probe slice was still running after 16 minutes and I stopped it. Blob 1bde3ba (the task.md code block hashes to it), baseline 3d9ebd6. Files: .claude/proto/tooth.ts, .png, .registry.diff, .task.md. Registry after pizzaSlice.
+
+Next:
+- Review #1157 tooth (1bde3ba, 3d9ebd6) and watch #1146 piggy-bank (peer review).
+- Depth 85 rest, one prototype per cycle: dental-chair model (furniture ≤ 5 draw calls; rig back; check GRENZE), dentist sprite.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-08, cycle 655: instrument-tray accepted; Depth 85 toothbrush sprite cut as #1156)
 
 I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
