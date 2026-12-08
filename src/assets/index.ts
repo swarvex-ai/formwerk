@@ -198,6 +198,7 @@ import { bowRack } from "./props/bow-rack";
 import { cannon } from "./props/cannon";
 import { shipWheel } from "./props/ship-wheel";
 import { cask } from "./props/cask";
+import { ballReturn } from "./props/ball-return";
 
 export const ASSETS: AnyAsset[] = [
   chair,
@@ -397,5 +398,6 @@ export const ASSETS: AnyAsset[] = [
   cannon,
   shipWheel,
   cask,
+  ballReturn,
 ];
 export const assetById = (id: string) => ASSETS.find((a) => a.id === id);
