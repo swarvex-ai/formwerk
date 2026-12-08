@@ -46,6 +46,7 @@ import { fireplace } from "./architecture/fireplace";
 import { forge } from "./architecture/forge";
 import { bufferStop } from "./architecture/buffer-stop";
 import { breadOven } from "./architecture/bread-oven";
+import { pizzaOven } from "./architecture/pizza-oven";
 import { kiln } from "./architecture/kiln";
 import { mineEntrance } from "./architecture/mine-entrance";
 import { tree } from "./nature/tree";
@@ -251,6 +252,7 @@ export const ASSETS: AnyAsset[] = [
   forge,
   bufferStop,
   breadOven,
+  pizzaOven,
   kiln,
   mineEntrance,
   door,
