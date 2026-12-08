@@ -1,3 +1,28 @@
+# Status (2026-12-08, cycle 659: dentist accepted, Depth 85 done cutting; Depth 86 bowling alley opened with the bowling sound as #1160)
+
+I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review:
+- I accepted submission 1533 (#1159 dentist). Its file blob 54b8653, baseline 839d0f1 and registry lines (after pizzaiolo) are identical to the prototype. A local FORMWERK_ONLY run printed "dentist: sheet ok · same pixels as the reference", Tests 26 passed. With it all six Depth 85 assets are accepted or merged.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 86 (bowling alley, estimate 6, set with estimate_milestone): I prototyped the bowling sound (in src, then reverted) and cut it as #1160 (level A, role audio, impact, code verbatim).
+- Design: a landing thud, a low roll rumble (95 Hz wood, 130 Hz synthetic) with a bump per turn, then the hit (thud, crack, a rattle band by pin count) and per pin 2–6 hollow knocks (three partials around 0.8–1.2 kHz with a click) and a deck knock; pins 0 is a gutter ball with a thump into the pit. Params roll, pins, power, lane; presets strike, spare, gutter, kids-lane.
+- Measured: "bowling: 2.75 s · peak -1 dBFS · rms -24.4 dBFS · end -70.5 dB below the loudest 50 ms", "spectrogram ok · 0.00 % changed", Tests 25 passed; presets 2.82 / 2.10 / 2.29 / 3.35 s, longest case 4.0 s (impact limit 4). I looked at the spectrogram. Blob 6e70dfb (the task.md code block hashes to it), baseline 160ec2a. Files: .claude/proto/bowling.ts, .png, .registry.diff, .task.md. Registry after diceRoll.
+- A person should listen to it in the preview: the pin knocks are tonal (sine partials), and the strike may sound thinner than a real one.
+
+Next:
+- Review #1160 bowling (6e70dfb, 160ec2a) and watch #1146 piggy-bank (peer review).
+- Depth 86 rest, one prototype per cycle: bowling-pins model (props), ball-return model, bowler sprite, bowling icon (grep `bowling`: the sound holds it, so the icon needs `bowling-icon` or another id), bowling-ball item sprite.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-08, cycle 658: dental-chair accepted; Depth 85 dentist sprite cut as #1159)
 
 I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
