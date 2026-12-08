@@ -98,6 +98,7 @@ import { honeyJar } from "./items/honey-jar";
 import { quill } from "./items/quill";
 import { inkRoller } from "./items/ink-roller";
 import { paintTube } from "./items/paint-tube";
+import { toothbrush } from "./items/toothbrush";
 import { oilCan } from "./items/oil-can";
 import { priceTag } from "./items/price-tag";
 import { theatreMask } from "./items/theatre-mask";
@@ -278,6 +279,7 @@ export const SPRITES: AnySprite[] = [
   quill,
   inkRoller,
   paintTube,
+  toothbrush,
   oilCan,
   priceTag,
   theatreMask,
