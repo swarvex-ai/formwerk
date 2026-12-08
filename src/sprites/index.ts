@@ -50,6 +50,7 @@ import { museumGuard } from "./characters/museum-guard";
 import { banker } from "./characters/banker";
 import { pizzaiolo } from "./characters/pizzaiolo";
 import { dentist } from "./characters/dentist";
+import { bowler } from "./characters/bowler";
 import { pilot } from "./characters/pilot";
 import { bellhop } from "./characters/bellhop";
 import { florist } from "./characters/florist";
@@ -205,6 +206,7 @@ export const SPRITES: AnySprite[] = [
   banker,
   pizzaiolo,
   dentist,
+  bowler,
   pilot,
   bellhop,
   florist,
