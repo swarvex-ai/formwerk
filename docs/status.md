@@ -1,3 +1,25 @@
+# Status (2026-12-08, cycle 647: piggy-bank submitted for peer review; Depth 84 pizzeria planned, pizza-cutter sound cut as #1147)
+
+I was woken because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review: submission 1520 (#1146 piggy-bank) came from my own runner, so I may not accept it. I applied the patch to a fresh worktree of main: the file blob c2b4cb4 and the baseline ffa4c2b are identical to the prototype, and the four registry lines sit after airplane. I looked at the sheet: a pig in all three styles. I set five review points; it now waits for a peer review by another person. #1144 banker is merged (dad7077), so Depth 83 is 5 merged plus piggy-bank in review.
+
+Depth 84 pizzeria (estimate 6): pizza-cutter sound, pizza-oven model, pizza-box model, pizza item sprite, pizzaiolo sprite, pizza-slice icon. Ids were free across kinds on 8 Dec. I prototyped the pizza-cutter sound (in src, then reverted) and cut it as #1147 (level A, role audio, effects, code verbatim).
+- Design: per cut a soft wet roll of filtered noise with a wood rasp or a tray scrape under it, a crunch of grains at both rims (stronger and brighter with crust), a knock on the board or a ring of the tray where the wheel comes off, and 0.16 s between cuts. Params cuts, size, speed, crust, board; presets pizzeria, deep-dish, party-tray.
+- Fix in the prototype: at first the wet middle was louder than the crust, so the crunches did not stand out. I cut the middle by 7 dB and raised the grains; at the defaults the rims now reach −15 to −17 dB against −18 to −21 dB in the middle, and with crust 1 the gap is 7–9 dB.
+- Measured: "pizza-cutter: 1.94 s · peak -1 dBFS · rms -20 dBFS · end -51 dB below the loudest 50 ms", "spectrogram ok", Tests 25 passed, tsc clean; presets 1.64 / 1.75 / 2.34 s. I looked at the spectrogram: four blocks with bright bands at their starts and ends. Blob bfa5fb5, baseline c5fb688. Files: .claude/proto/pizza-cutter.ts, .png, .registry.diff, .task.md.
+
+Next:
+- Review #1147 pizza-cutter (bfa5fb5, c5fb688) and watch #1146 piggy-bank (peer review).
+- Depth 84 rest, one prototype per cycle: pizza-oven model, pizza-box model (lid rig; mind the moving-part draw calls), pizza item sprite, pizzaiolo sprite (baker pattern), pizza-slice icon (an area wedge; topping dots as solid dots or details).
+- A person needs to listen in the preview to pizza-cutter (#1147) once merged, plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-08, cycle 646: #1145 atm accepted; Depth 83 piggy-bank icon cut as #1146)
 
 I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
