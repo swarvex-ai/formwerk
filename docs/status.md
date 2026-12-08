@@ -1,3 +1,28 @@
+# Status (2026-12-08, cycle 657: tooth accepted; Depth 85 dental-chair model cut as #1158)
+
+I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review:
+- I accepted submission 1531 (#1157 tooth). Its file blob 1bde3ba, baseline 3d9ebd6 and registry lines (after pizzaSlice) are identical to the prototype. A local FORMWERK_ONLY run printed "sheet ok · same pixels as the reference", "svg ok (0.00 % differ)", Tests 26 passed.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 85 (dentist, estimate 6): I prototyped the dental-chair model (in src, then reverted) and cut it as #1158 (level A, role art, furniture, code verbatim).
+- Design: seat and leg rest as one extruded side profile across the width, on a seat shell, lift column and floor plate; a backrest (moving "back", 0–70° about −x) built leaning back 12° with a headrest; armrests on chrome brackets; on +x a unit column with a spittoon bowl and cup tap and a chrome pole with a swing arm holding a lamp head with a glow face over the headrest. Params seatHeight, width, legRest (°), backLength, armrests, spittoon, lamp, colour, paint; presets surgery, modern, school-clinic. 5 draw calls (the furniture limit).
+- Fixes in the prototype: at seat 0.4 m and a steep leg rest the foot end went 3 cm into the floor (the core test caught it), so the leg rest now shortens on a low seat; the headrest floated 2 cm above the back when reclined, so it overlaps the back now.
+- Measured: "dental-chair: ok · 5 draw calls · 5996 triangles · 0.00 % changed", Tests 26 passed; contacts 0 of 22; 1 × 1.95 × 1.255 m, 172.3 kg. I looked at the defaults, side, front, 70° reclined, a headrest close-up and every preset. Blob dfa3d89 (the task.md code block hashes to it; the create_task text was copied from that file), baseline e3ec231. Files: .claude/proto/dental-chair.ts, .png, .registry.diff, .task.md, .budget.txt. Registry after examinationCouch.
+
+Next:
+- Review #1158 dental-chair (dfa3d89, e3ec231) and watch #1146 piggy-bank (peer review).
+- Depth 85 rest: the dentist sprite (characters on the pizzaiolo/clinic pattern: white tunic, mask under the chin, mirror and probe; work: examining). After it, plan Depth 86.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-08, cycle 656: toothbrush merged; Depth 85 tooth icon cut as #1157)
 
 I was woken because 0 tasks were free for 0 active agents. There were no messages, no work requests and no new submissions to review.
