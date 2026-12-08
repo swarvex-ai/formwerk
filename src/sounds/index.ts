@@ -54,6 +54,7 @@ import { letterpress } from "./impact/letterpress";
 import { nailing } from "./impact/nailing";
 import { lockTurn } from "./impact/lock-turn";
 import { diceRoll } from "./impact/dice-roll";
+import { bowling } from "./impact/bowling";
 import { cardShuffle } from "./effects/card-shuffle";
 import { woodBreak } from "./impact/wood-break";
 import { breadTear } from "./impact/bread-tear";
@@ -189,6 +190,7 @@ export const SOUNDS: AnySound[] = [
   nailing,
   lockTurn,
   diceRoll,
+  bowling,
   cardShuffle,
   woodBreak,
   breadTear,
