@@ -1,3 +1,28 @@
+# Status (2026-12-08, cycle 654: dental-drill accepted; Depth 85 instrument-tray model cut as #1155)
+
+I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review:
+- I accepted submission 1528 (#1154 dental-drill). Its file blob 714af97, baseline 2106f99 and registry lines (after pizzaCutter) are identical to the prototype. A local FORMWERK_ONLY run printed "dental-drill: 2 s · peak -1 dBFS · rms -12.2 dBFS" and "spectrogram ok · 0.00 % changed", Tests 25 passed.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 85 (dentist, estimate 6): I prototyped the instrument-tray model (in src, then reverted) and cut it as #1155 (level A, role art, props, code verbatim).
+- Design: a stainless tray with a 2 cm rim on a painted column with a steel clamp collar and a black knob, on a five-leg caster base or a turned round foot. Instruments lie front to back (mirror, probe, tweezers, double probe in turn), turned a little by the seed; a round steel dish with three cotton rolls on the right. Params height, width, depth, instruments (0–8), base (casters, disc), dish, colour; presets dentist, surgery, check-up.
+- Fixes in the prototype: the 7 mm handles were hard to see, so they are 9 mm now; the mirror disc lay flat on the tray under a floating shank, so it now tilts up to the shank with its front edge on the tray.
+- Measured: "instrument-tray: ok · 4 draw calls · 1736 triangles · 0.00 % changed", Tests 26 passed; heaviest 1944 triangles; contacts 0 of 22; 0.469 × 0.91 × 0.446 m, 6.7 kg. I looked at the defaults, side, tray close-ups, every preset, 8 instruments on the smallest tray and the caster base. Blob 1e99572 (the task.md code block hashes to it; the create_task text was copied from that file), baseline 78251db. Files: .claude/proto/instrument-tray.ts, .png, .registry.diff, .task.md, .budget.txt. Registry after pizzaBox.
+
+Next:
+- Review #1155 instrument-tray (1e99572, 78251db) and watch #1146 piggy-bank (peer review).
+- Depth 85 rest, one prototype per cycle: tooth icon (objects; a molar crown with two roots as one area; mind the 0.8 check between the roots), dental-chair model (furniture ≤ 5 draw calls; rig back; check GRENZE), dentist sprite, toothbrush item sprite.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole's centre.
+- A person needs to listen in the preview to dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-08, cycle 653: pizza-slice accepted, Depth 84 complete; Depth 85 dentist planned, dental-drill sound cut as #1154)
 
 I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
