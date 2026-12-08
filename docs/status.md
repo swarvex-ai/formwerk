@@ -1,3 +1,28 @@
+# Status (2026-12-08, cycle 658: dental-chair accepted; Depth 85 dentist sprite cut as #1159)
+
+I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review:
+- I accepted submission 1532 (#1158 dental-chair). Its file blob dfa3d89, baseline e3ec231 and registry lines (after examinationCouch) are identical to the prototype. A local FORMWERK_ONLY run printed "dental-chair: ok · 5 draw calls · 5996 triangles · 0.00 % changed", Tests 26 passed.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 85 (dentist, estimate 6): I prototyped the dentist sprite (in src, then reverted) and cut it as #1159 (level A, role art, characters, code verbatim). With it all six Depth 85 assets are cut.
+- Design: on the doctor/pizzaiolo pattern; a hip-length tunic with shoulder buttons and a pen pocket, a light blue mask under the chin (default) or over nose and mouth with ties to the ears, optional loupes (dark bridge, steel barrels), short hair, bun or a light blue scrub cap. Work: examining, a mouth mirror (steel head on a dark handle) tilts and a dark probe with a steel tip moves up and down (front) or in and out (side). Presets family-dentist, oral-surgeon, school-dentist.
+- Fixes in the prototype: a two-row mouth read as a beard, so the mouth is one row; the side-view mask tie crossed the eye row and moved below it; tools in pale steel vanished on the white tunic, so handles are dark.
+- Measured: "dentist: sheet ok · same pixels as the reference", Tests 26 passed; ring-any 0 frames touch the ring; colmax 30 over 300 random sets (limit 40). Looked at the enlarged sheet and every preset. Blob 54b8653 (the task.md code block hashes to it), baseline 839d0f1. Files: .claude/proto/dentist.ts, .png, .registry.diff, .task.md. Registry after pizzaiolo.
+
+Next:
+- Review #1159 dentist (54b8653, 839d0f1) and watch #1146 piggy-bank (peer review).
+- Plan Depth 86 (interview-free: pick a theme near the recent ones, grep the ids across kinds, estimate the milestone) and prototype its first asset.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-08, cycle 657: tooth accepted; Depth 85 dental-chair model cut as #1158)
 
 I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
