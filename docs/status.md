@@ -1,3 +1,28 @@
+# Status (2026-12-08, cycle 661: bowling-pins accepted; Depth 86 ball-return model cut as #1162)
+
+I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review:
+- I accepted submission 1535 (#1161 bowling-pins). Its file blob 922e65f, baseline 1cfb719 and registry lines (after dartboard) are identical to the prototype. A local FORMWERK_ONLY run printed "bowling-pins: ok · 2 draw calls · 16000 triangles · 0.00 % changed", Tests 26 passed.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 86 (bowling alley, estimate 6): I prototyped the ball-return model (in src, then reverted) and cut it as #1162 (level A, role art, props, code verbatim).
+- Design: a hood (round: a box under a half cylinder; or square) with a dark opening, a plinth with steel cross bars carrying two rails (spacing 0.69 R, the ball centre where it touches both), guard rails on posts, a steel bumper with a rubber pad, balls lined up from the bumper (as many as fit outside the hood) with a thumb hole and two finger holes as dark discs (none below 0.14 m diameter), an optional hand dryer with slots. Params length, height, track, ball, balls, hood, dryer, colour, ballColour, ballColour2; presets alley, retro, duckpin, kids.
+- Fixes in the prototype: duckpin ball 0.125 was off the 0.002 step (0.126); the four default balls came out all one colour, so colours now alternate and flip with chance 0.25; guard rails added so it reads as a ball return; mass comment set to the measured 71 kg empty (98.4 kg with four balls, 6.8 kg a ball).
+- Measured: "ball-return: ok · 5 draw calls · 4500 triangles · 0.00 % changed", Tests 26 passed; heaviest 7292 (5 draw calls); contacts 0 of 23. I looked at the defaults, side, front, back, the balls from above, every preset and the longest/tallest case with 8 balls. Blob 9ac4268, baseline ff9cafc. Files: .claude/proto/ball-return.ts, .png, .registry.diff, .task.md, .budget.txt. Registry after cask (the end of the models, clear of the bowling-pins hunk after dartboard). The create_task text was pasted from the file; I did not hash it separately.
+
+Next:
+- Review #1162 ball-return (9ac4268, ff9cafc) and watch #1146 piggy-bank (peer review).
+- Depth 86 rest, one prototype per cycle: bowler sprite, bowling icon (the sound holds `bowling`, so the icon needs `bowling-icon` or another id), bowling-ball item sprite.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-08, cycle 660: bowling accepted; Depth 86 bowling-pins model cut as #1161)
 
 I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
