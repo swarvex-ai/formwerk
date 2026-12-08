@@ -128,6 +128,7 @@ import { sack } from "./items/sack";
 import { shoe } from "./items/shoe";
 import { die } from "./items/die";
 import { card } from "./items/card";
+import { bowlingBall } from "./items/bowling-ball";
 import { bee } from "./creatures/bee";
 import { bat } from "./creatures/bat";
 import { bird } from "./creatures/bird";
@@ -311,5 +312,6 @@ export const SPRITES: AnySprite[] = [
   shoe,
   die,
   card,
+  bowlingBall,
 ];
 export const spriteById = (id: string) => SPRITES.find((s) => s.id === id);
