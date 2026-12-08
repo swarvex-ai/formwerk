@@ -11,6 +11,7 @@ import { officeChair as officeChairAsset } from "./assets/furniture/office-chair
 import { cinemaSeats as cinemaSeatsAsset } from "./assets/furniture/cinema-seats";
 import { gateSeats as gateSeatsAsset } from "./assets/furniture/gate-seats";
 import { examinationCouch as examinationCouchAsset } from "./assets/furniture/examination-couch";
+import { dentalChair as dentalChairAsset } from "./assets/furniture/dental-chair";
 import { weightBench as weightBenchAsset } from "./assets/furniture/weight-bench";
 import { deckchair as deckchairAsset } from "./assets/furniture/deckchair";
 import { washstand as washstandAsset } from "./assets/furniture/washstand";
@@ -259,6 +260,7 @@ export const officeChair = bauer(officeChairAsset);
 export const cinemaSeats = bauer(cinemaSeatsAsset);
 export const gateSeats = bauer(gateSeatsAsset);
 export const examinationCouch = bauer(examinationCouchAsset);
+export const dentalChair = bauer(dentalChairAsset);
 export const weightBench = bauer(weightBenchAsset);
 export const deckchair = bauer(deckchairAsset);
 export const washstand = bauer(washstandAsset);
