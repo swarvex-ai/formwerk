@@ -141,6 +141,7 @@ import { ropeBarrier } from "./props/rope-barrier";
 import { windsock } from "./props/windsock";
 import { safe } from "./props/safe";
 import { atm } from "./props/atm";
+import { pizzaBox } from "./props/pizza-box";
 import { campfire } from "./props/campfire";
 import { anvil } from "./props/anvil";
 import { spinningWheel } from "./props/spinning-wheel";
@@ -335,6 +336,7 @@ export const ASSETS: AnyAsset[] = [
   windsock,
   safe,
   atm,
+  pizzaBox,
   campfire,
   anvil,
   spinningWheel,
