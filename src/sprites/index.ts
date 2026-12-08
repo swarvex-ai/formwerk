@@ -84,6 +84,7 @@ import { iceCream } from "./items/ice-cream";
 import { fossil } from "./items/fossil";
 import { passport } from "./items/passport";
 import { goldBars } from "./items/gold-bars";
+import { pizza } from "./items/pizza";
 import { helmet } from "./items/helmet";
 import { coin } from "./items/coin";
 import { gem } from "./items/gem";
@@ -262,6 +263,7 @@ export const SPRITES: AnySprite[] = [
   fossil,
   passport,
   goldBars,
+  pizza,
   helmet,
   coin,
   gem,
