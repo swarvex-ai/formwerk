@@ -56,6 +56,7 @@ import { bulb } from "./objects/bulb";
 import { pill } from "./objects/pill";
 import { bread } from "./objects/bread";
 import { cutlery } from "./objects/cutlery";
+import { pizzaSlice } from "./objects/pizza-slice";
 import { flag } from "./status/flag";
 import { tag } from "./objects/tag";
 import { leaf } from "./objects/leaf";
@@ -164,6 +165,7 @@ export const ICONS: AnyIcon[] = [
   pill,
   bread,
   cutlery,
+  pizzaSlice,
   flag,
   tag,
   leaf,
