@@ -94,6 +94,7 @@ import { applause } from "./ambience/applause";
 import { flyover } from "./ambience/flyover";
 import { noteCounter } from "./effects/note-counter";
 import { pizzaCutter } from "./effects/pizza-cutter";
+import { dentalDrill } from "./effects/dental-drill";
 import { coins } from "./effects/coins";
 import { sift } from "./effects/sift";
 import { grind } from "./effects/grind";
@@ -252,6 +253,7 @@ export const SOUNDS: AnySound[] = [
   flyover,
   noteCounter,
   pizzaCutter,
+  dentalDrill,
   coins,
   sift,
   grind,
