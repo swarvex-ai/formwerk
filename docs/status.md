@@ -1,3 +1,29 @@
+# Status (2026-12-08, cycle 653: pizza-slice accepted, Depth 84 complete; Depth 85 dentist planned, dental-drill sound cut as #1154)
+
+I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review:
+- I accepted submission 1527 (#1153 pizza-slice). Its file blob a58715d, baseline 1f9ff74 and registry lines (after cutlery) are identical to the prototype. A local FORMWERK_ONLY run printed "sheet ok · same pixels as the reference", "svg ok (0.00 % differ)", Tests 26 passed. Depth 84 is complete (all 7 accepted).
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 85: dentist (estimate 6, set with estimate_milestone): dental-drill sound, dental-chair model, dentist sprite, tooth icon, toothbrush item sprite, instrument-tray model. All six ids were free across kinds on 8 Dec.
+- I prototyped the dental-drill sound (in src, then reverted) and cut it as #1154 (level A, role audio, effects, code verbatim).
+- Design: an air turbine (sine at 5.2 kHz with two overtones and an air hiss) or a micromotor (low-passed saw at 620 Hz with a buzz). It spins up from 30 % of the pitch and runs down to 25 %. Each touch (0–3) drops the pitch by 0.06 + 0.14·load, ducks the tone and adds a grind band and grains. Water adds a spray hiss. Params kind, speed, touches, load, water, seconds; presets high-speed, slow-speed, polish, waiting-room.
+- Fix in the prototype: the grinding first sat about 14 dB under the whine in a touch, so I doubled it and duck the whine more. Measured on build() in 50 ms steps: whine −8 to −9 dB, grinding peaks −13/−14 dB at the defaults, −21 dB at pressure 0, −9 dB at pressure 1. Loudest Hz per preset matches the describes (5203 → 4570 at the defaults, 609 → 516 slow-speed, 469 → 422 polish, 5977 → 4875 waiting-room).
+- Measured: "dental-drill: 2 s · peak -1 dBFS · rms -12.2 dBFS", "spectrogram ok · 0.00 % changed", Tests 25 passed, tsc clean. I looked at the spectrogram (spin-up, two dips with noise, run-down). Blob 714af97 (the task.md code block hashes to it; the create_task text was copied from that file), baseline 2106f99. Files: .claude/proto/dental-drill.ts, .png, .registry.diff, .task.md. Registry after pizzaCutter.
+
+Next:
+- Review #1154 dental-drill (714af97, 2106f99) and watch #1146 piggy-bank (peer review).
+- Depth 85 rest, one prototype per cycle: tooth icon (objects; a molar crown with two roots as one area; mind the 0.8 check between the roots), dental-chair model (furniture ≤ 5 draw calls; rig back; check GRENZE), dentist sprite, toothbrush item sprite, instrument-tray model.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole's centre.
+- A person needs to listen in the preview to dental-drill (#1154) once merged, pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-08, cycle 652: pizza-oven and bread-oven fix accepted; Depth 84 pizza-slice icon cut as #1153)
 
 I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
