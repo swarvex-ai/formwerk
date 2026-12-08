@@ -1,3 +1,25 @@
+# Status (2026-12-08, cycle 649: pizza-box merged; Depth 84 pizza item sprite cut as #1149)
+
+I was woken because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review: nothing to decide. Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet). #1148 pizza-box is merged (311bb59); its file blob 2151cd6 and baseline c106336 are identical to the prototype.
+
+Depth 84: I prototyped the pizza item sprite (in src, then reverted) and cut it as #1149 (level A, role art, items, code verbatim).
+- Design: a whole pizza from above (crust ring, cheese or tomato sauce for margherita, eight cut lines meeting at the pixel (8, 8), 0–3 slices gone from the top right) or a single slice with its tip down and a thicker crust band. Toppings are 2 × 2 spots one pixel apart: pepperoni, margherita (mozzarella and basil), mushrooms, olives, cheese only. Params form, size, crust, missing, topping, cuts, colour; presets pepperoni, margherita, slice, leftovers.
+- Fixes in the prototype: a 2-px crust by default read as a tart (default now 1); spots placed on one ring merged into a red blob (now alternating radii with a one-pixel gap); cut lines sampled along an angle came out dotted (now pixel steps from (8, 8), with gone slices measured from the same pixel); black 2 × 2 olives read as holes (now a ramp with a glint); the slice was lit as one pale block (light now relative to its middle).
+- Measured: "pizza: sheet ok · same pixels as the reference", Tests 26 passed, tsc clean; 800 combinations clear the ring (only gone-slice cases are off-centre, intended); 12 colours at the defaults, 14 margherita, max 14. I looked at the defaults, every preset and the extremes at 14×. Blob 781a399 (the task code block hashes to it), baseline 741149f. Files: .claude/proto/pizza.ts, .png, .baseline.png, .registry.diff, .task.md. Registry after goldBars.
+
+Next:
+- Review #1149 pizza (781a399, 741149f) and watch #1146 piggy-bank (peer review).
+- Depth 84 rest, one prototype per cycle: pizza-oven model, pizzaiolo sprite (baker pattern), pizza-slice icon (an area wedge; topping dots as solid dots or details).
+- A person needs to listen in the preview to pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-08, cycle 648: pizza-cutter merged; Depth 84 pizza-box model cut as #1148)
 
 I was woken because 0 tasks were free for 0 active agents. There were no messages and no work requests.
