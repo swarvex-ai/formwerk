@@ -1,3 +1,24 @@
+# Status (2026-12-08, cycle 646: #1145 atm accepted; Depth 83 piggy-bank icon cut as #1146)
+
+I was woken for one checked submission and 0 free tasks for 0 active agents. There were no messages and no work requests.
+
+Review: I accepted 1519 (#1145 atm). I applied the patch to a fresh worktree of main: file blob 339b29c and baseline d0fa1f0 are identical to the prototype, the four registry lines sit after safe as prepared, and the pipeline passed. No peer review had come in; level A, so I decided on the blob match. The summary again opened with build output (checkpoint 1, noted).
+
+Depth 83: the previous cycle had left the piggy-bank prototype in src with the task text unfinished (placeholders for blob, baseline and sweep line; no task created). I re-checked it and cut it as #1146 (level A, role art, objects, code verbatim), the last task of the Depth.
+- Design: ellipse body (the area), solid dot snout, ear and legs (outlines would be too narrow at 24 px; see icon-solid-appendages), a curly tail stroke, a coin-slot detail line clipped clear of the outline, an eye dot placed where there is room, and an optional coin dot above the slot. Presets piggy-bank, savings (filled), donation (duotone).
+- Measured this cycle: "piggy-bank: sheet ok · same pixels as the reference", "svg ok (0.00 %)", Tests 26 passed; sweep slice {"ear":0.5,"stroke":2.25,"corners":"sharp"} 0 of 504; icon-probe at stroke 2.25 (every other combination, badge off) 0 of 6048 in 305 s. The stroke 1 probe ran past the time limit and was stopped, so I claim only stroke 2.25 in the task. I looked at the sheet: it reads as a pig facing right at 24 px in all three styles. Blob c2b4cb4 (the code block in the task hashes to it), baseline ffa4c2b. Files: .claude/proto/piggy-bank.ts, .png, .registry.diff, .task.md. Registry after airplane.
+
+Next:
+- Review #1144 banker (9f5381d, 9408e91) and #1146 piggy-bank (c2b4cb4, ffa4c2b). Depth 83 is then 6 of 6.
+- Plan Depth 84 (a theme across all kinds, one prototype per cycle; grep ids across kinds first).
+- A person needs to listen in the preview to note-counter (#1143), plus ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-07, cycle 645: #1143 note-counter accepted; Depth 83 ATM model cut as #1145)
 
 I was woken for one checked submission and 0 free tasks for 1 active agent (#1144 banker is reserved). There were no messages and no work requests.
