@@ -1,4 +1,4 @@
-import { ExtrudeGeometry, Path, Shape } from "three";
+import { ExtrudeGeometry, Shape } from "three";
 import { material } from "../../materials";
 import { defineAsset, Parts } from "../define";
 import { rounded, turned } from "../shapes";
@@ -59,16 +59,14 @@ export const breadOven = defineAsset({
     }
     t.add(stein, turned(profil, 48, 0, plinth, 0));
 
-    // 3. Mouth surround: a stone ring proud of the dome front, round-headed hole, bottom on the plinth top
+    // 3. Mouth surround: a stone ring proud of the dome front with a round-headed opening, bottom on the plinth top.
+    // One outline open at the bottom, not a block with a hole: a hole that touches the outline closes under the bevel.
     const ringFront = rad + 0.08, ringBack = rad - 0.24;
     const ow = m / 2 + rw, ringTop = y0 + mouthH + rw;
     const ring = new Shape();
-    ring.moveTo(-ow, y0); ring.lineTo(ow, y0); ring.lineTo(ow, ringTop); ring.lineTo(-ow, ringTop); ring.closePath();
-    const loch = new Path();
-    loch.moveTo(-m / 2, y0); loch.lineTo(-m / 2, archY);
-    loch.absarc(0, archY, m / 2, Math.PI, 0, true);
-    loch.lineTo(m / 2, y0); loch.closePath();
-    ring.holes.push(loch);
+    ring.moveTo(-ow, y0); ring.lineTo(-m / 2, y0);
+    ring.absarc(0, archY, m / 2, Math.PI, 0, true);
+    ring.lineTo(m / 2, y0); ring.lineTo(ow, y0); ring.lineTo(ow, ringTop); ring.lineTo(-ow, ringTop); ring.closePath();
     const fase = 0.01;
     const ringGeo = new ExtrudeGeometry(ring, { depth: ringFront - ringBack - 2 * fase, bevelEnabled: true, bevelSize: fase, bevelThickness: fase, bevelOffset: -fase, bevelSegments: 1, curveSegments: 16 });
     ringGeo.translate(0, 0, ringBack);
