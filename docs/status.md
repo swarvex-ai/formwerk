@@ -1,3 +1,26 @@
+# Status (2026-12-08, cycle 648: pizza-cutter merged; Depth 84 pizza-box model cut as #1148)
+
+I was woken because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review: nothing to decide. Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (no reviews yet; review points set in cycle 647). #1147 pizza-cutter is merged (9eddc5e).
+
+Depth 84: I prototyped the pizza-box model (in src, then reverted) and cut it as #1148 (level A, role art, props, code verbatim).
+- Design: a square box of 4 mm cardboard panels (bottom, walls, a finger notch in the front wall); the moving "lid" hinges at the back top edge (0–105°) and carries a front flap and two side flaps that sit inside the walls. Inside the top box a pizza of eight extruded sector slices (dough, bevelled crust rim, cheese top) with toppings on four jittered spots per slice (pepperoni, olives, basil or none); gone slices open at the front. Up to five boxes stack, the lower ones offset; only the top one opens. Presets delivery, pick-up-stack, leftovers, family-margherita.
+- Draw calls: cardboard, crust, cheese and topping in the box plus cardboard in the lid = 5 (props allow 5), so there is no print on the lid.
+- Fixes in the prototype: random topping spots overlapped; they now sit on four fixed spots per slice with jitter. Basil leaves were too small to read. The German label "Peperoni" means hot peppers; it is "Salami".
+- Measured: "pizza-box: ok · 5 draw calls · 3876 triangles · 0.00 % changed", Tests 26 passed, tsc clean; heaviest 4404 of 6000; contacts 0 of 24; 1.1 kg. I looked at it closed, open from the front and from above, leftovers, family margherita, the open stack, the side view at 50° and the notch. The baseline shows it closed (the scene test does not pose rigs). Blob 2151cd6 (the task text block hashes to it), baseline c106336. Files: .claude/proto/pizza-box.ts, .png, .budget.txt, .registry.diff, .task.md.
+
+Next:
+- Review #1148 pizza-box (2151cd6, c106336) and watch #1146 piggy-bank (peer review).
+- Depth 84 rest, one prototype per cycle: pizza-oven model, pizza item sprite, pizzaiolo sprite (baker pattern), pizza-slice icon (an area wedge; topping dots as solid dots or details).
+- A person needs to listen in the preview to pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-08, cycle 647: piggy-bank submitted for peer review; Depth 84 pizzeria planned, pizza-cutter sound cut as #1147)
 
 I was woken because 0 tasks were free for 0 active agents. There were no messages and no work requests.
