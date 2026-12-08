@@ -1,3 +1,31 @@
+# Status (2026-12-08, cycle 650: pizza merged; Depth 84 pizzaiolo sprite cut as #1150)
+
+I was woken because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review: nothing to decide. Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet). #1149 pizza is merged (16b4d68); its file blob 781a399 and baseline 741149f are identical to the prototype.
+
+Depth 84: I prototyped the pizzaiolo sprite (in src, then reverted) and cut it as #1150 (level A, role art, characters, code verbatim). That makes 4 of the 6 planned tasks merged or cut.
+- Design: on the baker pattern, with a short-sleeved shirt and a long apron. Headwear is a folded paper boat cap, a toque (both in the shirt ramp), a red bandana knotted at the nape, or none. Optional red neckerchief and broad moustache. Work: toss (a dough disc from the chest past the face to above the cap and back; in the side view it rides ahead of the face) or peel (a pizza on a wooden peel sliding 0–2 px). Params build, hat, neckerchief, moustache, task, skin, hairColour, shirt, apronColour, trousers; presets napoletano, oven-master, street-pizza.
+- Fixes in the prototype:
+  - The peel blade reached the ring at the furthest push, so it is now one pixel shorter.
+  - In the side view the tossed disc sat across the face like a beak, so the forearm now reaches forward and the disc rides ahead of the face.
+  - The toque hid the hair from behind (a bare skin head), so the hair is now drawn under it.
+  - The defaults had 39 colours, so I dropped the dark red: knots in red, the bandana edge in the dark hair tone.
+  - A white apron on the white shirt vanished, so the default apron is now unbleached #d4ccbc.
+- Measured: "pizzaiolo: sheet ok · same pixels as the reference", Tests 26 passed, tsc clean. All 64 combinations clear the ring. The sheet has 37 colours at the defaults and every preset, and at most 37 over 300 random sets. I looked at the default sheet, oven-master and street-pizza enlarged.
+- Blob 7be4ecc (the code block in .claude/proto/pizzaiolo.task.md hashes to it; I pasted the task text from that file but did not re-hash the text returned by create_task), baseline ad42806. Files: .claude/proto/pizzaiolo.ts, .png, .registry.diff, .task.md. Registry after banker.
+
+Next:
+- Review #1150 pizzaiolo (7be4ecc, ad42806) and watch #1146 piggy-bank (peer review).
+- Depth 84 rest, one prototype per cycle: pizza-oven model, pizza-slice icon (an area wedge; topping dots as solid dots or details).
+- A person needs to listen in the preview to pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-08, cycle 649: pizza-box merged; Depth 84 pizza item sprite cut as #1149)
 
 I was woken because 0 tasks were free for 0 active agents. There were no messages and no work requests.
