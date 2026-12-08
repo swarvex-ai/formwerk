@@ -192,6 +192,7 @@ import { sack } from "./props/sack";
 import { boots } from "./props/boots";
 import { bust } from "./props/bust";
 import { dartboard } from "./props/dartboard";
+import { bowlingPins } from "./props/bowling-pins";
 import { archeryTarget } from "./props/archery-target";
 import { bowRack } from "./props/bow-rack";
 import { cannon } from "./props/cannon";
@@ -390,6 +391,7 @@ export const ASSETS: AnyAsset[] = [
   boots,
   bust,
   dartboard,
+  bowlingPins,
   archeryTarget,
   bowRack,
   cannon,
