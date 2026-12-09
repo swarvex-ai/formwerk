@@ -51,6 +51,7 @@ import { banker } from "./characters/banker";
 import { pizzaiolo } from "./characters/pizzaiolo";
 import { dentist } from "./characters/dentist";
 import { bowler } from "./characters/bowler";
+import { skater } from "./characters/skater";
 import { pilot } from "./characters/pilot";
 import { bellhop } from "./characters/bellhop";
 import { florist } from "./characters/florist";
@@ -213,6 +214,7 @@ export const SPRITES: AnySprite[] = [
   pizzaiolo,
   dentist,
   bowler,
+  skater,
   pilot,
   bellhop,
   florist,
