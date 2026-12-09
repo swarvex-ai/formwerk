@@ -135,6 +135,7 @@ import { bowlingBall } from "./items/bowling-ball";
 import { golfBall } from "./items/golf-ball";
 import { tennisBall } from "./items/tennis-ball";
 import { sprayCan } from "./items/spray-can";
+import { cassette } from "./items/cassette";
 import { bee } from "./creatures/bee";
 import { bat } from "./creatures/bat";
 import { bird } from "./creatures/bird";
@@ -325,5 +326,6 @@ export const SPRITES: AnySprite[] = [
   golfBall,
   tennisBall,
   sprayCan,
+  cassette,
 ];
 export const spriteById = (id: string) => SPRITES.find((s) => s.id === id);
