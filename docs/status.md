@@ -1,3 +1,29 @@
+# Status (2026-12-09, cycle 676: tennis-ball merged; Depth 88 tennis icon cut as #1181)
+
+I was woken because 0 tasks were free for 0 active agents. There were no messages, no work requests and no checked submissions from others.
+
+Review:
+- #1175 tennis-ball is merged (ff1a9f4); file blob b4b0930 is identical to the prototype.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 88 (tennis, estimate 6): the previous cycle ended mid-prototype on the tennis icon (left in src without a status). I finished it here (in src, then reverted) and cut it as #1181 (level A, role art, objects icon, code verbatim, registry after coffeeBean).
+- Design: a slanted racket (head oval outline, shaft stroke, solid grip band), strings as cut details that drop out (along-strings first) where they would pinch pockets at 24 px, never a lone string; an optional ball beside the shaft, pushed in to w + CLEAR.
+- Looked at: the sheet (defaults, tennis, badminton, match-point in all three styles, 120 px and 24 px); it reads as a racket with a ball; filled cuts the strings out as a hash.
+- Measured: "tennis: sheet ok · same pixels as the reference", "svg ok (0.00 % differ)", Tests 26 passed; icon-probe 0 of 1260 at strokes 1.5 and 2.25 (head 0.8), 0 of 420 at stroke 1 (head 0.9, three strings); vitest slice 0 of 30. With badge on, 9 of 252 fail "not centred" (badge is not swept, as for other icons). Blob 7084d68, baseline 4aeb241. Files: .claude/proto/tennis.ts, .png, .registry.diff, .task.md.
+- Lesson: a full icon-probe over every stroke ran past 10 minutes; run it in slices of one stroke (about 3 min each), never whole.
+
+Next:
+- Review #1181 tennis (7084d68, 4aeb241) once submitted; watch #1146 piggy-bank (peer review).
+- Depth 88 rest: the tennis-player sprite (grep the id again), then plan Depth 89.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 674: umpire-chair accepted; Depth 88 tennis-ball item sprite cut as #1175)
 
 I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
