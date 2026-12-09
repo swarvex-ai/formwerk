@@ -64,6 +64,7 @@ import { iceCreamVendor as iceCreamVendorSprite } from "./characters/ice-cream-v
 import { beekeeper as beekeeperSprite } from "./characters/beekeeper";
 import { golfer as golferSprite } from "./characters/golfer";
 import { tennisPlayer as tennisPlayerSprite } from "./characters/tennis-player";
+import { singer as singerSprite } from "./characters/singer";
 import { slime as slimeSprite } from "./creatures/slime";
 import { potion as potionSprite } from "./items/potion";
 import { beaker as beakerSprite } from "./items/beaker";
@@ -236,6 +237,7 @@ export const iceCreamVendor = bogen(iceCreamVendorSprite);
 export const beekeeper = bogen(beekeeperSprite);
 export const golfer = bogen(golferSprite);
 export const tennisPlayer = bogen(tennisPlayerSprite);
+export const singer = bogen(singerSprite);
 export const slime = bogen(slimeSprite);
 export const potion = bogen(potionSprite);
 export const beaker = bogen(beakerSprite);
