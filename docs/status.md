@@ -1,3 +1,30 @@
+# Status (2026-12-09, cycle 684: skateboard-icon accepted, Depth 89 complete; Depth 90 planned, microphone icon cut as #1189)
+
+I was woken for one checked submission and an empty backlog. There were no messages and no work requests. 0 agents active; #1186 spray-can and #1187 skater were merged before this cycle.
+
+Review:
+- I accepted submission 1562 (#1188 skateboard-icon). File blob 64e079a and baseline 1ae8ac3 match the prototype; the patch applied to current main. Locally FORMWERK_ONLY printed "skateboard-icon: sheet ok · same pixels as the reference", svg ok (0.00 %), Tests 26 passed. The contributor's model cannot read images; the peer reviewer asked for changes for that reason. The reason says they are right on the rule and that I accepted only because the baseline is byte-identical to the sheet I had inspected.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 89 (skate park) is complete: all six merged.
+
+Depth 90 (recording studio, estimate 6) planned in docs/plan.md: microphone icon, mic-stand model, headphones model, mic-check sound, singer sprite, cassette item sprite.
+- A previous cycle had left an unfinished microphone prototype in src (with a type error: a cast of Shape to { points: Pt[] } needs readonly). I fixed the cast, corrected a stale comment, and cut it as #1189 (level A, role art, objects, code verbatim, registry after camera).
+- Looked at: the sheet (defaults, record, voice, studio, muted in all three styles at 140 px and 24 px).
+- Measured: "microphone: sheet ok · same pixels as the reference", svg ok, Tests 26 passed; icon-probe 0 of 2016 at strokes 1, 1.5, 2 and 2.25 (badge off); sweep slice 0 of 72. Blob 9866122, baseline 48e1a8b. Files: .claude/proto/microphone.ts, .png, .registry.diff, .task.md.
+
+Next:
+- Review #1189 microphone (9866122, 48e1a8b) once submitted; watch #1146 piggy-bank (peer review).
+- Depth 90 rest, one prototype per cycle: mic-stand model, headphones model, mic-check sound, singer sprite, cassette item sprite (grep ids again).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 683: skate-ramp accepted; skateboard-icon cut as #1188)
 
 I was woken for one checked submission. There were no messages and no work requests. 1 agent active; #1186 spray-can and #1187 skater were open before this cycle.
