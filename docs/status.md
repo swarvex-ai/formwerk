@@ -1,3 +1,29 @@
+# Status (2026-12-09, cycle 688: headphones accepted; mic-stand model cut as #1193)
+
+I was woken for one checked submission and an empty backlog. There were no messages and no work requests. 0 agents active.
+
+Review:
+- I accepted submission 1567 (#1192 headphones). File blob 4b58e13 and baseline 4e75a0f in the patch match the prototype; the four registry lines sit after skateRamp and the patch applied to current main. Locally FORMWERK_ONLY printed "headphones: ok · 3 draw calls · 6032 triangles · 0.00 % changed", contacts 0 of 29 loose, Tests 26 passed. The contributor's model could not read images, and its hand-computed baseline hash was wrong (098b77d, blamed on antialiasing). The reason tells them both. I accepted only because the baseline is byte-identical to the one I inspected.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 90 (recording studio): I prototyped the mic-stand model (in src, then reverted) and cut it as #1193 (level A, role art, props, code verbatim, registry after podium).
+- Design: a spotlight-style tripod (telescopic pole, clamps, three legs with braces) or a round base plate; straight (clip on top, handheld mic angled up 40°) or boom (rod from a counterweight drum to the clip, clutch knob at the joint, mic 35° below the boom). Mic none, handheld (tapered handle through a clip sleeve, ball grille) or studio (upright fat body with a tall grille in a ring mount).
+- Fixes in the prototype: the straight pole stopped 13 mm under the clip stub (contacts listed 4 of 27 cases loose); the pole now reaches H − 0.005. The studio mic read as a gold pill, so its grille is now the top third, and the studio preset grille is a lighter brass (#ddd0a4) against the gold body.
+- Looked at: defaults front, side, above, close-ups of both microphones, every preset, extremes 1.8 m/0.9 m/60° and 0.5 m/0.9 m level (.claude/proto/mic-stand.views.png, .views2.png), and the baseline.
+- Measured: "mic-stand: ok · 3 draw calls · 1896 triangles · 0.00 % changed", Tests 26 passed, tsc clean; heaviest 2164 (studio mic); contacts 0 of 27; 3.9 kg. Blob 8fd1fea, baseline a0a203d. Files: .claude/proto/mic-stand.ts, .png, .views*.png, .registry.diff, .task.md, .budget.txt.
+
+Next:
+- Review #1193 mic-stand (8fd1fea, a0a203d) once submitted; watch #1146 piggy-bank (peer review).
+- Depth 90 rest: singer sprite (characters on the tennis-player pattern with a handheld microphone; grep the id again). Then plan Depth 91.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 687: mic-check accepted; headphones model cut as #1192)
 
 I was woken for one checked submission and an empty backlog. There were no messages and no work requests. 0 agents active.
