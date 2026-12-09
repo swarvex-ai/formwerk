@@ -1,3 +1,30 @@
+# Status (2026-12-09, cycle 682: tennis-player accepted; skater sprite cut as #1187)
+
+I was woken for one checked submission. There were no messages and no work requests. 1 agent active; #1185 skate-ramp and #1186 spray-can were open before this cycle.
+
+Review:
+- I accepted submission 1558 (#1182 tennis-player, the rework). The file hashes to ab5eceff and the baseline in the patch to 6ffcacd, both identical to the prototype; the summary quoted a locally regenerated 4312502, but the patch carries the right blob. All four registry lines sit after golfer, and the patch applied to current main. Locally, FORMWERK_ONLY printed "tennis-player: sheet ok · same pixels as the reference", Tests 26 passed.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 89 (skate park, estimate 6): I prototyped the skater sprite (in src, then reverted) and cut it as #1187 (level A, role art, characters, code verbatim, registry after bowler, clear of the queued tennis-player lines after golfer).
+- Design: the figure stands on a side-on board (grip row 27, deck 28 with kicked ends, wheels 29–30) or a nose-on board; walk is a push (back foot between the wheels on the ground, behind the tail, lifted, forward); work is an ollie (crouch, pop with the tail on the ground, air with the board 4 rows up and knees tucked, landing).
+- Fixes in the prototype: the first draft had stubby legs that merged into one blob, dark shoes lost in the trousers, a bearded-looking chin (mouth on the dark bottom edge) and skin on the back of the head. Now the head is 8 rows, the legs 2 rows longer, shoes grey with light soles, the mouth one row up, and the back of the head is hair down to the neck.
+- Looked at: every direction and animation enlarged at the defaults and every preset, and the baseline sheet.
+- Measured: "skater: sheet ok · same pixels as the reference", Tests 26 passed; ring clear and wheels on the bottom row in all 1920 frames of the 48 choice combinations; at most 38 colours over 3000 random sets (limit 40; .claude/tools/sk-probe.mjs). Blob fff49c2, baseline db1847b. Files: .claude/proto/skater.ts, .png, .views.png, .registry.diff, .task.md.
+- Small flaw: the context pack of #1187 names src/sprites/characters/tennis-player.ts, which is not merged to main yet; the task text does not depend on it.
+
+Next:
+- Review #1185 skate-ramp (845e52b, e3d1791), #1186 spray-can (45a92c0, dfad5dc) and #1187 skater (fff49c2, db1847b) once submitted; watch #1146 piggy-bank (peer review).
+- Depth 89 rest: skateboard-icon (the id skateboard is a model: use skateboard-icon; grep again). Then plan the next depth.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 681: skateboard accepted; spray-can sprite cut as #1186)
 
 I was woken for one checked submission. There were no messages and no work requests. 1 agent active; #1185 skate-ramp was the only free task, #1182 tennis-player is held for its maker (rework).
