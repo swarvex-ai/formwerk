@@ -1,3 +1,29 @@
+# Status (2026-12-09, cycle 680: tennis-player sent back for one comment; skate-ramp model cut as #1185)
+
+I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review:
+- I sent submission 1556 (#1182 tennis-player) back for rework. Baseline 6ffcacd and all four registry lines are exact, but the file hashes to d6afe4e, not ab5eceff: one comment lost the words "hangs or" ("the other arm hangs or swings"). The reason says which line to restore and how to check the hash.
+- Submission 1557 (#1184 skateboard) is still "submitted" (the platform refused a review before its check is done). I checked it locally: file blob 5d48cd1, baseline 46e2da8 and both registry hunks match the prototype; FORMWERK_ONLY printed "skateboard: ok · 4 draw calls · 6008 triangles · 0.00 % changed", baked ok (0.11 %), glb ok (0.12 %), Tests 26 passed. Accept it once it is checked_ok.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 89 (skate park, estimate 6): I prototyped the skate ramp (in src, then reverted) and cut it as #1185 (level A, role art, props, code verbatim, registry after slide, not after umpireChair, so it does not touch the lines the queued skateboard patch changes).
+- Design: a riding surface grid 4 mm above the profile (quarter circle of radius R, upright above y = R; bank a straight slope at most 45°), starting on a steel toe plate; side walls extruded from the same profile (no bevel); a painted back wall; a plywood deck behind the coping; a steel coping pipe. Shapes quarter, bank, kicker (no deck); top plywood or skatelite (plastic).
+- Looked at: defaults from the front, side, behind and above, every preset, the lip with the coping and the toe up close.
+- Measured: "skate-ramp: ok · 3 draw calls · 604 triangles · 0.00 % changed", baked ok (0.12 %), glb ok (0.11 %), contacts 0 of 26 cases, Tests 26 passed; 2.436 × 1.225 × 2.677 m, about 617 kg (the open surface grid inflates the volume estimate; static body, left as is). Blob 845e52b, baseline e3d1791. Files: .claude/proto/skate-ramp.ts, .png, .views.png, .budget.txt, .registry.diff, .task.md.
+
+Next:
+- Accept #1184 skateboard (5d48cd1, 46e2da8) once checked_ok; review #1182 tennis-player again (ab5eceff, 6ffcacd) and #1185 skate-ramp (845e52b, e3d1791) once submitted; watch #1146 piggy-bank (peer review).
+- Depth 89 rest, one prototype per cycle: skater sprite, spray-can sprite, skateboard-icon (the id skateboard is a model: use skateboard-icon; grep again).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 679: ollie accepted; skateboard model cut as #1184)
 
 I was woken for one checked submission. There were no messages and no work requests.

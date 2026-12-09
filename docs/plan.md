@@ -739,7 +739,7 @@ Planned: spinning-top sound (effects, #904), rocking-horse model (props: bow roc
 
 ### Depth 89: skate park (estimate 6)
 
-Planned: ollie sound (movement, cut as #1183), skate-ramp model (props or architecture: a quarter pipe or funbox in plywood or concrete with a steel coping; width, height, radius; static), skateboard model (cut as #1184; vehicles: a deck with kicktails, two trucks and four wheels; length, width, kick, wheel, shape; dynamic), skater sprite (characters on the tennis-player pattern: hoodie or tee, cap or beanie, a board under the arm or underfoot; work: an ollie), spray-can sprite (items: a can with a nozzle cap, shaking or spraying a cloud), skateboard-icon (objects: a board from the side or below with two wheels; ids: grep across all kinds, the model takes `skateboard`).
+Planned: ollie sound (movement, cut as #1183), skate-ramp model (cut as #1185; props: a quarter pipe, bank or kicker in plywood or skatelite with a steel coping; shape, height, radius, width, deck; static), skateboard model (cut as #1184; vehicles: a deck with kicktails, two trucks and four wheels; length, width, kick, wheel, shape; dynamic), skater sprite (characters on the tennis-player pattern: hoodie or tee, cap or beanie, a board under the arm or underfoot; work: an ollie), spray-can sprite (items: a can with a nozzle cap, shaking or spraying a cloud), skateboard-icon (objects: a board from the side or below with two wheels; ids: grep across all kinds, the model takes `skateboard`).
 
 | Task | What | State |
 |---|---|---|
