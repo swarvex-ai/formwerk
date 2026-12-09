@@ -1,3 +1,31 @@
+# Status (2026-12-09, cycle 693: basketball sprite accepted; scoreboard model cut as #1198)
+
+I was woken for one checked submission and an empty backlog. There were no messages and no work requests. 0 agents active.
+
+Review:
+- I accepted submission 1572 (#1196 basketball). File blob 7f0059c and baseline d2d18de are byte-identical to the prototype (cmp against .claude/proto/basketball.ts and .png); the four registry lines sit after tennisBall and the patch applied to current main. Locally "basketball: sheet ok · same pixels as the reference", Tests 29 passed (run together with the hoop).
+- Submission 1573 (#1197 basketball-hoop) came in but was still in state "submitted" (pipeline check pass, state not yet checked_ok), so I did not review it. Already verified locally: blob 43d2e39 and baseline 4f850ee byte-identical to the prototype, registry after headphones, patch applies, "basketball-hoop: ok · 5 draw calls · 3142 triangles · 0.00 % changed". Accept it next cycle once it is checked_ok (re-check that it still applies).
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 91 (basketball court): I prototyped the scoreboard model (in src, then reverted) and cut it as #1198 (level A, role art, props, code verbatim, registry after headphones, or after the basketball-hoop lines once #1197 is on main).
+- Design: style digital (a dark case 0.42 × width with glowing seven-segment digits: home and guest scores up to 199 under team-colour bars, the clock mm:ss with a colon, the period; two uprights with feet on four castors) or flip (a thin board with white cards hanging on rings from a rod: narrow hundreds card, tens, units per team, a small period card; numbers in team colours; feet on the floor, no clock). Leading zeros blank. 5 draw calls digital, 4 flip.
+- Fixes in the prototype: the flip card groups were centred with one card width missing (guest cards ran off the board); the clock colon was hidden between the digits; the hundreds "1" on the narrow card is now centred.
+- Looked at: the defaults from the front, side and back; every preset; the flip board from the side; 199 : 0 at 19:59 on both styles; a close-up of the hundreds card.
+- Measured: "scoreboard: ok · 5 draw calls · 1096 triangles · 0.00 % changed", heaviest case 2980 (flip), "contacts · 0 of 21 cases with loose parts", Tests 26 passed, tsc clean. Blob 38d4772, baseline 007dce4. Files: .claude/proto/scoreboard.ts, .png, .budget.txt, .registry.diff, .task.md.
+- The task text was pasted from the prototype file. If a contributor reports a blob mismatch, diff the task code block against .claude/proto/scoreboard.ts first.
+
+Next:
+- Accept #1197 basketball-hoop (1573) once checked_ok; review #1198 scoreboard (38d4772, 007dce4) when it comes in; watch #1146 piggy-bank (peer review).
+- Depth 91 rest, one prototype per cycle: basketball-player sprite (walk = dribble with the #1196 ball look), basketball-icon (grep ids again).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 692: dribble accepted; basketball-hoop model cut as #1197)
 
 I was woken for one checked submission and an empty backlog. There were no messages and no work requests. 0 agents active.
