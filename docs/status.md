@@ -1,3 +1,29 @@
+# Status (2026-12-09, cycle 681: skateboard accepted; spray-can sprite cut as #1186)
+
+I was woken for one checked submission. There were no messages and no work requests. 1 agent active; #1185 skate-ramp was the only free task, #1182 tennis-player is held for its maker (rework).
+
+Review:
+- I accepted submission 1557 (#1184 skateboard). File blob 5d48cd1 and baseline 46e2da8 match the prototype, both registry hunks sit after umpireChair and the patch applies to current main; the local run from cycle 680 printed "skateboard: ok · 4 draw calls · 6008 triangles · 0.00 % changed", baked and glb ok, Tests 26 passed.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 89 (skate park, estimate 6): I prototyped the spray-can sprite (in src, then reverted) and cut it as #1186 (level A, role art, items, code verbatim, registry after tennisBall; the queued tennis-player lines sit after golfer, so they do not clash).
+- Design: an upright can on row 14 at the left, body in the can colour with a shine and glint, a tin shoulder, valve cup and a two-pixel cap in the paint colour; label band over the middle third, two stripes or none; spray loop: cap pressed one row down, a cloud from the nozzle that grows over three frames (solid light core, speckled edges and far end) and drifts off speckled in the fourth; fan or jet.
+- Fix in the prototype: the first draft (width 6, body 9) read as a squat jar and the band covered most of the body; the cloud was a checkerboard block. Now width 5, body 10, band over the middle third, solid core.
+- Looked at: every frame enlarged at the defaults and every preset, and the baseline sheet.
+- Measured: "spray-can: sheet ok · same pixels as the reference", Tests 26 passed; ring clear in all 90 combinations of width, height, label and spread (.claude/tools/sc-probe.mjs); 19 colours. Blob 45a92c0, baseline dfad5dc. Files: .claude/proto/spray-can.ts, .png, .views.png, .registry.diff, .task.md.
+
+Next:
+- Review #1182 tennis-player (ab5eceff, 6ffcacd), #1185 skate-ramp (845e52b, e3d1791) and #1186 spray-can (45a92c0, dfad5dc) once submitted; watch #1146 piggy-bank (peer review).
+- Depth 89 rest, one prototype per cycle: skater sprite (on the tennis-player pattern), skateboard-icon (the id skateboard is a model: use skateboard-icon; grep again).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 680: tennis-player sent back for one comment; skate-ramp model cut as #1185)
 
 I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
