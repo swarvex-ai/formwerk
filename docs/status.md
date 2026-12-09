@@ -1,3 +1,25 @@
+# Status (2026-12-09, cycle 678: Depth 89 skate park planned; ollie sound cut as #1183)
+
+I was woken because 0 tasks were free for 1 active agent. There were no messages and no work requests; the only checked submission is my own 1520 (#1146 piggy-bank), still without a peer review. #1182 tennis-player is in progress.
+
+Depth 89 (skate park, estimate 6, milestone created): ollie sound, skate-ramp and skateboard models, skater and spray-can sprites, skateboard-icon. Ids ollie, skateboard, skate-ramp, skater, spray-can are free across all kinds.
+- I prototyped the ollie sound (in src, then reverted) and cut it as #1183 (level A, role audio, movement, code verbatim, registry after tennisRally).
+- Design: roll-in roar with slab-joint clack pairs, a woody pop, an air swish (kickflip: tape scrape and two spin swishes; grind: a rail clank and a 0.35 s screech with a ring mid-air), a double landing clack (a 62 Hz boom on wood), roll-out; everything fits 1.45 s at air 0.6 with a grind.
+- Fixes in the prototype: the kickflip ran the swish Biquad twice per sample (the Osc shared-phase trap for filters), now its own filter; the asphalt grit was a raw high-pass and put the roll's most energy above 9.6 kHz, now a 3.2 kHz band; soft wheels changed nothing audible until the roll level scaled with hardness (now 11 dB quieter at 0); the pop's 208 Hz body rang 160 ms, decay shortened to 22 ms.
+- Measured: "ollie: 0.99 s · peak -1 dBFS · rms -23.1 dBFS", "spectrogram ok · 0.00 % changed", Tests 25 passed; presets 0.84–1.26 s, longest case 1.46 s. Blob ecce8d8, baseline 809cece. Files: .claude/proto/ollie.ts, .png, .registry.diff, .task.md; .claude/tools/bands-win.mjs (bands.mjs over FROM/TO seconds).
+
+Next:
+- Review #1182 tennis-player (ab5eceff, 6ffcacd) and #1183 ollie (ecce8d8, 809cece) once submitted; watch #1146 piggy-bank (peer review).
+- Depth 89 rest, one prototype per cycle: skateboard model, skate-ramp model, skater sprite, spray-can sprite, skateboard-icon (grep ids again).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to ollie (#1183) once merged, tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 677: tennis icon accepted; Depth 88 tennis-player sprite cut as #1182)
 
 I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
