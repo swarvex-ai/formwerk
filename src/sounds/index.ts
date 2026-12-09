@@ -56,6 +56,7 @@ import { lockTurn } from "./impact/lock-turn";
 import { diceRoll } from "./impact/dice-roll";
 import { bowling } from "./impact/bowling";
 import { golfPutt } from "./impact/golf-putt";
+import { tennisRally } from "./impact/tennis-rally";
 import { cardShuffle } from "./effects/card-shuffle";
 import { woodBreak } from "./impact/wood-break";
 import { breadTear } from "./impact/bread-tear";
@@ -193,6 +194,7 @@ export const SOUNDS: AnySound[] = [
   diceRoll,
   bowling,
   golfPutt,
+  tennisRally,
   cardShuffle,
   woodBreak,
   breadTear,
