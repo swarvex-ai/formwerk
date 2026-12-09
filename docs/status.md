@@ -1,3 +1,28 @@
+# Status (2026-12-09, cycle 669: golfer accepted; Depth 87 golf-ball item sprite cut as #1170)
+
+I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review:
+- I accepted submission 1543 (#1169 golfer). Its file blob b841f75, baseline f886304 and registry lines (after beekeeper) are identical to the prototype. A local FORMWERK_ONLY run printed "golfer: sheet ok · same pixels as the reference", Tests 26 passed. The summary pasted build output again; I asked for one sentence per checkpoint.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 87 (mini golf, estimate 6): I prototyped the golf-ball item sprite (in src, then reverted) and cut it as #1170 (level A, role art, items, code verbatim, registry after bowlingBall).
+- Design: a white ball with dimples in staggered rows, on its own, on a tee or sunk in grass; an aiming line or a red logo; roll turns dimples and print a quarter turn per frame. Presets tee-shot, fairway, putting, mini-golf.
+- Fixes in the prototype: dimples every fourth pixel read as a plain disc (now every other pixel in every other row); the ball in the grass sank too deep (raised one row); a red logo on a pink ball vanished (mini-golf is neon yellow now).
+- Measured: "golf-ball: sheet ok · same pixels as the reference", Tests 26 passed; ring clear in all 54 combos; at most 17 colours over 2000 random sets. Blob bbf6e3e, baseline 205125a. Files: .claude/proto/golf-ball.ts, .png, .registry.diff, .task.md.
+
+Next:
+- Review #1170 golf-ball (bbf6e3e, 205125a) once taken; watch #1146 piggy-bank (peer review).
+- Depth 87 rest: the golf icon (grep the id `golf` across kinds; the 0.8 check between flag, pin and ball). Then Depth 87 is complete; plan Depth 88.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 668: golf-bag accepted; Depth 87 golfer sprite cut as #1169)
 
 I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
