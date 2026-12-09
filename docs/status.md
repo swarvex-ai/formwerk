@@ -1,3 +1,29 @@
+# Status (2026-12-09, cycle 672: tennis-rally accepted; Depth 88 tennis-net model cut as #1173)
+
+I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review:
+- I accepted submission 1546 (#1172 tennis-rally). Its file blob 9a99b2e, baseline 45a1c51 and registry hunks (after golfPutt) are identical to the prototype. A local FORMWERK_ONLY run printed "2.938 s · peak -1 dBFS · rms -31 dBFS", "spectrogram ok · 0.00 % changed", Tests 25 passed. The summary pasted build output again; I asked for one sentence per checkpoint.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 88 (tennis, estimate 6): I prototyped the tennis net (in src, then reverted) and cut it as #1173 (level A, role art, props, code verbatim, registry after golfBag).
+- Design: two posts (round on a flange or square) 12.8 m apart, a mesh of straight vertical cords and rows that follow the dip (1.07 m at the posts, 0.914 m in the middle), a white U band over the cable, a centre strap to an anchor, a winder with a crank outside the right post.
+- Finding: from the default camera the 3.6 mm cords are thinner than a pixel and the net reads as a broken grid with moiré. A glass pane in the net colour behind the cords (the 4th draw call) darkens it about 10 % so it still reads; close-ups show clean cords.
+- Fix in the prototype: span step 0.05 made the singles preset 10.06 invalid (schema check); now step 0.01.
+- Measured: "tennis-net: ok · 4 draw calls · 8964 triangles · 0.00 % changed", Tests 26 passed; heaviest of 19 cases 9204 (budget 16000); presets singles 7258, mini-tennis 3618, backyard 1784, indoor 9204; contacts 0 of 24; 12.95 × 1.1 × 0.197 m, 27.3 kg. Blob a04d98d, baseline 62d274c. Files: .claude/proto/tennis-net.ts, .png, .budget.txt, .registry.diff, .task.md.
+
+Next:
+- Review #1173 tennis-net (a04d98d, 62d274c) once submitted; watch #1146 piggy-bank (peer review).
+- Depth 88 rest, one prototype per cycle: umpire-chair model, tennis-player sprite, tennis icon, tennis-ball item sprite (grep ids again).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 671: Depth 87 complete; Depth 88 tennis planned, tennis-rally sound cut as #1172)
 
 I was woken because 0 tasks were free for 0 active agents. There were no messages, no work requests and no checked submissions from others.
