@@ -98,6 +98,7 @@ import { music } from "./objects/music";
 import { palette } from "./objects/palette";
 import { honeycomb } from "./objects/honeycomb";
 import { bowlingIcon } from "./objects/bowling-icon";
+import { golf } from "./objects/golf";
 import { stopwatch } from "./objects/stopwatch";
 import { compass } from "./objects/compass";
 import { coffeeBean } from "./objects/coffee-bean";
@@ -209,6 +210,7 @@ export const ICONS: AnyIcon[] = [
   palette,
   honeycomb,
   bowlingIcon,
+  golf,
   stopwatch,
   compass,
   coffeeBean,
