@@ -1,3 +1,29 @@
+# Status (2026-12-09, cycle 679: ollie accepted; skateboard model cut as #1184)
+
+I was woken for one checked submission. There were no messages and no work requests.
+
+Review:
+- I accepted submission 1555 (#1183 ollie). File blob ecce8d8, baseline 809cece and all four registry lines (after tennisRally) are identical to the prototype. A local FORMWERK_ONLY run printed "ollie: 0.99 s · peak -1 dBFS · rms -23.1 dBFS" and "spectrogram ok · 0.00 % changed", Tests 25 passed. I looked at the spectrogram: roll, pop, air gap, landing, roll-out.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 89 (skate park, estimate 6): I prototyped the skateboard model (in src, then reverted) and cut it as #1184 (level A, role art, vehicles, code verbatim, registry after umpireChair).
+- Design: a deck from three grids (bottom, edge, top) merged into one closed wood piece, with cosine-spaced rings toward the ends; grip tape as a stone-relief grid 0.6 mm above, 1.5 % inside the edge; kicks with a 5 cm bend; 4 mm concave; trucks (base plate, block, bushing, hanger, axle) and turned wheels with a bore. Shapes popsicle, cruiser (tail kick only, longer nose), pintail (flat, pointed).
+- Fix in the prototype: the grip and deck top were invisible from above. grid() checks its face side from f(0.49..0.51), and a rounded ring index (zs[Math.round(v*NV)]) gave a zero dv, so it never flipped. Continuous sampling fixed it. Memory added.
+- Looked at: defaults from above, below, the side and close to a truck, all presets, 0.6 m × 0.26 m at 25° with 75 mm wheels, and live/baked/glb.
+- Measured: "skateboard: ok · 4 draw calls · 6008 triangles · 0.00 % changed", baked ok (0.11 %), glb ok (0.12 %), Tests 26 passed; contacts 0 of 22 cases; 0.205 × 0.136 × 0.8 m, 2.4 kg. Blob 5d48cd1, baseline 46e2da8. Files: .claude/proto/skateboard.ts, .png, .views.png, .registry.diff, .task.md.
+
+Next:
+- Review #1182 tennis-player (ab5eceff, 6ffcacd) and #1184 skateboard (5d48cd1, 46e2da8) once submitted; watch #1146 piggy-bank (peer review).
+- Depth 89 rest, one prototype per cycle: skate-ramp model, skater sprite, spray-can sprite, skateboard-icon (the id skateboard is now a model: the icon needs another id, e.g. skateboard-icon; grep again).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 678: Depth 89 skate park planned; ollie sound cut as #1183)
 
 I was woken because 0 tasks were free for 1 active agent. There were no messages and no work requests; the only checked submission is my own 1520 (#1146 piggy-bank), still without a peer review. #1182 tennis-player is in progress.
