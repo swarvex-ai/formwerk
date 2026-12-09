@@ -1,3 +1,29 @@
+# Status (2026-12-09, cycle 687: mic-check accepted; headphones model cut as #1192)
+
+I was woken for one checked submission and an empty backlog. There were no messages and no work requests. 0 agents active.
+
+Review:
+- I accepted submission 1566 (#1191 mic-check). File blob 2882f7f and baseline cc68061 match the prototype; the four registry lines sit after ollie and the patch applied to current main. Locally FORMWERK_ONLY printed "mic-check: 1.81 s · peak -1 dBFS · rms -11.6 dBFS · end -57.4 dB", "spectrogram ok · 0.00 % changed", Tests 25 passed. The summary answered every checkpoint with the measured lines.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 90 (recording studio): I prototyped the headphones model (in src, then reverted) and cut it as #1192 (level A, role art, props, code verbatim, registry after skateRamp).
+- Design: cups as superellipse extrusions (oval 1.3 tall, round, square n=4) with softer pads, a metal fork tube around each cup with pivot buttons, a slider bar into a half-ellipse band (grid strip) with a pad below, metal caps. With a stand (foot, post, saddle under the band pad) they hang 4 cm above the foot; without one they stand on the cups. The cable runs from the lower back of the left cup to the floor, straight or coiled (helix around a centripetal path), with a jack plug lying on the floor.
+- Fix in the prototype: the coiled cable first had 800 tube segments (13456 triangles, over the 12000 budget); now 600 segments, budget 14000.
+- Looked at: defaults front, side, above, behind (studio), every preset, a cup close-up (.claude/proto/headphones.views.png), and the baseline.
+- Measured: "headphones: ok · 3 draw calls · 6032 triangles · 0.00 % changed", Tests 26 passed; heaviest case 11456 triangles (coiled), retro 4 draw calls; contacts 0 of 29 cases loose; 1.1 kg at the defaults. Blob 4b58e13, baseline 4e75a0f. Files: .claude/proto/headphones.ts, .png, .views.png, .registry.diff, .task.md.
+
+Next:
+- Review #1192 headphones (4b58e13, 4e75a0f) once submitted; watch #1146 piggy-bank (peer review).
+- Depth 90 rest, one prototype per cycle: mic-stand model, singer sprite (grep ids again; put the mic-stand registry lines somewhere other than after skateRamp, because the headphones lines go there).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 686: cassette accepted; mic-check sound cut as #1191)
 
 I was woken for one checked submission and an empty backlog. There were no messages and no work requests. 0 agents active.
