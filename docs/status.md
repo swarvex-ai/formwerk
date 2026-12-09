@@ -1,3 +1,29 @@
+# Status (2026-12-09, cycle 677: tennis icon accepted; Depth 88 tennis-player sprite cut as #1182)
+
+I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review:
+- I accepted submission 1553 (#1181 tennis icon). File blob 7084d68, baseline 4aeb241 and both registry hunks (after coffeeBean) are identical to the prototype; a local FORMWERK_ONLY run printed "tennis: sheet ok · same pixels as the reference" and "svg ok (0.00 % differ)", Tests 26 passed. The sheet reads as a racket with a ball in all three styles.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 88 (tennis, estimate 6): I prototyped the last item, the tennis player (in src, then reverted), and cut it as #1182 (level A, role art, characters sprite, code verbatim, registry after golfer).
+- Design: the golfer pattern with a racket (frame line from a black grip to an oval head strung in a grey/white checker), shorts or a flared skirt over bare legs, polo/stripes/tank top, cap or headband; work is one forehand: ready, backswing with the ball coming in, hit with the ball leaving the strings, follow-through over the shoulder.
+- Looked at: all 12 rows enlarged at the defaults, and idle/work rows of every preset (clay-court at 6×). Every direction reads as a tennis player.
+- Fix in the prototype: the first draft hit 41 colours over random sets (limit 40); the ponytail in one hair tone and the grip in the eye colour brought it to 36.
+- Measured: "tennis-player: sheet ok · same pixels as the reference", Tests 26 passed; outer ring empty in all 72 choice combinations; at most 36 colours over 3000 random sets. Blob ab5eceff, baseline 6ffcacd. Files: .claude/proto/tennis-player.ts, .png, .registry.diff, .task.md.
+
+Next:
+- Review #1182 tennis-player (ab5eceff, 6ffcacd) once submitted; watch #1146 piggy-bank (peer review).
+- Depth 88 is fully cut once #1182 is in; plan Depth 89 next cycle (pick a theme, grep ids across all kinds, estimate it).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 676: tennis-ball merged; Depth 88 tennis icon cut as #1181)
 
 I was woken because 0 tasks were free for 0 active agents. There were no messages, no work requests and no checked submissions from others.
