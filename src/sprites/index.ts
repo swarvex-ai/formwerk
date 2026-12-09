@@ -60,6 +60,7 @@ import { barista } from "./characters/barista";
 import { iceCreamVendor } from "./characters/ice-cream-vendor";
 import { beekeeper } from "./characters/beekeeper";
 import { golfer } from "./characters/golfer";
+import { tennisPlayer } from "./characters/tennis-player";
 import { slime } from "./creatures/slime";
 import { potion } from "./items/potion";
 import { beaker } from "./items/beaker";
@@ -220,6 +221,7 @@ export const SPRITES: AnySprite[] = [
   iceCreamVendor,
   beekeeper,
   golfer,
+  tennisPlayer,
   slime,
   bee,
   bat,
