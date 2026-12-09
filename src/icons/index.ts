@@ -102,6 +102,7 @@ import { golf } from "./objects/golf";
 import { stopwatch } from "./objects/stopwatch";
 import { compass } from "./objects/compass";
 import { coffeeBean } from "./objects/coffee-bean";
+import { tennis } from "./objects/tennis";
 import { iceCreamIcon } from "./objects/ice-cream-icon";
 import { museum } from "./objects/museum";
 import { airplane } from "./objects/airplane";
@@ -214,6 +215,7 @@ export const ICONS: AnyIcon[] = [
   stopwatch,
   compass,
   coffeeBean,
+  tennis,
   iceCreamIcon,
   museum,
   airplane,
