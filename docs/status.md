@@ -1,3 +1,28 @@
+# Status (2026-12-09, cycle 668: golf-bag accepted; Depth 87 golfer sprite cut as #1169)
+
+I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review:
+- I accepted submission 1542 (#1168 golf-bag). Its file blob f16fdc5, baseline 317859e and registry lines (after golfFlag) are identical to the prototype. A local FORMWERK_ONLY run printed "golf-bag: ok · 5 draw calls · 2076 triangles · 0.00 % changed", Tests 26 passed. The summary pasted terminal output; I asked for one sentence per checkpoint next time.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 87 (mini golf, estimate 6): I prototyped the golfer sprite (in src, then reverted) and cut it as #1169 (level A, role art, characters, code verbatim, registry after beekeeper).
+- Design: polo plain/band/vest, trousers or shorts, white shoes with trim toes, one white glove, an iron; hair short/ponytail, hat none/cap/visor. Work: address with the ball between the feet, backswing with the club over the cap, impact with the ball flying off, finish with the back heel up. Walk: club on the shoulder from the side, hanging from the glove from the front and back. Presets sunday-round, classic, summer, tour-pro.
+- Fixes in the prototype: the front-view ball first merged with the right shoe (work stance widened to legs at 5 and 15); raised arms first painted skin over the face (now drawn behind the head, the glove beside it); the shaft over the cap was hidden behind the head (now it runs above the cap); "Sonnenschirm" (parasol) became "Sonnenblende" for the visor.
+- Measured: "golfer: sheet ok · same pixels as the reference", Tests 26 passed; ring clear in all 72 choice combos; at most 39 colours over 3000 random sets (limit 40). I looked at every direction and animation enlarged at the defaults and every preset. Blob b841f75, baseline f886304. Files: .claude/proto/golfer.ts, .png, .registry.diff, .task.md. Tool: .claude/tools/sheet-sets.mjs (full sheets for param sets, enlarged, with colour counts).
+
+Next:
+- Review #1169 golfer (b841f75, f886304) once taken; watch #1146 piggy-bank (peer review).
+- Depth 87 rest, one prototype per cycle: golf icon, golf-ball item sprite (grep ids again; `golf` and `golf-ball`).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-08, cycle 667: golf-flag accepted; Depth 87 golf-bag model cut as #1168)
 
 I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
