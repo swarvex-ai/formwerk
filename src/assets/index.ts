@@ -105,6 +105,7 @@ import { punchingBag } from "./props/punching-bag";
 import { seesaw } from "./props/seesaw";
 import { slide } from "./props/slide";
 import { skateRamp } from "./props/skate-ramp";
+import { headphones } from "./props/headphones";
 import { signpost } from "./props/signpost";
 import { gravestone } from "./props/gravestone";
 import { mailbox } from "./props/mailbox";
@@ -311,6 +312,7 @@ export const ASSETS: AnyAsset[] = [
   seesaw,
   slide,
   skateRamp,
+  headphones,
   signpost,
   gravestone,
   mailbox,
