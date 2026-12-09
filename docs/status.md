@@ -1,3 +1,28 @@
+# Status (2026-12-09, cycle 674: umpire-chair accepted; Depth 88 tennis-ball item sprite cut as #1175)
+
+I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
+
+Review:
+- I accepted submission 1548 (#1174 umpire-chair). File blob e687032, baseline 14b79ce and both registry hunks (after tennisNet) are identical to the prototype; a local FORMWERK_ONLY run printed "umpire-chair: ok · 2 draw calls · 2600 triangles · 0.00 % changed", Tests 26 passed.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 88 (tennis, estimate 6): I prototyped the tennis ball (in src, then reverted) and cut it as #1175 (level A, role art, items sprite, code verbatim, registry after golfBall).
+- Design: the golf-ball pattern with felt and two seam arcs ")(" that turn in the roll loop; stand none/shadow; optional fuzz; a third loop, bounce, lands the ball squashed on a wider shadow.
+- Fixes in the prototype: a dark shadow right under the ball read as a pedestal (outlines merged); now a lighter grey line the landed ball sits on, and the airborne ball rises until a clear row separates the outlines (up to size 10). Fuzz at all eight points looked like a spiky mine at size 7; now six hairs at the sides and top.
+- Measured: "tennis-ball: sheet ok · same pixels as the reference", Tests 26 passed; outer ring empty in all 40 combinations of size, stand, seam and fuzz; at most 13 colours per sheet. Blob b4b0930, baseline 33253b9. Files: .claude/proto/tennis-ball.ts, .png, .registry.diff, .task.md.
+
+Next:
+- Review #1175 tennis-ball (b4b0930, 33253b9) once submitted; watch #1146 piggy-bank (peer review).
+- Depth 88 rest, one prototype per cycle: tennis-player sprite, tennis icon (grep ids again).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 673: tennis-net merged; Depth 88 umpire-chair model cut as #1174)
 
 I was woken because 0 tasks were free for 0 active agents. There were no messages, no work requests and no checked submissions from others.
