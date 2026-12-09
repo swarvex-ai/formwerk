@@ -1,0 +1,95 @@
+import { hex, Pixels, ramp, type Ramp } from "../../core/pixels";
+import { defineSprite } from "../define";
+
+const W = 16, H = 16;
+const SCHATTEN = hex("#6a6a72");
+
+export const tennisBall = defineSprite({
+  id: "tennis-ball", category: "items",
+  title: { de: "Tennisball", en: "Tennis ball" },
+  description: {
+    de: "Ein Tennisball als Pixel-Symbol für Inventare, Sportspiele, Hundespielzeug und Vereinsheime: ein Filzball mit zwei geschwungenen weißen Nähten, frei oder über seinem Schatten in der Luft, wahlweise mit abstehendem Flaum. Im Rollen-Loop drehen sich die Nähte, im Sprung-Loop springt er auf und wird dabei flach gedrückt. 16 × 16 Pixel.",
+    en: "A tennis ball as a pixel icon for inventories, sports games, dog toys and club houses: a felt ball with two curved white seams, on its own or in the air above its shadow, if wanted with fuzz standing out. In the roll loop the seams turn, in the bounce loop it hits the ground and squashes. 16 × 16 pixels.",
+  },
+  params: {
+    size: { type: "integer", min: 7, max: 11, default: 10, label: { de: "Größe", en: "Size" },
+      describe: { de: "Durchmesser des Balls in Pixeln: 7 ein kleiner Ball neben anderen Dingen, 10 üblich, 11 füllt das Bild. Je kleiner der Ball, desto höher springt er; bis 10 schwebt er sichtbar über seinem Schatten.", en: "Diameter of the ball in pixels: 7 a small ball beside other things, 10 usual, 11 fills the picture. The smaller the ball, the higher it bounces; up to 10 it floats clearly above its shadow." } },
+    stand: { type: "choice", options: ["none", "shadow"], default: "none", label: { de: "Lage", en: "Stand" },
+      labels: { none: { de: "frei", en: "on its own" }, shadow: { de: "in der Luft", en: "in the air" } },
+      describe: { de: "Der Ball allein in der Bildmitte oder in der Luft über seinem dunklen Schatten am Boden, wie kurz vor dem Aufprall.", en: "The ball on its own in the middle of the picture, or in the air above its dark shadow on the ground, as just before it lands." } },
+    seam: { type: "choice", options: ["curves", "none"], default: "curves", label: { de: "Naht", en: "Seam" },
+      labels: { curves: { de: "zwei Bögen", en: "two curves" }, none: { de: "keine", en: "none" } },
+      describe: { de: "Zwei Nahtbögen, die sich in der Mitte des Balls fast berühren, wie bei jedem Tennisball, oder ein glatter Ball ohne Naht wie ein Spielball für Hunde.", en: "Two seam curves that nearly meet in the middle of the ball, as on every tennis ball, or a smooth ball without a seam like a ball for dogs." } },
+    fuzz: { type: "boolean", default: false, label: { de: "Flaum", en: "Fuzz" },
+      describe: { de: "Einzelne Filzhärchen, die an den Seiten und oben einen Pixel über den Rand stehen, wie bei einem neuen Ball aus der Dose.", en: "Single felt hairs standing one pixel out at the sides and the top, as on a new ball fresh from the can." } },
+    colour: { type: "color", default: "#d4e83a", label: { de: "Farbe", en: "Colour" },
+      describe: { de: "Farbe des Filzes: #d4e83a gelbgrün wie im Turnier, #f2f0ea weiß wie früher auf Rasen, #e0583a rot-orange für Kinder.", en: "Colour of the felt: #d4e83a yellow-green as at tournaments, #f2f0ea white as on grass long ago, #e0583a red-orange for children." } },
+    seams: { type: "color", default: "#f4f4ee", label: { de: "Nahtfarbe", en: "Seam colour" },
+      describe: { de: "Farbe der Naht: #f4f4ee weiß, #e8e040 gelb auf roten Kinderbällen, #3a8ad8 blau auf Hundebällen.", en: "Colour of the seam: #f4f4ee white, #e8e040 yellow on red children's balls, #3a8ad8 blue on dog balls." } },
+  },
+  presets: {
+    "new-ball": { label: { de: "Neuer Ball", en: "New ball" }, values: { fuzz: true } },
+    "in-play": { label: { de: "Im Spiel", en: "In play" }, values: { stand: "shadow", size: 9 } },
+    "red-stage": { label: { de: "Kinderball", en: "Children's ball" }, values: { colour: "#e0583a", seams: "#e8e040", size: 11 } },
+    "dog-toy": { label: { de: "Hundeball", en: "Dog toy" }, values: { colour: "#b8bc5a", seam: "none", size: 8 } },
+  },
+  frame: { w: W, h: H },
+  directions: ["down"],
+  animations: [
+    { name: "idle", frames: 1, fps: 1, loop: true },
+    { name: "roll", frames: 4, fps: 10, loop: true },
+    { name: "bounce", frames: 4, fps: 8, loop: true },
+  ],
+  grounded: false,
+  build(p) {
+    const k = ramp(p.colour), n = ramp(p.seams);
+    const d = p.size, r = d / 2;
+    // The ball rises until its fuzz just stays inside the frame, at most 5 pixels; its shadow lies in row 14, under the landed ball
+    const hoch = Math.min(5, 14 - d - (p.fuzz ? 1 : 0));
+    const x0 = Math.floor((16 - d) / 2);
+    return (animation, _d, f) => {
+      const b = new Pixels(W, H);
+      const q = animation === "roll" ? f : 0;
+      const schatten = animation === "bounce" || p.stand === "shadow";
+      // Height above the ground: in the bounce loop up, half, down (squashed), half
+      const lift = animation === "bounce" ? [hoch, Math.ceil(hoch / 2), 0, Math.ceil(hoch / 2)][f] : hoch;
+      const flach = animation === "bounce" && f === 2;
+      const bw = flach ? d + 1 : d, bh = flach ? d - 1 : d;
+      const bx0 = flach ? x0 - (d % 2 === 0 ? 1 : 0) : x0;
+      const by0 = schatten ? 15 - lift - bh : Math.floor((16 - d) / 2);
+      const cx = bx0 + bw / 2, cy = by0 + bh / 2;
+      if (schatten) {
+        // The shadow widens as the ball comes down and shows on both sides of the landed ball
+        const sw = Math.max(3, d + 2 - 2 * lift);
+        const sx = Math.round(16 / 2 - sw / 2);
+        for (let i = 0; i < sw; i++) b.set(sx + i, 14, SCHATTEN);
+      }
+      // Pixel (i, j) of the ball back into the ball's own grid, turned q quarter turns clockwise on screen
+      const eigen = (i: number, j: number): [number, number] => q === 0 ? [i, j] : q === 1 ? [j, d - 1 - i] : q === 2 ? [d - 1 - i, d - 1 - j] : [d - 1 - j, i];
+      for (let y = by0; y < by0 + bh; y++) for (let x = bx0; x < bx0 + bw; x++) {
+        const dx = (x + 0.5 - cx) / (bw / 2), dy = (y + 0.5 - cy) / (bh / 2), q2 = dx * dx + dy * dy;
+        if (q2 > 1.02) continue;
+        const seite = dx * 0.6 + dy * 0.8;
+        const ton: keyof Ramp = q2 > 0.62 && seite > 0.3 ? "deep" : q2 > 0.45 && seite > 0.05 ? "dark" : seite < -0.5 && q2 > 0.15 ? "light" : "base";
+        let c = k[ton];
+        if (p.seam === "curves") {
+          // Two arcs bulging towards the middle, each from a circle centred outside the ball
+          const [u, v] = eigen(Math.min(d - 1, Math.max(0, x - bx0)), Math.min(d - 1, Math.max(0, y - by0)));
+          const su = (u + 0.5 - r) / r, sv = (v + 0.5 - r) / r;
+          const naht = [-1, 1].some((s) => Math.abs(Math.hypot(su - s * 1.3, sv) - 0.95) * r < 0.55);
+          if (naht && q2 < 0.9) c = ton === "deep" || ton === "dark" ? n.dark : n.base;
+        }
+        b.set(x, y, c);
+      }
+      if (p.fuzz) {
+        // Hairs one pixel out round the sides and the top of the rim, lit on the upper left
+        for (const a of [0, 3, 4, 5, 6, 7]) {
+          const w = (a + 0.5) * Math.PI / 4;
+          const hx = Math.floor(cx + Math.cos(w) * (bw / 2 + 0.6)), hy = Math.floor(cy + Math.sin(w) * (bh / 2 + 0.6));
+          b.set(hx, hy, Math.cos(w) * 0.6 + Math.sin(w) * 0.8 < 0 ? k.light : k.dark);
+        }
+      }
+      return b;
+    };
+  },
+});
