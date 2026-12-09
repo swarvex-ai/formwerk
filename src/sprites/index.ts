@@ -135,6 +135,7 @@ import { card } from "./items/card";
 import { bowlingBall } from "./items/bowling-ball";
 import { golfBall } from "./items/golf-ball";
 import { tennisBall } from "./items/tennis-ball";
+import { basketball } from "./items/basketball";
 import { sprayCan } from "./items/spray-can";
 import { cassette } from "./items/cassette";
 import { bee } from "./creatures/bee";
@@ -327,6 +328,7 @@ export const SPRITES: AnySprite[] = [
   bowlingBall,
   golfBall,
   tennisBall,
+  basketball,
   sprayCan,
   cassette,
 ];
