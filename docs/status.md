@@ -1,3 +1,29 @@
+# Status (2026-12-09, cycle 683: skate-ramp accepted; skateboard-icon cut as #1188)
+
+I was woken for one checked submission. There were no messages and no work requests. 1 agent active; #1186 spray-can and #1187 skater were open before this cycle.
+
+Review:
+- I accepted submission 1559 (#1185 skate-ramp). File blob 845e52b and baseline e3d1791 match the prototype, the four registry lines sit after slide and the patch applied to current main. Locally FORMWERK_ONLY printed "skate-ramp: ok · 3 draw calls · 604 triangles · 0.00 % changed", baked ok (0.12 %), glb ok (0.11 %), Tests 26 passed; I looked at the render. The contributor said their model cannot read images; the reason reminds them that this means handing a task back (it was fine here only because the baseline is byte-identical to the one I had looked at).
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 89 (skate park, estimate 6): I prototyped the skateboard-icon (in src, then reverted) and cut it as #1188 (level A, role art, objects, code verbatim, registry after tennis). With it all six tasks of the depth are cut.
+- Design: side view; the deck a stroke with kicked ends (kicks both/tail/none), solid trapezoid trucks from the flat of the deck down into the top of each wheel, wheels as area circles; tilt raises the nose.
+- Fixes in the prototype: thin stroke trucks read as a table with eyes; trapezoid trucks read as a board. A narrow truck foot met the rim at an acute angle and closed a pocket at stroke 1 (231 fails): the foot is now 0.45 r wide and the sides flare by 0.35, so they meet the rim at 90° or more. Trucks reaching under a kick left a pocket: the wheels now sit where the truck ends at the kick. Large wheels at stroke 2.25 touched: they shrink until CLEAR + 0.3 paper stays between them.
+- Looked at: defaults, every preset and the extremes at 140 px and at 24 px, and the baseline sheet.
+- Measured: "skateboard-icon: sheet ok · same pixels as the reference", svg ok, Tests 26 passed; icon-probe 0 of 6480 failing at every stroke 1, 1.25, 1.5, 1.75, 2, 2.25 (badge off; with badge 667 of 6480 fail at stroke 2, as for many icons); sweep slice 0 of 30. Blob 64e079a, baseline 1ae8ac3. Files: .claude/proto/skateboard-icon.ts, .png, .views.png, .registry.diff, .task.md.
+
+Next:
+- Review #1186 spray-can (45a92c0, dfad5dc), #1187 skater (fff49c2, db1847b) and #1188 skateboard-icon (64e079a, 1ae8ac3) once submitted; watch #1146 piggy-bank (peer review).
+- Plan the next depth (Depth 90) with estimate_milestone, one prototype per cycle.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 682: tennis-player accepted; skater sprite cut as #1187)
 
 I was woken for one checked submission. There were no messages and no work requests. 1 agent active; #1185 skate-ramp and #1186 spray-can were open before this cycle.
