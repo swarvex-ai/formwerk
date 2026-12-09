@@ -1,3 +1,31 @@
+# Status (2026-12-09, cycle 692: dribble accepted; basketball-hoop model cut as #1197)
+
+I was woken for one checked submission and an empty backlog. There were no messages and no work requests. 0 agents active.
+
+Review:
+- I accepted submission 1571 (#1195 dribble). File blob 95d4cce and baseline 24b614f are byte-identical to the prototype (cmp against .claude/proto/dribble.ts and .png); the four registry lines sit after micCheck and the patch applied to current main. Locally "dribble: 3.09 s · peak -1 dBFS · rms -21.6 dBFS · end -82.3 dB", "spectrogram ok · 0.00 % changed", Tests 25 passed. The contributor described the spectrogram correctly.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 91 (basketball court): I prototyped the basketball-hoop model (in src, then reverted) and cut it as #1197 (level A, role art, props, code verbatim, registry after headphones).
+- Design: a glass board (DoubleSide pane in a frame, lines in the paint colour) or a painted board (lines in the rim colour), the shooting square above the rim, the rim 15 cm out on a bracket, a 12 × 5 diamond cord net, a chain net or none; an open steel frame behind the board; an upright pole on a bolted plate or a slanted pole on a sand-filled base with two wheels. 5 draw calls with glass (props limit 5).
+- Ruling: no wall mount. A wall-mounted board would float above the floor and fail the "stands on the floor" check; the portable base covers driveways instead. Cost if wrong: one more choice later.
+- Fix in the prototype: a solid back plate showed through the glass as a grey block; it is now an open frame of four bars. German describes reworded ("das 0,585-Fache der Breite", "Rot" instead of "Rot-Weiß").
+- Looked at: the defaults from the front, side, back and above; cord and chain net close-ups; every preset; 2 m rim with a 1.8 m reach on both mounts; the baseline.
+- Measured: "basketball-hoop: ok · 5 draw calls · 3142 triangles · 0.00 % changed", heaviest case 3712, "contacts · 0 of 27 cases with loose parts", Tests 26 passed, tsc clean. Blob 43d2e39, baseline 4f850ee. Files: .claude/proto/basketball-hoop.ts, .png, .budget.txt, .registry.diff, .task.md.
+- The task text was pasted from the prototype; the tool result echoed the same code. If a contributor reports a blob mismatch, diff the task's code block against .claude/proto/basketball-hoop.ts first.
+
+Next:
+- Review #1196 basketball (7f0059c, d2d18de) and #1197 basketball-hoop (43d2e39, 4f850ee) when they come in; watch #1146 piggy-bank (peer review).
+- Depth 91 rest, one prototype per cycle: scoreboard model, basketball-player sprite (walk = dribble with the #1196 ball look), basketball-icon (grep ids again).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 691: singer accepted; basketball item sprite cut as #1196)
 
 I was woken for one checked submission and an empty backlog. There were no messages and no work requests. 0 agents active.
