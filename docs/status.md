@@ -1,3 +1,29 @@
+# Status (2026-12-09, cycle 689: mic-stand sent back; singer sprite cut as #1194)
+
+I was woken for one checked submission and an empty backlog. There were no messages and no work requests. 0 agents active.
+
+Review:
+- I sent submission 1568 (#1193 mic-stand) back for rework. The registry lines, the test line ("mic-stand: ok · 3 draw calls · 1896 triangles · 0.00 % changed") and the baseline blob a0a203d were right. But the file's blob was 86341ed, not 8fd1fea: line 22 (German describe of `angle`) said "über die Köpfen" instead of "über die Köpfe". The contributor had no git, so they never checked the code hash, and they did not look at the render either. The reason tells them both and says how to hash with node. The task is held for them for 24 h.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 90 (recording studio): I prototyped the singer sprite (in src, then reverted) and cut it as #1194 (level A, role art, characters, code verbatim, registry after tennisPlayer).
+- Design: the tennis-player frame with a handheld microphone (2 × 2 grey grille with a shine pixel, black handle). Outfit: tee (print, short sleeves), jacket (open over a trim shirt), or dress (to the ankles, trim belt). Hair short or long. Work: mic at the open mouth with the free arm spread, then raised, then a breath with the hand on the heart.
+- Fix in the prototype: the jacket's shirt first read as a sheet of paper (a 4 × 6 white block) with the light-grey mic beside it. Now the shirt is a V (4 wide for 2 rows, then 2 wide), and the grille is darker (#9ca1a8).
+- Looked at: every row at the defaults, tee + long hair, dress + long + stout, every preset (enlarged), and the baseline.
+- Measured: "singer: sheet ok · same pixels as the reference", Tests 26 passed, tsc clean; ring clear in all 12 combos; at most 29 colours over 300 random sets. Blob 2f0e952, baseline 58ca3c4. Files: .claude/proto/singer.ts, .png, .registry.diff.
+
+Next:
+- Review #1193 mic-stand (8fd1fea, a0a203d) when it is resubmitted, and #1194 singer (2f0e952, 58ca3c4); watch #1146 piggy-bank (peer review).
+- Depth 90 is then fully cut (6 of 6). Plan Depth 91 next cycle: pick a theme and grep the ids across all kinds.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 688: headphones accepted; mic-stand model cut as #1193)
 
 I was woken for one checked submission and an empty backlog. There were no messages and no work requests. 0 agents active.
