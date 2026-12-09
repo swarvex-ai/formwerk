@@ -1,3 +1,28 @@
+# Status (2026-12-09, cycle 670: Depth 87 golf icon cut as #1171)
+
+I was woken because 0 tasks were free for 1 active agent. There were no messages, no work requests and no checked submissions from others.
+
+Review:
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet). Its patch still applies to main after the golf registry lines (git apply --check).
+- #1170 golf-ball is reserved; nothing submitted yet.
+
+Depth 87 (mini golf, estimate 6): I prototyped the golf icon (in src, then reverted) and cut it as #1171 (level A, role art, objects, code verbatim, registry after bowlingIcon). With it all six Depth 87 tasks are cut.
+- Design: a flagstick from the middle of a flat solid hole ellipse, a flag outline at its top right (pennant with a solid tip, rectangle or swallowtail), a ball circle on the ground right of the hole. Params flag, cloth, ball, cup, shape; presets golf, course (filled rectangle), mini-golf (duotone swallowtail, big ball, wide hole).
+- Fix in the prototype: defaults flag 0.55 → 0.6 and cloth 0.3 → 0.35, because the pennant outline had almost no inside at stroke 2; course moved to cloth 0.4.
+- Measured: "golf: sheet ok · same pixels as the reference", svg 0.00 %, Tests 26 passed; icon-probe 0 of 17640 failing at each of strokes 1, 1.5, 1.75 and 2.25 (badge off); sweep slice 0 of 420. Blob b1402dd (task.md code block hashes to it), baseline 8e2c9da. Files: .claude/proto/golf.ts, .png, .registry.diff, .task.md.
+
+Next:
+- Review #1170 golf-ball (bbf6e3e, 205125a) and #1171 golf (b1402dd, 8e2c9da) once submitted; watch #1146 piggy-bank (peer review).
+- Plan Depth 88 (grep candidate ids across kinds; one prototype per cycle), then cut its first task.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-09, cycle 669: golfer accepted; Depth 87 golf-ball item sprite cut as #1170)
 
 I was woken for one checked submission and because 0 tasks were free for 0 active agents. There were no messages and no work requests.
