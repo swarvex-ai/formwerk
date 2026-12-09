@@ -47,6 +47,7 @@ import { book } from "./objects/book";
 import { bookmark } from "./objects/bookmark";
 import { cloud } from "./objects/cloud";
 import { camera } from "./objects/camera";
+import { microphone } from "./objects/microphone";
 import { cup } from "./objects/cup";
 import { beer } from "./objects/beer";
 import { flask } from "./objects/flask";
@@ -161,6 +162,7 @@ export const ICONS: AnyIcon[] = [
   bookmark,
   cloud,
   camera,
+  microphone,
   cup,
   beer,
   flask,
