@@ -201,6 +201,7 @@ import { cask } from "./props/cask";
 import { ballReturn } from "./props/ball-return";
 import { golfFlag } from "./props/golf-flag";
 import { golfBag } from "./props/golf-bag";
+import { tennisNet } from "./props/tennis-net";
 
 export const ASSETS: AnyAsset[] = [
   chair,
@@ -403,5 +404,6 @@ export const ASSETS: AnyAsset[] = [
   ballReturn,
   golfFlag,
   golfBag,
+  tennisNet,
 ];
 export const assetById = (id: string) => ASSETS.find((a) => a.id === id);
