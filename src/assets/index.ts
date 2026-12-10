@@ -75,6 +75,7 @@ import { flowers } from "./nature/flowers";
 import { mushrooms } from "./nature/mushrooms";
 import { palm } from "./nature/palm";
 import { cactus } from "./nature/cactus";
+import { coral } from "./nature/coral";
 import { hayBale } from "./nature/hay-bale";
 import { barrel } from "./props/barrel";
 import { washtub } from "./props/washtub";
@@ -287,6 +288,7 @@ export const ASSETS: AnyAsset[] = [
   mushrooms,
   palm,
   cactus,
+  coral,
   hayBale,
   barrel,
   washtub,
