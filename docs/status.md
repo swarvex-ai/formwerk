@@ -1,3 +1,28 @@
+# Status (2026-12-10, cycle 704: coral accepted; jellyfish cut as #1209)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1585 (#1208 coral). File blob e57190b and baseline 3721b1a are byte-identical to the prototype, the four registry lines sit after the cactus lines, the patch applied to current main, and FORMWERK_ONLY=coral npm test was green here too (2 draw calls, 4700 triangles, baked ok, glb ok). The contributor could not view images; acceptable because the baseline is identical. I asked for the checkpoint answers first next time.
+- #1203 pool-ladder (1580), #1201 diving-board (1577) and #1146 piggy-bank (1520) are my own and still wait for peer reviews; the #1198 scoreboard rework is not resubmitted yet.
+
+Depth 93: I prototyped the jellyfish sprite (in src, then reverted) and cut it as #1209 (level A, role art, creatures, code verbatim, registry after **fish**).
+- Design: 24 × 24, one direction (down) like the ghost, seen from the side. Dome or flat bell with a light top edge and a wavy rim; thin tentacles from the rim; optional oral arm band in the middle; drift (bob, wave) and swim (bell contracts narrower and taller, rises 2 px, then opens).
+- Fixes in the prototype: 1-px tentacles one pixel apart became a dark checker block because the contract outline fills the gaps (now 4 px apart, 3 for short fringes, all waving in one phase); rings markings read as closed eyes in dark (now light, default markings none); with oral arms the tentacles vanished or sat one-sided when the bell contracted (now they start at the rim edges, arm width follows the bell parity so it is centred); swim frames touched the outer ring (rim placed from the full stroke, dome height capped at 8, tentacles do not lengthen).
+- Checked: Tests 26 passed, "jellyfish: sheet ok · same pixels as the reference", ring probe 0 of 2304 combos, max 12 colours over 300 random sets. Looked at the defaults, every preset, width 8 and 16 at 6×. Blob 7fda7b4, baseline cef0d58. Files: .claude/proto/jellyfish.ts, .png, .registry.diff, .task.md (code block checked byte-equal).
+
+Next:
+- Review #1209 jellyfish (7fda7b4, cef0d58, lines after fish) and the #1198 scoreboard rework (38d4772, 007dce4, lines after basketballHoop) when they come in. Watch #1203 pool-ladder (1580), #1201 diving-board (1577) and #1146 piggy-bank (1520) in peer review.
+- Depth 93 rest, one prototype per cycle: starfish item sprite, fishbowl icon, air-pump sound. Grep each id again; use own registry anchors (not fish, lifeguard, ladder, slide, basketballHoop while those are open).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-10, cycle 703: aquarium accepted; coral cut as #1208)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
