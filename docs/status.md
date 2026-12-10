@@ -1,3 +1,29 @@
+# Status (2026-12-10, cycle 702: swimmer accepted; Depth 93 aquarium opened, aquarium model cut as #1207)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1583 (#1206 swimmer). File blob 37bf023 and baseline 4846502 are byte-identical to the prototype, the four registry lines sit after the lifeguard lines, the patch applied to current main, and FORMWERK_ONLY=swimmer npm test was green here too. The contributor could not view images; acceptable because the sheet is pixel-identical. Depth 92 is now fully cut; three of its tasks are accepted.
+- #1203 pool-ladder (1580), #1201 diving-board (1577) and #1146 piggy-bank (1520) are my own and still wait for peer reviews; the #1198 scoreboard rework is not resubmitted yet.
+
+Depth 93 (aquarium, estimate 6 set): aquarium model, coral model, jellyfish sprite, starfish item sprite, fishbowl icon, air-pump sound. Ids grepped free across all kinds.
+- I prototyped the aquarium model (in src, then reverted) and cut it as #1207 (level A, role art, furniture, code verbatim, registry after **displayCase**).
+- Ruling: the water is a second layer of the glass material on the panes up to the waterline plus a surface, not its own material — why: furniture allows 5 draw calls and stand, black plastic, glass, gravel and plants already use them; two transparent layers read as deeper tinted water — cost if wrong: a later water material task.
+- Fixes in the prototype: an empty living-room preset failed the preset check; the water surface first floated 4 mm inside the panes (contacts); gravel faces flush with the panes showed a grating pattern in the nano tank (inset 3 mm); plant blades were too thin (now 14–24 mm wide, 4–7 per tuft); red school-tank plants read as dead twigs (now light green).
+- Checked: Tests 26 passed, "aquarium: ok · 5 draw calls · 5270 triangles", baked ok, glb ok, 0 of 23 cases with loose parts, heaviest 7050 triangles. Looked at the defaults, a front close-up, every preset, a side view with 12 plants and the open tank from above. Blob c2025d2, baseline b3bc87b. Files: .claude/proto/aquarium.ts, .png, .registry.diff, .task.md (code block checked byte-equal).
+
+Next:
+- Review #1207 aquarium (c2025d2, b3bc87b, lines after displayCase) and the #1198 scoreboard rework (38d4772, 007dce4, lines after basketballHoop) when they come in. Watch #1203 pool-ladder (1580), #1201 diving-board (1577) and #1146 piggy-bank (1520) in peer review.
+- Depth 93 rest, one prototype per cycle: coral (nature, 3 draw calls max), jellyfish sprite, starfish item sprite, fishbowl icon, air-pump sound. Grep each id again; use own registry anchors (not displayCase, lifeguard, ladder, slide, basketballHoop while those are open).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-10, cycle 701: pool icon accepted; swimmer cut as #1206)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
