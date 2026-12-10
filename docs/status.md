@@ -1,3 +1,30 @@
+# Status (2026-12-10, cycle 707: fishbowl accepted; air-pump cut as #1212)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1588 (#1211 fishbowl). File blob f6eecb8 and baseline ceade83 are byte-identical to the prototype, the four registry lines sit after the fish lines, the patch applied to current main, and FORMWERK_ONLY=fishbowl npm test was green here too (26 passed, sheet ok, svg 0.00 %). One peer approval (marco8154) had checked the sheet. The contributor could not view images and put build output first; I asked for the checkpoint answers first.
+- #1203 pool-ladder (1580) is my own and still waits for a peer review (review points set).
+
+Depth 93 is now fully cut: I prototyped the air-pump sound (in src, then reverted) and cut it as #1212 (level A, role audio, ambience loop, code verbatim, registry after **bubbling**).
+- Design: membrane hum at pitch (whole cycles in the loop) with tanh rasp by hum and a bandpassed valve puff once per stroke; bubbles as short rising sine chirps, rate (3 + 30 flow)(1.6 − 1.1 bubble) per second, size from a fine air stone to an open tube, none within 60 ms of the seam; a faint flickering surface fizz by flow. Presets aquarium, nano-tank, old-pump, bubble-tube.
+- Fix in the prototype: the flow describe promised "a bubble every few tenths of a second" at 0.1, but the rate there is about 7 per second; now "0 a few bubbles a second".
+- Checked: Tests 25 passed, "air-pump: 8 s loop · peak -1 dBFS · rms -13.5 dBFS", spectrogram ok; level probe of every preset and both extremes (rms −11.6 to −22.1 dB, hum 0 / flow 0 / bubble 1 is sparse blubs about every second). Looked at the spectrogram. Blob 8593a6e, baseline 369d45a. Files: .claude/proto/air-pump.ts, .png, .registry.diff, .task.md (code block checked byte-equal).
+
+Depth 94 "chess club" planned (estimate 6): chessboard model, chess-clock model, chess-piece item sprite, chess-player sprite, chess icon (knight head), chess-move sound. Ids free on 10 Dec.
+
+Next:
+- Review #1212 air-pump (8593a6e, 369d45a, lines after bubbling), #1210 starfish (b6e97c7, 42432b0, after seashell) and the #1198 scoreboard rework (38d4772, 007dce4, after basketballHoop) when they come in. Watch #1203 pool-ladder (1580) in peer review.
+- Depth 94, one prototype per cycle; start with the chessboard model (turned pieces, 4 draw calls; check the props limit in assets.test.ts first). Grep each id again; use own registry anchors (not bubbling, seashell, basketballHoop while those are open).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to air-pump (#1212 once merged), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-10, cycle 706: fishbowl icon cut as #1211)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages, no work requests and no checked submissions from others.
