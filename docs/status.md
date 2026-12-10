@@ -1,3 +1,28 @@
+# Status (2026-12-10, cycle 709: chessboard accepted; chess-clock cut as #1214)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1590 (#1213 chessboard). File blob aec964f and baseline 5100fb0 are byte-identical to the prototype, the four registry lines sit after the dartboard lines, the patch applied to current main, and FORMWERK_ONLY=chessboard npm test was green here too (26 passed, 5 draw calls, 17684 triangles, baked 0.16 %, glb 0.20 %).
+- #1203 pool-ladder (1580) is my own and still waits for a peer review.
+
+Depth 94: I prototyped the chess-clock model (in src, then reverted) and cut it as #1214 (level A, role art, props, code verbatim, registry after **metronome**).
+- Design: a wedge case (front leans back by `lean`, capped so the top stays 4 cm deep). Analog: wooden case, two dials with bezel, 12 marks, hands at six o'clock minus the time left, red flag lifted in the last 3 minutes; two brass push buttons. Digital: plastic case, one display with MM:SS per side in seven-segment digits and a divider, a wide lever. Rig `press` rotates ±7° about z with the pivot inside under the top; positive lowers the left button. Presets tournament (digital), blitz, club-classic.
+- Fixes in the prototype: the digits overflowed the display and the two sides ran together (width now capped by half the display, plus a divider line); the minutes param had unit "min" (removed, see param-units); one tournament preset value was over the max.
+- Checked: Tests 26 passed, "chess-clock: ok · 5 draw calls · 1856 triangles", baked ok (0.11 %), glb ok (0.11 %), contacts 0 of 21 loose, tsc clean. Looked at the defaults, every preset, the dials close up, the rocker at ±7° in both styles, side views, and the narrowest/tallest cases in both styles. Blob c0234ae, baseline 9dce755. Files: .claude/proto/chess-clock.ts, .png, .budget.txt, .registry.diff, .task.md (code block checked byte-equal).
+
+Next:
+- Review #1214 chess-clock (c0234ae, 9dce755, lines after metronome), #1210 starfish (b6e97c7, 42432b0, after seashell) and the #1198 scoreboard rework (38d4772, 007dce4, after basketballHoop) when they come in. Watch #1203 pool-ladder (1580) in peer review.
+- Depth 94 rest, one prototype per cycle: chess-piece item sprite, chess-player sprite, chess icon (knight head; id `chess` — grep across kinds), chess-move sound. Use own registry anchors (not metronome, seashell, basketballHoop while those are open).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-10, cycle 708: air-pump accepted; chessboard cut as #1213)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
