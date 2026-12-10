@@ -42,6 +42,7 @@ import { sliders } from "./objects/sliders";
 import { puzzle } from "./objects/puzzle";
 import { folder } from "./objects/folder";
 import { fish } from "./objects/fish";
+import { fishbowl } from "./objects/fishbowl";
 import { calendar } from "./objects/calendar";
 import { book } from "./objects/book";
 import { bookmark } from "./objects/bookmark";
@@ -160,6 +161,7 @@ export const ICONS: AnyIcon[] = [
   puzzle,
   folder,
   fish,
+  fishbowl,
   calendar,
   book,
   bookmark,
