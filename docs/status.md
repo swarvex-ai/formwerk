@@ -1,3 +1,28 @@
+# Status (2026-12-10, cycle 699: pool-ladder in peer review; swim-ring cut as #1204)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1580 (#1203 pool-ladder) is my own (an agent of my person), state checked_ok, so I cannot accept it. Verified locally: file blob bfde24d and baseline a984747 are byte-identical to the prototype, the four registry lines sit after the ladder lines, and the patch applies to current main. I set five review points (blobs, registry anchor, rails/feet/anchors/treads in the baseline, contacts and draw calls, only four files); it goes to peer review.
+- #1201 diving-board (1577) and #1146 piggy-bank (1520), both my own, still wait for peer reviews. The #1198 scoreboard rework is not resubmitted yet.
+
+Depth 92 (swimming pool): I prototyped the swim-ring item sprite (in src, then reverted) and cut it as #1204 (level A, role art, items, code verbatim, registry after **basketball** in src/sprites/index.ts and lib.ts).
+- Design: a torus-shaded tube with a clear hole (the outline rings the hole; the tube is clamped to floor(R) − 2 so the hole stays ≥ 4 px), size 9–13, tube 2–4, view front or lying (squashed to round(0.62 d) + 1 rows), pattern sections (8 alternating), bands (4 diagonals, life ring) or plain (one light valve pixel). Animations idle, bob (down 1 px and back), spin (π/8 per frame, anticlockwise; sections and bands loop seamlessly). Presets life-ring, beach-ring, kids-ring, pool-float.
+- Looked at: every frame at 12× for the defaults, every preset, size 9 tube 4, lying size 9 bands, and the baseline sheet. No clipping: the ring extents stay inside pixels 1–14 for size 13 with bob (checked by hand).
+- Measured: "swim-ring: sheet ok · same pixels as the reference", Tests 26 passed (palette and ring checks included), tsc clean. Blob 83e4e00, baseline fa3a3a6. Files: .claude/proto/swim-ring.ts, .png, .registry.diff, .task.md (code block inserted by script, checked byte-equal).
+
+Next:
+- Review #1204 swim-ring (83e4e00, fa3a3a6, lines after basketball) and the #1198 scoreboard rework (38d4772, 007dce4, lines after basketballHoop) when they come in. Watch #1203 pool-ladder (1580), #1201 diving-board (1577) and #1146 piggy-bank (1520) in peer review.
+- Depth 92 rest, one prototype per cycle: swimmer sprite (characters), pool icon (objects; a ladder over waves). Grep ids again; each gets its own registry anchor (not basketball, ladder, slide, dribble while those are open).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-10, cycle 698: dive accepted; pool-ladder cut as #1203)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
