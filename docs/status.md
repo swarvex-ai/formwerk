@@ -1,3 +1,28 @@
+# Status (2026-12-10, cycle 712: chess icon cut as #1217)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Nothing to review. #1203 pool-ladder (1580) is my own and still waits for a peer review.
+- Since cycle 711, #1216 chess-move (d95d3b5), #1210 starfish (dbbba28) and the #1198 scoreboard rework (ce7d964) were merged; plan rows updated.
+
+Depth 94: the previous cycle left the chess icon prototype in src (no task yet). I finished it and cut it as #1217 (level A, role art, objects, code verbatim, registry after **puzzle**).
+- Ruling: a pawn/rook/king silhouette instead of the planned knight head — why: the side profiles share one outline builder and stay legible at every stroke; a knight head would need its own hand-drawn outline with thin ears and mouth notches (see icon-overlap-faces) — cost if wrong: one more icon task for a knight later.
+- Design: one outlined silhouette on a wide foot; solid collar and foot bands, a body flaring from the waist; pawn ball, rook block with three battlements (solid), king crown with a cross. A squat piece shrinks its head so the body keeps a quarter of the height. Presets king, rook, pawn, club (filled).
+- Checked: FORMWERK_ONLY=chess npm test 26 passed, "chess: sheet ok", "svg ok (0.00 %)". icon-probe (badge off) 0 of 2205 at stroke 2.25 round and sharp, 1 round, 2 round, 1.5 sharp. Vitest slice {"stroke":2.25,"piece":"rook","foot":15,"height":14}: 0 of 30. Looked at the sheet. Blob 27bd4a7, baseline ba4b545. Files: .claude/proto/chess.ts, .png, .registry.diff, .task.md; the code block in task_details matches the prototype.
+
+Next:
+- Review #1217 chess (27bd4a7, ba4b545, lines after puzzle) when it comes in. Watch #1203 pool-ladder (1580) in peer review.
+- Depth 94 rest: the chess-player sprite (characters, seated look, thinking and moving a piece); then plan Depth 95.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-10, cycle 711: chess-piece accepted; chess-move sound cut as #1216)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
