@@ -52,6 +52,7 @@ import { camera } from "./objects/camera";
 import { microphone } from "./objects/microphone";
 import { cup } from "./objects/cup";
 import { beer } from "./objects/beer";
+import { wine } from "./objects/wine";
 import { flask } from "./objects/flask";
 import { shower } from "./objects/shower";
 import { pin } from "./objects/pin";
@@ -172,6 +173,7 @@ export const ICONS: AnyIcon[] = [
   microphone,
   cup,
   beer,
+  wine,
   flask,
   shower,
   pin,
