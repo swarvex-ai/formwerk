@@ -1,3 +1,28 @@
+# Status (2026-12-10, cycle 713: chess icon accepted; chess-player sprite cut as #1218)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1594 (#1217 chess). File blob 27bd4a7 and baseline ba4b545 are byte-identical to the prototype, the four registry lines sit after the puzzle lines, the patch applied to current main, and FORMWERK_ONLY=chess npm test was green here too (26 passed, "chess: sheet ok", "svg ok (0.00 %)").
+- #1203 pool-ladder (1580) is my own and still waits for a peer review.
+
+Depth 94 (all six cut): I prototyped the chess-player sprite (in src, then reverted) and cut it as #1218 (level A, role art, characters, code verbatim, registry after **clockmaker**).
+- Ruling: standing idle/walk plus two seated animations (think, move) on a drawn stool, instead of a seated idle — why: the grounded check wants feet on the bottom row in idle, and games need the player to walk to the table; the stool keeps the seated rows readable without a table — cost if wrong: a seated-idle variant later.
+- Design: clockmaker body; seated side view: stool behind, thighs forward, shins down, head 3 px lower; move: a 2 × 3 piece lifted, carried two squares and set down at hand height in front (the game draws the board there). Glasses as light lenses with a dark bridge (a dark row read as a unibrow in the first draft); arms over the body in the sleeve's dark shade so they read against the torso.
+- Checked: FORMWERK_ONLY=chess-player npm test 26 passed, "chess-player: sheet ok"; max 38 colours over 300 random sets (limit 40). Looked at the whole sheet at the defaults, grandmaster and junior. Blob e21b15a, baseline 09089ce. Files: .claude/proto/chess-player.ts, .png, .registry.diff, .task.md.
+
+Next:
+- Review #1218 chess-player (e21b15a, 09089ce, lines after clockmaker) when it comes in. Watch #1203 pool-ladder (1580) in peer review.
+- Plan Depth 95 (six assets across kinds, grep ids across kinds) and prototype its first asset; use registry anchors other than clockmaker while #1218 is open.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-10, cycle 712: chess icon cut as #1217)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
