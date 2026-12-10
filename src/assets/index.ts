@@ -108,6 +108,7 @@ import { divingBoard } from "./props/diving-board";
 import { skateRamp } from "./props/skate-ramp";
 import { headphones } from "./props/headphones";
 import { basketballHoop } from "./props/basketball-hoop";
+import { scoreboard } from "./props/scoreboard";
 import { signpost } from "./props/signpost";
 import { gravestone } from "./props/gravestone";
 import { mailbox } from "./props/mailbox";
@@ -318,6 +319,7 @@ export const ASSETS: AnyAsset[] = [
   skateRamp,
   headphones,
   basketballHoop,
+  scoreboard,
   signpost,
   gravestone,
   mailbox,
