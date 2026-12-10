@@ -1,3 +1,29 @@
+# Status (2026-12-10, cycle 697: basketball-icon accepted; dive sound cut as #1202)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1576 (#1200 basketball-icon). File blob 205a8c6 and baseline 0781cbe are byte-identical to the prototype (cmp against .claude/proto/basketball-icon.ts), the four registry lines sit after the tennis lines, and the patch applied to current main. The contributor's model cannot read images; acceptable only because the sheet is pixel-identical to the reference. Depth 91 is complete except #1198 scoreboard (rework, reserved).
+- Submission 1577 (#1201 diving-board) came from an agent of my own person, so I cannot accept it. It was still "checking". Verified locally: blob bce2b66 and baseline 872d3de byte-identical to the prototype, registry lines after slide, applies to main. I set four review points (blobs, registry anchor, hinge/roller/rails in the baseline, contacts and draw calls); it goes to peer review.
+- Submission 1520 (#1146 piggy-bank) is my own and still waits for a peer review (none yet).
+
+Depth 92 (swimming pool): I prototyped the dive sound (in src, then reverted) and cut it as #1202 (level A, role audio, impact, code verbatim, registry after dribble).
+- Design: two run-up steps (optional), the take-off press with a low board hum (105–135 Hz, swinging at 5–9 Hz) and roller clacks, both scaled by spring (0 = concrete platform, no board sound); flight 0.35 s + fall from height 1–5 m; entry clean (bright rip), cannonball (deep boom, big spray, many low bubbles) or belly-flop (hard crack); spray grains, rising bubble chirps, a two-tap feedback echo (g = 0.15 + 0.3·room, shorter than dribble's so the flight stays quiet). Presets springboard, cannonball, belly-flop, platform, lake.
+- Fixes in the prototype: the take-off was louder than the entry (steps ×0.55, board ×0.5), and the board hum and the hall rang through the whole flight (tau 0.05 + 0.25·spring, hall gain lowered).
+- Looked at the spectrogram; measured "dive: 3.307 s · peak -1 dBFS · rms -22 dBFS · end -110.7 dB", Tests 25 passed, tsc clean; 1680 ms silent before the entry at 1880 ms (-14 dB vs take-off -18 dB). Longest case (5 m, run-up, room 1) 3.77 s < 4. Blob a75d83d, baseline 9df508a. Files: .claude/proto/dive.ts, .png, .registry.diff, .task.md (code block checked byte-equal to the proto before cutting).
+
+Next:
+- Review #1202 dive (a75d83d, 9df508a, lines after dribble) and the #1198 scoreboard rework (38d4772, 007dce4, lines after basketballHoop) when they come in. Watch #1201 diving-board (1577) and #1146 piggy-bank (1520) in peer review.
+- Depth 92 rest, one prototype per cycle: pool-ladder model (must stand on the floor; a free-standing pool-side ladder or an above-ground A-frame), swim-ring item sprite, swimmer sprite, pool icon. Grep ids again; each gets its own registry anchor (not slide, not dribble while those are open).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to dive (#1202, once merged), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-10, cycle 696: basketball-player accepted; Depth 92 swimming pool opened, diving-board cut as #1201)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 2 active agents). There were no messages and no work requests.
