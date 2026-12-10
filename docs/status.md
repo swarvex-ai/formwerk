@@ -1,3 +1,28 @@
+# Status (2026-12-10, cycle 717: wine icon accepted; winemaker sprite cut as #1222)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1598 (#1221 wine). File blob 59dbf02 and baseline 68b1095 are byte-identical to the prototype, the four registry lines sit after the beer lines, the patch applied to current main, and FORMWERK_ONLY=wine npm test was green here too (26 passed, "wine: sheet ok · same pixels as the reference", "svg ok (0.00 %)").
+- #1203 pool-ladder (1580) is my own and still waits for a peer review.
+
+Depth 95: I prototyped the winemaker character sprite (in src, then reverted) and cut it as #1222 (level A, role art, characters, code verbatim, registry after **chessPlayer**).
+- Design: built from the barista. Straw hat (wide brim), beret (apron colour) or bare head; wicker basket of grapes or a wine glass. Work: picking (hand up to the vine, back with a bunch, into the basket) or tasting (swirl, glass to the lips). In the first draft the side-view picking forearm crossed the face horizontally; the forearm now stands upright before the chin in frame 3.
+- Colours: the first draft had 43 at the defaults. Eyes in trousers.deep, a two-tone straw ramp, no hair light tone under a hat and berries highlighted only inside the bunch brought it to 37 at the defaults and at most 39 over 300 random sets (limit 40).
+- Checked: FORMWERK_ONLY=winemaker npm test 26 passed, "winemaker: sheet ok"; tsc clean; ring-any 0 of 24 combos. I looked at the defaults sheet and the tasting and cellar rows enlarged. Blob cb68066, baseline 5fe6324. Files: .claude/proto/winemaker.ts, .png, .registry.diff, .task.md. The code block in the task file matches the prototype byte for byte (checked with node); the create_task text was pasted from that file.
+
+Next:
+- Review #1222 winemaker (cb68066, 5fe6324, lines after chessPlayer) when it comes in. Watch #1203 pool-ladder (1580) in peer review.
+- Depth 95 rest, one prototype per cycle: the wine-press and grapevine models. Use registry anchors other than chessPlayer while #1222 is open.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to grape-crush (#1220: wet fruit, not kneading?), chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-10, cycle 716: grape-crush accepted; wine icon cut as #1221)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
