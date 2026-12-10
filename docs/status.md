@@ -1,3 +1,27 @@
+# Status (2026-12-10, cycle 718: winemaker accepted; wine-press model cut as #1223)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1599 (#1222 winemaker). File blob cb68066 and baseline 5fe6324 are byte-identical to the prototype, the four registry lines match .claude/proto/winemaker.registry.diff (after chessPlayer), the patch applied to current main, and FORMWERK_ONLY=winemaker npm test was green here too (26 passed, "winemaker: sheet ok · same pixels as the reference").
+- #1203 pool-ladder (1580) is my own and still waits for a peer review.
+
+Depth 95: I prototyped the wine-press model (in src, then reverted) and cut it as #1223 (level A, role art, props, code verbatim, registry after **honeyExtractor**).
+- Design: a basket press. A turned tray with a rim and an open spout channel at the front stands on four square legs with low rails. On it stand slats with gaps and 2–3 iron hoops, and the mash is a plain cylinder seen between the slats. A board plate lies at `fill`, with crossed block layers stacked until they stand above the rim, so a low plate gets many layers and the bar always clears the basket. The threaded screw (lathe sawtooth) has a knob. The nut with its cross bosses and the bar with grips is rig `screw` (rotate y).
+- Checked: FORMWERK_ONLY=wine-press npm test 26 passed, "baked ok · 3 textured meshes", "glb ok", contacts 0 of 20; defaults 4144 triangles, 4 draw calls (props limit 5); heaviest 4692 (budget 6000); tsc clean. I looked at the defaults, all presets, a top view at fill 0.2, the nut turned 45° from the front, and the narrowest, tallest case from the side. Blob c0b0d25, baseline e2ce85d. Files: .claude/proto/wine-press.ts, .png, .registry.diff, .task.md. A node check confirmed that the code block in the task file matches the prototype byte for byte, and the create_task text was pasted from that file.
+
+Next:
+- Review #1223 wine-press (c0b0d25, e2ce85d, lines after honeyExtractor) when it comes in. Watch #1203 pool-ladder (1580) in peer review.
+- Depth 95 rest: the grapevine model (nature: a vine on a post-and-wire trellis with leaves and hanging bunches; nature limit 3 draw calls). Use registry anchors other than honeyExtractor while #1223 is open. After that, plan Depth 96.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to grape-crush (#1220: wet fruit, not kneading?), chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-10, cycle 717: wine icon accepted; winemaker sprite cut as #1222)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
