@@ -129,6 +129,7 @@ import { scrub } from "./effects/scrub";
 import { loom } from "./ambience/loom";
 import { ticking } from "./ambience/ticking";
 import { kneading } from "./effects/kneading";
+import { grapeCrush } from "./effects/grape-crush";
 import { butterChurn } from "./effects/butter-churn";
 import { swordDraw } from "./effects/sword-draw";
 import { pour } from "./effects/pour";
@@ -297,6 +298,7 @@ export const SOUNDS: AnySound[] = [
   loom,
   ticking,
   kneading,
+  grapeCrush,
   butterChurn,
   swordDraw,
   pour,
