@@ -54,6 +54,7 @@ import { letterpress } from "./impact/letterpress";
 import { nailing } from "./impact/nailing";
 import { lockTurn } from "./impact/lock-turn";
 import { diceRoll } from "./impact/dice-roll";
+import { chessMove } from "./impact/chess-move";
 import { bowling } from "./impact/bowling";
 import { golfPutt } from "./impact/golf-putt";
 import { tennisRally } from "./impact/tennis-rally";
@@ -197,6 +198,7 @@ export const SOUNDS: AnySound[] = [
   nailing,
   lockTurn,
   diceRoll,
+  chessMove,
   bowling,
   golfPutt,
   tennisRally,
