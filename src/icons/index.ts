@@ -110,6 +110,7 @@ import { iceCreamIcon } from "./objects/ice-cream-icon";
 import { museum } from "./objects/museum";
 import { airplane } from "./objects/airplane";
 import { piggyBank } from "./objects/piggy-bank";
+import { pool } from "./objects/pool";
 import { upload } from "./actions/upload";
 import { share } from "./actions/share";
 import { link } from "./actions/link";
@@ -227,6 +228,7 @@ export const ICONS: AnyIcon[] = [
   museum,
   airplane,
   piggyBank,
+  pool,
   upload,
   share,
   link,
