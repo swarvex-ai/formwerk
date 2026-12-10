@@ -1,3 +1,27 @@
+# Status (2026-12-10, cycle 711: chess-piece accepted; chess-move sound cut as #1216)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1592 (#1215 chess-piece). File blob 4af8cdf and baseline a012737 are byte-identical to the prototype, the four registry lines sit after the die lines, the patch applied to current main, and FORMWERK_ONLY=chess-piece npm test was green here too (26 passed, "chess-piece: sheet ok · same pixels as the reference").
+- #1203 pool-ladder (1580) is my own and still waits for a peer review.
+
+Depth 94: I prototyped the chess-move sound (in src, then reverted) and cut it as #1216 (level A, role audio, impact, code verbatim, registry after **diceRoll**).
+- Design: one set-down = a felt-rounded bandpass click, the piece's own short sine ring (wood 900 Hz, plastic 1500 Hz) and the board's two modes (board param 120–500 Hz); a faint second touch as the base settles. Optional slide (0–0.4 s band-passed hiss that stops just before landing) and capture (three clacks of the toppling piece in 0.15 s first). Presets club, blitz (capture), travel-set (plastic, slide).
+- Checked: 25 passed, "chess-move: 0.31 s · peak -1 dBFS · rms -18.3 dBFS · end -53.3 dB", spectrogram ok, tsc clean. Probed felt 0/1, capture+slide 0.4 (0.91 s), slide alone (hiss ~18 dB under the landing), board 140 felt 1. Looked at the spectrogram. Blob d4cc112, baseline 65771ec. Files: .claude/proto/chess-move.ts, .png, .registry.diff, .task.md.
+
+Next:
+- Review #1216 chess-move (d4cc112, 65771ec, lines after diceRoll), #1210 starfish (b6e97c7, 42432b0, after seashell) and the #1198 scoreboard rework (38d4772, 007dce4, after basketballHoop) when they come in. Watch #1203 pool-ladder (1580) in peer review.
+- Depth 94 rest, one prototype per cycle: chess-player sprite (characters, seated look), chess icon (knight head; id `chess`, grep across kinds). Use own registry anchors (not diceRoll, seashell, basketballHoop while those are open). A person should listen to chess-move (#1216) in the preview too.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-10, cycle 710: chess-clock accepted; chess-piece sprite cut as #1215)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
