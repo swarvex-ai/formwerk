@@ -145,6 +145,7 @@ import { bee } from "./creatures/bee";
 import { bat } from "./creatures/bat";
 import { bird } from "./creatures/bird";
 import { fish } from "./creatures/fish";
+import { jellyfish } from "./creatures/jellyfish";
 import { ghost } from "./creatures/ghost";
 import { spider } from "./creatures/spider";
 import { snake } from "./creatures/snake";
@@ -239,6 +240,7 @@ export const SPRITES: AnySprite[] = [
   bat,
   bird,
   fish,
+  jellyfish,
   ghost,
   spider,
   snake,
