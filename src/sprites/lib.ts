@@ -6,6 +6,7 @@ import { makeSheet, type Sprite } from "./define";
 import { villager as villagerSprite } from "./characters/villager";
 import { barber as barberSprite } from "./characters/barber";
 import { clockmaker as clockmakerSprite } from "./characters/clockmaker";
+import { chessPlayer as chessPlayerSprite } from "./characters/chess-player";
 import { postman as postmanSprite } from "./characters/postman";
 import { teacher as teacherSprite } from "./characters/teacher";
 import { scientist as scientistSprite } from "./characters/scientist";
@@ -186,6 +187,7 @@ const bogen = <S extends Sprite<any>>(s: S) => (values: Input<S> = {}, seed = 1)
 export const villager = bogen(villagerSprite);
 export const barber = bogen(barberSprite);
 export const clockmaker = bogen(clockmakerSprite);
+export const chessPlayer = bogen(chessPlayerSprite);
 export const postman = bogen(postmanSprite);
 export const teacher = bogen(teacherSprite);
 export const scientist = bogen(scientistSprite);
