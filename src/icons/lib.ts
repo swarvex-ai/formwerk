@@ -111,6 +111,7 @@ import { skateboardIcon as skateboardIconIcon } from "./objects/skateboard-icon"
 import { iceCreamIcon as iceCreamIconIcon } from "./objects/ice-cream-icon";
 import { museum as museumIcon } from "./objects/museum";
 import { airplane as airplaneIcon } from "./objects/airplane";
+import { piggyBank as piggyBankIcon } from "./objects/piggy-bank";
 import { upload as uploadIcon } from "./actions/upload";
 import { share as shareIcon } from "./actions/share";
 import { link as linkIcon } from "./actions/link";
@@ -235,6 +236,7 @@ export const skateboardIcon = zeichen(skateboardIconIcon);
 export const iceCreamIcon = zeichen(iceCreamIconIcon);
 export const museum = zeichen(museumIcon);
 export const airplane = zeichen(airplaneIcon);
+export const piggyBank = zeichen(piggyBankIcon);
 export const upload = zeichen(uploadIcon);
 export const share = zeichen(shareIcon);
 export const link = zeichen(linkIcon);
