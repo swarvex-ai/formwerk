@@ -181,6 +181,7 @@ import { iceCreamCart as iceCreamCartAsset } from "./assets/vehicles/ice-cream-c
 import { anchor as anchorAsset } from "./assets/props/anchor";
 import { candlestick as candlestickAsset } from "./assets/props/candlestick";
 import { metronome as metronomeAsset } from "./assets/props/metronome";
+import { chessClock as chessClockAsset } from "./assets/props/chess-clock";
 import { scales as scalesAsset } from "./assets/props/scales";
 import { grindstone as grindstoneAsset } from "./assets/props/grindstone";
 import { printingPress as printingPressAsset } from "./assets/props/printing-press";
@@ -435,6 +436,7 @@ export const iceCreamCart = bauer(iceCreamCartAsset);
 export const anchor = bauer(anchorAsset);
 export const candlestick = bauer(candlestickAsset);
 export const metronome = bauer(metronomeAsset);
+export const chessClock = bauer(chessClockAsset);
 export const scales = bauer(scalesAsset);
 export const grindstone = bauer(grindstoneAsset);
 export const printingPress = bauer(printingPressAsset);
