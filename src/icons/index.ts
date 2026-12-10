@@ -40,6 +40,7 @@ import { bedIcon } from "./objects/bed-icon";
 import { chart } from "./objects/chart";
 import { sliders } from "./objects/sliders";
 import { puzzle } from "./objects/puzzle";
+import { chess } from "./objects/chess";
 import { folder } from "./objects/folder";
 import { fish } from "./objects/fish";
 import { fishbowl } from "./objects/fishbowl";
@@ -159,6 +160,7 @@ export const ICONS: AnyIcon[] = [
   chart,
   sliders,
   puzzle,
+  chess,
   folder,
   fish,
   fishbowl,
