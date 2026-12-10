@@ -60,6 +60,7 @@ import { tennisRally } from "./impact/tennis-rally";
 import { ollie } from "./movement/ollie";
 import { micCheck } from "./effects/mic-check";
 import { dribble } from "./impact/dribble";
+import { dive } from "./impact/dive";
 import { cardShuffle } from "./effects/card-shuffle";
 import { woodBreak } from "./impact/wood-break";
 import { breadTear } from "./impact/bread-tear";
@@ -201,6 +202,7 @@ export const SOUNDS: AnySound[] = [
   ollie,
   micCheck,
   dribble,
+  dive,
   cardShuffle,
   woodBreak,
   breadTear,
