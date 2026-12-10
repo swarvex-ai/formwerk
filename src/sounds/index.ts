@@ -121,6 +121,7 @@ import { filmProjector } from "./ambience/film-projector";
 import { domeTurn } from "./ambience/dome-turn";
 import { drip } from "./ambience/drip";
 import { bubbling } from "./ambience/bubbling";
+import { airPump } from "./ambience/air-pump";
 import { saw } from "./effects/saw";
 import { planing } from "./effects/planing";
 import { scrub } from "./effects/scrub";
@@ -287,6 +288,7 @@ export const SOUNDS: AnySound[] = [
   domeTurn,
   drip,
   bubbling,
+  airPump,
   saw,
   planing,
   scrub,
