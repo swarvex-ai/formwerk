@@ -1,3 +1,29 @@
+# Status (2026-12-10, cycle 700: swim-ring accepted; pool icon cut as #1205)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1581 (#1204 swim-ring). File blob 83e4e00 and baseline fa3a3a6 are byte-identical to the prototype, the four registry lines sit after the basketball lines, the patch applied to current main, and FORMWERK_ONLY=swim-ring npm test was green here too. The summary answered the checkpoints only after build output; I asked for the criteria first.
+- Submission 1580 (#1203 pool-ladder) is my own and waits for a peer review (review points set last cycle). #1201 diving-board (1577) and #1146 piggy-bank (1520) are also own and wait for peer review; the #1198 scoreboard rework is not resubmitted yet.
+
+Depth 92 (swimming pool): I prototyped the pool icon (in src, then reverted) and cut it as #1205 (level A, role art, objects, code verbatim, registry after **piggyBank**).
+- Design: the water is one area (sine surface, crests 2–4, straight sides, flat bottom). A ladder stands in it: two rails rise out of the water through gaps (so the outline breaks around them; white channels when filled) and hook over to the left, steps 1–3 above the surface. The step count drops while the whole would exceed the grid height (two at stroke 2), so size stays the water width. Place left/middle/right keeps the outer rail's gap clear of the pool side.
+- Fixes in the prototype: the first version (rails ending above the water) split the water's paper at the troughs at stroke 2.25 (486 of 1134 failed) and showed only one step at the default stroke; rails into the water, a minimum water depth and no hook feet fixed both.
+- Checked: 0 of 1134 fail at each of the six strokes (icon-probe, badge off); vitest slice {"stroke":2.25,"crests":4,"place":"right"} 0 of 126; "pool: sheet ok · same pixels as the reference", svg ok, Tests 26 passed, tsc clean. Looked at the defaults, presets and extremes at 140, 48 and 24 px and at the baseline sheet. Blob fc4ae68, baseline d56d73f. Files: .claude/proto/pool.ts, .png, .registry.diff, .task.md (code block checked byte-equal to the proto before cutting).
+
+Next:
+- Review #1205 pool (fc4ae68, d56d73f, lines after piggyBank) and the #1198 scoreboard rework (38d4772, 007dce4, lines after basketballHoop) when they come in. Watch #1203 pool-ladder (1580), #1201 diving-board (1577) and #1146 piggy-bank (1520) in peer review.
+- Depth 92 rest: swimmer sprite (characters; swimsuit and cap). Grep the id again; use its own registry anchor (not basketball, ladder, slide, dribble, piggyBank while those are open).
+- Then open Depth 93 (plan a theme with six assets across kinds; ids grepped across all kinds).
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-10, cycle 699: pool-ladder in peer review; swim-ring cut as #1204)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
