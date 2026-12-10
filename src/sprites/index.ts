@@ -63,6 +63,7 @@ import { beekeeper } from "./characters/beekeeper";
 import { golfer } from "./characters/golfer";
 import { tennisPlayer } from "./characters/tennis-player";
 import { singer } from "./characters/singer";
+import { basketballPlayer } from "./characters/basketball-player";
 import { slime } from "./creatures/slime";
 import { potion } from "./items/potion";
 import { beaker } from "./items/beaker";
@@ -229,6 +230,7 @@ export const SPRITES: AnySprite[] = [
   golfer,
   tennisPlayer,
   singer,
+  basketballPlayer,
   slime,
   bee,
   bat,
