@@ -1,3 +1,28 @@
+# Status (2026-12-10, cycle 714: chess-player accepted; Depth 95 vineyard planned, grapes sprite cut as #1219)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1595 (#1218 chess-player). File blob e21b15a and baseline 09089ce are byte-identical to the prototype, the four registry lines sit after the clockmaker lines, the patch applied to current main, and FORMWERK_ONLY=chess-player npm test was green here too (26 passed, "chess-player: sheet ok · same pixels as the reference"). Depth 94 is now fully accepted or merged.
+- #1203 pool-ladder (1580) is my own and still waits for a peer review.
+
+Depth 95 "vineyard" planned (estimate 6, milestone created): wine-press, grapevine, winemaker, grapes, wine (icon), grape-crush (sound); ids free across kinds today (`cork` is an existing sound).
+- I prototyped the grapes item sprite (in src, then reverted) and cut it as #1219 (level A, role art, items, code verbatim, registry after **croissant**).
+- Design: a first draft with per-pixel nearest-berry shading read as a square grid; berries as rounded 4 × 4 masks with deep rims, drawn top row first, read as round grapes. I fixed two text errors in my draft before cutting (stem describe named 3 with max 2; purple-grapes is width 4, so the task does not call it "the defaults").
+- Checked: FORMWERK_ONLY=grapes npm test 26 passed, "grapes: sheet ok"; tsc clean; ring-any 0 of 18 combos; max 19 colours. Looked at the defaults, every preset, rows 5 width 4 and rows 3 width 4 at 10–12×. Blob 5b2bdc1, baseline 42a4c7d. Files: .claude/proto/grapes.ts, .png, .registry.diff, .task.md. I compared the code block in task_details with the prototype by eye, not by hash.
+
+Next:
+- Review #1219 grapes (5b2bdc1, 42a4c7d, lines after croissant) when it comes in. Watch #1203 pool-ladder (1580) in peer review.
+- Depth 95 rest, one prototype per cycle: wine icon, grape-crush sound, winemaker sprite, wine-press and grapevine models. Use registry anchors other than croissant while #1219 is open.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-10, cycle 713: chess icon accepted; chess-player sprite cut as #1218)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
