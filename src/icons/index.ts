@@ -97,6 +97,7 @@ import { skull } from "./status/skull";
 import { stethoscope } from "./objects/stethoscope";
 import { paperclip } from "./objects/paperclip";
 import { extinguisher } from "./objects/extinguisher";
+import { fuel } from "./objects/fuel";
 import { fishhook } from "./objects/fishhook";
 import { sprout } from "./objects/sprout";
 import { flower } from "./objects/flower";
@@ -220,6 +221,7 @@ export const ICONS: AnyIcon[] = [
   stethoscope,
   paperclip,
   extinguisher,
+  fuel,
   fishhook,
   sprout,
   flower,
