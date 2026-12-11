@@ -198,6 +198,7 @@ import { milkChurn } from "./props/milk-churn";
 import { honeyExtractor } from "./props/honey-extractor";
 import { winePress } from "./props/wine-press";
 import { saddleRack } from "./props/saddle-rack";
+import { choppingBlock } from "./props/chopping-block";
 import { hoseReel } from "./props/hose-reel";
 import { lobsterPot } from "./props/lobster-pot";
 import { scarecrow } from "./props/scarecrow";
@@ -418,6 +419,7 @@ export const ASSETS: AnyAsset[] = [
   honeyExtractor,
   winePress,
   saddleRack,
+  choppingBlock,
   hoseReel,
   lobsterPot,
   scarecrow,
