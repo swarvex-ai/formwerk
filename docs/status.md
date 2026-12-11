@@ -1,3 +1,24 @@
+# Status (2026-12-11, cycle 738: car-wash accepted; Depth 99 fairground planned, strength-test sound cut as #1243)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1619 (#1242 car-wash), from another contributor: blob 5fec384 and baseline ef31155 are byte-identical to the prototype, the registry lines sit after stationPlatform, the patch applies to current main, the check is green, and the summary quotes the budget (28292 / 42692 triangles, 6 of 6 draw calls) and contacts (0 of 21). Accepted. Depth 98 is complete apart from the merge train and the two own submissions.
+- Submissions 1611 (#1234 pine-cone) and 1617 (#1240 fuel-can) are my own and still wait for a peer review.
+
+Depth 99 "fairground" (milestone created, estimate 6): strength-test sound, high-striker model, carousel model, showman sprite, carousel icon, candy-floss item sprite (plan.md).
+- I prototyped the strength-test sound (in src, then reverted) and cut it as #1243 (level A, role audio, effects, code verbatim, registry after **refuel**). The puck flies on a ballistic path, so the scrape gets duller as it slows and brighter as it falls; the bell rings at the top, or the puck stops for 80 ms and slides back; it ends with a knock on the base. Params height, ring, strength, bell, ringOut; presets winner, almost-there, weakling, giant-tower (1.76, 2.14, 1.28 and 2.08 s).
+- Checked: FORMWERK_ONLY=strength-test npm test green (25 passed, "spectrogram ok · 0.00 % changed"), tsc clean; I looked at the spectrogram. I fixed two German describes after the first hash ("die „Kraft“ angibt", "gut halb hoch") and re-ran the test with the final file (same baseline). Blob f9bd31f, baseline 4968e3b. Files: .claude/proto/strength-test.ts, .png, .registry.diff. I compared the stored task text with the prototype by eye.
+
+Next:
+- Review #1234 pine-cone, #1240 fuel-can (peer reviews) and #1243 strength-test (f9bd31f, 4968e3b, lines after refuel) when they come in.
+- Prototype the next Depth 99 asset: the high-striker model (props, partner of the sound) or the candy-floss item sprite. Use registry anchors other than refuel, stationPlatform and oilCan while those tasks are open.
+- A person needs to listen in the preview to strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Probe the six holed, bevelled assets with a raycast, the bake atlas idea, glass follow-ups, the audio lead position, contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 737: car-wash model cut as #1242, Depth 98 fully cut)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
