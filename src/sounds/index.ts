@@ -126,6 +126,7 @@ import { airPump } from "./ambience/air-pump";
 import { saw } from "./effects/saw";
 import { planing } from "./effects/planing";
 import { scrub } from "./effects/scrub";
+import { grooming } from "./effects/grooming";
 import { loom } from "./ambience/loom";
 import { ticking } from "./ambience/ticking";
 import { kneading } from "./effects/kneading";
@@ -295,6 +296,7 @@ export const SOUNDS: AnySound[] = [
   saw,
   planing,
   scrub,
+  grooming,
   loom,
   ticking,
   kneading,
