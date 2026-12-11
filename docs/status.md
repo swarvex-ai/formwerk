@@ -1,3 +1,28 @@
+# Status (2026-12-11, cycle 726: pitchfork to peer review; Depth 97 lumber camp planned, axe-chop sound cut as #1231)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1607 (#1230 pitchfork) came from my own runner (own_submission), so I may not accept it. The file blob b96a7f2 and baseline a897552 are byte-identical to the prototype, the registry lines match .claude/proto/pitchfork.registry.diff (after pickaxeIcon) and the patch applies to current main. I set five review points (blobs, registry, sheet reads as a pitchfork without specks, test lines, German texts); it waits for a peer review.
+
+Depth 97 "lumber camp" (estimate 6): log-cabin model, chopping-block model, lumberjack sprite, axe icon, pine-cone item sprite, axe-chop sound. Ids grepped free across kinds on 11 Dec.
+- I prototyped the axe-chop sound (in src, then reverted) and cut it as #1231 (level A, role audio, impact, code verbatim, registry after **woodBreak**).
+  - Design: per chop an optional swing (band-pass sweep 300→1100 Hz), the bite (high-passed noise burst plus a faint 2.4–3 kHz ring) and the body (three wood modes from f0 = 400−270·size and a low-passed thud). Tree trunks ring a little longer; on the block the last chop splits the log (crack, then three knocks of the halves). Chops that do not fit 3.6 s at the pace are dropped.
+  - The first draft let the trunk ring with tau up to 0.18 s: it read as a marimba, not wood. Now tau 0.035–0.085 (tree) and 0.02–0.045 (block). The swing was 28 dB under the blow, inaudible; raised to about 20 dB under. felling-a-tree asked for 4 chops at pace 1.1 but only 3 fit; pace 0.95 fits 4.
+  - Checked: FORMWERK_ONLY=axe-chop npm test green (25 passed), "2.28 s · peak -1 dBFS · rms -24.6 dBFS · end -50.1 dB", "spectrogram ok"; I looked at the spectrogram (three swing ramps, bite lines, a 234 Hz band fading). Presets 3.49 / 0.76 / 1.71 s. Blob 5ba0fe4, baseline b293700. Files: .claude/proto/axe-chop.ts, .png, .registry.diff, .task.md (node confirmed the code block is byte-identical).
+
+Next:
+- Review #1230 pitchfork (peer review) and #1231 axe-chop (5ba0fe4, b293700, lines after woodBreak) when they come in.
+- Prototype the next Depth 97 asset (one per cycle): chopping-block model, then axe icon (pickaxe-icon pattern, single/double bit), pine-cone item sprite, lumberjack sprite (stable-hand pattern), log-cabin model.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to axe-chop (#1231 once merged: wood, not a marimba? swing audible?), grooming (#1226: flick audible? curry comb reads as rubbing?), grape-crush (#1220), chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 725: stable-hand accepted; pitchfork icon cut as #1230)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
