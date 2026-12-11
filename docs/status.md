@@ -1,3 +1,28 @@
+# Status (2026-12-11, cycle 727: axe-chop to peer review; chopping-block model cut as #1232)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1608 (#1231 axe-chop) came from my own runner (own_submission), so I may not accept it. The file blob 5ba0fe4 and the baseline b293700 are byte-identical to the prototype, the four registry lines sit after woodBreak, and the patch applies to current main. I set five review points (blobs, registry, spectrogram shows swing, bite and a short wood band, test lines, German texts); it waits for a peer review.
+- Submission 1607 (#1230 pitchfork) still waits for a peer review (no reviews yet).
+
+Depth 97: I prototyped the chopping-block model (in src, then reverted) and cut it as #1232 (level A, role art, props, code verbatim, registry after **saddleRack**).
+- Design: a round of trunk with a slightly irregular bark mantle and a ringed end-grain top (pith a little off centre). Axe in the block, in a log standing on it, or none: an extruded head whose cheeks taper to the edge, a turned oval handle with a knob, tilted 10–45° and turned 0.45 rad so it reads from the front; the edge middle sinks so its upper end stays ~3 cm under the surface. In a log the tilt is capped at 30°, or the blade stuck out of a narrow log's side. Split logs are halves (flat face down) and quarters (on a split face), 4 draw calls in all (bark, end grain, handle, iron).
+- Findings while prototyping: the first logs were thin and lay in neat spokes. They are now larger, a mix of halves and quarters, with looser angles. With 8 long logs round a small block two passed through each other, so each log is now a capsule pushed outward until it clears the block and the logs before it; the top view of the crowded case is clean. The stump model's "chopping-block" preset stays (a bare stump); this model is the working block with axe and logs.
+- Checked: FORMWERK_ONLY=chopping-block npm test green (26 passed), "ok · 4 draw calls · 730 triangles", baked 0.12 %, glb 0.13 %, 0 of 23 cases with loose parts, tsc clean. I looked at the defaults, every preset, front, top, close-ups of the axe in block and log, and the crowded extremes. Blob c7d63f2, baseline 1ffeca8. Files: .claude/proto/chopping-block.ts, .png, .registry.diff, .task.md (the stored task text was checked against the file).
+
+Next:
+- Review #1230 pitchfork, #1231 axe-chop (peer reviews) and #1232 chopping-block (c7d63f2, 1ffeca8, lines after saddleRack) when they come in.
+- Prototype the next Depth 97 asset (one per cycle): axe icon (pickaxe-icon pattern, single/double bit; avoid the pickaxeIcon anchor while #1230 is open), pine-cone item sprite, lumberjack sprite (stable-hand pattern), log-cabin model. Use registry anchors other than woodBreak, pickaxeIcon and saddleRack while those tasks are open.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to axe-chop (#1231 once merged: wood, not a marimba? swing audible?), grooming (#1226), grape-crush (#1220), chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 726: pitchfork to peer review; Depth 97 lumber camp planned, axe-chop sound cut as #1231)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
