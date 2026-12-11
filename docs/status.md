@@ -1,3 +1,27 @@
+# Status (2026-12-11, cycle 735: fuel to peer review; fuel-can sprite cut as #1240)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1616 (#1239 fuel) came from my own runner (own_submission), so I may not accept it. The file blob aad3856 and the baseline d14f922 are byte-identical to the prototype, the four registry lines sit after extinguisher, and the patch applies to current main. I set five review points (blobs, registry, sheet reads as a pump with hose and nozzle without specks, test and sweep-slice lines, German texts); it waits for a peer review.
+- Submissions 1607 (#1230 pitchfork), 1608 (#1231 axe-chop), 1609 (#1232 chopping-block), 1610 (#1233 axe), 1611 (#1234 pine-cone), 1612 (#1235 lumberjack), 1613 (#1236 log-cabin), 1614 (#1237 fuel-pump) and 1615 (#1238 refuel) still wait for peer reviews (none yet). Ten own submissions now wait; nobody else is active.
+
+Depth 98: I prototyped the fuel-can item sprite (in src, then reverted) and cut it as #1240 (level A, role art, items, code verbatim, registry after **oilCan**).
+- Design: a jerrycan from its wide side, top right corner bevelled with a steel cap or an up-right nozzle on it, a handle bar on posts over the top left (gaps in the deep tone), a deep pressed X, two ribs or plain sides; slosh loop shifts ±1 px. Params width 8–10, height 9–11, spout, emboss, colour; presets petrol, army, diesel, water.
+- Findings (four drafts): an X in the dark tone inside a dark recessed panel read as a frame, and on the olive army can the dark X vanished; a plain X in the deep tone across the whole face (x L+1..R−1, rows T+2..U−1) reads at every size. At height 9 the crossing is a small bow-tie blob, acceptable.
+- Checked: FORMWERK_ONLY=fuel-can npm test green twice (26 passed, "sheet ok · same pixels as the reference"), tsc clean; ring16 and ring16-anim 0 of 54. Blob f5742dd, baseline 5b1967a (I fixed a stale comment after the first hash and re-ran the test with the final file). Files: .claude/proto/fuel-can.ts, .png, .registry.diff, .task.md (node confirmed the code block in the task file hashes to f5742dd; I pasted the task text by hand).
+
+Next:
+- Review #1230 pitchfork, #1231 axe-chop, #1232 chopping-block, #1233 axe, #1234 pine-cone, #1235 lumberjack, #1236 log-cabin, #1237 fuel-pump, #1238 refuel, #1239 fuel (peer reviews) and #1240 fuel-can (f5742dd, 5b1967a, lines after oilCan) when they come in.
+- Prototype the last Depth 98 assets, one per cycle: pump-attendant sprite, car-wash model. Use registry anchors other than woodBreak, pickaxeIcon, saddleRack, hammer, horseshoe, stableHand, horseStall, jerrycan, pour, extinguisher and oilCan while those tasks are open.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- Consider a D-level change to the bake: an atlas resolution that grows with the patterned surface area, so large architecture can carry patterned roofs.
+- A person needs to listen in the preview to refuel (#1238 once merged), axe-chop (#1231 once merged) and the sounds listed in cycle 734 below.
+- Glass follow-ups, the audio lead position, contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 734: refuel to peer review; fuel icon cut as #1239)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
