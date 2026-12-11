@@ -47,6 +47,7 @@ import { observatory as observatoryAsset } from "./assets/architecture/observato
 import { railTrack as railTrackAsset } from "./assets/architecture/rail-track";
 import { railwaySignal as railwaySignalAsset } from "./assets/architecture/railway-signal";
 import { stationPlatform as stationPlatformAsset } from "./assets/architecture/station-platform";
+import { carWash as carWashAsset } from "./assets/architecture/car-wash";
 import { waterWheel as waterWheelAsset } from "./assets/architecture/water-wheel";
 import { fireplace as fireplaceAsset } from "./assets/architecture/fireplace";
 import { forge as forgeAsset } from "./assets/architecture/forge";
@@ -321,6 +322,7 @@ export const observatory = bauer(observatoryAsset);
 export const railTrack = bauer(railTrackAsset);
 export const railwaySignal = bauer(railwaySignalAsset);
 export const stationPlatform = bauer(stationPlatformAsset);
+export const carWash = bauer(carWashAsset);
 export const waterWheel = bauer(waterWheelAsset);
 export const fireplace = bauer(fireplaceAsset);
 export const forge = bauer(forgeAsset);

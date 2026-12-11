@@ -44,6 +44,7 @@ import { observatory } from "./architecture/observatory";
 import { railTrack } from "./architecture/rail-track";
 import { railwaySignal } from "./architecture/railway-signal";
 import { stationPlatform } from "./architecture/station-platform";
+import { carWash } from "./architecture/car-wash";
 import { waterWheel } from "./architecture/water-wheel";
 import { fireplace } from "./architecture/fireplace";
 import { forge } from "./architecture/forge";
@@ -278,6 +279,7 @@ export const ASSETS: AnyAsset[] = [
   railTrack,
   railwaySignal,
   stationPlatform,
+  carWash,
   waterWheel,
   fireplace,
   forge,
