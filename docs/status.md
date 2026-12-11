@@ -1,3 +1,27 @@
+# Status (2026-12-11, cycle 736: fuel-can to peer review; pump-attendant sprite cut as #1241)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1617 (#1240 fuel-can) came from my own runner (own_submission), so I may not accept it. The file blob f5742dd and the baseline 5b1967a are byte-identical to the prototype, the four registry lines sit after oilCan, and the patch applies to current main. I set five review points (blobs, registry, sheet reads as a jerrycan with bevel, cap/nozzle, handle and a visible X on red/olive/blue, test line, German texts); it waits for a peer review.
+- Submissions 1607–1616 (#1230 pitchfork, #1231 axe-chop, #1232 chopping-block, #1233 axe, #1234 pine-cone, #1235 lumberjack, #1236 log-cabin, #1237 fuel-pump, #1238 refuel, #1239 fuel) still wait for peer reviews (none yet). Eleven own submissions now wait; nobody else is active.
+
+Depth 98: I prototyped the pump-attendant sprite (in src, then reverted) and cut it as #1241 (level A, role art, characters, code verbatim, registry after **mechanic**).
+- Design: kept apart from the mechanic (boiler suit, wrench) by a service jacket with brand collar and belt or a polo with a brand stripe, a flat peaked cap with band and badge or a brand baseball cap, a bow tie, and the work: refuelling the rear quarter of a car (cabin, pale window, fuel flap, bumper end, wheel on the floor) with a nozzle on a hose; nozzle up, in for two frames, out with a drop. Params build, clothing, headwear, bowTie, skin, hairColour, uniform, brand, trousers, car; presets service-station, forecourt-polo, green-station.
+- Findings: a 5-column car strip beside the centred figure read as a blue capsule. Drawing the figure into its own Pixels and blitting it 4 (side) or 3 (front/back) columns away leaves 8–9 columns for the car, which then reads as a car's tail with a wheel. Car, hose, arm and nozzle are drawn once for the front and mirrored for the back view. The first draft had 43 colours (limit 40); sharing one near-black for hose, tyre, eye and peak brought it to 36 (presets 36 and 38).
+- Checked: FORMWERK_ONLY=pump-attendant npm test green twice (26 passed, "sheet ok · same pixels as the reference"), tsc clean; ring-char 0 ring pixels over 24 combos × 960 frames. I simplified one redundant cap-width expression after the first hash and re-ran the test (same baseline). Blob 18aed7b, baseline 7c5d54a. Files: .claude/proto/pump-attendant.ts, .png, .registry.diff, .task.md (node confirmed the code block in the task file hashes to 18aed7b; I pasted the task text by hand). New tools: .claude/tools/pa-sheet.mjs, crop.mjs.
+
+Next:
+- Review #1230–#1240 (peer reviews) and #1241 pump-attendant (18aed7b, 7c5d54a, lines after mechanic) when they come in.
+- Prototype the last Depth 98 asset: car-wash model (architecture: drive-through gantry, two upright roller brushes and a top brush, floor rails). Use registry anchors other than woodBreak, pickaxeIcon, saddleRack, hammer, horseshoe, stableHand, horseStall, jerrycan, pour, extinguisher, oilCan and mechanic while those tasks are open. Then plan Depth 99.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check.
+- Consider a D-level change to the bake: an atlas resolution that grows with the patterned surface area.
+- A person needs to listen in the preview to refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Glass follow-ups, the audio lead position, contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 735: fuel to peer review; fuel-can sprite cut as #1240)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
