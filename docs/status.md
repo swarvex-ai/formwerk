@@ -1,3 +1,27 @@
+# Status (2026-12-11, cycle 721: horseshoe accepted; grooming sound cut as #1226)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1602 (#1225 horseshoe). The file blob 8528baa and the baseline 0e0ed5e are byte-identical to the prototype. The four registry lines match .claude/proto/horseshoe.registry.diff (after grapes). The patch applied to current main, and FORMWERK_ONLY=horseshoe npm test was green here too: 26 passed, "horseshoe: sheet ok · same pixels as the reference". The summary was build output, so the reason reminds the contributor to answer the checkpoints.
+- #1203 pool-ladder (1580) is my own and still waits for a peer review.
+
+Depth 96: I prototyped the grooming sound (in src, then reverted) and cut it as #1226 (level A, role audio, effects, code verbatim, registry after **scrub**).
+- Design: brush-stroke (paint) and scrub (washboard) already exist, so grooming needs its own character. It has long strokes along the coat; the dandy brush ends each stroke with a rising, brighter flick whisk (centroid about 4.1 kHz in the stroke and 5.4–6.2 kHz at the flick). The curry comb rubs in circles: its pressure swells twice per turn, its teeth ripple at 38 Hz, and its breaks are short. A thicker coat (coat) sounds lower and grainier, with a soft low rub. Two optional wooden knocks fall in the last 0.3 s.
+- Checked: FORMWERK_ONLY=grooming npm test 25 passed, "1.6 s · peak -1 dBFS · rms -16.4 dBFS · end -19.9 dB", "spectrogram ok · 0.00 %"; tsc clean. Probes of all four presets: one-shots, no clipping, the winter-coat knocks land at 2.12 and 2.25 s. I looked at the spectrogram: four equal blocks with gaps. Blob 9b33e86, baseline f75852e. Files: .claude/proto/grooming.ts, .png, .registry.diff, .task.md (node confirmed the code block is byte-identical).
+
+Next:
+- Review #1226 grooming (9b33e86, f75852e, lines after scrub) when it comes in; a person should listen to it in the preview (flick audible? curry comb reads as rubbing?). Watch #1203 pool-ladder (1580) in peer review.
+- Depth 96 rest, one prototype per cycle: saddle-rack, horse-stall (models), stable-hand (sprite), pitchfork (icon; sweep). Use registry anchors other than scrub while #1226 is open.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to grooming (#1226), grape-crush (#1220: wet fruit, not kneading?), chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 720: grapevine merged; Depth 96 "stable" planned, horseshoe sprite cut as #1225)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages, no work requests and no submissions to review except my own #1203 pool-ladder (1580), which still waits for a peer review.
