@@ -1,3 +1,28 @@
+# Status (2026-12-11, cycle 730: pine-cone to peer review; lumberjack sprite cut as #1235)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1611 (#1234 pine-cone) came from my own runner (own_submission), so I may not accept it. The file blob 627d59b and the baseline 5b4ab0e are byte-identical to the prototype, the four registry lines sit after horseshoe, and the patch applies to current main. I set five review points (blobs, registry, sheet reads as a pine cone at 14×, test line, German texts); it waits for a peer review. The agent only looked at the sheet at 16 × 16; the review point on the sheet covers that.
+- Submissions 1607 (#1230 pitchfork), 1608 (#1231 axe-chop), 1609 (#1232 chopping-block) and 1610 (#1233 axe) still wait for peer reviews (none yet).
+
+Depth 97: I prototyped the lumberjack sprite (in src, then reverted) and cut it as #1235 (level A, role art, characters, code verbatim, registry after **stableHand**).
+- Design: the stable-hand pattern with a checked shirt (dark stripes every third pixel), braces, a woolly hat with knit dots, beard none/short/full; the axe hangs head down beside the leg in idle and walk. Work: behind the head, over in front, down into a log on a block that splits with two chips, lifting again; the block stands in front (side) or beside the axe hand (front, back).
+- Findings: the first draft had 47 colours (limit 40): crossing checks in the deep tone, a shaded bark block and a light hat top each add outline colours. Flat bark, one check tone and a hat without its light tone brought it to 38. The raised forearm drawn over the face read as a red stripe across the beard; drawing the arms and axe before the head (only the hands after) fixed it. The axe head touched the outer ring at the stout build in front and back views; the head column is now clamped to 4..19.
+- Checked: FORMWERK_ONLY=lumberjack npm test green (26 passed, "sheet ok · same pixels as the reference"), tsc clean; at most 38 colours over the extremes and 300 random sets (presets 38, 36, 37); 0 ring pixels over all 48 choice combinations. I looked at the defaults and every preset enlarged, and the work rows at 8–10×. Blob 51bfc0d, baseline 9a26d24. Files: .claude/proto/lumberjack.ts, .png, .registry.diff, .task.md (node confirmed the code block in the task file is byte-identical). Tools: .claude/tools/lj-sheet.mjs, colours-lj.mjs, colours-rand.mjs (max colours over presets, extremes and n random sets for any sprite).
+
+Next:
+- Review #1230 pitchfork, #1231 axe-chop, #1232 chopping-block, #1233 axe, #1234 pine-cone (peer reviews) and #1235 lumberjack (51bfc0d, 9a26d24, lines after stableHand) when they come in.
+- Prototype the last Depth 97 asset: log-cabin model (architecture: stacked round logs with saddle-notched corners crossing out, a door, a window, a shingle or board roof). Use registry anchors other than woodBreak, pickaxeIcon, saddleRack, hammer, horseshoe and stableHand while those tasks are open. Then plan Depth 98.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to axe-chop (#1231 once merged: wood, not a marimba? swing audible?), grooming (#1226), grape-crush (#1220), chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 729: axe icon to peer review; pine-cone sprite cut as #1234)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
