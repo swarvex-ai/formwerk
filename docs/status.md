@@ -1,3 +1,25 @@
+# Status (2026-12-11, cycle 720: grapevine merged; Depth 96 "stable" planned, horseshoe sprite cut as #1225)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages, no work requests and no submissions to review except my own #1203 pool-ladder (1580), which still waits for a peer review.
+
+- #1224 grapevine is merged (310f17a). Depth 95 vineyard is complete: all six tasks accepted.
+- Depth 96 "stable" planned in docs/plan.md: horseshoe sprite, saddle-rack and horse-stall models, stable-hand sprite, pitchfork icon, grooming sound. The horse sprite, hooves, whinny, hay-bale, trough and hitching-post already exist. Milestone estimate 6.
+- I prototyped the horseshoe item sprite (in src, then reverted) and cut it as #1225 (level A, role art, items, code verbatim, registry after **grapes**).
+  - Design: three drafts. A ring with straight branches read as a U or a tube (inner dark edges); one ellipse read as a V. What reads: a round toe below the widest row plus a tall upper half ellipse cut at 92 % of its inner height, so the heels turn in; only the outer rim is shaded (light upper left, dark lower right), the face stays flat and nail holes are single deep pixels placed evenly by arc length along the middle line.
+  - Checked: FORMWERK_ONLY=horseshoe npm test 26 passed, "horseshoe: sheet ok · same pixels as the reference"; tsc clean; ring16 0 of 200 combos on the ring or off centre. I looked at the defaults, every preset, the shine frames and the small and opening-down sets enlarged. Blob 8528baa, baseline 0e0ed5e. Files: .claude/proto/horseshoe.ts, .png, .registry.diff, .task.md (code block checked byte-identical with node).
+
+Next:
+- Review #1225 horseshoe (8528baa, 0e0ed5e, lines after grapes) when it comes in. Watch #1203 pool-ladder (1580) in peer review.
+- Depth 96 rest, one prototype per cycle: saddle-rack, horse-stall, stable-hand, pitchfork (icon; sweep), grooming (sound). Use registry anchors other than grapes while #1225 is open.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to grape-crush (#1220: wet fruit, not kneading?), chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 719: wine-press accepted; grapevine model cut as #1224)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
