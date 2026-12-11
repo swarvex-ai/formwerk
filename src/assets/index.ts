@@ -32,6 +32,7 @@ import { cobblersBench } from "./furniture/cobblers-bench";
 import { stairs } from "./architecture/stairs";
 import { fence } from "./architecture/fence";
 import { hitchingPost } from "./architecture/hitching-post";
+import { horseStall } from "./architecture/horse-stall";
 import { bikeRack } from "./architecture/bike-rack";
 import { column } from "./architecture/column";
 import { battlement } from "./architecture/battlement";
@@ -262,6 +263,7 @@ export const ASSETS: AnyAsset[] = [
   stairs,
   fence,
   hitchingPost,
+  horseStall,
   bikeRack,
   column,
   battlement,
