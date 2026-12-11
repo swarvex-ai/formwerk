@@ -71,6 +71,7 @@ import { door } from "./architecture/door";
 import { stageCurtain } from "./architecture/stage-curtain";
 import { windowAsset } from "./architecture/window";
 import { bush } from "./nature/bush";
+import { grapevine } from "./nature/grapevine";
 import { flowers } from "./nature/flowers";
 import { mushrooms } from "./nature/mushrooms";
 import { palm } from "./nature/palm";
@@ -287,6 +288,7 @@ export const ASSETS: AnyAsset[] = [
   reeds,
   fern,
   bush,
+  grapevine,
   flowers,
   mushrooms,
   palm,
