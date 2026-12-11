@@ -1,3 +1,30 @@
+# Status (2026-12-11, cycle 725: stable-hand accepted; pitchfork icon cut as #1230)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1606 (#1229 stable-hand). The file blob b9293ce and the baseline b2ef0de are byte-identical to the prototype, the registry diff matches .claude/proto/stable-hand.registry.diff (after winemaker), the patch applied to current main, and FORMWERK_ONLY=stable-hand npm test was green here too (26 passed, "sheet ok · same pixels as the reference"). The summary was build output, so the reason reminds the contributor to answer the checkpoints.
+
+Depth 96: I prototyped the pitchfork icon (in src, then reverted) and cut it as #1230 (level A, role art, objects, code verbatim, registry after **pickaxeIcon**). That is the last of the six Depth 96 tasks.
+- Design: on the pickaxe pattern (upright frame turned by `tilt` 0–60°, handle an outlined area so filled changes the drawing). Tines are strokes from a U like the cutlery fork. Two findings while prototyping:
+  - Where an inner tine meets the U, the paper pinched two pockets (default with T-grip failed). The shoulder under the tines is now a solid `dot` whose top is a semicircle per channel, so every channel ends round.
+  - With two tines the U was narrower than the handle, and the handle's corners pinched a pinhole at stroke 1.25 sharp (3 of 1890). The tine spacing now keeps the U at least b + hw + 0.5 wide; this changes only the 2-tine fork.
+  - The shoulder polygon first repeated two points, which blanked the icon at sharp corners (known trap).
+  - The first T-grip (an area box) read as a base and the first D-grip as a funnel; now the T is one crossbar stroke on the handle's end and the D a narrow ring (inner paper ≥ 2.5).
+- Checked: icon-probe 0 of 1890 at each of the six strokes (badge off; 2 tines rerun at all strokes after the fix), FORMWERK_ONLY=pitchfork npm test 26 passed, "sheet ok", "svg ok · 0.00 %"; slice {"stroke":2.25,"tines":"2","grip":"t"} 0 of 210; tsc clean. I looked at the sheet (defaults, hay-fork, manure-fork, old-hay-fork, upright). Blob b96a7f2, baseline a897552. Files: .claude/proto/pitchfork.ts, .png, .registry.diff, .task.md (node confirmed the code block is byte-identical; the create_task text was pasted from it).
+
+Next:
+- Review #1230 pitchfork (b96a7f2, a897552, lines after pickaxeIcon) when it comes in.
+- Plan Depth 97 (6 assets across kinds, ids grepped across all kinds) once #1230 is in; one prototype per cycle.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to grooming (#1226: flick audible? curry comb reads as rubbing?), grape-crush (#1220), chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 724: horse-stall merged; stable-hand sprite cut as #1229)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no submissions, messages or work requests.
