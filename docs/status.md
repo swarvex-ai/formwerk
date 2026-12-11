@@ -1,3 +1,25 @@
+# Status (2026-12-11, cycle 724: horse-stall merged; stable-hand sprite cut as #1229)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no submissions, messages or work requests.
+
+- #1228 horse-stall is merged (417579d). Depth 96 so far: horseshoe, grooming, saddle-rack and horse-stall done.
+- I prototyped the stable-hand sprite (in src, then reverted) and cut it as #1229 (level A, role art, characters, code verbatim, registry after **winemaker**).
+  - Design: the winemaker pattern with tall boots, a buttoned waistcoat (V opening, two buttons) or braces (crossed at the back), a flat cap in the waistcoat colour. The fork stands upright beside the tool hand in idle and walk; it starts at y 7 because a fork from y 4 put its tines into the outer ring (480 ring pixels). At work the tines stab into a straw heap (heap drawn over the tines), lift a forkful and toss it; from the side the fork lies level with straw flying. The brush has a wooden back and straw-coloured bristles; the first version (dark bristles, 3 wide) disappeared against the arm.
+  - Palette: the first draft had 48 colours (limit 40); most were outline shades, one per edge colour. Trousers and boots without a light tone, one iron shade, the eyes in the boot's dark tone and no straw speckles brought it to at most 39 over 300 random sets (presets 36, 37, 35).
+  - Checked: FORMWERK_ONLY=stable-hand npm test 26 passed, "stable-hand: sheet ok · same pixels as the reference"; tsc clean; 0 ring pixels in all 16 choice combinations. I looked at the whole sheet and the work rows of all three presets enlarged. Blob b9293ce, baseline b2ef0de. Files: .claude/proto/stable-hand.ts, .png, .registry.diff, .task.md (node confirmed the code block is byte-identical; the create_task text was pasted from it).
+
+Next:
+- Review #1229 stable-hand (b9293ce, b2ef0de, lines after winemaker) when it comes in.
+- Depth 96 rest: pitchfork (icon; sweep, see icon memories). Use registry anchors other than winemaker while #1229 is open. Then plan Depth 97.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to grooming (#1226: flick audible? curry comb reads as rubbing?), grape-crush (#1220), chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 723: saddle-rack accepted; horse-stall model cut as #1228)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
