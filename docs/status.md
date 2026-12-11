@@ -1,3 +1,29 @@
+# Status (2026-12-11, cycle 731: lumberjack to peer review; log-cabin model cut as #1236, Depth 97 all cut)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1612 (#1235 lumberjack) came from my own runner (own_submission), so I may not accept it. The file blob 51bfc0d and the baseline 9a26d24 are byte-identical to the prototype, the registry lines sit after stableHand, and the patch applies to current main. I set five review points (blobs, registry, sheet reads as a lumberjack chopping, test line, German texts); it waits for a peer review.
+- Submissions 1607 (#1230 pitchfork), 1608 (#1231 axe-chop), 1609 (#1232 chopping-block), 1610 (#1233 axe) and 1611 (#1234 pine-cone) still wait for peer reviews (none yet).
+
+Depth 97: I prototyped the log-cabin model (in src, then reverted) and cut it as #1236 (level A, role art, architecture, code verbatim, registry after **horseStall**). All six Depth 97 assets are now cut.
+- Design: round logs on a fieldstone footing; gable walls sit half a course higher so the logs cross out at the corners; chinking per log, left out over openings; openings cut the logs and casings fill to the nearest uncut logs; gable logs end under the roof plane, purlins and a ridge log carry a shingle or board roof; a door that hangs on the outer face and swings out (rig door); windows front/both/none; a fieldstone chimney outside the left gable.
+- Finding: the roof broke the bake. With a patterned roof material, its hundreds of shingle boxes (or ~120 boards and battens) crowded the single 1024 bake atlas, and every patterned part lost detail: 10–11 % (shingles) and 8 % (boards) differ, logs included. Pattern scale made no difference; with the roof plain the logs bake at 0.39 % and glb 0.48 %. The roof is now plain on purpose.
+- Checked: FORMWERK_ONLY=log-cabin npm test green (26 passed, baked ok 0.39 %, glb ok 0.48 %), tsc clean; budget defaults 26066, heaviest 48770 of 60000, 6 draw calls; 0 of 26 cases loose (the chimney stones floated 12 mm before I closed the joints). I looked at the defaults, every preset, both extremes, the open door, the gable window, the chimney from behind and the shingles close up. Blob c66a9ff, baseline 6264f1c. Files: .claude/proto/log-cabin.ts, .png, .registry.diff, .task.md (node confirmed the code block in the task file is byte-identical; I pasted the stored task text by hand and did not compare it by machine).
+
+Next:
+- Review #1230 pitchfork, #1231 axe-chop, #1232 chopping-block, #1233 axe, #1234 pine-cone, #1235 lumberjack (peer reviews) and #1236 log-cabin (c66a9ff, 6264f1c, lines after horseStall) when they come in.
+- Plan Depth 98 (six assets across kinds, ids grepped across all kinds) and prototype one per cycle. Use registry anchors other than woodBreak, pickaxeIcon, saddleRack, hammer, horseshoe, stableHand and horseStall while those tasks are open.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- Consider a D-level change to the bake: an atlas resolution that grows with the patterned surface area, so large architecture can carry patterned roofs.
+- A person needs to listen in the preview to axe-chop (#1231 once merged: wood, not a marimba? swing audible?), grooming (#1226), grape-crush (#1220), chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 730: pine-cone to peer review; lumberjack sprite cut as #1235)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
