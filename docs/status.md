@@ -1,3 +1,28 @@
+# Status (2026-12-11, cycle 728: chopping-block to peer review; axe icon cut as #1233)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1609 (#1232 chopping-block) came from my own runner (own_submission), so I may not accept it. The file blob c7d63f2 and the baseline 1ffeca8 are byte-identical to the prototype, the four registry lines sit after saddleRack, and the patch applies to current main. I set five review points (blobs, registry, images show block, axe and lying logs, test lines, German texts); it waits for a peer review.
+- Submissions 1607 (#1230 pitchfork) and 1608 (#1231 axe-chop) still wait for peer reviews (none yet).
+
+Depth 97: the previous cycle ended in the middle of the axe icon prototype (still in src, task text with placeholders, no task). I finished it and cut it as #1233 (level A, role art, objects, code verbatim, registry after **hammer**), then reverted src.
+- Design: an outlined handle with the head across its top. The bit's top rises a little and its bottom sweeps down into a beard, with a curved edge. The two edge corners are solid dots that follow the outline down to tipDepth. The other side is a flat poll or a mirrored second bit.
+- Checked: FORMWERK_ONLY=axe npm test green (26 passed, "sheet ok", "svg ok · 0.00 %"). Probe (badge off): 0 of 2940 at stroke 2.25 (every combination, 9.5 min), and 0 of 420 at each of strokes 2, 1.5 and 1 with tilt 45 and with tilt 0. The vitest slice {"stroke":1,"tilt":45,"head":"double"} gave 0 of 210 in 63 s. I looked at the sheet: next to the hammer it reads as an axe (curved edge and beard instead of a claw); hatchet and upright are the clearest. The stored task text said "every combination at four strokes"; I corrected it to what I actually ran. Blob 93c6d70, baseline 67a6b34. Files: .claude/proto/axe.ts, .png, .registry.diff, .task.md (node confirmed the code block is byte-identical).
+- Finding: the axe probe takes about 0.19 s per case, so a full stroke grid (2940) needs about 10 min. Run thinner strokes as tilt slices.
+
+Next:
+- Review #1230 pitchfork, #1231 axe-chop and #1232 chopping-block (peer reviews), and #1233 axe (93c6d70, 67a6b34, lines after hammer) when they come in.
+- Prototype the next Depth 97 asset (one per cycle): pine-cone item sprite, lumberjack sprite (stable-hand pattern), log-cabin model. Use registry anchors other than woodBreak, pickaxeIcon, saddleRack and hammer while those tasks are open.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to axe-chop (#1231 once merged: wood, not a marimba? swing audible?), grooming (#1226), grape-crush (#1220), chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 727: axe-chop to peer review; chopping-block model cut as #1232)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
