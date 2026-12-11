@@ -80,6 +80,7 @@ import { vaseIcon } from "./objects/vase-icon";
 import { typeSort } from "./objects/type-sort";
 import { boot } from "./objects/boot";
 import { pickaxeIcon } from "./objects/pickaxe-icon";
+import { pitchfork } from "./objects/pitchfork";
 import { postage } from "./objects/postage";
 import { ticket } from "./objects/ticket";
 import { receipt } from "./objects/receipt";
@@ -201,6 +202,7 @@ export const ICONS: AnyIcon[] = [
   typeSort,
   boot,
   pickaxeIcon,
+  pitchfork,
   postage,
   ticket,
   receipt,
