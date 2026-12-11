@@ -196,6 +196,7 @@ import { popcornMachine as popcornMachineAsset } from "./assets/props/popcorn-ma
 import { gramophone as gramophoneAsset } from "./assets/props/gramophone";
 import { milkChurn as milkChurnAsset } from "./assets/props/milk-churn";
 import { honeyExtractor as honeyExtractorAsset } from "./assets/props/honey-extractor";
+import { winePress as winePressAsset } from "./assets/props/wine-press";
 import { hoseReel as hoseReelAsset } from "./assets/props/hose-reel";
 import { lobsterPot as lobsterPotAsset } from "./assets/props/lobster-pot";
 import { scarecrow as scarecrowAsset } from "./assets/props/scarecrow";
@@ -451,6 +452,7 @@ export const popcornMachine = bauer(popcornMachineAsset);
 export const gramophone = bauer(gramophoneAsset);
 export const milkChurn = bauer(milkChurnAsset);
 export const honeyExtractor = bauer(honeyExtractorAsset);
+export const winePress = bauer(winePressAsset);
 export const hoseReel = bauer(hoseReelAsset);
 export const lobsterPot = bauer(lobsterPotAsset);
 export const scarecrow = bauer(scarecrowAsset);
