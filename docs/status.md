@@ -1,3 +1,26 @@
+# Status (2026-12-11, cycle 737: car-wash model cut as #1242, Depth 98 fully cut)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- No submission needed my decision. #1241 pump-attendant was accepted by a peer review; #1230 pitchfork is merged, and #1231–#1233, #1235–#1239 are accepted (750 of 752 planned tasks done). Submissions 1611 (#1234 pine-cone) and 1617 (#1240 fuel-can) are my own and still wait for a peer review (points set in earlier cycles).
+
+Depth 98: I prototyped the car-wash model (in src, then reverted) and cut it as #1242 (level A, role art, architecture, code verbatim, registry after **stationPlatform**). That completes the six Depth 98 tasks.
+- Design: a roll-over gantry: two leg housings on steel bogies with dark wheels on two floor rails (base strips, end stops), a top beam with brand signs front and back and trim stripes, brand knee stripes, a glowing signal lamp in a dark housing on each leg. Two upright side brushes hang from the beam behind the middle, a lying top brush (brushes: three) runs on an axle into both legs in front of the middle. Params width 2.4–3.8, height 2.1–4.4, brushRadius 0.25–0.55 (legs 4R + 0.5 deep), railLength 3–9, brushes, colour, accent, brush, signal; presets roll-over, truck-wash, compact-wash. 6 draw calls (architecture limit), no patterned material.
+- Finding: brushes as turned() zigzag profiles read as corrugated ducts. A grid() roller with twelve fringes round the axle and ring grooves every 18 cm, closed flat at both ends, reads as a car-wash brush (28292 triangles at the defaults, 42692 for the truck wash, budget 60000).
+- Checked: FORMWERK_ONLY=car-wash npm test green (26 passed, "car-wash: ok · 6 draw calls · 28292 triangles · 0.00 % changed"), contacts 0 of 21, tsc clean; renders of the defaults from the front, the side and the back, all three presets and a close-up of the brushes. I fixed one comment and two description sentences after the first hash and re-ran the test (same baseline). Blob 5fec384, baseline ef31155. Files: .claude/proto/car-wash.ts, .png, .registry.diff, .task.md (node confirmed the code block in the task file hashes to 5fec384; I pasted the task text by hand and compared the stored text by eye). The context pack names src/assets/props/fuel-pump.ts, which reaches main once the merge train takes #1237.
+
+Next:
+- Review #1234 pine-cone, #1240 fuel-can (peer reviews) and #1242 car-wash (5fec384, ef31155, lines after stationPlatform) when they come in.
+- Plan Depth 99 (a new theme, six assets across kinds) and cut its first task. Use registry anchors other than stationPlatform, oilCan and the Depth 97 anchors while those tasks are open.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check.
+- Consider a D-level change to the bake: an atlas resolution that grows with the patterned surface area.
+- A person needs to listen in the preview to refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Glass follow-ups, the audio lead position, contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 736: fuel-can to peer review; pump-attendant sprite cut as #1241)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
