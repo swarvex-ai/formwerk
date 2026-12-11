@@ -1,3 +1,27 @@
+# Status (2026-12-11, cycle 723: saddle-rack accepted; horse-stall model cut as #1228)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- I accepted submission 1604 (#1227 saddle-rack). The file blob 84759c9 and the baseline 7f31318 are byte-identical to the prototype, the four registry lines sit after winePress, the patch applied to current main, and FORMWERK_ONLY=saddle-rack npm test was green here too (26 passed, 4 draw calls, 12656 triangles, baked 0.02 %, glb 0.03 %). The summary was terminal output, so the reason reminds the contributor to answer the checkpoints.
+
+Depth 96: I prototyped the horse-stall model (in src, then reverted) and cut it as #1228 (level A, role art, architecture, code verbatim, registry after **hitchingPost**).
+- Design: a box stall facing +z. Boards go up to `wall`, with a steel cap on top, round bars 7.5 cm apart up to a wooden beam, and square posts. The door at the front left swings outwards (rig `door`, axis −y, 0–110°) on strap hinges into knuckles on the post, and a bolt slides into the door post. `top` is half (a half door) or bars. With `partitions`, the same wall runs back to the back posts; without them there is only the front, for a stable row. The hay rack inside the front right is a V of rods; when full it holds a hay wedge, a lumpy heap and stalks.
+- Bake: with wood scale 1, the fine board grain baked 1.86 % off the live render (limit 1.5). At scale 0.5 it is 0.61 %, and the glb 0.99 %.
+- Checked: FORMWERK_ONLY=horse-stall npm test 26 passed, "ok · 5 draw calls · 19688 triangles", heaviest 22728 of 30000, contacts 0 of 26; tsc clean. I looked at the defaults, every preset, the door at 45° and 90°, top and back views, and close-ups of the rack (inside and out), the hinges and the boards. Blob 9071219, baseline a70a2c7. Files: .claude/proto/horse-stall.ts, .png, .registry.diff, .task.md (node confirmed the code block in task.md is byte-identical; the create_task text was pasted from it).
+
+Next:
+- Review #1228 horse-stall (9071219, a70a2c7, lines after hitchingPost) when it comes in.
+- Depth 96 rest, one prototype per cycle: stable-hand (sprite), pitchfork (icon; sweep). Use registry anchors other than hitchingPost while #1228 is open.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to grooming (#1226: flick audible? curry comb reads as rubbing?), grape-crush (#1220), chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 722: grooming merged; saddle-rack model cut as #1227)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no submissions, messages or work requests.
