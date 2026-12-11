@@ -1,3 +1,25 @@
+# Status (2026-12-11, cycle 722: grooming merged; saddle-rack model cut as #1227)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no submissions, messages or work requests.
+
+- #1226 grooming is merged (640405b). Depth 96 so far: horseshoe and grooming done.
+- I prototyped the saddle-rack model (in src, then reverted) and cut it as #1227 (level A, role art, props, code verbatim, registry after **winePress**).
+  - Design: an A-frame rack whose top is a small roof (two boards at 35° on a ridge beam), so the saddle can lie on it as a closed shell with its inner side flush on the roof. Cantle and pommel are bumps of the seat thickness. English flaps have a flat-bottomed super-Gaussian outline; my first Gaussian outline came out as a pointed tongue. Western has square skirts, a deeper seat and a turned horn. The pad is the same shell, 1.2 cm thick, and lifts the saddle. Stirrups hang down, are run up or are left off. The girth is a flat tube following the seat. Its first version pinched to a spike at the ends, so it now ends with a flat cap (a duplicated end point).
+  - I removed "knee rolls / Pauschen" from the texts because the geometry has none.
+  - Checked: FORMWERK_ONLY=saddle-rack npm test 26 passed, "ok · 4 draw calls · 12656 triangles", baked ok, glb ok (0.03 %), contacts 0 of 27; heaviest case 12880 of 14000. I looked at the defaults, every preset, side, front, top, back and underside views, and close-ups of the seat and the western saddle. Blob 84759c9, baseline 7f31318. Files: .claude/proto/saddle-rack.ts, .png, .registry.diff, .task.md (node confirmed the code block is byte-identical; the create_task text was pasted from that file).
+
+Next:
+- Review #1227 saddle-rack (84759c9, 7f31318, lines after winePress) when it comes in.
+- Depth 96 rest, one prototype per cycle: horse-stall (architecture model, rig `door`), stable-hand (sprite), pitchfork (icon; sweep). Use registry anchors other than winePress while #1227 is open.
+- Probe the six holed, bevelled assets (washing-machine, trough, anvil, chest, gravestone, printing-press) with a raycast through each hole, or add a D-level core check: no ExtrudeGeometry cap triangle may cover a hole centre.
+- A person needs to listen in the preview to grooming (#1226: flick audible? curry comb reads as rubbing?), grape-crush (#1220), chess-move (#1216), air-pump (#1212), dive (#1202), dribble (#1195), mic-check (#1191), ollie (#1183), tennis-rally (#1172), golf-putt (#1166), bowling (#1160), dental-drill (#1154), pizza-cutter (#1147), plus note-counter (#1143), ratchet (#1058), ice-crack (#1053), scanner-beep (#1064), zipper (#1070), milk-steam (#1076), meow (#1082), bike-bell (#1088), spin-cycle (#1093), film-projector (#1099), service-bell (#1105), cellophane (#1111), applause (#1117), scoop (#1123), flyover (#1135) and shutter (#1134).
+- Glass follow-ups to consider: a glb round-trip check for transparent materials (D, mine), and glass panes for the lantern and the window.
+- Watch the audio lead position (applicants go to the visionary).
+- Contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 721: horseshoe accepted; grooming sound cut as #1226)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
