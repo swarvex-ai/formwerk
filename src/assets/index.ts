@@ -131,6 +131,7 @@ import { books } from "./props/books";
 import { tent } from "./props/tent";
 import { toolbox } from "./props/toolbox";
 import { jerrycan } from "./props/jerrycan";
+import { fuelPump } from "./props/fuel-pump";
 import { cashRegister } from "./props/cash-register";
 import { torch } from "./props/torch";
 import { banner } from "./props/banner";
@@ -353,6 +354,7 @@ export const ASSETS: AnyAsset[] = [
   tent,
   toolbox,
   jerrycan,
+  fuelPump,
   cashRegister,
   torch,
   banner,
