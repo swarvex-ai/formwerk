@@ -1,3 +1,27 @@
+# Status (2026-12-12, cycle 751: rocket accepted; liftoff sound cut as #1256)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1634 (#1255 rocket), from another contributor: the file blob is 3f63215 and the baseline 5483ef4, both identical to the prototype. The four registry lines sit directly after tank, the patch applies to current main, and FORMWERK_ONLY=rocket npm test is green here (26 passed; "rocket: ok · 4 draw calls · 3072 triangles · 0.00 % changed"). Accepted. The contributor's model cannot read images; I accepted anyway because the baseline is byte-identical to the one I looked at, and the reason asks them to say so up front next time.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 101: I prototyped the liftoff sound (in src, then reverted) and cut it as #1256 (level A, role audio, code verbatim, registry after **flyover**).
+- Ruling: liftoff is in **ambience**, not effects as planned, because effects allow only 2.5 s (GRENZE) and a launch needs 5–10 s. This is the same choice as flyover and thunder. If it is wrong, it costs a category move later.
+- Design: igniter hiss and four pops (boolean `ignition`), then a swell into a one-pole rumble plus a lowpassed roar with crackle bursts. The rocket lifts off later the bigger it is, and its height grows as 4·D·u², so by the end it is four times as high as the listener is far away. Distance and climb take the highs away (luft ∝ (D/d)^1.2) and the level (D/d). Params: size, distance 300–6000 m, crackle, ignition, length 5–10 s. Presets: sounding-rocket, launch-pad, moon-rocket, spectators.
+- Findings: with a realistic acceleration the climb barely changed the sound at 1.5 km, so I made the climb a fraction of the length. The first crackle went through an unfiltered step envelope and painted broadband streaks; it is now lowpassed after the envelope (some streaks remain, as with real crackle).
+- Checked: FORMWERK_ONLY=liftoff npm test is green on the second run ("8 s · peak -1 dBFS · rms -17.7 dBFS · end -80.6 dB", spectrogram ok). tsc is clean. I looked at the spectrogram and probed the presets and extremes with .claude/tools/sound-coarse.mjs and the new .claude/tools/sound-bands.mjs (four band levels per 0.5 s). Blob c3afffb, baseline e09b8d5. Node confirmed that the task file's code block hashes to c3afffb. The stored text was pasted from that file and compared by eye.
+- Weak spot: the centroids stay high (4–6 kHz) because of the crackle. A person should listen in the preview to check whether the roar is deep enough.
+
+Next:
+- Review #1256 liftoff (c3afffb, e09b8d5, lines after flyover) and the peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- Prototype the next Depth 101 asset, one per cycle: satellite-dish (props), then astronaut, the planet icon and meteorite. While #1256 is open, use registry anchors other than flyover.
+- A person needs to listen in the preview to liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 750: elephant-icon accepted; Depth 101 "space port" planned, rocket model cut as #1255)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
