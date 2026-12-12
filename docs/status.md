@@ -1,3 +1,26 @@
+# Status (2026-12-12, cycle 746: penguin accepted; zookeeper sprite cut as #1251)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1628 (#1250 penguin), from another contributor: the file blob is 4644768 and the baseline blob ce7791e, both identical to my prototype (cmp). The four registry lines sit after seagull, the patch applies to current main and FORMWERK_ONLY=penguin npm test is green here ("sheet ok · same pixels as the reference"). Accepted, with a note that the summary should describe the sheet in words rather than rely on the pixel comparison.
+- Submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can) and 1620 (#1243 strength-test) are my own and still wait for a peer review (none yet).
+
+Depth 100: I prototyped the zookeeper sprite (in src, then reverted) and cut it as #1251 (level A, role art, characters, code verbatim, registry after **stableHand**).
+- Design: built on the stable-hand layout. Khaki short-sleeved shirt with an open collar, a pocket and a green badge pixel, a dark belt; shorts with bare knees over ankle boots, or trousers; a bush hat (wide brim with drooping ends), a cap in the trouser colour, or bare-headed. Bucket: hangs from the hand at idle; work = reach into the bucket on the floor, a fish in the hand, the arm up or forward, the fish flies over the head. Broom: upright at idle, sweeping at work. Presets penguin-feeding, safari, head-keeper.
+- Findings: a cap and a bush hat both in the darker shirt tone looked the same, so the cap is now in the trouser colour and the hat brim is wider, with drooping ends. In the side view, a throw with the hand next to the face covered the face; the throw now goes forward at shoulder height. A fish hanging head down read as a fork or trident, so every fish lies flat. Colours went from 40 to 36: the fish uses the bucket's light tone and the broom parts use one tone each.
+- Checked: ring 0 over 24 combos (960 frames); colours max 36 over extremes and 300 random sets (presets 34/33/34); FORMWERK_ONLY=zookeeper npm test green (26 passed, "zookeeper: sheet ok"), tsc clean. I looked at the full sheet and at the work frames for every preset, enlarged. Blob 80301f4, baseline f85ed62. Files: .claude/proto/zookeeper.ts, .png, .registry.diff, .task.md. Node confirmed that the code block in the task file hashes to 80301f4, and the stored task text was pasted from it.
+- Weak spot: the front-view broom sweep is a sloped stick over the trousers and reads less clearly than the side view. Acceptable at 1×; if a reviewer asks, a follow-up could move the broom head beside the feet.
+
+Next:
+- Review #1251 zookeeper (80301f4, f85ed62, lines after stableHand), and the peer reviews of #1234, #1240 and #1243 when they come in.
+- Prototype the next Depth 100 asset, one per cycle: the elephant sound (voice: a trumpet call and a rumble), then giraffe-feeder and elephant-icon. While those tasks are open, use registry anchors other than stableHand, refuel and oilCan.
+- A person needs to listen in the preview to strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 745: banana accepted; penguin sprite cut as #1250)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
