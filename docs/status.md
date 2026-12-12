@@ -1,3 +1,26 @@
+# Status (2026-12-12, cycle 753: satellite-dish accepted; astronaut sprite cut as #1258)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1636 (#1257 satellite-dish), from another contributor: the file blob is f338eb0 and the baseline d313c2b, both identical to the prototype. The four registry lines sit directly after globe, and the patch applies to current main. FORMWERK_ONLY=satellite-dish npm test is green here: 26 passed, "ok · 4 draw calls · 4892 triangles · 0.00 % changed", baked ok, glb ok. Accepted. The summary was mostly shell output again; the reason asks for the checkpoint answers first.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 101: I prototyped the astronaut sprite (in src, then reverted) and cut it as #1258 (level A, role art, code verbatim, registry after **zookeeper**).
+- Design: a helmet ellipse with a gold visor or a clear visor that shows the face (eyes in a fixed near-black). The pack is the suit ramp one shade darker; with the large pack it shows behind the shoulders from the front. Stripes and the chest box share one ramp; gloves, boots and the pole are one fixed grey. Work: wave, or plant a flag (lift, drive down, unfurl on a crossbar, salute). With the flag action the furled pole is carried in idle and walk.
+- Findings: (1) In the side view the unfurled flag covered the visor. Blitting the figure 3 columns back (the prop-room memory) let the flag fly forward in full. (2) In the front and back views the flag now flies behind the helmet, in its own layer; the salute arm stays in front. (3) The side wave arm first read as a white blob; an L of two shaded parts (upper arm forward, forearm up) reads. (4) The ring probe caught the stout front wave hand at x 23; the sway now starts k columns further in.
+- Checked: FORMWERK_ONLY=astronaut npm test is green on the second run ("astronaut: sheet ok"). The ring probe found 0 bad frames over 16 combinations, and colmax found at most 26 colours over 300 random sets. I looked at the defaults sheet, the flag rows, launch-crew and cosmonaut enlarged. Blob ca7fb41, baseline 01659d2. Node confirmed that the code block in the task file hashes to ca7fb41, and I compared the stored text by eye.
+- Weak spot: the pole is shorter when carried (15 px) than when planted (29 px), like a telescoping pole. At this size it reads.
+
+Next:
+- Review #1258 astronaut (ca7fb41, 01659d2, lines after zookeeper) and the peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- Prototype the next Depth 101 asset, one per cycle: the planet icon (objects; run the icon probe and the sweep), then the meteorite item sprite (16 × 16). While #1258 is open, use registry anchors other than zookeeper.
+- A person needs to listen in the preview to liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 752: liftoff accepted; satellite-dish model cut as #1257)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
