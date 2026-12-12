@@ -174,6 +174,7 @@ import { mineCart } from "./vehicles/mine-cart";
 import { car } from "./vehicles/car";
 import { boat } from "./vehicles/boat";
 import { tank } from "./vehicles/tank";
+import { rocket } from "./vehicles/rocket";
 import { wheelbarrow } from "./vehicles/wheelbarrow";
 import { shoppingCart } from "./vehicles/shopping-cart";
 import { cementMixer } from "./vehicles/cement-mixer";
@@ -401,6 +402,7 @@ export const ASSETS: AnyAsset[] = [
   car,
   boat,
   tank,
+  rocket,
   wheelbarrow,
   shoppingCart,
   cementMixer,
