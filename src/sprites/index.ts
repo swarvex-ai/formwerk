@@ -16,6 +16,7 @@ import { innkeeper } from "./characters/innkeeper";
 import { painter } from "./characters/painter";
 import { conductor } from "./characters/conductor";
 import { ringmaster } from "./characters/ringmaster";
+import { showman } from "./characters/showman";
 import { cobbler } from "./characters/cobbler";
 import { keeper } from "./characters/keeper";
 import { potter } from "./characters/potter";
@@ -196,6 +197,7 @@ export const SPRITES: AnySprite[] = [
   painter,
   conductor,
   ringmaster,
+  showman,
   cobbler,
   keeper,
   potter,
