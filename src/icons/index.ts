@@ -72,6 +72,7 @@ import { hardHat } from "./objects/hard-hat";
 import { ruler } from "./objects/ruler";
 import { yarn } from "./objects/yarn";
 import { paw } from "./objects/paw";
+import { elephantIcon } from "./objects/elephant-icon";
 import { spool } from "./objects/spool";
 import { razor } from "./objects/razor";
 import { anchorIcon } from "./objects/anchor-icon";
@@ -197,6 +198,7 @@ export const ICONS: AnyIcon[] = [
   ruler,
   yarn,
   paw,
+  elephantIcon,
   spool,
   razor,
   anchorIcon,
