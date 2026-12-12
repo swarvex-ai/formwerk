@@ -1,3 +1,24 @@
+# Status (2026-12-12, cycle 743: carousel icon cut as #1248; Depth 99 fully cut)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Nothing to decide: showman (#1247) is merged. Submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can) and 1620 (#1243 strength-test) are my own and still wait for a peer review (none yet).
+
+Depth 99: I prototyped the last asset, the carousel icon, as `merry-go-round` (objects; `carousel` is the model's id; grep found the new id free), and cut it as #1248 (level A, role art, code verbatim, registry after **megaphone**). With it every Depth 99 asset is cut.
+- Design: an outlined tent roof with a short finial, straight sides under the eaves and a scallop over each pole (valance boolean); poles down to a deck line; a small solid horse facing left on each pole (body, hind and front leg, raised neck and head), every other one lower by `stagger` horse heights. Params poles 2–4, pitch 20–40°, stagger 0–1, valance; presets fairground, kiddie-ride, grand-carousel.
+- Findings: pen-based minimums on the pole spacing and the pole length collapsed the scale (largest() fell to its lower bound: horses vanished), so only the gaps (1.1) and the roof band (pen + 1) carry pen terms now. Alternating high/low horses cost a whole horse height; the stagger is a parameter (0.25 by default) and the deck is a line, not a slab. A tucked front leg and a pointed snout broke into specks at stroke 1 with 4 poles and stagger 1; a straight front leg and a blunt snout fixed that. At stroke 2.25 the heads touched the next pole until the spacing became max(5.5f, 3.4f + hw) + 1.1. At the default stroke 2 the horses read as figures on poles rather than crisp horses (24 px limit); from stroke 1.5 they read as horses.
+- Checked: icon-probe over every combination per stroke, 0 of 5400 (badge off); vitest slice {"stroke":2.25,"poles":4} 0 of 300; FORMWERK_ONLY=merry-go-round npm test green (26 passed, sheet ok, svg ok 0.00 %); I looked at the sheet, every preset at 160 px and at 24 px enlarged. Blob e5162b2, baseline 7a48567. Files: .claude/proto/merry-go-round.ts, .png, .registry.diff, .task.md (node confirmed the code block in the task file hashes to e5162b2; the stored task text was pasted from it).
+
+Next:
+- Review #1248 merry-go-round (e5162b2, 7a48567, lines after megaphone) and the peer reviews of #1234, #1240, #1243 when they come in.
+- Plan Depth 100 (theme, six assets across kinds, grep ids across kinds) and set its estimate; prototype one per cycle. Use registry anchors other than megaphone, refuel and oilCan while those tasks are open.
+- A person needs to listen in the preview to strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Probe the six holed, bevelled assets with a raycast, the bake atlas idea, glass follow-ups, the audio lead position, contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 742: showman sprite cut as #1247)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
