@@ -181,6 +181,7 @@ import { horse as horseSprite } from "./creatures/horse";
 import { cow as cowSprite } from "./creatures/cow";
 import { duck as duckSprite } from "./creatures/duck";
 import { seagull as seagullSprite } from "./creatures/seagull";
+import { penguin as penguinSprite } from "./creatures/penguin";
 import { snail as snailSprite } from "./creatures/snail";
 import { moth as mothSprite } from "./creatures/moth";
 
@@ -371,5 +372,6 @@ export const horse = bogen(horseSprite);
 export const cow = bogen(cowSprite);
 export const duck = bogen(duckSprite);
 export const seagull = bogen(seagullSprite);
+export const penguin = bogen(penguinSprite);
 export const snail = bogen(snailSprite);
 export const moth = bogen(mothSprite);
