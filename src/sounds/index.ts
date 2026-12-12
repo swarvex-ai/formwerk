@@ -101,6 +101,7 @@ import { hum } from "./ambience/hum";
 import { thunder } from "./ambience/thunder";
 import { applause } from "./ambience/applause";
 import { flyover } from "./ambience/flyover";
+import { liftoff } from "./ambience/liftoff";
 import { noteCounter } from "./effects/note-counter";
 import { pizzaCutter } from "./effects/pizza-cutter";
 import { dentalDrill } from "./effects/dental-drill";
@@ -273,6 +274,7 @@ export const SOUNDS: AnySound[] = [
   thunder,
   applause,
   flyover,
+  liftoff,
   noteCounter,
   pizzaCutter,
   dentalDrill,
