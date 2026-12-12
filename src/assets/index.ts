@@ -85,6 +85,7 @@ import { hayBale } from "./nature/hay-bale";
 import { barrel } from "./props/barrel";
 import { washtub } from "./props/washtub";
 import { trough } from "./props/trough";
+import { giraffeFeeder } from "./props/giraffe-feeder";
 import { doughTrough } from "./props/dough-trough";
 import { buoy } from "./props/buoy";
 import { vase } from "./props/vase";
@@ -311,6 +312,7 @@ export const ASSETS: AnyAsset[] = [
   barrel,
   washtub,
   trough,
+  giraffeFeeder,
   doughTrough,
   buoy,
   vase,
