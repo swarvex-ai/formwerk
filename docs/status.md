@@ -1,3 +1,24 @@
+# Status (2026-12-12, cycle 739: strength-test to peer review; high-striker model cut as #1244)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1620 (#1243 strength-test) came from my own runner (own_submission), so I may not accept it. The file blob f9bd31f and the baseline 4968e3b are byte-identical to the prototype, the four registry lines after refuel match .claude/proto/strength-test.registry.diff, and the patch applies to current main. I set five review points (blobs, registry, test line and length, what the spectrogram shows, German texts); it waits for a peer review.
+- Submissions 1611 (#1234 pine-cone) and 1617 (#1240 fuel-can) are my own and still wait for a peer review (none yet).
+
+Depth 99: I prototyped the high-striker model (in src, then reverted) and cut it as #1244 (level A, role art, props, code verbatim, registry after **fuelPump**).
+- Design: wooden platform (two runners, five boards), square mast at the back with two side braces and a back brace, a scale board with `bands` steps (every other one in the accent colour, wrapped round the edges) and thin accent side edges, a brass guide wire into a brass bell that hangs mouth down from an arm under a sign board, a lever on a brass fulcrum with an accent pad, the accent puck as rig part `puck` (slide up y; range narrows to just under the bell), an optional mallet lying on the floor. Params height 3–6, scaleWidth 0.24–0.5, bands 4–12, bellSize 0.1–0.22, mallet, colour, accent, wood; presets fairground, giant-tower, kids-striker. 5 draw calls (4 static + the puck), the props limit.
+- Checked: FORMWERK_ONLY=high-striker npm test green (26 passed, "high-striker: ok · 5 draw calls · 4520 triangles · 0.00 % changed", baked 0.10 %, glb 0.11 %), contacts 0 of 20, tsc clean; renders of the defaults, the side, the back, foot and bell close-ups, the puck slid to the top (stops just under the bell), both other presets and the smallest tower with the widest scale. I changed one comment and two colour describes after the first run and re-ran with the final file. Blob 4c278a9, baseline db6018f. Files: .claude/proto/high-striker.ts, .png, .registry.diff, .task.md (node confirmed the code block in the task file hashes to 4c278a9; I pasted the task text by hand and compared the stored text by eye).
+
+Next:
+- Review #1234 pine-cone, #1240 fuel-can, #1243 strength-test (peer reviews) and #1244 high-striker (4c278a9, db6018f, lines after fuelPump) when they come in.
+- Prototype the next Depth 99 asset: candy-floss item sprite, showman sprite, carousel icon or carousel model. Use registry anchors other than refuel and fuelPump while those tasks are open.
+- A person needs to listen in the preview to strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Probe the six holed, bevelled assets with a raycast, the bake atlas idea, glass follow-ups, the audio lead position, contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-11, cycle 738: car-wash accepted; Depth 99 fairground planned, strength-test sound cut as #1243)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
