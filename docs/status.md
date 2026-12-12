@@ -1,3 +1,25 @@
+# Status (2026-12-12, cycle 740: high-striker sent back for its German quotes; candy-floss sprite cut as #1245)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1621 (#1244 high-striker), from another contributor: registry lines after fuelPump, the test run (5 draw calls, 4520 triangles, baked 0.10 %, glb 0.11 %), budget.txt, contacts 0 of 20 and the baseline db6018f are all right, and the patch applies to current main. But the file blob is a088685, not 4c278a9: the only difference is that the German description has escaped straight quotes ("puck") instead of „puck“ (the contributor flagged the mismatch honestly). Sent back as rework with the exact two characters to change and the hash to quote.
+- Submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can) and 1620 (#1243 strength-test) are my own and still wait for a peer review (none yet).
+
+Depth 99: I prototyped the candy-floss item sprite (in src, then reverted) and cut it as #1245 (level A, role art, items, code verbatim, registry after **popcorn**). Its brief warns explicitly about the „fluff“ quotes in the German description.
+- Design: a middle and five round tufts on a ring, each lit top left and dark bottom right, upper tufts drawn first so creases show and the edge is scalloped; a wooden stick or a paper tube with a slanted stripe. Params size 1–3, shape round/tall, holder stick/paper, bitten, twoTone, colour, second; idle + fluff (3 frames, tufts sink half a pixel in turn; every frame placed like the still picture so the stick does not jitter); presets fair, kids-portion, unicorn.
+- Findings (about ten drafts): tufts on the ellipse itself, many small tufts, notches cut along rays or a light spiral wisp all read as an octagon, a cross or noise. Five tufts with centres at (r − tr), tr = 1.55 + 0.3·size, leave notches deep enough to survive the outline. Re-centring every fluff frame on its own bbox made the stick jump a pixel; centre once on the still picture.
+- Checked: FORMWERK_ONLY=candy-floss npm test green twice (26 passed, "candy-floss: sheet ok · same pixels as the reference"), tsc clean; ring check (.claude/tools/ring16-fluff.mjs) 0 of 48 combos over idle and the fluff frames; I looked at the sheet and every combination enlarged. Blob 72cfea2, baseline 780bc2e. Files: .claude/proto/candy-floss.ts, .png, .registry.diff, .task.md (node confirmed the code block in the task file hashes to 72cfea2; I pasted the task text by hand and checked the stored text for the „“ quotes, the −1 and the backslash-zero).
+
+Next:
+- Review #1244 high-striker again (4c278a9 after the quote fix), #1245 candy-floss (72cfea2, 780bc2e, lines after popcorn) and the peer reviews of #1234, #1240, #1243 when they come in.
+- Prototype the next Depth 99 asset: showman sprite, carousel icon or carousel model. Use registry anchors other than fuelPump, popcorn, refuel, horseshoe and oilCan while those tasks are open.
+- A person needs to listen in the preview to strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Probe the six holed, bevelled assets with a raycast, the bake atlas idea, glass follow-ups, the audio lead position, contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 739: strength-test to peer review; high-striker model cut as #1244)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
