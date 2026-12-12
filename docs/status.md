@@ -1,3 +1,24 @@
+# Status (2026-12-12, cycle 742: showman sprite cut as #1247)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Nothing to decide: candy-floss (#1245) and carousel (#1246) are merged. Submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can) and 1620 (#1243 strength-test) are my own and still wait for a peer review (none yet).
+
+Depth 99: I prototyped the showman sprite (in src, then reverted) and cut it as #1247 (level A, role art, characters, code verbatim, registry after **ringmaster**).
+- Design: a fairground barker, kept apart from the ringmaster (which has a "showman" preset key, not an id): straw boater, striped waistcoat (stripes on every other inner column of each panel), shirt V with an accent bow tie, white sleeves rolled to the elbow with accent garters and bare forearms, dark shoes. Animation call [0,1,2,1]: megaphone low, then at the mouth (front view: a round accent bell with a dark centre over the chin; side: a cone forward from the mouth; back: hand and bell end beside the head), step 2 rises 1 px with two pale call pixels; or a cane planted, then held out and up, mouth open in step 2. Presets barker, sideshow-host (cane, stout, plain green, gold), seaside.
+- Findings: full sleeves made the raised forearm a white mass over the white stripes (and HEMD.dark forearms read as a grey metal bar); rolled-up sleeves with bare forearms fixed both. Colours 45 → 35 at the defaults by drawing shoes, cane and the megaphone centre in the eye colour (no shoe ramp), no light tone on the megaphone and a 2-px side moustache inside the face (max 36 over 300 random sets). The side cane first ran off the frame; it now steps 2 rows per column (ring 0 over all choice combos).
+- Checked: FORMWERK_ONLY=showman npm test green (26 passed, "showman: sheet ok · same pixels as the reference"), tsc clean; I looked at the full baseline sheet and the idle/call rows enlarged at the defaults and sideshow-host. After the first hash I removed a dead term and fixed a comment (same pixels, re-tested). Blob 271672c, baseline 5ed7753. Files: .claude/proto/showman.ts, .png, .registry.diff, .task.md (node confirmed its code block hashes to 271672c; the stored task text was pasted from it and checked by eye at the changed lines).
+
+Next:
+- Review #1247 showman (271672c, 5ed7753, lines after ringmaster) and the peer reviews of #1234, #1240, #1243 when they come in.
+- Prototype the last Depth 99 asset: the carousel icon (objects; the id `carousel` is taken by the model, so `carousel-icon` or `merry-go-round` after grepping; canopy, poles, horses; mind the icon memories: needs an area, acute joints, sweep). Use registry anchors other than ringmaster, refuel and oilCan while those tasks are open. Then plan Depth 100.
+- A person needs to listen in the preview to strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Probe the six holed, bevelled assets with a raycast, the bake atlas idea, glass follow-ups, the audio lead position, contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 741: high-striker accepted; carousel model cut as #1246)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
