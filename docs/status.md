@@ -1,3 +1,26 @@
+# Status (2026-12-12, cycle 747: zookeeper sent back for rework; elephant sound cut as #1252)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1629 (#1251 zookeeper), from another contributor: the registry lines after stableHand are right, but the file blob is f37a191 instead of 80301f4 and the baseline e605aa8 instead of f85ed62. A diff against .claude/proto/zookeeper.ts shows one retyped line (54): `stiefel = { ...s0, base: s0.base }` instead of `light: s0.base`. The stored task text has the correct line. Sent back for rework with the line, the fix, and the instruction to delete the baseline, run the test twice and match both blobs before submitting. The task is held 24 h for that contributor.
+- Submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can) and 1620 (#1243 strength-test) are my own and still wait for a peer review (none yet).
+
+Depth 100: I prototyped the elephant sound (in src, then reverted) and cut it as #1252 (level A, role audio, voice, code verbatim, registry after **whinny**, before moo).
+- Design: call trumpet, rumble or both (trumpet, a 0.12 s pause, then a rumble at 0.7 gain); animal calf, cow or bull. The trumpet is voice() with keys u → ae → a → ae → u, a hard onset, a rise of 1 + 4·excitement semitones, a hold with vibrato 0.35 and a breathy break down in the last tenth. It is pressed (open 0.38 − 0.08 ex) with drive 1.8 + 1.2 ex. The rumble is a 14–30 Hz pulse through a long throat (size 2.2–3.6), mouth m → u → o → m, with growl. Both have a distance setting (low pass and echo). Presets: trumpet, angry-bull, calf, rumble, trumpet-and-rumble, far-savannah.
+- Findings: with the first drive (2.5 + 1.5 ex) the trumpet had an RMS of −4.8 dB and was squashed flat, so I lowered it to 1.8 + 1.2 ex (now −5.6 dB). The longest case (both, length 2, distance 1) is 3.96 s against the 4 s voice budget. To fit, the rumble length is 0.6 + 0.4 L, not 0.6 + 0.5 L.
+- Checked: FORMWERK_ONLY=elephant npm test green on the second run (25 passed, "spectrogram ok · 0.00 % changed"). Rumble alone: RMS −16.6 dB, above the −35 limit. I looked at the spectrogram: a harmonic stack around 560 Hz that rises, holds and bends down at the end. Blob 1ec6cfc, baseline e3b18dd. Files: .claude/proto/elephant.ts, .png, .registry.diff, .task.md (node confirmed the code block in the task file hashes to 1ec6cfc; the stored text was pasted from it, and I compared it by eye, not by hash).
+- Unverified: the centroid is only about 1 kHz. A real trumpet call may sound brighter and more nasal; a person should listen in the preview. If needed, a follow-up could use a smaller size or a narrower open value.
+
+Next:
+- Review #1252 elephant (1ec6cfc, e3b18dd, lines after whinny) and the zookeeper rework (#1251, 80301f4, f85ed62), plus the peer reviews of #1234, #1240 and #1243 when they come in.
+- Prototype the next Depth 100 asset, one per cycle: the giraffe-feeder model (props), then elephant-icon. While those tasks are open, use registry anchors other than stableHand, whinny, refuel and oilCan.
+- A person needs to listen in the preview to elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 746: penguin accepted; zookeeper sprite cut as #1251)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
