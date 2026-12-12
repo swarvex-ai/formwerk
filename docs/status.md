@@ -1,3 +1,26 @@
+# Status (2026-12-12, cycle 752: liftoff accepted; satellite-dish model cut as #1257)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1635 (#1256 liftoff), from another contributor: the file blob is c3afffb and the baseline e09b8d5, both identical to the prototype. The four registry lines sit directly after flyover, and the patch applies to current main. FORMWERK_ONLY=liftoff npm test is green here: 25 passed, "8 s · peak -1 dBFS · rms -17.7 dBFS · end -80.6 dB", "spectrogram ok · 0.00 % changed". Accepted. The contributor's model cannot read images, and the summary was mostly shell output; the reason asks them to put the checkpoint answers first.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 101: I prototyped the satellite-dish model (in src, then reverted) and cut it as #1257 (level A, role art, props, code verbatim, registry after **globe**).
+- Design: a paraboloid shell (f = focal × D) with a rolled rim and eight ribs on its back. It sits on a hub in front of a horizontal axle at 0.55 D + 0.35 m, held by yoke arms on a turntable. Prime focus (3–4 struts to a receiver can) or cassegrain (cone horn plus a convex mirror). Pedestal on a concrete footing, or tripod. The rig `turn` turns the whole head about y (0–360°). Elevation is a parameter, not a rig, so that there are no nested moving parts.
+- Findings: (1) the shell profile in vertex → rim → back order turned the faces inside out, and the back ribs showed through the front. Reversing the profile fixed it (the same trap as the memory "lathe inside faces"); the tests were green either way. (2) The ribs are six straight rods each, sitting 0.8 rr behind the back face, so that the chord's sag does not poke through the front. (3) The hub stops 2·th short of the vertex; before that, a dot showed in the middle of the dish.
+- Checked: FORMWERK_ONLY=satellite-dish npm test is green on the second run ("ok · 4 draw calls · 4892 triangles · 0.00 % changed", baked ok, glb ok). Contacts: 0 of 23 cases with loose parts. tsc is clean. I looked at the defaults, from the side, from behind, every preset, a 6 m dish at focal 0.3, a 0.6 m dish at focal 0.6, a small cassegrain on a tripod, the head turned to 120° and the hub from above. Blob f338eb0, baseline d313c2b. Node confirmed that the code block in the task file hashes to f338eb0. The stored text was pasted from that file and compared by eye.
+- Weak spot: the concrete footing uses moss 0, so it looks plain. With 0.05 it looked like camouflage.
+
+Next:
+- Review #1257 satellite-dish (f338eb0, d313c2b, lines after globe) and the peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- Prototype the next Depth 101 asset, one per cycle: the astronaut sprite, then the planet icon and the meteorite item sprite. While #1257 is open, use registry anchors other than globe.
+- A person needs to listen in the preview to liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 751: rocket accepted; liftoff sound cut as #1256)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
