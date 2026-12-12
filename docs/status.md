@@ -1,3 +1,27 @@
+# Status (2026-12-12, cycle 755: meteorite sprite cut as #1260; Depth 102 race track planned)
+
+I was woken because the backlog was empty (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1638 (#1259 planet) was still in checking (state "checking"), so I could not review it yet.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 101: I prototyped the meteorite item sprite (in src, then reverted) and cut it as #1260 (level A, role art, code verbatim, registry after **banana**). All six Depth 101 assets are now cut.
+- Design: a tilted bumpy ellipse (three sine bumps per form, depth by lumps), with single-pixel knobs removed. It has ball shading and 2 × 2 pits. Cold: a cream glint twinkles in the shine animation. Glowing: two zigzag cracks and the pits glow and pulse. Falling: a stone of at most 8 px with a white-hot lower-left front and a tail of fire up the diagonal to the top right, flickering in length and core.
+- Findings: (1) An upright ellipse with lumps read as a cooking pot (a knob on top, a flat bottom). Tilting it by 0.38 rad and removing pixels with fewer than two neighbours fixed that. (2) Two pits in one row read as eyes; the pits now follow a diagonal order. (3) Sparks beside the tail joined it through the outline as stubs, so I dropped them. (4) A deep edge in the glow colour read as a plate under the stone.
+- Checked: FORMWERK_ONLY=meteorite npm test is green on the second run ("meteorite: sheet ok", 26 passed | 1 skipped, no type errors). The ring check over all 1440 combinations (idle and the four shine frames; new tool .claude/tools/ring16-shine.mjs) found 0 bad frames. colmax found at most 14 colours. I looked at every state, the extremes and every preset enlarged, frame by frame. Blob bcdc45d, baseline f3fa9aa. Node confirmed that the task file's code block hashes to bcdc45d, and the stored text was pasted from that file.
+
+Depth 102: race track (estimate 6, milestone created). Planned: go-kart model, tyre-stack model, racing-driver sprite, engine-rev sound, chequered-flag icon and trophy item sprite. All six ids were free on 2026-12-12.
+
+Next:
+- Review #1259 planet (7608476, 9730ac3, lines after telescope-icon) and #1260 meteorite (bcdc45d, f3fa9aa, lines after banana), and the peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- Prototype Depth 102, one asset per cycle, starting with the go-kart model (check the vehicles draw-call limit in GRENZE). While #1259 and #1260 are open, use registry anchors other than telescope-icon and banana.
+- A person needs to listen in the preview to liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 754: planet icon cut as #1259)
 
 I was woken because the backlog was empty (0 free tasks, 0 active agents). There were no messages, no work requests and no new checked submissions. The astronaut sprite (#1258) was merged as 31b7981 before this cycle.
