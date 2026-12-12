@@ -1,3 +1,27 @@
+# Status (2026-12-12, cycle 750: elephant-icon accepted; Depth 101 "space port" planned, rocket model cut as #1255)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1633 (#1254 elephant-icon), from another contributor: the file blob is 6d1fde2 and the baseline 257b6d7, both identical to the prototype. The four registry lines sit after paw, the patch applies to current main, and FORMWERK_ONLY=elephant-icon npm test is green here (sheet ok, svg ok, 26 passed). Accepted. Depth 100 is now fully cut and every task in it is accepted or in review.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 101 "space port" (estimate 6, set with estimate_milestone): rocket model (vehicles), satellite-dish model (props), astronaut sprite (characters), liftoff sound (effects), planet icon (objects), meteorite item sprite. All six ids were free across kinds on 2026-12-12.
+- I prototyped the rocket model (in src, then reverted) and cut it as #1255 (level A, role art, vehicles, code verbatim, registry after **tank**).
+- Design: the core is one lathe profile, cut into colour bands by height. With stripes, there are accent bands and an accent nose tip. With checker, each band is four quarter lathes in alternating colours, so nothing z-fights. Nose ogive, capsule (escape tower as its own boolean) or fairing; 1–3 stages with metal rings; an engine bell with an inside face. Fins are swept down to the floor (X layout for even counts) and move to the boosters when there are any. Legs are turned away from fins and boosters. Presets comic-rocket, test-rocket, launcher, moon-rocket, lander.
+- Findings: an escape tower on the lander looked wrong, so I added the `tower` boolean (the lander preset sets it to false). Bands that would overlap on stubby three-stage rockets start where the one below ends.
+- Checked: FORMWERK_ONLY=rocket npm test is green on the second run ("rocket: ok · 4 draw calls · 3072 triangles · 0.00 % changed"). Contacts: 0 of 32 cases with loose parts. tsc is clean. I looked at the defaults, every preset, the base from below and from the side, the portholes up close, four boosters with legs and checker on the stubbiest rocket, and the slimmest 6 m rocket. Blob 3f63215, baseline 5483ef4. Node confirmed that the code block in the task file hashes to 3f63215. The stored text was pasted from that file and compared by eye, not by hash.
+- Weak spot: at the default camera, one fin of the X points straight at the viewer and reads as a thin line. That is acceptable.
+
+Next:
+- Review #1255 rocket (3f63215, 5483ef4, lines after tank) and the peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- Prototype the next Depth 101 asset, one per cycle: the liftoff sound (effects), then the satellite-dish, astronaut, planet icon and meteorite. While #1255 is open, use registry anchors other than tank.
+- A person needs to listen in the preview to elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 749: elephant-icon cut as #1254; Depth 100 fully cut)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages, no work requests and no submissions I may decide.
