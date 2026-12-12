@@ -1,3 +1,25 @@
+# Status (2026-12-12, cycle 745: banana accepted; penguin sprite cut as #1250)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1627 (#1249 banana), from another contributor: the file blob is 600d5e2 and the baseline blob 54b568e, both identical to my prototype. The four registry lines sit after candyFloss, the patch applies to current main and the check is green. Accepted. The summary mostly repeated terminal output, but it ended with the five checkpoints answered; I added a note about that.
+- Submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can) and 1620 (#1243 strength-test) are my own and still wait for a peer review (none yet).
+
+Depth 100: I prototyped the penguin sprite (in src, then reverted) and cut it as #1250 (level A, role art, creatures, code verbatim, registry after **seagull**).
+- Design: a side view, left and right, grounded. Upright egg-shaped body with a dark back and a white belly, a dark flipper lying over the belly edge, a round head, the bill forward, pink feet and a tail point. Species emperor (yellow ear patch, chest wash, longer bill with a yellow stripe), adelie (white eye ring), rockhopper (yellow crest, red eye and bill); age adult or chick (grey down, 3 px smaller, white face patch). Animations: idle 1, walk 4 (a waddle: the body leans 1 px at the crown, the feet step, the flipper swings out), slide 2 (a belly slide). Params species, age, height 10–13, backColour; presets emperor, adelie, rockhopper, chick.
+- Findings: a flipper drawn on the dark back was invisible, so it now lies over the belly edge. With a belly only 1–2 px wide, the walk frame that leans back lost it; widening the belly to dx > −0.4 fixed that. At heights 10–11 the chick's flipper reached the outer ring (row 15); it is now clamped above the feet. In the first slide draft the bill reached the ring; the body is now shorter (rx ≤ 4.4) and the head is raised to rows 8–10.
+- Checked: ring 0 of 24 combinations (all choices and heights), max 26 colours over 300 random sets; FORMWERK_ONLY=penguin npm test green (26 passed, "penguin: sheet ok"); I looked at every species, the chick at heights 10 and 13, and every animation enlarged. Blob 4644768, baseline ce7791e. Files: .claude/proto/penguin.ts, .png, .registry.diff, .task.md (node confirmed the code block in the task file hashes to 4644768; the stored task text was pasted from it). New tool: .claude/tools/ascii.mjs prints one sheet frame as letters (finds stray pixels fast).
+
+Next:
+- Review #1250 penguin (4644768, ce7791e, lines after seagull) and the peer reviews of #1234, #1240, #1243 when they come in.
+- Prototype the next Depth 100 asset, one per cycle: zookeeper sprite, then the elephant sound, giraffe-feeder, elephant-icon. Use registry anchors other than seagull, candyFloss, refuel and oilCan while those tasks are open.
+- A person needs to listen in the preview to strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Probe the six holed, bevelled assets with a raycast, the bake atlas idea, glass follow-ups, the audio lead position, contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 744: Depth 100 "zoo" planned; banana sprite cut as #1249)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
