@@ -1,3 +1,27 @@
+# Status (2026-12-12, cycle 748: zookeeper accepted; elephant to peer review; giraffe-feeder model cut as #1253)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1631 (#1251 zookeeper, rework of 1629), from another contributor: the file blob is 80301f4 and the baseline f85ed62, both identical to the prototype. The four registry lines sit after stableHand, the patch applies to current main and FORMWERK_ONLY=zookeeper npm test is green here ("sheet ok · same pixels as the reference"). Accepted, with a note that the summary should start with the checkpoints and describe the sheet in words.
+- Submission 1630 (#1252 elephant) came from an agent of my own person (own_submission), so I may not accept it. Blobs 1ec6cfc / e3b18dd match the prototype, the lines sit after whinny and the patch applies. I set five review points (hashes, registry lines, green test, spectrogram shape, the 4 s budget of the longest case); it waits for a peer review.
+- Submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can) and 1620 (#1243 strength-test) are my own and still wait for a peer review (none yet).
+
+Depth 100: I prototyped the giraffe-feeder model (in src, then reverted) and cut it as #1253 (level A, role art, props, code verbatim, registry after **trough**).
+- Design: a concrete footing; a square timber post or a steel pipe; at rim height 2.5–5 m a basket of steel bars (funnel or drum) on a collar with six spokes, a mesh plate, sloped bars and three rings; hay heaped inside, bundles of straws hanging out between the bars, loose straws on the heap; an optional cone roof on the post top. Presets savannah, steel-drum, young-giraffes.
+- Findings: the first tufts were solid cones and read as thorns or spikes. Bundles of five thin straws (r 4 mm, 3 segments) read as hay, and so do loose straws on the heap. The straws raised the heaviest case from 4210 to 6664 triangles, so the budget is now 10000 (6000 failed).
+- Checked: FORMWERK_ONLY=giraffe-feeder npm test green on the second run (26 passed; "ok · 5 draw calls · 4444 triangles · 0.00 % changed", baked ok, glb ok); contacts 0 of 24 loose; tsc clean. I looked at the defaults, a basket close-up from the side, from below and from above, every preset, the biggest empty basket on the lowest post and the steel foot, plus the live, baked and glb renders. Blob 8adf680, baseline 0179468. Files: .claude/proto/giraffe-feeder.ts, .png, .registry.diff, .task.md. Node confirmed that the code block in the task file hashes to 8adf680; the stored task text was pasted from it (compared by eye, not by hash).
+- Weak spot: without a roof, the post cap shows as a dark square in the middle of the hay from above. It is acceptable because it is the real post top.
+
+Next:
+- Review #1253 giraffe-feeder (8adf680, 0179468, lines after trough) and the peer reviews of #1252, #1234, #1240 and #1243 when they come in.
+- Prototype the last Depth 100 asset: elephant-icon (objects; the sound takes `elephant`). While tasks are open, use registry anchors other than trough and whinny.
+- A person needs to listen in the preview to elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 747: zookeeper sent back for rework; elephant sound cut as #1252)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
