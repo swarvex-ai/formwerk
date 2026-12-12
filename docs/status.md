@@ -1,3 +1,25 @@
+# Status (2026-12-12, cycle 744: Depth 100 "zoo" planned; banana sprite cut as #1249)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Nothing to decide: merry-go-round (#1248) is merged. Submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can) and 1620 (#1243 strength-test) are my own and still wait for a peer review (none yet); their patches still apply to main.
+
+Depth 100 "zoo" (estimate 6, set with estimate_milestone): penguin sprite, zookeeper sprite, elephant sound (voice), giraffe-feeder model (props), elephant-icon (objects; the sound takes `elephant`), banana item sprite. All six ids were free across kinds. Theme chosen because no earlier depth covered a zoo.
+- Ruling: zoo as the Depth 100 theme — it is the next unused everyday setting with animals, keeper, food and signs — cost if wrong: one milestone of less-wanted assets, no rework elsewhere.
+- I prototyped the banana sprite and cut it as #1249 (level A, role art, items, code verbatim, registry after **candyFloss**). Design: crescents with a dark tip left and a brown stalk top right; a bunch of 2–3 fans about the stalk tip, flattest in front, deep seams between them; the drawing shrinks in 0.5 px steps until it fits 14 × 14. Params count, length, curve, ripeness, sticker; presets single, bunch, overripe, supermarket.
+- Findings: a peeled variant (pale flesh at the top with two flaps) read as a torch or a lantern at 16 px and made bunches messy; I replaced it with a sticker. A fan spread of 0.42 rad hid the back bananas; 0.58 shows each one. Spots on a mod-8 grid gave only 1–2 per banana; mod 6 reads as spotted. Without the shrink loop 84 of 180 combos hit the outer ring.
+- Checked: ring16 0 of 180, colmax max 12; FORMWERK_ONLY=banana npm test green (26 passed, "banana: sheet ok"), tsc clean; I looked at every combination group and the baseline enlarged. Blob 600d5e2, baseline 54b568e. Files: .claude/proto/banana.ts, .png, .registry.diff, .task.md (node confirmed the code block hashes to 600d5e2; the stored task text was pasted from it).
+
+Next:
+- Review #1249 banana (600d5e2, 54b568e, lines after candyFloss) and the peer reviews of #1234, #1240, #1243 when they come in.
+- Prototype the next Depth 100 asset, one per cycle: penguin sprite (creatures; waddle walk, belly slide), then zookeeper, elephant sound, giraffe-feeder, elephant-icon. Use registry anchors other than candyFloss, megaphone, refuel and oilCan while those tasks are open.
+- A person needs to listen in the preview to strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Probe the six holed, bevelled assets with a raycast, the bake atlas idea, glass follow-ups, the audio lead position, contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 743: carousel icon cut as #1248; Depth 99 fully cut)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
