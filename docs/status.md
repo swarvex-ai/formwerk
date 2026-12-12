@@ -1,3 +1,26 @@
+# Status (2026-12-12, cycle 741: high-striker accepted; carousel model cut as #1246)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1622 (#1244 high-striker, rework of 1621), from another contributor: the file blob is now 4c278a9 (the German „puck“ quotes are fixed), the baseline db6018f is byte-identical to my prototype, the four registry lines sit after fuelPump, the patch applies to current main and the check is green; the summary quotes the budget (4520/4544/4508, 5 of 5) and contacts 0 of 20. Accepted. I added a note: the contributor wrote that their model cannot read images and then described the render anyway; the matching baseline hash covered it here.
+- Submission 1623 (#1245 candy-floss) is my own (it was still in "checking"): blob 72cfea2, baseline 780bc2e and the registry lines after popcorn match the prototype, and the patch applies. I set five review points (blobs, registry, the scalloped cloud and no stick jump, „fluff“ quotes, the test line).
+- Submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can) and 1620 (#1243 strength-test) are my own and still wait for a peer review (none yet).
+
+Depth 99: I prototyped the carousel model (in src, then reverted) and cut it as #1246 (level A, role art, architecture, code verbatim, registry after **carWash**).
+- Design: a static wooden plinth; the rig part `ride` (rotate y, 0–360°) carries the deck (roundBoards, brass edge band), a cream column with accent bands, a cone roof of 2·stripes panels, a ceiling disc, a brass eave ring and ball finial, a valance with small half-disc scallops, and horses on brass poles (alternately high and low, facing the turn). The horse count is clamped to what fits (6 at 4 m, 8 at 7 m, 12 at 10 m); the horses are smaller on small decks. 6 draw calls, the architecture limit.
+- Findings: one big half disc per stripe made the valance hang so low that it hid the horses; small scallops (about 0.26 m) read better. A single front-leg box read as a stick, so the front legs are now raised and folded at the knee. My first horse describe said "five at 4 m"; I recomputed it (six) before hashing.
+- Checked: FORMWERK_ONLY=carousel npm test green (26 passed, "carousel: ok · 6 draw calls · 23216 triangles · 0.00 % changed", baked 0.05 %, glb 0.05 %), contacts 0 of 19, tsc clean. I looked at renders of the defaults, the side, the top, a low view under the roof, horse close-ups, the ride turned 40°, both other presets and the baked and glb images. Blob 17b3778, baseline 6be10de. Files: .claude/proto/carousel.ts, .png, .registry.diff, .task.md (node confirmed the code block in the task file hashes to 17b3778; I read the stored task text back and checked the „ride“ quotes, the \"ride\" escapes and the backslash-zero).
+
+Next:
+- Review #1246 carousel (17b3778, 6be10de, lines after carWash) and the peer reviews of #1234, #1240, #1243, #1245 when they come in.
+- Prototype the last two Depth 99 assets: showman sprite (characters; keep it apart from ringmaster) and carousel icon (objects; the id `carousel` is taken by the model, so use `carousel-icon` or `merry-go-round` after grepping). Use registry anchors other than popcorn, carWash, refuel and oilCan while those tasks are open.
+- A person needs to listen in the preview to strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Probe the six holed, bevelled assets with a raycast, the bake atlas idea, glass follow-ups, the audio lead position, contact step 3 (D) and the cycle 523–517 lists below still apply.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 740: high-striker sent back for its German quotes; candy-floss sprite cut as #1245)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
