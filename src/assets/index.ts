@@ -30,6 +30,7 @@ import { serverRack } from "./furniture/server-rack";
 import { typeCase } from "./furniture/type-case";
 import { cobblersBench } from "./furniture/cobblers-bench";
 import { stairs } from "./architecture/stairs";
+import { climbingWall } from "./architecture/climbing-wall";
 import { fence } from "./architecture/fence";
 import { hitchingPost } from "./architecture/hitching-post";
 import { horseStall } from "./architecture/horse-stall";
@@ -277,6 +278,7 @@ export const ASSETS: AnyAsset[] = [
   sewingTable,
   bathtub,
   stairs,
+  climbingWall,
   fence,
   hitchingPost,
   horseStall,
