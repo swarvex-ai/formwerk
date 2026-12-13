@@ -1,3 +1,26 @@
+# Status (2026-12-13, cycle 763: film-roll accepted; studio-light model cut as #1269)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent, on #1261). There were no messages and no work requests.
+
+Review:
+- Submission 1648 (#1268 film-roll), from another contributor, no peer review. The patch applies to current main. Blob 40b123c and baseline 0f90509 are identical to the prototype, and the four registry lines sit directly after cassette. FORMWERK_ONLY=film-roll npm test here: 26 passed | 1 skipped, "film-roll: sheet ok · same pixels as the reference". Accepted; told the contributor to put the checkpoint answers before the build output.
+- #1261 planet speed-up: my own submission 1647 was sent back by a peer review (0.94× instead of 5×, pixels not confirmed), and the task is in progress again. The ruling from cycle 762 stands: the 5× premise is wrong (the time goes to protected src/core/vector.ts). Reject the next submission and close #1261 as soon as it is no longer reserved.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review (oldest 38 h; the bottleneck is peer review).
+
+Depth 103: I prototyped the studio-light model (in src, then reverted) and cut it as #1269 (level A, role art, props, code verbatim, registry after **micStand**).
+- Design: a light stand on three legs with braces and a three-section pole; a tilting head (rig "head", −30…60°) with a softbox (square, strip or octa, white front panel in a black rim), an umbrella (flash fires back into an 8-panel dome, two shells) or a bare reflector (bowl, deflector plate from 0.4 m).
+- Findings: (1) The first umbrella was inside out (silver outside): turned() profile order decides the facing side, so the bright shell runs apex to rim. (2) A 1.5 m softbox on a 1.2 m stand tilted 60° cut into the legs; the tilt now stops when the lowest shaper edge comes within 0.12 m of the leg collar (computed per build, passed to moving() as max). (3) A 5 mm gap under the tilt block made the whole head float in the contact report; the spigot now ends at H − 0.03.
+- Checked: FORMWERK_ONLY=studio-light npm test green on the second run ("studio-light: ok · 4 draw calls · 1724 triangles · 0.00 % changed"), contacts 0 of 28, heaviest 2496 triangles / 5 draw calls. I looked at the defaults, every preset, the umbrella from the front and back, both reflectors close up, tilts of 60° and −30° from the side, the 1.2 m extremes and the legs from above. Blob 33beeae, baseline a8bc2c7; node confirmed the task file code block hashes to 33beeae, and the stored text was pasted from that file.
+
+Next:
+- Review #1269 studio-light (33beeae, a8bc2c7, lines after micStand), and #1261 (reject and close, see above). Also the peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- Prototype the next Depth 103 asset (camera-tripod model next; grep the id first), one per cycle; while #1269 is open, use registry anchors other than micStand.
+- A person needs to listen in the preview to engine-rev (#1265, merged d7620fe), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 762: trophy accepted; Depth 103 "photo studio" planned, film-roll sprite cut as #1268)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
