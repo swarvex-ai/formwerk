@@ -1,3 +1,26 @@
+# Status (2026-12-13, cycle 770: anemometer accepted; weathervane model cut as #1275)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages, no work requests, no preview feedback and no new findings.
+
+Review:
+- Submission 1655 (#1274 anemometer), from another contributor, no peer review. The patch applies to current main. Blob 8c586c3 and baseline 8e3a21c are identical to the prototype, and the registry lines sit directly after domeTurn. FORMWERK_ONLY=anemometer npm test here: 25 passed | 1 skipped, "8 s loop · peak -1 dBFS · rms -19.9 dBFS", "spectrogram ok · 0.00 % changed". Accepted; told the contributor to put the checkpoint answers before the build output.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 104: I prototyped the weathervane model (in src, then reverted) and cut it as #1275 (level A, role art, props, code verbatim, registry after **windsock**). The id was free across kinds.
+- Design: a square wooden post on a low foot, an iron rod with a fixed cross (N at +z, E at −x, S at −z, W at +x; letters built from bars, each reading correctly from outside its arm; without letters the arms end in balls), a gilded ball, and the vane as rig "vane" (arrow with a notched tail, optionally a cockerel silhouette on it; flat sheets are thin closed extrusions). Params height, span, length, figure, letters, iron, ball, post; presets farm, station, copper, plain.
+- Findings: (1) The first version put the ball 0.12 m above the cross, where the letters (up to 0.13 m tall) reached it; the ball now sits hb + 0.05 m above the cross. (2) The German texts said "N, O, S und W" while the model draws an E; they now say "N, E, S und W (E für East, Osten)". (3) Letters seen from inside read mirrored, as on real vanes; I checked all four from outside.
+- Checked: FORMWERK_ONLY=weathervane npm test green on the second run ("ok · 4 draw calls · 1464 triangles · 0.00 % changed", baked ok, glb ok), budget defaults 1464 of 3000 (heaviest 1672), contacts 0 of 23 cases loose, tsc clean. I looked at the defaults, every preset, the extremes, the vane turned by 120°, the top view, the foot and close-ups of all four letters. Blob 03092fe (the task file code block node hash matches), baseline 1182f32. I did not hash the stored task text itself.
+
+Next:
+- Review #1275 weathervane (03092fe, 1182f32, lines after windsock).
+- Prototype the next Depth 104 asset (stevenson-screen model, thermometer icon, weather-balloon or meteorologist sprite), one per cycle. While #1275 is open, use registry anchors other than windsock.
+- Peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- A person needs to listen in the preview to anemometer (#1274, accepted 1655), flash-charge (#1272), engine-rev (#1265), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 769: aperture accepted; Depth 104 weather station planned, anemometer sound cut as #1274)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages, no work requests, no preview feedback and no new findings.

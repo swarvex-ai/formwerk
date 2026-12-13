@@ -743,7 +743,8 @@ Planned: anemometer sound (ambience loop), weathervane model (props: a cockerel 
 
 | Task | What | State |
 |---|---|---|
-| #1274 | sound: anemometer (ambience loop 4–12 s; wind 2–20 m/s turns the cups at 0.35 turns per m/s, a whole number of turns per loop; cups "3"/"4" choice; swish band 550 + 40·wind Hz pulsing per cup pass; bearing whirr at 1800 + 60·wind Hz plus a hum at 40 × turn rate; tick at 3.4 kHz once per turn; gusts band 450 Hz; presets breeze, gale, old-counter, rooftop; code verbatim from .claude/proto/anemometer.ts blob 8c586c3, baseline blob 8e3a21c: 8 s, rms −19.9 dBFS; after domeTurn) | open |
+| #1274 | sound: anemometer (ambience loop 4–12 s; wind 2–20 m/s turns the cups at 0.35 turns per m/s, a whole number of turns per loop; cups "3"/"4" choice; swish band 550 + 40·wind Hz pulsing per cup pass; bearing whirr at 1800 + 60·wind Hz plus a hum at 40 × turn rate; tick at 3.4 kHz once per turn; gusts band 450 Hz; presets breeze, gale, old-counter, rooftop; code verbatim from .claude/proto/anemometer.ts blob 8c586c3, baseline blob 8e3a21c: 8 s, rms −19.9 dBFS; after domeTurn) | accepted (1655) |
+| #1275 | model: weathervane (props; post 1–4 m on a square foot, iron cross span 0.4–1.2 m with N (+z), E (−x), S (−z), W (+x) letters reading from outside, or balls; gilded ball; vane 0.5–1.4 m: arrow with notched tail, cockerel figure; rig vane rotate y 0–360; 4 draw calls; presets farm, station, copper, plain; code verbatim from .claude/proto/weathervane.ts blob 03092fe, baseline 1182f32: 1464 triangles, 0 of 23 loose; after windsock) | open |
 
 ### Depth 103: photo studio (estimate 6, all cut, all accepted)
 
