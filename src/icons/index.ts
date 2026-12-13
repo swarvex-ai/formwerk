@@ -89,6 +89,7 @@ import { receipt } from "./objects/receipt";
 import { train } from "./objects/train";
 import { milk } from "./objects/milk";
 import { telescopeIcon } from "./objects/telescope-icon";
+import { planet } from "./objects/planet";
 import { microscopeIcon } from "./objects/microscope-icon";
 import { umbrella } from "./objects/umbrella";
 import { kite } from "./objects/kite";
@@ -215,6 +216,7 @@ export const ICONS: AnyIcon[] = [
   train,
   milk,
   telescopeIcon,
+  planet,
   microscopeIcon,
   umbrella,
   kite,
