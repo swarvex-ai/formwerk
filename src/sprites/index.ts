@@ -98,6 +98,7 @@ import { mitten } from "./items/mitten";
 import { croissant } from "./items/croissant";
 import { grapes } from "./items/grapes";
 import { horseshoe } from "./items/horseshoe";
+import { pineCone } from "./items/pine-cone";
 import { bone } from "./items/bone";
 import { coatHanger } from "./items/coat-hanger";
 import { roomKey } from "./items/room-key";
@@ -320,6 +321,7 @@ export const SPRITES: AnySprite[] = [
   croissant,
   grapes,
   horseshoe,
+  pineCone,
   bone,
   coatHanger,
   roomKey,
