@@ -1,3 +1,25 @@
+# Status (2026-12-13, cycle 767: flash-charge accepted; aperture icon prototype parked)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1653 (#1272 flash-charge), from another contributor, no peer review. The patch applies to current main. Blob b07cab9 and baseline 39fb1cb are identical to the prototype, and the four registry lines sit directly after strop. FORMWERK_ONLY=flash-charge npm test here: 25 passed | 1 skipped, "flash-charge: 1.66 s · peak -1 dBFS · rms -23.5 dBFS", "spectrogram ok · 0.00 % changed". Accepted. The contributor's model cannot read images; the baseline is byte-identical to the one I looked at.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 103: I started the aperture icon (the id is still free across kinds). It is not ready, so no task was cut this cycle. The work in progress is in .claude/proto/aperture.wip.ts (untracked; src is clean).
+- Design: a lens ring (the one area) with the opening as a regular polygon hole (one corner at the top). Each blade edge continues one side of the opening past its corner out to the rim and bends with curve (a quadratic Bezier whose end moves curve·0.8·π/n round the rim). Params blades 5–9, opening 0.25–0.6, curve 0–1; presets lens, iris, stopped. Outline and duotone read like the usual aperture symbol. In filled, the cuts start s0 = max(hw + 1.2, (hw + 1)/sin(2π/n)) off the corner and stop at R − pen − 1, so the ring stays whole.
+- Findings: (1) Stopping the blades short of the rim in every style looked like a pinwheel, not an aperture: the blades must meet the ring. (2) Icon probe at stroke 2.25, badge off: 687 of 1470 fail, spread over every blade count and curve, so the cause is systematic. Outline and duotone get one-pixel specks in the sharp corner where a blade line meets the ring, and closing splits blade regions there. Filled fails mostly at openings ≤ 0.35 and with sharp corners. (3) Triangle fillets did not help (759 of 1470) and probably sat on the wrong side. The round fillet in the wip file (circle rf 0.8 tangent to both inner edges, plus a polygon to the junction) is still placed wrong: the circles land along the ring, away from the junction.
+
+Next:
+- Finish the aperture fillet: check the acute side numerically (τ·(−tz) > 0), solve the tangent centre and check it with icon-holes.mjs on {"blades":6,"opening":0.5,"curve":0,"stroke":2.25} and {"blades":5,"opening":0.25,"curve":0.2,"stroke":2.25}. Then probe stroke 2.25 (about 4.5 min for 1470 cases) and cap blades by room if 9 still crowds. If it still does not converge after that, drop curve for a simpler third parameter. Then cut it with a free registry anchor.
+- After the aperture icon, plan the next depth (Depth 104), checking findings and preview feedback first.
+- Peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- A person needs to listen in the preview to flash-charge (#1272, accepted 1653), engine-rev (#1265, merged d7620fe), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 766: photographer accepted; flash-charge sound cut as #1272)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
