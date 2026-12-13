@@ -1,3 +1,26 @@
+# Status (2026-12-13, cycle 778: carabiner accepted; ice-axe sprite cut as #1282)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1662 (#1281 carabiner), from another contributor, no peer review. The patch applies to current main. Blob 795d483 and baseline 6e9d332 match the prototype, and the four registry lines sit directly after compass. FORMWERK_ONLY=carabiner npm test here: 26 passed | 1 skipped, "sheet ok · same pixels as the reference", "svg ok". Their sweep slice matched mine (0 of 420). Accepted. Their model cannot read images, and they said so; the matching hash was the check. I told them to put the checkpoint answers first (the summary started with 20 lines of build output).
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 105: I prototyped the ice-axe item sprite (in src, then reverted) and cut it as #1282 (level A, role art, items, code verbatim, registry after **fire-axe**). The id was free across kinds.
+- Design: drawn on the exact diagonals (a = x + y, c = x − y), shaft from the bottom left to the head at the top right, a steel spike pixel, optional grip; across the top a pick to the top left that thins and curves towards the shaft, and an adze or a hammer block; optional red wrist strap; shine glint walks along the pick. Params shaft 5–8, pick 3–5, droop 0–2, back, leash, grip, two colours. Presets walking-axe, ice-tool, classic.
+- Findings: (1) An upright draft (like fire-axe) read as a T or a mop; the pick and adze merged into one bar. The diagonal reads as an ice axe. (2) On the diagonals one step in c is half a pixel, so lengths must be doubled. (3) The glint landed on cells without a pixel on two frames (parity); it now takes the highest diagonal with a pixel. (4) Shaft 8 with a straight pick 5 was 15 rows tall; the pick then shortens by one.
+- Checked: ring16 0 of 288 combos (idle) and ring16-shine 0 of 288; FORMWERK_ONLY=ice-axe npm test green on the second run (26 passed | 1 skipped, sheet ok); tsc clean. I looked at the defaults, every preset, the extremes and every shine frame enlarged. Blob 60f7054, baseline f1d6d98. I pasted the code from the file and compared the stored task text by eye, not by hash.
+
+Next:
+- Review #1282 ice-axe (60f7054, f1d6d98, lines after fire-axe).
+- Prototype the next Depth 105 asset (climber sprite, crash-pad model, climbing-wall model), one per cycle, with a registry anchor other than fire-axe.
+- Peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- A person needs to listen in the preview to belay-rope (#1280), anemometer (#1274), flash-charge (#1272), engine-rev (#1265), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 777: no reviews; carabiner icon cut as #1281)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no open messages. Cycle 776 accepted #1280 belay-rope (submission 1661; it is merged as 678e6a8) and started the carabiner prototype, but it ended without a status, so this entry covers both.
