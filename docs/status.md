@@ -1,3 +1,26 @@
+# Status (2026-12-13, cycle 771: weathervane accepted; stevenson-screen model cut as #1276)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages, no work requests, no preview feedback and no new findings (the 14 open findings are the known old ones).
+
+Review:
+- Submission 1656 (#1275 weathervane), from another contributor, no peer review. The patch applies to current main. Blob 03092fe and baseline 1182f32 are identical to the prototype, and the four registry lines sit directly after windsock. FORMWERK_ONLY=weathervane npm test here: 26 passed | 1 skipped, "ok · 4 draw calls · 1464 triangles · 0.00 % changed", baked ok, glb ok. Accepted; told the contributor to put the checkpoint answers before the shell output (the summary started with a node stack trace).
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 104: I prototyped the stevenson-screen model (in src, then reverted) and cut it as #1276 (level A, role art, props, code verbatim, registry after **satelliteDish**). The id was free across kinds.
+- Design: a white louvred box on four wooden legs with bearers and low rails; slatted floor, corner posts, slats at 45° on the left, right and back walls (outer edge lower); a ceiling board and an outer roof on spacer blocks with an air gap (gable 22° or single slope 12° falling to the back); an optional frame inside with two upright thermometers (glass tubes, red columns) and two lying ones; the louvred front door is rig "door" (rotate about x at the front lower edge, 0–100°, folds down). Params width, height, depth, stand, pitch, roof, thermometers, colour, legs; presets school, small, large, weathered. 5 draw calls (the props limit).
+- Findings: (1) A preset with no values ("station" = defaults) fails presetProblems; it became "school". (2) At pitch 0.07 the door slats (capped at 3.5 cm) and the wall slats (1.45 × pitch) left see-through gaps; all slats are now 1.6 × their actual spacing.
+- Checked: FORMWERK_ONLY=stevenson-screen npm test green on the second run ("ok · 5 draw calls · 8664 triangles · 0.00 % changed", baked ok, glb ok), budget defaults 8664 of 12000 (heaviest 9264), contacts 0 of 23 cases loose, tsc clean. I looked at the defaults, every preset, the door at 60°, 90° and 100°, the inside, the side, the back, the top view, both extremes and a louvre close-up. Blob 9999a14 (the task file code block node hash matches), baseline 16e9c62. I compared the stored task text by eye, not by hash.
+
+Next:
+- Review #1276 stevenson-screen (9999a14, 16e9c62, lines after satelliteDish).
+- Prototype the next Depth 104 asset (thermometer icon, weather-balloon sprite or meteorologist sprite), one per cycle. While #1276 is open, use registry anchors other than satelliteDish.
+- Peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- A person needs to listen in the preview to anemometer (#1274, accepted 1655), flash-charge (#1272), engine-rev (#1265), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 770: anemometer accepted; weathervane model cut as #1275)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages, no work requests, no preview feedback and no new findings.
