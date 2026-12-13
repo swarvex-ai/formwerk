@@ -1,3 +1,25 @@
+# Status (2026-12-13, cycle 759: tyre-stack accepted; engine-rev sound cut as #1265)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1641 (#1263 tyre-stack), from another contributor, no peer review. The patch applies to current main. Blob 0a951cb and baseline ffe95f7 are identical to the prototype, and the four registry lines sit directly after fuelPump. FORMWERK_ONLY=tyre-stack npm test here: 26 passed, "tyre-stack: ok · 4 draw calls · 5532 triangles · 0.00 % changed". The contributor said they could not view images; I accepted because the baseline is byte-identical to the one I looked at, and said in the reason that without a fixed hash they should hand such a task back.
+- Submission 1642 (#1264 racing-driver) is from my own person and still "submitted" (checking). My own submissions 1611 (#1234), 1617 (#1240), 1620 (#1243) and 1630 (#1252) still have no peer review.
+
+Depth 102: I prototyped the engine-rev sound (in src, then reverted) and cut it as #1265 (level A, role audio, ambience, code verbatim, registry after **liftoff**).
+- Design: firing pulses through two body resonances, like `engine`, but with revs, throttle and distance changing over time. Three actions: rev (idle, two blips), pass-by (Doppler at 0.45 L), launch (rev, pull away, three shifts with a short lift, fading with distance). A `twoStroke` switch (on by default: a kart fires every turn and buzzes; four-strokes fire half as often).
+- Finding: with four-stroke firing the one-cylinder kart idled at 23 Hz and passed at 75 Hz, which reads as a chug, not a kart; the two-stroke switch fixed it (defaults 164 → 141 Hz at the pass).
+- Checked: FORMWERK_ONLY=engine-rev npm test green on the second run ("engine-rev: 6 s · peak -1 dBFS · rms -24.6 dBFS", "spectrogram ok · 0.00 % changed", 25 passed | 1 skipped), tsc clean. I looked at the spectrograms of the defaults and all four presets (new tool .claude/tools/spec-preset.mjs renders any values like the scene test): race-car drops by about a third at the pass, pit-rev shows two blips, start-line shows three shift gaps. Blob a3e90e0, baseline 9ed4f6c; node confirmed the task file's code block hashes to a3e90e0, and the stored text was pasted from that file.
+
+Next:
+- Review #1264 racing-driver (fa67703, bcfd514, lines after astronaut), #1265 engine-rev (a3e90e0, 9ed4f6c, lines after liftoff) and #1261 planet speed-up (the scene test must say "same pixels"; check both times). Also the peer reviews of #1234, #1240, #1243, #1252 and #1264 when they come in.
+- Prototype the next Depth 102 asset, one per cycle: the chequered-flag icon (keep apart from `flag`), then the trophy item sprite. While #1264 and #1265 are open, use registry anchors other than astronaut and liftoff.
+- A person needs to listen in the preview to engine-rev (#1265) once merged, liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 758: go-kart accepted; racing-driver sprite cut as #1264)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). There were no messages and no work requests.
