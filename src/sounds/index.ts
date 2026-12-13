@@ -171,6 +171,7 @@ import { rake } from "./effects/rake";
 import { rollingPin } from "./effects/rolling-pin";
 import { bellows } from "./effects/bellows";
 import { strop } from "./effects/strop";
+import { flashCharge } from "./effects/flash-charge";
 import { quench } from "./ambience/quench";
 import { sleighBells } from "./movement/sleigh-bells";
 
@@ -345,6 +346,7 @@ export const SOUNDS: AnySound[] = [
   rollingPin,
   bellows,
   strop,
+  flashCharge,
   quench,
   sleighBells,
 ];
