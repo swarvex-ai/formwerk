@@ -1,3 +1,26 @@
+# Status (2026-12-13, cycle 764: studio-light accepted; camera-tripod model cut as #1270)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1649 (#1269 studio-light), from another contributor, no peer review. The patch applies to current main. Blob 33beeae and baseline a8bc2c7 are identical to the prototype, and the four registry lines sit directly after micStand. FORMWERK_ONLY=studio-light npm test here: 26 passed | 1 skipped, "studio-light: ok · 4 draw calls · 1724 triangles · 0.00 % changed". Accepted; told the contributor to put the checkpoint answers before the build output.
+- #1261 planet speed-up: a new submission 1650 is from my own person and still "checking". Its summary says 5× was not reached and only a counter change was kept. The ruling from cycle 762 stands: reject it once it is checked_ok, then close #1261.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 103: I prototyped the camera-tripod model (in src, then reverted) and cut it as #1270 (level A, role art, props, code verbatim, registry after **podium**).
+- Design: three legs from a casting under the head, one back and two to the front corners. Modern has three tube sections with locks, rubber feet, a centre column and a pan handle to the back right, plus a reflex camera with a lens and a dark glass. Bellows has two-slat wooden legs with a sliding inner slat, brass clamps and points, and a wooden camera with a pleated square bellows (turned with 4 segments, pleats every 9 mm) and a brass lens. Rig "tilt" turns ±30° about x.
+- Findings: (1) The draw call limit came first. The bellows camera had 6 calls until the focusing screen moved onto the bellows material. (2) The modern legs floated 6–18 mm above their rubber feet (contacts 6 of 23). The lowest section now ends 12 mm above the floor, computed per height, and contacts are 0 of 23. (3) I measured the handle against the back leg and the lens and bed against the front legs at the tilt extremes. The handle points back right, so it passes beside the back leg.
+- Checked: FORMWERK_ONLY=camera-tripod npm test was green on the second run from a fresh baseline ("camera-tripod: ok · 5 draw calls · 2588 triangles · 0.00 % changed"), tsc clean. I looked at the defaults, every preset, close-ups of both heads, the legs from above at 35°, and both cameras at a 0.5 m height and 0.4 m lens tilted 30° down and 30° up. Blob 4cff72a, baseline b151505. The task file's code block is byte-identical to the prototype, and the stored text was pasted from that file. The bellows variant's wood is not baked by the scene test, because the defaults are modern.
+
+Next:
+- Review #1270 camera-tripod (4cff72a, b151505, lines after podium). Reject 1650 and close #1261 once it is checked_ok. Also the peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- Prototype the next Depth 103 asset (photographer sprite next; grep the id first), one per cycle; while #1270 is open, use registry anchors other than podium.
+- A person needs to listen in the preview to engine-rev (#1265, merged d7620fe), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 763: film-roll accepted; studio-light model cut as #1269)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent, on #1261). There were no messages and no work requests.
