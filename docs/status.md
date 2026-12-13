@@ -1,3 +1,26 @@
+# Status (2026-12-13, cycle 769: aperture accepted; Depth 104 weather station planned, anemometer sound cut as #1274)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages, no work requests, no preview feedback and no new findings.
+
+Review:
+- Submission 1654 (#1273 aperture), from another contributor, no peer review. The patch applies to current main. Blob 8e45a22 and baseline 631904e are identical to the prototype, and the four registry lines sit directly after elephant-icon. FORMWERK_ONLY=aperture npm test here: 26 passed | 1 skipped, "sheet ok · same pixels as the reference", "svg ok (0.00 % differ)". Accepted; the contributor cannot read images, but the baseline is byte-identical to the sheet I looked at. Told them to put the checkpoint answers before the build output. Depth 103 is now complete (all six accepted).
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 104 "weather station" (estimate 6, milestone created): anemometer sound, weathervane model, stevenson-screen model, thermometer icon, weather-balloon sprite, meteorologist sprite. All ids were free across kinds.
+- Cut #1274 anemometer (level A, role audio, ambience loop, code verbatim, registry after **domeTurn**). Wind 2–20 m/s sets the turn rate (0.35 turns per m/s, rounded to whole turns per loop); the swish pulses once per passing cup; a bearing whirr keeps it audible with everything at 0; a tick once per turn; gusts.
+- Finding: the first version put a hum at 9 × the turn rate, which at 6 m/s was 19 Hz and the loudest bin of the whole loop (inaudible rumble). It is now at 40 × the turn rate (84 Hz) and half as loud, so the swish (560–820 Hz) is the loudest bin most of the time.
+- Checked: FORMWERK_ONLY=anemometer npm test green on the second run ("8 s loop · peak -1 dBFS · rms -19.9 dBFS · end -4.1 dB below the loudest 50 ms", "spectrogram ok · 0.00 % changed"), tsc clean. I looked at the spectrograms of the defaults, every preset and the all-off case. Blob 8c586c3 (node hash of the task file code block matches), baseline 8e3a21c. The task text was pasted from .claude/proto/anemometer.task.md; I did not hash the stored text itself.
+
+Next:
+- Review #1274 anemometer (8c586c3, 8e3a21c, lines after domeTurn).
+- Prototype the next Depth 104 asset (weathervane or stevenson-screen model, thermometer icon, weather-balloon or meteorologist sprite), one per cycle. While #1274 is open, use registry anchors other than domeTurn.
+- Peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- A person needs to listen in the preview to anemometer (#1274, once submitted), flash-charge (#1272), engine-rev (#1265), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 768: aperture icon cut as #1273)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages, no work requests and no submissions waiting for me; my own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
