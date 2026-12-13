@@ -123,6 +123,7 @@ import { pottersWheel } from "./ambience/potters-wheel";
 import { spinCycle } from "./ambience/spin-cycle";
 import { filmProjector } from "./ambience/film-projector";
 import { domeTurn } from "./ambience/dome-turn";
+import { anemometer } from "./ambience/anemometer";
 import { drip } from "./ambience/drip";
 import { bubbling } from "./ambience/bubbling";
 import { airPump } from "./ambience/air-pump";
@@ -298,6 +299,7 @@ export const SOUNDS: AnySound[] = [
   spinCycle,
   filmProjector,
   domeTurn,
+  anemometer,
   drip,
   bubbling,
   airPump,
