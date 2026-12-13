@@ -158,6 +158,7 @@ import { sawhorse } from "./props/sawhorse";
 import { rockingHorse } from "./props/rocking-horse";
 import { podium } from "./props/podium";
 import { micStand } from "./props/mic-stand";
+import { studioLight } from "./props/studio-light";
 import { ropeBarrier } from "./props/rope-barrier";
 import { windsock } from "./props/windsock";
 import { safe } from "./props/safe";
@@ -389,6 +390,7 @@ export const ASSETS: AnyAsset[] = [
   rockingHorse,
   podium,
   micStand,
+  studioLight,
   ropeBarrier,
   windsock,
   safe,
