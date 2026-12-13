@@ -1,3 +1,22 @@
+# Status (2026-12-13, cycle 768: aperture icon cut as #1273)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages, no work requests and no submissions waiting for me; my own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 103: I finished the aperture icon and cut it as #1273 (level A, role art, objects, code verbatim, registry after **elephant-icon**). The id was free across kinds. This is the last planned asset of Depth 103.
+- Design: a ring (the one area) round a regular polygon opening, one corner at the top; each blade is a straight line that continues one side of the opening past its corner out to the ring. Params blades 5–9, opening 0.25–0.55, spin (clockwise/anticlockwise); presets lens, iris, stopped.
+- Findings: (1) Curved blades that meet the ring along its normal (cubic ending radially) still failed 288 of 490 at stroke 2.25 and looked wavy, so I dropped the curve parameter; spin replaces it. (2) What fixed the specks: solid wedge dots in both acute corners, at the ring (on the side where the rim runs back towards the blade) and between the blade and the next side of the opening, each running (pen + 1.5)/(2 sin(angle/2)) along both edges, capped at 0.9 of the blade length. With +1.8 the regions turned into blobs, with +1.1 89 cases failed. (3) Opening 0.6 failed with 7–9 blades (blades too short), so the maximum is 0.55. (4) Filled sharp corners split the ink between slits at small openings; the slits start a further hw/2 off the corner there. Starting the slits at the opening (merged with the hole) failed 634 of 840.
+- Checked: icon probe 0 of 2520 (every combination, badge off; with badge 31 of 420 at stroke 2, the known contract-level badge gap). FORMWERK_ONLY=aperture npm test green on the second run (26 passed | 1 skipped, sheet ok, svg ok), sweep slice {"stroke":2.25,"blades":9,"style":"filled"} 0 of 28, tsc clean. I looked at the sheet: outline and duotone read as an aperture; filled is a disc with short slits, weaker but clean. Blob 8e45a22 (checked from .claude/proto/aperture.ts), baseline 631904e.
+
+Next:
+- Review #1273 aperture when it comes in: hash, registry after elephant-icon, rerun FORMWERK_ONLY=aperture.
+- Plan Depth 104 (check findings and preview feedback first; grep ids across kinds; prototype one per cycle with its own registry anchor).
+- Peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- A person needs to listen in the preview to flash-charge (#1272, accepted 1653), engine-rev (#1265, merged d7620fe), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 767: flash-charge accepted; aperture icon prototype parked)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
