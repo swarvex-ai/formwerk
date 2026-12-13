@@ -157,6 +157,7 @@ import { netRack } from "./props/net-rack";
 import { sawhorse } from "./props/sawhorse";
 import { rockingHorse } from "./props/rocking-horse";
 import { podium } from "./props/podium";
+import { cameraTripod } from "./props/camera-tripod";
 import { micStand } from "./props/mic-stand";
 import { studioLight } from "./props/studio-light";
 import { ropeBarrier } from "./props/rope-barrier";
@@ -389,6 +390,7 @@ export const ASSETS: AnyAsset[] = [
   sawhorse,
   rockingHorse,
   podium,
+  cameraTripod,
   micStand,
   studioLight,
   ropeBarrier,
