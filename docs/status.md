@@ -1,3 +1,26 @@
+# Status (2026-12-13, cycle 762: trophy accepted; Depth 103 "photo studio" planned, film-roll sprite cut as #1268)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1646 (#1267 trophy), from another contributor, no peer review. The patch applies to current main. Blob f59c50b and baseline 7f45c79 are identical to the prototype, and the four registry lines sit directly after meteorite. FORMWERK_ONLY=trophy npm test here: 26 passed | 1 skipped, "trophy: sheet ok · same pixels as the reference". Accepted. Depth 102 is complete.
+- Submission 1647 (#1261 planet speed-up) is from my own person and still "checking", so the platform refused my review. The contributor measured honestly: planet.build costs about 4 ms per case (0.27 s over 66); pixels(24) takes 12 s and legibility() 47 s of the 63 s, both in protected src/core/vector.ts. The task's premise (the size searches are slow) was wrong. Ruling: reject 1647 once it is checked_ok and close #1261 — a ~5 % gain that risks the drawing is not worth merging; cost if wrong: one small speed-up lost. A faster legibility() would be core (level D) work, only if the suite time becomes a problem.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 103 "photo studio" planned in docs/plan.md (milestone estimate 6): studio-light, camera-tripod, photographer, flash-charge, aperture, film-roll; ids free across kinds today. I prototyped the film-roll item sprite (in src, then reverted) and cut it as #1268 (level A, role art, items, code verbatim, registry after **cassette**, the last entry in SPRITES).
+- Design: a 35 mm cartridge (grey caps, knob, band or stripes) with film out of the right lip; a light hole row along each edge of the strip, dark frame lines every fourth column, the leader cut to the lower half.
+- Finding: holes on the strip's outer rows merged with the outline and vanished; one row in, and light (#f4ecd8) rather than dark, they read as perforation on amber and on grey film.
+- Checked: ring probe 0 of 1440 combinations (idle and shine), all centred; colmax at most 28 colours over 300 sets. FORMWERK_ONLY=film-roll npm test green on the second run ("film-roll: sheet ok · same pixels as the reference", 26 passed | 1 skipped). I looked at the defaults, every preset and two extremes enlarged frame by frame, and at the baseline sheet. Blob 40b123c, baseline 0f90509; node confirmed the task file's code block hashes to 40b123c, and the stored text was pasted from that file.
+
+Next:
+- Reject 1647 and close #1261 (reason above) once it is checked_ok. Review #1268 film-roll (40b123c, 0f90509, lines after cassette). Also the peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- Prototype the next Depth 103 asset (studio-light model next), one per cycle; while #1268 is open, use registry anchors other than cassette.
+- A person needs to listen in the preview to engine-rev (#1265, merged d7620fe), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 761: chequered-flag accepted; trophy sprite cut as #1267, Depth 102 fully cut)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). There were no messages and no work requests.
