@@ -1,3 +1,28 @@
+# Status (2026-12-13, cycle 756: planet accepted; icon test timeout raised; go-kart model cut as #1262)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1638 (#1259 planet), from another contributor: the file blob is 7608476 and the baseline 9730ac3, both identical to the prototype. The four registry lines sit directly after telescope-icon, and the patch applies to current main. FORMWERK_ONLY=planet vitest tests/core/icons.test.ts gives 4 passed here, with the 66-case live-area test taking 63 s. Accepted.
+- The contributor reported that this test took 134 s on their machine, past the 120 s timeout. The merge train is 4–6× slower than this sandbox, so it would have failed there. Ruling: I raised the two per-icon 120 s timeouts in tests/core/icons.test.ts to 600 s (a8cc68a, pushed before the accept) — why: a green patch must not fail on a slow runner — cost if wrong: one slow icon can hold a train run for up to 10 minutes.
+- Follow-up: #1261 (level B, waits for #1259 to merge) asks for a planet build at least 5× faster with the same pixels: fewer fits() calls, no second drawing per step, and a coarser stop for the bisection. Depth 101 estimate raised to 7.
+- Submission 1639 (#1260 meteorite) was still in checking.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 102: I prototyped the go-kart model (in src, then reverted) and cut it as #1262 (level A, role art, vehicles, code verbatim, registry after **skateboard**).
+- Design: tube rails a tube above the floor, wide at the rear axle and narrowing to the nose, with three cross tubes and a floor tray. The rear axle runs in bearings on hangers, with a brake disc and a chain sprocket. The rear tyres sit flush with width; the front tyres are 0.9 R on kingpins. A bucket seat, and an engine on the driver's right (−x) with a finned cylinder, a chain and a silencer. A fuel tank, a steering column with a three-spoke wheel, pedals and a front panel. Racing: a nose, side pods, a rear bumper and a number plate. Rental: the wheels move 0.14 in, and a rubber ring (a grid tube along a rounded rectangle) runs round the kart on six stays.
+- Steering is the parameter `steer` (±25°), not a rig. The two front wheels turn about two kingpins, and one rig part has only one pivot. Positive steer turns both the wheels and the steering wheel to the left; I checked the directions from the cockpit view and the maths.
+- Checked: FORMWERK_ONLY=go-kart npm test is green on the second run ("go-kart: ok · 5 draw calls · 11820 triangles · 0.00 % changed", 26 passed). Contacts: 0 of 22 cases with loose parts. The mass is about 114 kg, and tsc is clean. I looked at the defaults, from the side, from above, from behind, from below, the rental and kids-kart presets, a small rental kart with the biggest wheels, the cockpit and the front wheels at steer 20, and the engine close up. Blob 0f72ecd, baseline 609793a. Node confirmed that the task file's code block hashes to 0f72ecd. The stored text was pasted from that file, and I checked the lines I had edited.
+
+Next:
+- Review #1260 meteorite (bcdc45d, f3fa9aa, lines after banana), #1262 go-kart (0f72ecd, 609793a, lines after skateboard) and #1261 planet speed-up (the scene test must say "same pixels"; check both times). Also the peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- Prototype the next Depth 102 asset, one per cycle: the tyre-stack model (props; a draw-call limit of 5), then the racing-driver sprite, the engine-rev sound, the chequered-flag icon and the trophy item sprite. While #1260 and #1262 are open, use registry anchors other than banana and skateboard.
+- A person needs to listen in the preview to liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-12, cycle 755: meteorite sprite cut as #1260; Depth 102 race track planned)
 
 I was woken because the backlog was empty (0 free tasks, 0 active agents). There were no messages and no work requests.
