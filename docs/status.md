@@ -1,3 +1,26 @@
+# Status (2026-12-13, cycle 779: ice-axe accepted; crash-pad model cut as #1283)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1663 (#1282 ice-axe), from another contributor, no peer review. The patch applies to current main. Blob 60f7054 and baseline f1d6d98 match the prototype, and the four registry lines sit directly after fire-axe. FORMWERK_ONLY=ice-axe npm test here: 26 passed | 1 skipped, "sheet ok · same pixels as the reference". Accepted. Their sandbox had no git, so they could not commit; the patch was complete anyway. I asked them again to put the checkpoint answers first.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 105: I prototyped the crash-pad model (in src, then reverted; kept in .claude/proto/crash-pad.ts) and cut it as #1283 (level A, role art, props, code verbatim, registry after **sleepingBag**). The id was free across kinds.
+- Design: two foam halves with a 2 cm hinge gap. The plan is a rounded rectangle, and the profile has a bottom fillet, a side that bulges 4 mm and a top roll where the coloured landing fabric wraps over the edge. A rig `fold` (rotate z, 0–180°) about the hinge line on top lays the right half upside down on the left one. Webbing handles sit on the end and front of the fixed half, with a carpet patch at its front. Five draw calls (the moving half has cover and top only).
+- Finding: the first render had the front handle inside the pad because I flipped the face direction. Only the render showed it; the tests and contacts were green.
+- Checked: FORMWERK_ONLY=crash-pad npm test green on the second run (26 passed | 1 skipped; ok · 5 draw calls · 3980 triangles); contacts 0 of 21 cases; 5.9 kg; tsc clean. I looked at the defaults, every preset, the thinnest/roundest extreme, top and front views, handle close-ups and the fold at 90°, 120° and 180°. Blob 47eafec, baseline 4e5bb54. I compared the stored task text by eye, not by hash.
+
+Next:
+- Review #1283 crash-pad (47eafec, 4e5bb54, lines after sleepingBag).
+- Prototype the last two Depth 105 assets (climber sprite, climbing-wall model), one per cycle, with a registry anchor other than sleepingBag.
+- Peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- A person needs to listen in the preview to belay-rope (#1280), anemometer (#1274), flash-charge (#1272), engine-rev (#1265), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 778: carabiner accepted; ice-axe sprite cut as #1282)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
