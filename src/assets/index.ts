@@ -162,6 +162,7 @@ import { micStand } from "./props/mic-stand";
 import { studioLight } from "./props/studio-light";
 import { ropeBarrier } from "./props/rope-barrier";
 import { windsock } from "./props/windsock";
+import { weathervane } from "./props/weathervane";
 import { safe } from "./props/safe";
 import { atm } from "./props/atm";
 import { pizzaBox } from "./props/pizza-box";
@@ -395,6 +396,7 @@ export const ASSETS: AnyAsset[] = [
   studioLight,
   ropeBarrier,
   windsock,
+  weathervane,
   safe,
   atm,
   pizzaBox,
