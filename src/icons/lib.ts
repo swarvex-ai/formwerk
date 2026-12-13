@@ -129,6 +129,7 @@ import { share as shareIcon } from "./actions/share";
 import { link as linkIcon } from "./actions/link";
 import { sun as sunIcon } from "./status/sun";
 import { snowflake as snowflakeIcon } from "./status/snowflake";
+import { thermometer as thermometerIcon } from "./status/thermometer";
 import { moon as moonIcon } from "./status/moon";
 
 export { ICONS, iconById } from "./index";
@@ -266,4 +267,5 @@ export const share = zeichen(shareIcon);
 export const link = zeichen(linkIcon);
 export const sun = zeichen(sunIcon);
 export const snowflake = zeichen(snowflakeIcon);
+export const thermometer = zeichen(thermometerIcon);
 export const moon = zeichen(moonIcon);

@@ -127,6 +127,7 @@ import { share } from "./actions/share";
 import { link } from "./actions/link";
 import { sun } from "./status/sun";
 import { snowflake } from "./status/snowflake";
+import { thermometer } from "./status/thermometer";
 import { moon } from "./status/moon";
 
 export const ICONS: AnyIcon[] = [
@@ -256,6 +257,7 @@ export const ICONS: AnyIcon[] = [
   link,
   sun,
   snowflake,
+  thermometer,
   moon,
 ];
 export const iconById = (id: string) => ICONS.find((i) => i.id === id);
