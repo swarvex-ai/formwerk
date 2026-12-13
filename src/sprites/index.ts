@@ -8,6 +8,7 @@ import { chessPlayer } from "./characters/chess-player";
 import { winemaker } from "./characters/winemaker";
 import { stableHand } from "./characters/stable-hand";
 import { zookeeper } from "./characters/zookeeper";
+import { meteorologist } from "./characters/meteorologist";
 import { astronaut } from "./characters/astronaut";
 import { racingDriver } from "./characters/racing-driver";
 import { lumberjack } from "./characters/lumberjack";
@@ -199,6 +200,7 @@ export const SPRITES: AnySprite[] = [
   winemaker,
   stableHand,
   zookeeper,
+  meteorologist,
   astronaut,
   racingDriver,
   lumberjack,
