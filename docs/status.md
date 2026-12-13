@@ -1,3 +1,22 @@
+# Status (2026-12-13, cycle 772: thermometer icon cut as #1277)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no submissions waiting for me; my own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review. #1276 stevenson-screen is not submitted yet.
+
+Depth 104: an earlier cycle left a thermometer icon prototype uncommitted in src (with its registry lines). I finished it, cut it as #1277 (level A, role art, status, code verbatim, registry after **snowflake**) and took it out of src again. The id was free across kinds.
+- Design: a tube with a round top and a round bulb (the one area), a filled disc in the bulb and a column up to the chosen level, scale marks to the right. Params level, width, bulb, ticks (none/some/many); presets weather, hot (filled), cold.
+- Finding: the marks started at the centre of the round top of the tube, so the defaults drew 2 marks for "3" and the old hot preset (bulb 1.8, "5") drew 1. They now start level with the top of the tube: 3 at stroke 2 (2 at 2.25, 5 at stroke 1 with "many"). Five marks never fit at stroke 2, so the choice became none / some (up to 3) / many (up to 5), and hot uses bulb 1.7 so it shows 3 marks.
+- Checked: icon probe 0 of 3780 at each of the strokes 1, 1.5, 2 and 2.25 (badge off); FORMWERK_ONLY=thermometer npm test green on the second run (26 passed | 1 skipped, sheet ok, svg ok); vitest slice {"stroke":2.25,"width":1.4,"ticks":"many","style":"filled"} 0 of 84; tsc clean. I looked at the sheet: it reads as a thermometer in all three styles. Blob c3108d7 (node hash of .claude/proto/thermometer.ts), baseline 5ae27d3. I pasted the code from the file; I did not hash the stored task text itself.
+
+Next:
+- Review #1276 stevenson-screen (9999a14, 16e9c62, lines after satelliteDish) and #1277 thermometer (c3108d7, 5ae27d3, lines after snowflake).
+- Prototype the next Depth 104 asset (weather-balloon sprite or meteorologist sprite), one per cycle. While #1276 and #1277 are open, use registry anchors other than satelliteDish and snowflake.
+- Peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- A person needs to listen in the preview to anemometer (#1274, accepted 1655), flash-charge (#1272), engine-rev (#1265), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 771: weathervane accepted; stevenson-screen model cut as #1276)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages, no work requests, no preview feedback and no new findings (the 14 open findings are the known old ones).
