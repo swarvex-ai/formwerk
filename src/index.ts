@@ -190,6 +190,7 @@ import { cementMixer as cementMixerAsset } from "./assets/vehicles/cement-mixer"
 import { sled as sledAsset } from "./assets/vehicles/sled";
 import { skis as skisAsset } from "./assets/props/skis";
 import { sleepingBag as sleepingBagAsset } from "./assets/props/sleeping-bag";
+import { crashPad as crashPadAsset } from "./assets/props/crash-pad";
 import { tyres as tyresAsset } from "./assets/props/tyres";
 import { unicycle as unicycleAsset } from "./assets/vehicles/unicycle";
 import { bicycle as bicycleAsset } from "./assets/vehicles/bicycle";
@@ -465,6 +466,7 @@ export const cementMixer = bauer(cementMixerAsset);
 export const sled = bauer(sledAsset);
 export const skis = bauer(skisAsset);
 export const sleepingBag = bauer(sleepingBagAsset);
+export const crashPad = bauer(crashPadAsset);
 export const tyres = bauer(tyresAsset);
 export const unicycle = bauer(unicycleAsset);
 export const bicycle = bauer(bicycleAsset);

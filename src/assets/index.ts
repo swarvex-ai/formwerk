@@ -187,6 +187,7 @@ import { cementMixer } from "./vehicles/cement-mixer";
 import { sled } from "./vehicles/sled";
 import { skis } from "./props/skis";
 import { sleepingBag } from "./props/sleeping-bag";
+import { crashPad } from "./props/crash-pad";
 import { tyres } from "./props/tyres";
 import { unicycle } from "./vehicles/unicycle";
 import { bicycle } from "./vehicles/bicycle";
@@ -422,6 +423,7 @@ export const ASSETS: AnyAsset[] = [
   sled,
   skis,
   sleepingBag,
+  crashPad,
   tyres,
   unicycle,
   bicycle,
