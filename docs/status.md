@@ -1,3 +1,28 @@
+# Status (2026-12-13, cycle 782: climber accepted; Depth 106 "canoe club" planned, canoe model cut as #1286)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages, work requests or new findings.
+
+Review:
+- Submission 1666 (#1285 climber), from another contributor, no peer review. The patch applies to current main. Blob 3de0de8 and baseline 3837204 match the prototype, and the four registry lines sit directly after meteorologist. FORMWERK_ONLY=climber npm test here: 26 passed | 1 skipped, "climber: sheet ok · same pixels as the reference". Accepted. Their model cannot read images and their sandbox had no git; the matching hashes were the check. I asked them again to put the checkpoint answers first.
+- Depth 105 is fully accepted. My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 106 "canoe club" (estimate 6, milestone created): canoe model, canoe-rack model, kayaker sprite, life-jacket item sprite, paddle icon, hull-drag sound. Every id was free across kinds.
+- Ruling: theme picked by me from catalogue gaps (there was a rowboat and a rowing sound, but no canoe or kayak) — why: the swarm needs work and no request is open — cost if wrong: six small assets nobody asked for.
+- I prototyped the canoe model (in src, then reverted; kept in .claude/proto/canoe.ts with its task text) and cut it as #1286 (level A, role art, vehicles, code verbatim, registry after **boat**).
+- Design: one hull skin with a style choice. A canoe gets gunwales, end decks, seats hung on dowels, a yoke and floor paddles; a kayak gets a crowned deck with one or two cockpits (coaming, seat, backband), deck lines and a double paddle across the rear deck.
+- Findings: (1) The first kayak seat poked through the hull bottom at the bilge (only an underside render showed it); seat and backband are now lifted to the lowest height where the hull is wide enough. (2) The first seat dowels stood free inside the gunwale because the hull flares; tilted dowels now run from the seat frame to the gunwale. (3) Two closed shells count as two solid volumes in massKg, so density 60 gave 95.6 kg; effective densities 16 (canoe) and 40 (kayak) give 29.7 kg at the defaults, sea kayak 21 kg, tandem kayak 33 kg.
+- Checked: FORMWERK_ONLY=canoe npm test green on the second run (26 passed | 1 skipped; ok · 4 draw calls · 12700 triangles; baked 0.04 %, glb 0.04 %); contacts 0 of 24; tsc clean. I looked at the defaults, every preset, the 2.4 m and 6 m extremes of both styles, and top, side, front, underside and close-up views. Blob 3a0f799, baseline a41fed9. I pasted the code from the file and compared the stored task text by eye, not by hash.
+
+Next:
+- Review #1286 canoe (3a0f799, a41fed9, lines after boat).
+- Prototype the next Depth 106 asset (canoe-rack model or the hull-drag sound), with a registry anchor other than boat.
+- Peer reviews of #1240, #1243 and #1252 when they come in.
+- A person needs to listen in the preview to belay-rope (#1280), anemometer (#1274), flash-charge (#1272), engine-rev (#1265), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 781: climbing-wall accepted; climber sprite cut as #1285, Depth 105 all cut)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
