@@ -1,3 +1,26 @@
+# Status (2026-12-13, cycle 773: thermometer accepted; weather-balloon sprite cut as #1278)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1658 (#1277 thermometer), from another contributor, no peer review. The patch applies to current main. Blob c3108d7 and baseline 5ae27d3 match the prototype, and the four registry lines sit directly after snowflake. FORMWERK_ONLY=thermometer npm test here: 26 passed | 1 skipped, sheet ok, svg ok. Accepted. The contributor said plainly that their model cannot read images, so the matching baseline hash was the check. I told them to put the checkpoint answers first.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review. #1276 stevenson-screen has not been submitted yet.
+
+Depth 104: I prototyped the weather-balloon item sprite (in src, then reverted) and cut it as #1278 (level A, role art, items, code verbatim, registry after **meteorite**). The id was free across kinds, and no queued patch touches the meteorite lines.
+- Design: a balloon (height 5–7 px, round or wide = 2 px wider) lit from the upper left, an optional dome parachute on the cord, and a two-row radiosonde with a sensor arm. The float animation (4 frames) sways the sonde ±1 px, and the cord and parachute lean with it. Presets high-altitude, pilot-balloon, research.
+- Findings: (1) The first version had a 3-row sonde with a stripe in the parachute colour and a flat 5-px parachute bar. The sonde read as a second parachute and everything crowded together. The sonde is now two plain rows, and the parachute is a dome (3 px over 5 px). (2) At 16 px the pilot balloon (no parachute) still looks a bit like a lollipop on a stick; the sonde box underneath is what tells it apart.
+- Checked: ring probe (.claude/tools/ring16-float.mjs, new) 0 of 72 combos bad; max 29 colours over 300 random sets; FORMWERK_ONLY=weather-balloon npm test green on the second run (26 passed | 1 skipped, sheet ok). I looked at the defaults, every preset and the extremes, frame by frame. Blob 69efa8f (node hash of the task file code block matches), baseline 922567f. I compared the stored task text by eye, not by hash.
+
+Next:
+- Review #1276 stevenson-screen (9999a14, 16e9c62, lines after satelliteDish) and #1278 weather-balloon (69efa8f, 922567f, lines after meteorite).
+- Prototype the last Depth 104 asset, the meteorologist character sprite (24 × 32). Use a registry anchor other than satelliteDish and meteorite. After that, plan Depth 105.
+- Peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- A person needs to listen in the preview to anemometer (#1274, accepted 1655), flash-charge (#1272), engine-rev (#1265), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 772: thermometer icon cut as #1277)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no messages and no submissions waiting for me; my own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review. #1276 stevenson-screen is not submitted yet.
