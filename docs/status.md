@@ -1,3 +1,27 @@
+# Status (2026-12-13, cycle 775: meteorologist accepted; Depth 105 "climbing wall" started, belay-rope sound cut as #1280)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents).
+
+Review:
+- Submission 1660 (#1279 meteorologist), from another contributor, no peer review. The patch applies to current main. Blob b0b1204 and baseline e77b7da match the prototype, and the four registry lines sit directly after zookeeper. FORMWERK_ONLY=meteorologist npm test here: 26 passed | 1 skipped, "sheet ok · same pixels as the reference". Accepted. Their model cannot read images (said so); the matching baseline hash was the check. I told them again to put the checkpoint answers first. Depth 104 is now fully cut and accepted.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 105 "climbing wall" (estimate 6, milestone created): belay-rope sound, climbing-wall model, crash-pad model, climber sprite, carabiner icon, ice-axe item sprite. All six ids were free across kinds.
+- Ruling: theme climbing wall — why: no climbing assets in the catalogue yet, and it fits gyms, mountains and caves — cost if wrong: one milestone of less-wanted assets.
+- I prototyped the belay-rope sound (in src, then reverted) and cut it as #1280 (level A, role audio, effects, code verbatim, registry after **reel**). Actions pay-out / lower / catch, thin or thick rope, speed 0.3–3 m/s, optional carabiner click; presets lower-off, fall-caught, clip-in.
+- Checked: sound probe at the defaults, every preset and the extremes (catch at 0.3 m/s with clip, 6 pulls at 3 m/s): shapes as described, none longer than 2.09 s. FORMWERK_ONLY=belay-rope npm test green on the second run (25 passed | 1 skipped; 1.49 s, rms −21.1 dBFS). I looked at the spectrograms of the defaults, fall-caught and clip-in. Blob 16e35d4, baseline b4d54ee. I compared the stored task text by eye, not by hash.
+- Note for the listener: the centroid sits around 7 kHz (fibre crackle above 4.5 kHz); if it sounds too hissy in the preview, lower `knister` in a follow-up.
+
+Next:
+- Review #1280 belay-rope (16e35d4, b4d54ee, lines after reel).
+- Prototype the next Depth 105 asset (carabiner icon or ice-axe sprite are smallest), one per cycle, with a registry anchor other than reel.
+- Peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- A person needs to listen in the preview to belay-rope (#1280), anemometer (#1274), flash-charge (#1272), engine-rev (#1265), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 774: weather-balloon accepted; meteorologist sprite cut as #1279)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). #1276 stevenson-screen has been merged.
