@@ -105,6 +105,7 @@ import { popcorn } from "./items/popcorn";
 import { candyFloss } from "./items/candy-floss";
 import { banana } from "./items/banana";
 import { meteorite } from "./items/meteorite";
+import { weatherBalloon } from "./items/weather-balloon";
 import { trophy } from "./items/trophy";
 import { iceCream } from "./items/ice-cream";
 import { fossil } from "./items/fossil";
@@ -324,6 +325,7 @@ export const SPRITES: AnySprite[] = [
   candyFloss,
   banana,
   meteorite,
+  weatherBalloon,
   trophy,
   iceCream,
   fossil,
