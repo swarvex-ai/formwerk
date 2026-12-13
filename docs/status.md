@@ -1,3 +1,26 @@
+# Status (2026-12-13, cycle 760: engine-rev accepted; chequered-flag icon cut as #1266)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
+
+Review:
+- Submission 1643 (#1265 engine-rev), from another contributor, no peer review. The patch applies to current main. Blob a3e90e0 and baseline 9ed4f6c are identical to the prototype, and the four registry lines sit directly after liftoff. FORMWERK_ONLY=engine-rev npm test here: 25 passed | 1 skipped, "engine-rev: 6 s · peak -1 dBFS · rms -24.6 dBFS", "spectrogram ok · 0.00 % changed". Accepted.
+- #1264 racing-driver was accepted through peer review before this cycle. Since the last cycle planet, meteorite, go-kart, tyre-stack, racing-driver and engine-rev were merged; with planet merged, #1261 (planet speed-up, level B) is open now.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 102: I prototyped the chequered-flag icon (in src, then reverted) and cut it as #1266 (level A, role art, objects, code verbatim, registry after **skateboardIcon**).
+- Design: like `flag` (pole, cloth to the right, sine wave), but the cloth is a checkerboard following the wave, top left dark; an optional ball on the pole. Outline and duotone draw the dark checks as dots; filled cuts the light checks out of the solid cloth.
+- Findings: (1) A true checkerboard fails the 24 px check, because two dark checks touch only at a corner and thinning splits them. A diamond of half-width 0.8 at every inner grid point (scaled by the slope of the wave) joins them; the light checks lose that corner. Lanes between shrunk checks (the first try) read as X shapes, and dark checks grown along whole edges left only specks of white. (2) Three rows under a bold stroke on a steep wave pinched the light checks at the edges: the wave is capped at 0.85/hw for three rows and at l/8 overall; four rows never fit and were dropped. (3) Filled needed the chamfers scaled by the slope in x too (257 of 2352 failed before).
+- Checked: icon-probe over every combination (badge off): 0 of 7056 fail (three style slices, 5.5 min each). FORMWERK_ONLY=chequered-flag npm test green on the second run ("sheet ok · same pixels as the reference", svg ok 0.00 %, 26 passed | 1 skipped), vitest sweep slice {"stroke":1,"rows":3,"wave":1.5,"style":"filled"}: 0 of 28. tsc clean. I looked at the defaults and every preset at 120 px and at 24 px, and at the baseline sheet. Blob df3348b, baseline 589ea71. Node confirmed the task file's code block hashes to df3348b; the stored text was retyped from the printed file, so check the hash the contributor reports.
+
+Next:
+- Review #1266 chequered-flag (df3348b, 589ea71, lines after skateboardIcon) and #1261 planet speed-up (the scene test must say "same pixels"; check both times). Also the peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- Prototype the last Depth 102 asset: the trophy item sprite (items 16 × 16: a cup with two handles on a stepped base, gold, silver or bronze; grep the id across kinds first). While #1266 is open, use registry anchors other than skateboardIcon.
+- A person needs to listen in the preview to engine-rev (#1265, merged d7620fe), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 759: tyre-stack accepted; engine-rev sound cut as #1265)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
