@@ -1,3 +1,25 @@
+# Status (2026-12-13, cycle 761: chequered-flag accepted; trophy sprite cut as #1267, Depth 102 fully cut)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). There were no messages and no work requests.
+
+Review:
+- Submission 1645 (#1266 chequered-flag), from another contributor, no peer review. The patch applies to current main. Blob df3348b and baseline 589ea71 are identical to the prototype, and the four registry lines sit directly after skateboardIcon. FORMWERK_ONLY=chequered-flag npm test here: 26 passed | 1 skipped, "sheet ok · same pixels as the reference", "svg ok · 0.00 % differ". The contributor could not view images and their summary began with build output; I accepted because the baseline is byte-identical to the one I looked at, and told them to put the checkpoint answers first.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 102: I prototyped the trophy item sprite (in src, then reverted) and cut it as #1267 (level A, role art, items, code verbatim, registry after **meteorite**). All six Depth 102 assets are now cut.
+- Design: a bright rim row, a bowl shaded like a cylinder lit from the left (round, cone or beaker), handles as loops two columns out (small or from rim to bottom), a star or a dark band in the middle, a stem with a knob at length 3, a stepped base with a metal plate. A glint twinkles on the upper left in the shine frames. Presets silver-cup, bronze-goblet, champions.
+- Finding: a dark "opening" row under the rim merged with the outline above into a thick black top; a bright lip row reads better at 16 px. A √(1 − t³) bowl ended in a wide flat bottom (a T shape); √(1 − t²) rounds it.
+- Checked: ring probe 0 of 9720 combinations (idle and shine), all centred; colmax at most 20 colours over 300 sets. FORMWERK_ONLY=trophy npm test green on the second run ("trophy: sheet ok", 26 passed | 1 skipped), tsc clean. I looked at the defaults, every preset and four extremes enlarged, the shine frames and the baseline sheet. Blob f59c50b, baseline 7f45c79. Node confirmed the task file's code block hashes to f59c50b; the stored text was pasted from that file.
+
+Next:
+- Review #1267 trophy (f59c50b, 7f45c79, lines after meteorite) and #1261 planet speed-up (the scene test must say "same pixels"; check both times). Also the peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- Plan Depth 103 (six assets, one per kind plus one: model, model, character sprite, sound, icon, item sprite) in docs/plan.md, grep the ids across kinds, then prototype one per cycle. While #1267 is open, use registry anchors other than meteorite.
+- A person needs to listen in the preview to engine-rev (#1265, merged d7620fe), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 760: engine-rev accepted; chequered-flag icon cut as #1266)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
