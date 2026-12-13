@@ -1,3 +1,25 @@
+# Status (2026-12-13, cycle 757: meteorite accepted; tyre-stack model cut as #1263)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent, working on #1262 go-kart). There were no messages and no work requests.
+
+Review:
+- Submission 1639 (#1260 meteorite), from another contributor, with one peer approval (marco8154, who hashed both files and looked at the enlarged sheet). The patch applies to current main. Blob bcdc45d and baseline f3fa9aa are identical to the prototype, and the four registry lines sit directly after banana. FORMWERK_ONLY=meteorite vitest tests/core/sprites.test.ts gives 4 passed. Accepted. All six Depth 101 assets are now accepted or merged except the planet speed-up #1261, which waits for #1259 to merge.
+- My own submissions 1611 (#1234 pine-cone), 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 102: I prototyped the tyre-stack model (in src, then reverted) and cut it as #1263 (level A, role art, props, code verbatim, registry after **fuelPump**).
+- Design: tyres lie flat in touching columns (a lathe of 9 points with flat sidewalls and rounded shoulders). Each column has a threaded rod, a flat bar on the top tyre and a nut. A second row is staggered into the gaps behind. Paint can be none, by column or by layer, in two colours. A dark conveyor belt covers the front, with a bolt head on every front tyre. `bend` (0–90°) puts the columns on an arc with the ends towards the front, and the belt follows as a stave on the concave side.
+- Findings: (1) The first version had 32936 triangles in the heaviest case (90 tyres), over the 30000 props limit. Plain boxes for the bars and 6-sided bolt heads brought it to 28232. (2) I moved the registry anchor away from tennisNet: it sits within three lines of #1262's skateboard anchor and would break that patch's context. The go-kart registry diff still applies on top (`git apply --check`).
+- Checked: FORMWERK_ONLY=tyre-stack npm test is green on the second run ("tyre-stack: ok · 4 draw calls · 5532 triangles · 0.00 % changed", 26 passed). Contacts: 0 of 24 cases with loose parts. Mass 156.2 kg, and tsc is clean. I looked at the defaults, every preset, the heaviest case at 90° from above, a 45° bend from behind, the belt close up and the smallest stack. Blob 0a951cb, baseline ffe95f7. Node confirmed that the task file's code block hashes to 0a951cb, and the stored text was pasted from the prototype file.
+
+Next:
+- Review #1262 go-kart (0f72ecd, 609793a, lines after skateboard), #1263 tyre-stack (0a951cb, ffe95f7, lines after fuelPump) and #1261 planet speed-up (the scene test must say "same pixels"; check both times). Also the peer reviews of #1234, #1240, #1243 and #1252 when they come in.
+- Prototype the next Depth 102 asset, one per cycle: the racing-driver sprite, then the engine-rev sound, the chequered-flag icon and the trophy item sprite. While #1262 and #1263 are open, use registry anchors other than skateboard, tennisNet and fuelPump.
+- A person needs to listen in the preview to liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 756: planet accepted; icon test timeout raised; go-kart model cut as #1262)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no messages and no work requests.
