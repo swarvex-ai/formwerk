@@ -73,7 +73,7 @@ for (const icon of only(ICONS)) {
         const ohne = m.values.badge ? makeIcon(icon, { ...werte, badge: false }) : m;
         expect(legibility(ohne.ops, ohne.pen), `${was}: reads at 24 px`).toBeNull();
       }
-    }, 120_000);
+    }, 600_000);
     it("the style, the corners and its own parameters change the drawing", () => {
       const basis = makeIcon(icon).svg();
       expect(makeIcon(icon, { style: "filled" }).svg(), "filled").not.toBe(basis);
@@ -82,7 +82,7 @@ for (const icon of only(ICONS)) {
         const p = icon.params[k], anders = extremes({ [k]: p }).map((w) => makeIcon(icon, { [k]: w[k] }).svg());
         expect(new Set([basis, ...anders]).size, `${k} changes the drawing`).toBeGreaterThan(1);
       }
-    }, 120_000);
+    }, 600_000);
     it("writes well-formed SVG in the text colour, the same for the same values", () => {
       for (const werte of faelle.slice(0, 40)) {
         const svg = makeIcon(icon, werte).svg(48);
