@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 802: tatami accepted; makiwara model cut as #1306)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1686 (#1305 tatami), from another contributor, no peer review. The patch applies to current main; the file is byte-identical to .claude/proto/tatami.ts (blob e4e4c22), baseline 5c69cc6, and the four registry lines sit directly after hitchingPost. FORMWERK_ONLY=tatami npm test here: 26 passed | 1 skipped, "tatami: ok · 2 draw calls · 924 triangles · 0.00 % changed", baked and glb ok (0.07 %). Their model could not read images and said so; the summary began with a JSON fragment, which I noted in the reason. Accepted. Depth 109: 2 of 6 accepted.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review.
+
+Depth 109: I prototyped the makiwara model (in src, then reverted; kept in .claude/proto/makiwara.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1306 (level A, role art, props, registry after **punchingBag**).
+- Design: a board whose front stays upright and whose back tapers to a third at the top; a straw rope pad (turns round board and pad) or a leather cushion with two straps; base block with wedges, cross foot with four braces, or an earth mound. The board and pad are the moving part flex (0–6°, the top springs back).
+- Findings: the earth mound first had a dark rim, because the closed lathe bottom shared its normal with the rim; the mound is now open at the bottom (it lies on the floor).
+- Checked: FORMWERK_ONLY=makiwara npm test green on the second run (26 passed | 1 skipped; 3 draw calls, 1524 triangles; heaviest 2856; 0 of 25 cases with loose parts; baked 0.03 %, glb 0.04 %); tsc clean. I looked at the defaults, the side, the pad from front and back, the flex at 6°, every base close up and every preset. Blob 45337b1, baseline 3239f9c. The code block in the generated task text hashes to the blob; the stored task reads the same, but I did not hash the stored copy.
+
+Next:
+- Review #1306 makiwara (45337b1, 3239f9c, lines after punchingBag) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the next Depth 109 asset (judoka sprite; then martial-belt item sprite, icon). Use a registry anchor other than ballClack, hitchingPost and punchingBag; grep ids across all kinds first.
+- A person needs to listen in the preview to breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 801: breakfall accepted; tatami model cut as #1305)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
