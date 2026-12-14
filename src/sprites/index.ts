@@ -157,6 +157,7 @@ import { pot } from "./items/pot";
 import { herbs } from "./items/herbs";
 import { sack } from "./items/sack";
 import { shoe } from "./items/shoe";
+import { iceSkate } from "./items/ice-skate";
 import { die } from "./items/die";
 import { chessPiece } from "./items/chess-piece";
 import { card } from "./items/card";
@@ -385,6 +386,7 @@ export const SPRITES: AnySprite[] = [
   herbs,
   sack,
   shoe,
+  iceSkate,
   die,
   chessPiece,
   card,
