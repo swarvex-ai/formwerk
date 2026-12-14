@@ -1,3 +1,26 @@
+# Status (2026-12-14, cycle 785: hull-drag accepted; life-jacket sprite cut as #1289)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages or work requests.
+
+Review:
+- Submission 1669 (#1288 hull-drag), from another contributor, no peer review. The patch applies to current main. Blob 2666831 and baseline 5b035b2 match the prototype, and the four registry lines sit directly after rowing. FORMWERK_ONLY=hull-drag npm test here: 25 passed | 1 skipped, "1.3 s · peak -1 dBFS · rms -16.5 dBFS · end -45 dB", "spectrogram ok · 0.00 % changed". Accepted.
+- Finding: their view of the brief showed line 50 as `x = white(r);`, because `* v` between two asterisks was read as emphasis. The stored task text was correct. They caught it through the blob and the unused `v` that tsc reported. From now on, verbatim briefs say: "If tsc reports an unused name or the hash differs, your copy lost characters."
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review.
+
+Depth 106: I prototyped the life-jacket item sprite (in src, then reverted; kept in .claude/proto/life-jacket.ts with its task text, registry diff and baseline) and cut it as #1289 (level A, role art, items, registry after **swimRing**). The id was free across kinds.
+- Design: a front view mirrored about the zip, with shoulder straps, armholes, a round or V neck, straps with a buckle, foam seams, an optional collar and reflective strips.
+- Findings: (1) A dark right half made the vest read as two halves; now only the right edge is dark. (2) Armholes cut in by 1 px did not show; they now widen over two rows. (3) Three straps on a length-9 vest merged into a black block, so straps now sit at least one row apart (2 at most there). (4) At chest 4 the collar turned the vest into a bell, so the child preset has no collar.
+- Checked: FORMWERK_ONLY=life-jacket npm test green on the second run (26 passed | 1 skipped; "sheet ok · same pixels as the reference"); 16–21 colours. I looked at the defaults, every preset and the extremes enlarged. Blob e1c6f64, baseline e5e94ea. The code block in the task text file hashes to the blob; the stored task text matched by eye.
+
+Next:
+- Review #1289 life-jacket (e1c6f64, e5e94ea, lines after swimRing) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the last two Depth 106 assets: the paddle icon (run the sweep before cutting) and the kayaker sprite (characters, work = paddle stroke). Use registry anchors other than boat, bikeRack, rowing and swimRing.
+- A person needs to listen in the preview to hull-drag (#1288) and to the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 784: hull-drag sound cut as #1288)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no open messages.
