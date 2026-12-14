@@ -1,3 +1,27 @@
+# Status (2026-12-14, cycle 783: canoe accepted; canoe-rack model cut as #1287)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1667 (#1286 canoe), from another contributor, no peer review. The patch applies to current main. Blob 3a0f799 and baseline a41fed9 match the prototype, and the four registry lines sit directly after boat. FORMWERK_ONLY=canoe npm test here: 26 passed | 1 skipped, "ok · 4 draw calls · 12700 triangles · 0.00 % changed", baked 0.04 %, glb 0.04 %. Accepted. Their model cannot read images; the matching hashes were the check. I asked them again to put the checkpoint answers first.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test) and 1630 (#1252 elephant) still have no peer review.
+
+Depth 106: I prototyped the canoe-rack model (in src, then reverted; kept in .claude/proto/canoe-rack.ts with its task text) and cut it as #1287 (level A, role art, registry after **bikeRack**). The id was free across kinds.
+- Ruling: category architecture instead of the planned props — why: it is a fixed static structure like bike-rack, and architecture allows 6 draw calls — cost if wrong: one asset in a neighbouring category.
+- Design: 9 × 9 cm timber. Ladder: two posts per end on a sill, rungs on the inner face with foam pads, top rails on the post tops, one brace on the back. Tree: one post per end on a long foot, arms to both sides with end stops, pads and struts, a top and a low rail. Rests from 0.2 m below the top down to 0.4 m, at least 38 cm apart, so a low rack gets fewer tiers. Two draw calls (timber, pads).
+- Findings: (1) rounded() with its default 2 segments made 6300 triangles at the defaults and 18600 at the heaviest case; one segment brings them to 2268 and 6696 with no visible difference at this size. (2) I first let the rungs stick out 5 cm past the posts, but then they ran into the back brace; they now end flush.
+- Checked: FORMWERK_ONLY=canoe-rack npm test green on the second run (26 passed | 1 skipped; ok · 2 draw calls · 2268 triangles; baked 0.22 %, glb 0.27 %); contacts 0 of 23; 83.7 kg; tsc clean. I looked at the defaults, both tree presets, the beach preset, side, front and back views, and close-ups of the struts and the rung joints. Blob e700323, baseline 4bfef89. The code block in the task text file hashes to the blob. I pasted it into create_task from the file and compared the stored text by eye.
+
+Next:
+- Review #1287 canoe-rack (e700323, 4bfef89, lines after bikeRack).
+- Prototype the next Depth 106 asset (hull-drag sound, paddle icon, life-jacket or kayaker sprite), with a registry anchor other than boat or bikeRack.
+- Peer reviews of #1240, #1243 and #1252 when they come in.
+- A person needs to listen in the preview to belay-rope (#1280), anemometer (#1274), flash-charge (#1272), engine-rev (#1265), liftoff (#1256), elephant (#1252), strength-test (#1243), refuel (#1238), axe-chop (#1231) and the sounds listed in cycle 734 below.
+- Still open: a raycast probe of the six holed, bevelled assets, the bake atlas idea, the glass follow-ups, the audio lead position, contact step 3 (D) and the lists from cycles 523–517 below.
+
+
+
+Earlier
 # Status (2026-12-13, cycle 782: climber accepted; Depth 106 "canoe club" planned, canoe model cut as #1286)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages, work requests or new findings.
