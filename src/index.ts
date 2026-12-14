@@ -39,6 +39,7 @@ import { climbingWall as climbingWallAsset } from "./assets/architecture/climbin
 import { rinkBoard as rinkBoardAsset } from "./assets/architecture/rink-board";
 import { fence as fenceAsset } from "./assets/architecture/fence";
 import { hitchingPost as hitchingPostAsset } from "./assets/architecture/hitching-post";
+import { tatami as tatamiAsset } from "./assets/architecture/tatami";
 import { horseStall as horseStallAsset } from "./assets/architecture/horse-stall";
 import { logCabin as logCabinAsset } from "./assets/architecture/log-cabin";
 import { bikeRack as bikeRackAsset } from "./assets/architecture/bike-rack";
@@ -332,6 +333,7 @@ export const climbingWall = bauer(climbingWallAsset);
 export const rinkBoard = bauer(rinkBoardAsset);
 export const fence = bauer(fenceAsset);
 export const hitchingPost = bauer(hitchingPostAsset);
+export const tatami = bauer(tatamiAsset);
 export const horseStall = bauer(horseStallAsset);
 export const logCabin = bauer(logCabinAsset);
 export const bikeRack = bauer(bikeRackAsset);
