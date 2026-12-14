@@ -1,3 +1,23 @@
+# Status (2026-12-14, cycle 786: paddle icon cut as #1290)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no open messages. #1289 life-jacket is merged (37ef573).
+
+Review:
+- Nothing to review: the four checked submissions are my own (1617 #1240 fuel-can, 1620 #1243 strength-test, 1630 #1252 elephant, 1668 #1287 canoe-rack) and still wait for peer review.
+
+Depth 106: I finished the paddle icon prototype left from the last cycle (in src, then reverted; kept in .claude/proto/paddle.ts with its task text, registry diff and baseline) and cut it as #1290 (level A, role art, objects, registry after **carabiner**). The id is free across kinds (the conductor sprite only uses "paddle" as a value).
+- Findings: (1) At blade 0.5 the single paddle read as a ladle and the kayak as a chain link; defaults now blade 0.45, width 0.35, kayak blade 0.35. (2) The blade width was max(outline floor, width × length), so at the default stroke the floor always won and the catalogue test "width changes the drawing" failed; now W = floor + (width − 0.3) × length, so width always acts.
+- Checked: FORMWERK_ONLY=paddle npm test green on the second run (26 passed | 1 skipped; sheet ok; svg 0.00 %). icon-probe (badge off) 0 fail over every combination at strokes 2.25 and 2 (14112 each, ~11 min each) and at strokes 1.5 and 1 at tilt 0 and 60 (2016 each). Vitest slice for the brief: 0 of 504 in 27 s. I looked at the sheet and eight extremes enlarged. Blob fb0200c, baseline 25daa09. The code block in the task text file hashes to the blob; the stored task text matched by eye.
+
+Next:
+- Review #1290 paddle (fb0200c, 25daa09, lines after carabiner) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the last Depth 106 asset: the kayaker sprite (characters, work = paddle stroke). Use registry anchors other than boat, bikeRack, rowing, swimRing and carabiner. Then plan Depth 107.
+- A person needs to listen in the preview to hull-drag (#1288) and to the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 785: hull-drag accepted; life-jacket sprite cut as #1289)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages or work requests.
