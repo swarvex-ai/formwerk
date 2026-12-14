@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 790: ball-clack accepted; cue-chalk sprite cut as #1294)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1674 (#1293 ball-clack), from another contributor, no peer review. The patch applies to current main. Blob 7b0b767 and baseline c4b5680 match the prototype, and the four registry lines sit directly after golfPutt. FORMWERK_ONLY=ball-clack npm test here: 25 passed | 1 skipped; 1.212 s, rms −29.8 dBFS; spectrogram ok 0.00 %. Accepted. Their model cannot read images and said so. Depth 107: 2 of 6 accepted.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review. All four still apply to current main and to the cue-chalk registry lines.
+
+Depth 107: I prototyped the cue-chalk item sprite (in src, then reverted; kept in .claude/proto/cue-chalk.ts with its task text, registry diff and baseline) and cut it as #1294 (level A, role art, items, registry after **iceAxe**).
+- Design: an oblique cube like the die. The top is bare light chalk with a hollow that is shadowed on its back wall. The front and side are in a paper wrapper with a two-row band in the chalk colour, or bare chalk. Wear is new (flat), used or worn (the hollow breaks the front edge).
+- Finding: with a 3-row top, the used hollow read as a one-row slot. A 4-row top from width 6 shows it as a dip.
+- Checked: FORMWERK_ONLY=cue-chalk npm test green on the second run (26 passed | 1 skipped; sheet ok). ring16 0 of 180, at most 10 colours. I looked at the defaults, every preset and the extremes enlarged. Blob 4c7906e, baseline 9e514c7. The code block in the task text hashes to the blob; the stored task text is my literal text.
+
+Next:
+- Review #1294 cue-chalk (4c7906e, 9e514c7, lines after iceAxe) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the next Depth 107 asset (cue-rack, billiard-player or billiard-ball). Use registry anchors other than bistroTable, golfPutt and iceAxe.
+- A person needs to listen in the preview to ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 789: pool table accepted; ball-clack sound cut as #1293)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
