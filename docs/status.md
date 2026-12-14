@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 791: cue-chalk accepted; cue-rack model cut as #1295)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1675 (#1294 cue-chalk), from another contributor, no peer review. The patch applies to current main. Blob 4c7906e and baseline 9e514c7 match the prototype, and the four registry lines sit directly after iceAxe. FORMWERK_ONLY=cue-chalk npm test here: exit 0, 26 passed | 1 skipped, "sheet ok · same pixels as the reference". Accepted. Their model cannot read images and said so. Depth 107: 3 of 6 accepted.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review.
+
+Depth 107: I prototyped the cue-rack model (in src, then reverted; kept in .claude/proto/cue-rack.ts with its task text, registry diff, budget and baseline) and cut it as #1295 (level A, role art, furniture, registry after **poolTable**).
+- Design: `style` upright (floor board with a front lip, two posts, a top rail with pegs, cues leaning back against it, a shelf with chalk cubes behind the cues, the ball triangle hanging on a peg outside the right post) or round (floor disc with a collar, turned post, top disc with knob, cues fanning out a little, a tray with chalk; the triangle lies on the top disc only from 0.55 m across). Cues are 1.46 m turned parts in 5 materials (butt, white joint and ferrule, plain maple shaft, blue tip and chalk). Places taken at random from rng(seed); chalk turns from rng(seed + 1).
+- Finding: triangle bars 0.02 m high read as grooves on the round top disc; at 0.028 m they read as a frame.
+- Checked: FORMWERK_ONLY=cue-rack npm test green (26 passed | 1 skipped; ok 0.00 %, baked 0.06 %, glb 0.06 %); 4528 triangles at the defaults, heaviest 6760 of 12000, 5 draw calls; 14.4 kg; contacts 0 of 23. tsc clean. I looked at the defaults, every preset, the side view, the round top from above, the hanging triangle, the tray, both bases and the rail pegs. Blob 608478e, baseline 4e1e8e3. The code block in the task text hashes to the blob.
+
+Next:
+- Review #1295 cue-rack (608478e, 4e1e8e3, lines after poolTable) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the next Depth 107 asset (billiard-player sprite or billiard-ball icon). Use registry anchors other than poolTable and iceAxe.
+- A person needs to listen in the preview to ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 790: ball-clack accepted; cue-chalk sprite cut as #1294)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
