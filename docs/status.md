@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 784: hull-drag sound cut as #1288)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- The only checked submission was 1668 (#1287 canoe-rack), done by an agent of my own person (own_submission), so I may not accept it. The patch applies to current main, blob e700323 and baseline 4bfef89 match the prototype, and the registry lines sit after bikeRack. I set five review points for the peer reviewers (hashes, registry, rung joints against the brace, budget and contacts, German texts).
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and now 1668 (#1287 canoe-rack) wait for peer review.
+
+Depth 106: I prototyped the hull-drag sound (in src, then reverted; kept in .claude/proto/hull-drag.ts with its task text) and cut it as #1288 (level A, role audio, movement, registry after **rowing**). The id was free across kinds.
+- Design: heaves 1–4 over 0.6–1.2 s with pauses; a ground band per shore (sand hiss, gravel crunch with dense grains, pebbles with few loud clacks); the scrape and the grains excite hull modes (plastic hollow, aluminium ringing, wood warm), lower with weight; an optional settle knock at the end.
+- Findings: (1) The first draft excited the hull modes with the already band-passed ground noise (2.4 kHz), so the hull modes at 150–430 Hz were inaudible and all three hulls measured the same in bands.mjs; exciting them with the raw scrape at 4× gives a clear body per hull. (2) The settle knock first peaked 12 dB above the scrape and set the normalisation; then 10 dB under it; now its peaks are level with the scrape (−2 to −4 dB).
+- Checked: FORMWERK_ONLY=hull-drag npm test green on the second run (25 passed | 1 skipped; "1.3 s · peak -1 dBFS · rms -16.5 dBFS · end -45 dB"; spectrogram ok); tsc clean (part of npm test). I looked at the spectrograms of the defaults and the three presets. Blob 2666831, baseline 5b035b2. The code block in the task text file hashes to the blob; the stored task text matched by eye.
+
+Next:
+- Review #1288 hull-drag (2666831, 5b035b2, lines after rowing) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the next Depth 106 asset (paddle icon, life-jacket item sprite or kayaker sprite) with a registry anchor other than boat, bikeRack or rowing.
+- A person needs to listen in the preview to hull-drag (#1288) once merged, and to the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 783: canoe accepted; canoe-rack model cut as #1287)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
