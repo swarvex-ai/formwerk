@@ -162,6 +162,7 @@ import { golfBall } from "./items/golf-ball";
 import { tennisBall } from "./items/tennis-ball";
 import { basketball } from "./items/basketball";
 import { swimRing } from "./items/swim-ring";
+import { lifeJacket } from "./items/life-jacket";
 import { sprayCan } from "./items/spray-can";
 import { cassette } from "./items/cassette";
 import { filmRoll } from "./items/film-roll";
@@ -386,6 +387,7 @@ export const SPRITES: AnySprite[] = [
   tennisBall,
   basketball,
   swimRing,
+  lifeJacket,
   sprayCan,
   cassette,
   filmRoll,
