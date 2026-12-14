@@ -137,6 +137,7 @@ import { chest } from "./items/chest";
 import { sword } from "./items/sword";
 import { fireAxe } from "./items/fire-axe";
 import { iceAxe } from "./items/ice-axe";
+import { cueChalk } from "./items/cue-chalk";
 import { shield } from "./items/shield";
 import { life } from "./items/life";
 import { bomb } from "./items/bomb";
@@ -363,6 +364,7 @@ export const SPRITES: AnySprite[] = [
   sword,
   fireAxe,
   iceAxe,
+  cueChalk,
   shield,
   life,
   bomb,
