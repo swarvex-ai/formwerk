@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 795: skate-glide merged; hockey-stick icon cut as #1299)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no open messages and no submissions for me to decide.
+
+Review:
+- #1298 skate-glide is on main (905ddeb); it went through without a decision of mine. Depth 108: 1 of 6 merged.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review.
+
+Depth 108: the last cycle had left a hockey-stick icon prototype in src. I finished it, kept it in .claude/proto/hockey-stick.ts with its task text (and .task.tpl), registry diff and baseline, reverted src, and cut it as #1299 (level A, role art, objects, registry after **billiardBall**).
+- Design: the stick is one area, the shaft leaning left with its foot at the bottom right. Ice: a short heel arc into a level blade a little taller than the shaft, puck as a flat disc seen slightly from above. Field: a J hook whose end points up, a ball. The puck or ball sits under the toe, pushed down until a stroke and a clear margin separate it from the stick.
+- Finding: each combination costs ~100 ms (build with the puck search plus legibility), so the full sweep (28,800 combos) runs about 50 min. I probed (badge off) both kinds at strokes 2.25 and 1, all lean, blade, width, puck, corners and styles: 0 of 4 × 2100. Brief slice {"kind":"field","stroke":2.25,"lean":55}: 0 of 300 in 19 s.
+- Checked: FORMWERK_ONLY=hockey-stick npm test green on the second run (26 passed | 1 skipped; sheet ok; svg 0.00 %); tsc clean. I looked at the sheet (defaults and every preset in all three styles). Blob df7bd2e, baseline cc25e2e. The code block in the generated task text hashes to the blob; the stored text was pasted from it and reads the same.
+
+Next:
+- Review #1299 hockey-stick (df7bd2e, cc25e2e, lines after billiardBall) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the next Depth 108 asset: ice-skate item sprite (quickest), then figure-skater, rink-board, ice-resurfacer. Use a registry anchor other than hullDrag and billiardBall.
+- A person needs to listen in the preview to skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 794: billiard-player accepted, Depth 107 complete; Depth 108 ice rink planned, skate-glide sound cut as #1298)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages and no work requests.
