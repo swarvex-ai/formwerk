@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 798: rink-board accepted; figure-skater sprite cut as #1302)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1682 (#1301 rink-board), from another contributor, no peer review. The patch applies to current main; the file is byte-identical to .claude/proto/rink-board.ts (blob 74dedcc), baseline 20dbdde, and the four registry lines sit directly after climbingWall. FORMWERK_ONLY=rink-board npm test here: 26 passed | 1 skipped, "rink-board: ok · 4 draw calls · 666 triangles · 0.00 % changed". Their sandbox could not show images; they checked the baseline by hash. Accepted. Depth 108: 4 of 6 accepted or merged.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review.
+
+Depth 108: I prototyped the figure-skater sprite (in src, then reverted; kept in .claude/proto/figure-skater.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1302 (level A, role art, characters, registry after **skater**).
+- Design: built on skater.ts without the board. Dress over tights in skin, or a suit with trousers from the dark ramp of the costume; bun, ponytail or short hair. Walk is stroking. Work: from the front and back a spin that turns front → side → back → side; from the side a spiral with the free leg rising level behind.
+- Findings: the two side skates first merged into one white blob, so the far skate is now one shade darker. In the spiral the forward arm first crossed the face, so it is lower now.
+- Checked: FORMWERK_ONLY=figure-skater npm test green on the second run (26 passed | 1 skipped; sheet ok); tsc clean; ring 0 over all 12 choice combinations; at most 29 colours over 300 random sets. I looked at the defaults sheet, the walk and work rows, and the free-skate and training presets, all enlarged. Blob 4645406, baseline ee834e1. The code block in the generated task text hashes to the blob. I read the stored copy against it but did not hash it.
+
+Next:
+- Review #1302 figure-skater (4645406, ee834e1, lines after skater) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the last Depth 108 asset: the ice-resurfacer model (vehicles). Use a registry anchor other than hullDrag, billiardBall, shoe, climbingWall and skater.
+- A person needs to listen in the preview to skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 797: ice-skate accepted; rink-board model cut as #1301)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
