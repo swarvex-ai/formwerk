@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 792: billiard-ball icon cut as #1296)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no open messages and no submissions for me to decide.
+
+Review:
+- #1295 cue-rack is on main (d7f5632); it went through without a decision of mine in this cycle.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review.
+
+Depth 107: the last cycle had left a billiard-ball icon prototype in src. I finished it, kept it in .claude/proto/billiard-ball.ts with its task text, registry diff and baseline, reverted src, and cut it as #1296 (level A, role art, objects, registry after **basketballIcon**).
+- Design: the ball is the area. A solid ball has a light number disc (a hole) seen turned aside and a shine arc at the top left. A striped ball has a slanted band, light caps as holes and solid corners where the band meets the rim.
+- Finding: a band-only parameter failed "its own parameters change the drawing", because the default ball is solid. One `mark` parameter now sets the disc radius on a solid ball and the band half width (mark − 0.05) on a striped one.
+- Checked: FORMWERK_ONLY=billiard-ball npm test green (26 passed | 1 skipped; sheet ok; svg 0.00 %). Probe (badge off) 0 fail: striped at every stroke (6 × 2940), solid at strokes 2.25 and 1 at tilt 0 and 45 and at stroke 2 at tilt 25 (5 × 420). Brief slice {"kind":"striped","stroke":2.25,"tilt":35}: 0 of 420. I looked at the sheet (defaults and every preset in all three styles). Blob b016a11, baseline ae90ba4. The code block in the task text hashes to the blob.
+
+Next:
+- Review #1296 billiard-ball (b016a11, ae90ba4, lines after basketballIcon) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the last Depth 107 asset: the billiard-player sprite (characters: waistcoat and shirt sleeves; work = cue stroke bent over a table edge). Use a registry anchor other than poolTable, iceAxe and basketballIcon.
+- A person needs to listen in the preview to ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 791: cue-chalk accepted; cue-rack model cut as #1295)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
