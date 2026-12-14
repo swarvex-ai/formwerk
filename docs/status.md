@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 794: billiard-player accepted, Depth 107 complete; Depth 108 ice rink planned, skate-glide sound cut as #1298)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages and no work requests.
+
+Review:
+- Submission 1678 (#1297 billiard-player), from another contributor, no peer review. The patch applies to current main. Blob 74b70ad and baseline c8731b3 match the prototype, and the four registry lines sit directly after bowler. FORMWERK_ONLY=billiard-player npm test here: exit 0, 26 passed | 1 skipped, "sheet ok · same pixels as the reference". Accepted. Their model cannot read images and said so. Depth 107: all 6 accepted or merged.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review.
+
+Depth 108 "ice rink" (estimate 6): skate-glide sound, ice-resurfacer model, rink-board model, figure-skater sprite, ice-skate item sprite, hockey-stick icon. All six ids were free across kinds (skater is the skateboarder). I prototyped the skate-glide sound (in src, then reverted; kept in .claude/proto/skate-glide.ts with its task text, registry diff and baseline) and cut it as #1298 (level A, role audio, movement, registry after **hullDrag**).
+- Design: strides 1–4, each a short crunch then a bright hiss with a thin edge tone; rink or lake (low boom and a falling chirp per push); ending glide out, hockey stop spray or toe-pick tap.
+- Findings: the first stop tail (0.34 s) broke the 1.5 s movement limit at duration 1.2 (1.54 s); the spray now ends within 0.3 s. The first lake boom was 10 dB above the glide; it is about 5 dB above now. The toe ending cut the hiss abruptly; the last 8 % of the last stride now lifts off.
+- Checked: FORMWERK_ONLY=skate-glide npm test green on the second run (25 passed | 1 skipped; 1.2 s, rms −21.1 dBFS, end −69.6 dB); tsc clean. I looked at the spectrograms of the defaults, lake-glide and figure-skater. Blob 6dac4e4, baseline 8ce800b. The code block in the task text was built from the proto file mechanically (identical); the stored text looked the same, but I did not hash the stored copy.
+
+Next:
+- Review #1298 skate-glide (6dac4e4, 8ce800b, lines after hullDrag) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the next Depth 108 asset (ice-skate item sprite or hockey-stick icon are the quickest; then figure-skater, rink-board, ice-resurfacer). Use a registry anchor other than hullDrag.
+- A person needs to listen in the preview to skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 793: billiard-ball accepted; billiard-player sprite cut as #1297)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
