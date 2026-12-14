@@ -25,6 +25,7 @@ import { receptionDesk as receptionDeskAsset } from "./assets/furniture/receptio
 import { piano as pianoAsset } from "./assets/furniture/piano";
 import { table as tableAsset } from "./assets/furniture/table";
 import { bistroTable as bistroTableAsset } from "./assets/furniture/bistro-table";
+import { poolTable as poolTableAsset } from "./assets/furniture/pool-table";
 import { shelf as shelfAsset } from "./assets/furniture/shelf";
 import { breadRack as breadRackAsset } from "./assets/furniture/bread-rack";
 import { workbench as workbenchAsset } from "./assets/furniture/workbench";
@@ -314,6 +315,7 @@ export const receptionDesk = bauer(receptionDeskAsset);
 export const piano = bauer(pianoAsset);
 export const table = bauer(tableAsset);
 export const bistroTable = bauer(bistroTableAsset);
+export const poolTable = bauer(poolTableAsset);
 export const shelf = bauer(shelfAsset);
 export const breadRack = bauer(breadRackAsset);
 export const workbench = bauer(workbenchAsset);
