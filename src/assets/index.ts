@@ -240,6 +240,7 @@ import { tennisNet } from "./props/tennis-net";
 import { umpireChair } from "./furniture/umpire-chair";
 import { skateboard } from "./vehicles/skateboard";
 import { goKart } from "./vehicles/go-kart";
+import { iceResurfacer } from "./vehicles/ice-resurfacer";
 
 export const ASSETS: AnyAsset[] = [
   chair,
@@ -481,5 +482,6 @@ export const ASSETS: AnyAsset[] = [
   umpireChair,
   skateboard,
   goKart,
+  iceResurfacer,
 ];
 export const assetById = (id: string) => ASSETS.find((a) => a.id === id);
