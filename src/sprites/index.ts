@@ -67,6 +67,7 @@ import { dentist } from "./characters/dentist";
 import { bowler } from "./characters/bowler";
 import { billiardPlayer } from "./characters/billiard-player";
 import { skater } from "./characters/skater";
+import { figureSkater } from "./characters/figure-skater";
 import { pilot } from "./characters/pilot";
 import { bellhop } from "./characters/bellhop";
 import { florist } from "./characters/florist";
@@ -267,6 +268,7 @@ export const SPRITES: AnySprite[] = [
   bowler,
   billiardPlayer,
   skater,
+  figureSkater,
   pilot,
   bellhop,
   florist,
