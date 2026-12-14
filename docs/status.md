@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 788: kayaker accepted; Depth 107 billiard room planned, pool table cut as #1292)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages or work requests.
+
+Review:
+- Submission 1672 (#1291 kayaker), from another contributor, no peer review. The patch applies to current main. Blob ac5e2bd and baseline adf84a7 match the prototype, and the four registry lines sit directly after swimmer. FORMWERK_ONLY=kayaker npm test here: 26 passed | 1 skipped, "sheet ok · same pixels as the reference". Accepted. Depth 106 is complete: 6 of 6 accepted.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review.
+
+Depth 107 "billiard room" (estimate 6): pool-table model, cue-rack model, billiard-player sprite, cue-chalk item sprite, billiard-ball icon, ball-clack sound. The ids were free across kinds. I prototyped the pool table (in src, then reverted; kept in .claude/proto/pool-table.ts with its task text, registry diff, budget and baseline) and cut it as #1292 (level A, role art, furniture, registry after **bistroTable**).
+- Design: the frame is one extruded board with a single hole (the cloth rectangle joined with six pocket arcs). Each pocket has a dark cup level with the bed and a partial lathe lining over the cut wood. Below the frame hang leather bags, or there is a ball-return slot instead.
+- Findings: (1) The first legs were too thin. They now scale by √(L/2.24) and sit clear of the bags, which I checked from below on the longest table with the widest pockets. (2) I named the leg scale `k` while the leg loop already used `k` for the side sign. That gave negative widths and failed "stands on the floor"; I renamed it to `dick`.
+- Checked: FORMWERK_ONLY=pool-table npm test green (26 passed | 1 skipped; ok 0.00 %, baked 0.02 %, glb 0.03 %); 6500 triangles at the defaults, heaviest 7628 of 12000, 4 draw calls; 440.7 kg; contacts 0 of 25. I looked at the defaults, every preset, close-ups of a corner and a side pocket, the top view, the underside and the ball return. Blob de643c4, baseline eafa01f. The code block in the task text hashes to the blob; the stored task text matched by eye.
+
+Next:
+- Review #1292 pool-table (de643c4, eafa01f, lines after bistroTable) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the next Depth 107 asset (suggested: ball-clack sound or cue-rack). Use registry anchors other than bistroTable.
+- A person needs to listen in the preview to hull-drag (#1288) and to the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 787: paddle accepted; kayaker sprite cut as #1291)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
