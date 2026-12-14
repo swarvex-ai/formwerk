@@ -57,6 +57,7 @@ import { diceRoll } from "./impact/dice-roll";
 import { chessMove } from "./impact/chess-move";
 import { bowling } from "./impact/bowling";
 import { golfPutt } from "./impact/golf-putt";
+import { ballClack } from "./impact/ball-clack";
 import { tennisRally } from "./impact/tennis-rally";
 import { ollie } from "./movement/ollie";
 import { micCheck } from "./effects/mic-check";
@@ -211,6 +212,7 @@ export const SOUNDS: AnySound[] = [
   chessMove,
   bowling,
   golfPutt,
+  ballClack,
   tennisRally,
   ollie,
   micCheck,
