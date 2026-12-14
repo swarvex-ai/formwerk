@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 796: hockey-stick accepted; ice-skate sprite cut as #1300)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1680 (#1299 hockey-stick), from another contributor, no peer review. The patch applies to current main. Blob df7bd2e and baseline cc25e2e match the prototype, and the four registry lines sit directly after billiardBall. FORMWERK_ONLY=hockey-stick npm test here: exit 0, 26 passed | 1 skipped, sheet ok, svg 0.00 %. Their summary quoted the sweep slice (0 of 300). Accepted. Depth 108: 2 of 6 accepted or merged.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review.
+
+Depth 108: I prototyped the ice-skate item sprite (in src, then reverted; kept in .claude/proto/ice-skate.ts with its task text, registry diff and baseline) and cut it as #1300 (level A, role art, items, registry after **shoe**).
+- Design: side view built on shoe.ts, toe to the right. Figure skate: heel block, two steel stanchions, a one-row blade with a tail and a toe pick. Hockey skate: a holder in the sole colour narrowing to a straight blade, and a tendon guard. A glint runs along the blade in "shine".
+- Finding: a two-row blade (light over dark) read as a ski; one light row reads as a blade.
+- Checked: FORMWERK_ONLY=ice-skate npm test green on the second run (26 passed | 1 skipped; sheet ok); tsc clean; ring16 0 of 48. I looked at the defaults, every preset and the extremes at 14× and at the whole sheet. Blob cb5418f, baseline aaab9fc. The code block in the generated task text hashes to the blob; the stored text was pasted from it, but I did not hash the stored copy.
+
+Next:
+- Review #1300 ice-skate (cb5418f, aaab9fc, lines after shoe) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the next Depth 108 asset: figure-skater sprite, rink-board model, then ice-resurfacer. Use a registry anchor other than hullDrag, billiardBall and shoe.
+- A person needs to listen in the preview to skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 795: skate-glide merged; hockey-stick icon cut as #1299)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no open messages and no submissions for me to decide.
