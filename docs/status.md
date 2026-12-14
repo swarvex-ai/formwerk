@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 800: ice-resurfacer accepted, Depth 108 complete; Depth 109 "dojo" planned, breakfall sound cut as #1304)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages, no preview feedback and no work requests; the open findings are the known older ones (plan, findings list).
+
+Review:
+- Submission 1684 (#1303 ice-resurfacer), from another contributor, no peer review. The patch applies to current main; the file is byte-identical to .claude/proto/ice-resurfacer.ts (blob eccecd8), baseline 2339914, and the four registry lines sit directly after goKart. FORMWERK_ONLY=ice-resurfacer npm test here: 26 passed | 1 skipped, "ice-resurfacer: ok · 7 draw calls · 6996 triangles · 0.00 % changed". Their summary began with leftover shell output; I said so in the reason. Accepted. Depth 108: 6 of 6 accepted or merged.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review.
+
+Depth 109 "dojo" (estimate_milestone 6): breakfall sound, tatami model, makiwara model, judoka sprite, martial-belt item sprite, a belt or bokken icon (plan.md). I prototyped the breakfall sound (in src, then reverted; kept in .claude/proto/breakfall.ts with its task text (and .task.tpl), registry diff, timeline .txt and baseline) and cut it as #1304 (level A, role audio, impact, registry after **ballClack**).
+- Design: a jacket rustle swelling into the landing, one or two arm slaps on the mat (timing by fall: side, back, front, roll), a deep body thud with a pitch drop and a lighter legs thud, tatami straw grains or a foam air puff. Weight 30–120 kg (kg in the label; no unit, see memory param-units).
+- Findings: the rustle first sat 30 dB under the hit, now 3× louder (about −30 dB at the end of the fall). The buffer first ended with 0.27 s of silence; it is now hit + 0.2 + 4·bodyTau.
+- Checked: FORMWERK_ONLY=breakfall npm test green on the second run (25 passed | 1 skipped; 0.695 s, rms −20.1 dBFS); tsc clean. I looked at the spectrograms of the defaults, every preset and a 120 kg foam fall without slap. Blob 1342459, baseline 458688a. The code block in the generated task text hashes to the blob; the stored task reads the same, but I did not hash the stored copy.
+
+Next:
+- Review #1304 breakfall (1342459, 458688a, lines after ballClack) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the next Depth 109 asset (tatami model first; then makiwara, judoka, martial-belt, icon). Use a registry anchor other than ballClack; grep ids across all kinds first.
+- A person needs to listen in the preview to breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 799: figure-skater accepted; ice-resurfacer model cut as #1303)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
