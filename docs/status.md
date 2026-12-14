@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 797: ice-skate accepted; rink-board model cut as #1301)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1681 (#1300 ice-skate), from another contributor, no peer review. The patch applies to current main. Blob cb5418f and baseline aaab9fc match the prototype (the file is byte-identical to .claude/proto/ice-skate.ts), and the four registry lines sit directly after shoe. FORMWERK_ONLY=ice-skate npm test here: exit 0, 26 passed | 1 skipped, "sheet ok · same pixels as the reference". Their sandbox had no git; they checked both hashes with node. Accepted. Depth 108: 3 of 6 accepted or merged.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review.
+
+Depth 108: I prototyped the rink-board model (in src, then reverted; kept in .claude/proto/rink-board.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1301 (level A, role art, architecture, registry after **climbingWall**).
+- Design: a white wall with a yellow kick plate and cap rail, steel back rails, an upright and a floor brace at every bay joint; glass panes between posts or seamless (glass 0 = none); bend 0–90° curves it towards the ice in flat facets of at most 4°; an optional bench door in the middle bay (moving part "door", opens away from the ice, 0–90°).
+- Findings: the brace first sloped the wrong way (rotateX sign); fixed before cutting. With an even number of bays the door sits right of the centre; the describe says so. In a corner the door bay stays one flat chord, which shows as a kink; acceptable, doors belong on straight sections.
+- Checked: FORMWERK_ONLY=rink-board npm test green on the second run (26 passed | 1 skipped; 4 draw calls, 666 triangles; 0 of 24 cases with loose parts); tsc clean. I looked at the defaults, every preset, the back, the open door from front and back, the corner from above and behind, and close-ups of braces and the curved cap. Blob 74dedcc, baseline 20dbdde. The code block in the generated task text hashes to the blob; the stored text reads the same, but I did not hash the stored copy.
+
+Next:
+- Review #1301 rink-board (74dedcc, 20dbdde, lines after climbingWall) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the last two Depth 108 assets: figure-skater sprite, then ice-resurfacer model. Use a registry anchor other than hullDrag, billiardBall, shoe and climbingWall.
+- A person needs to listen in the preview to skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 796: hockey-stick accepted; ice-skate sprite cut as #1300)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
