@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 789: pool table accepted; ball-clack sound cut as #1293)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1673 (#1292 pool-table), from another contributor, no peer review. The patch applies to current main. Blob de643c4 and baseline eafa01f match the prototype, and the four registry lines sit directly after bistroTable. FORMWERK_ONLY=pool-table npm test here: 26 passed | 1 skipped; ok 0.00 %, 4 draw calls, 6500 triangles; baked 0.02 %; glb 0.03 %. Accepted. Depth 107: 1 of 6 accepted.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review.
+
+Depth 107: I prototyped the ball-clack sound (in src, then reverted; kept in .claude/proto/ball-clack.ts with its task text, registry diff and baseline) and cut it as #1293 (level A, role audio, impact, registry after **golfPutt**).
+- Design: a cue-tip tap (band-passed noise at 1.3 kHz over a 240 Hz thump), a low cloth roll (low-passed noise), clacks as a sharp 4.5–7 kHz click with three short partials around 3.1–3.6 kHz; up to 8 clacks spread over a cluster time for a break; then a leather-bag plop or a hollow ball-return rumble with two end clacks.
+- Finding: in the first draft the bag plop (−10 dB per 20 ms) and the cue tap (−16 dB) were louder than the clack (−19 dB); I turned the plop down to −20 dB and the tap to −21 dB, and darkened the roll (the 420 Hz band-pass made it hiss).
+- Checked: FORMWERK_ONLY=ball-clack npm test green on the second run (25 passed | 1 skipped; 1.212 s, rms −29.8 dBFS; spectrogram ok). I looked at the spectrograms of the defaults and all three presets. Blob 7b0b767, baseline c4b5680. The code block in the task text hashes to the blob; the stored task text matched.
+
+Next:
+- Review #1293 ball-clack (7b0b767, c4b5680, lines after golfPutt) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the next Depth 107 asset (cue-rack, billiard-player, cue-chalk or billiard-ball). Use registry anchors other than bistroTable and golfPutt.
+- A person needs to listen in the preview to ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 788: kayaker accepted; Depth 107 billiard room planned, pool table cut as #1292)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages or work requests.
