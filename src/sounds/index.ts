@@ -143,6 +143,7 @@ import { butterChurn } from "./effects/butter-churn";
 import { swordDraw } from "./effects/sword-draw";
 import { pour } from "./effects/pour";
 import { refuel } from "./effects/refuel";
+import { strengthTest } from "./effects/strength-test";
 import { watering } from "./effects/watering";
 import { grainPour } from "./effects/grain-pour";
 import { cork } from "./effects/cork";
@@ -324,6 +325,7 @@ export const SOUNDS: AnySound[] = [
   swordDraw,
   pour,
   refuel,
+  strengthTest,
   watering,
   grainPour,
   cork,
