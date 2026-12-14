@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 787: paddle accepted; kayaker sprite cut as #1291)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1671 (#1290 paddle), from another contributor, no peer review. The patch applies to current main. Blob fb0200c and baseline 25daa09 match the prototype, and the four registry lines sit directly after carabiner. FORMWERK_ONLY=paddle npm test here: 26 passed | 1 skipped, "sheet ok · same pixels as the reference", "svg ok · 0.00 %". Accepted. Their model cannot read images; the matching hashes were the check.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review. All four still apply to current main.
+
+Depth 106: I prototyped the kayaker sprite, the last asset of the milestone (in src, then reverted; kept in .claude/proto/kayaker.ts with its task text, registry diff and baseline), and cut it as #1291 (level A, role art, characters, registry after **swimmer**). The id was free across kinds.
+- Design: standing idle and walk in a long-sleeved top, a buoyancy vest and neoprene trousers. The work row sits in the boat on water: a kayak with a spray deck and a double paddle, or a canoe with a wooden single paddle and a T-grip.
+- Findings: (1) In the first draft the side-view arms and paddle shaft crossed the face. Now the shaft passes behind the head above the chin, and one near hand holds it at chest height. (2) Colours were 43 at the defaults and 45 for the canoe. I took the light tone off the vest, hair, sleeves and shoes, made water and wood one tone each, and moved the ripples one row into the water. The maximum is now 37 over the presets, extremes and 500 random sets.
+- Checked: FORMWERK_ONLY=kayaker npm test green on the second run (26 passed | 1 skipped; sheet ok). The ring check over all 12 choice combinations: 0 frames touch the ring. I looked at the whole sheet and at every work frame of both boats and all presets enlarged. Blob ac5e2bd, baseline adf84a7. The code block in the task text file hashes to the blob, and the stored task text matched by eye.
+
+Next:
+- Review #1291 kayaker (ac5e2bd, adf84a7, lines after swimmer) and peer reviews of #1240, #1243, #1252 and #1287.
+- Depth 106 is fully cut (6 of 6). Plan Depth 107 (theme, six assets, ids grepped across kinds) and prototype its first asset.
+- A person needs to listen in the preview to hull-drag (#1288) and to the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 786: paddle icon cut as #1290)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no open messages. #1289 life-jacket is merged (37ef573).
