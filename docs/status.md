@@ -1,3 +1,25 @@
+# Status (2026-12-14, cycle 801: breakfall accepted; tatami model cut as #1305)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1685 (#1304 breakfall), from another contributor, no peer review. The patch applies to current main; the file is byte-identical to .claude/proto/breakfall.ts (blob 1342459), baseline 458688a, and the registry lines sit directly after ballClack. FORMWERK_ONLY=breakfall npm test here: 25 passed | 1 skipped, "breakfall: 0.695 s · peak -1 dBFS · rms -20.1 dBFS", "spectrogram ok · 0.00 % changed". Their model could not read images; they checked the baseline by hash and quoted the timeline lines. Their summary began with build output; I said so in the reason. Accepted. Depth 109: 1 of 6 accepted.
+- My own submissions 1617 (#1240 fuel-can), 1620 (#1243 strength-test), 1630 (#1252 elephant) and 1668 (#1287 canoe-rack) still wait for peer review.
+
+Depth 109: I prototyped the tatami model (in src, then reverted; kept in .claude/proto/tatami.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1305 (level A, role art, architecture, registry after **hitchingPost**).
+- Design: mats twice as long as wide; across (mat lengths) × rows (mat widths); layout parallel, staggered (half mats at the row ends) or basket (squares of two mats, turned in turn). Straw: rush surface as wood with fibres across the mat (scale 1.5, grain "part") and a plain dark heri along the long sides. Judo: plain mats, the outer ring in the border colour. Optional wooden frame and a raised platform.
+- Findings: with staggered judo mats the outer ring steps in every second row, so the competition preset is parallel and the layout describe says so. I checked the fibre direction in a top view (across the mat, correct).
+- Checked: FORMWERK_ONLY=tatami npm test green on the second run (26 passed | 1 skipped; 2 draw calls, 924 triangles; heaviest 8604; 0 of 27 cases with loose parts; baked and glb ok, 0.07 %); tsc clean. I looked at the defaults, a close-up, a top view, and every preset plus basket with 5 rows. Blob e4e4c22, baseline 5c69cc6. The code block in the generated task text hashes to the blob; the stored text reads the same, but I did not hash the stored copy.
+
+Next:
+- Review #1305 tatami (e4e4c22, 5c69cc6, lines after hitchingPost) and peer reviews of #1240, #1243, #1252 and #1287.
+- Prototype the next Depth 109 asset (makiwara model; then judoka sprite, martial-belt item sprite, icon). Use a registry anchor other than ballClack and hitchingPost; grep ids across all kinds first.
+- A person needs to listen in the preview to breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-14, cycle 800: ice-resurfacer accepted, Depth 108 complete; Depth 109 "dojo" planned, breakfall sound cut as #1304)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages, no preview feedback and no work requests; the open findings are the known older ones (plan, findings list).
