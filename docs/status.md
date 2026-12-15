@@ -1,3 +1,25 @@
+# Status (2026-12-15, cycle 812: meat-slicer accepted; Depth 111 "noodle bar" planned, noodle-slurp sound cut as #1316)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent, presumably on #1315 butcher). No open messages, no work requests; the findings list holds only the old level C/D items.
+
+Review:
+- Submission 1695 (#1314 meat-slicer), from another contributor, no peer review. The patch needed a 3-way apply (context lines only had moved after ham-stand); the file hashes to e87a3e3 (byte-identical to the proto), the baseline to a363342, the four registry lines sit directly after tankard. FORMWERK_ONLY=meat-slicer npm test here: 26 passed | 1 skipped, 5 draw calls, 5044 triangles, 0.00 % changed. Their model could not view images and said so; the summary began with build tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 111 "noodle bar" (estimate 6): noodle-slurp sound, noodle-cart and stock-pot models, noodle-cook and ramen-bowl sprites, chopsticks icon; ids free across kinds (plan.md). I prototyped the noodle-slurp sound (in src, then reverted; kept in .claude/proto/noodle-slurp.ts with its task text (and .task.tpl), registry diff, .txt and baseline) and cut it as #1316 (level A, role audio, effects, registry after **milkSteam**).
+- Findings: the smack at the very end with a 0.06 s tail failed "decays on its own" (last 50 ms −0.3 dB); the tail is now per ending (0.16 s after a smack). The first draft read as a steady hiss with its centroid at 9 kHz; a deeper flutter (0.2 + 0.8 g³) and less highpass hiss brought it to 6.5 kHz with visible streaks and rising bubble hooks.
+- Checked: FORMWERK_ONLY=noodle-slurp npm test green on the second run (25 passed | 1 skipped, 0.86 s, rms −21.7 dBFS, spectrogram ok); tsc clean. I looked at the spectrograms of the defaults, ramen-bar and long-noodle. Blob a7f30e7, baseline 63334bc. The code block was pasted from the proto file unchanged; the stored copy looks the same, not hashed.
+
+Next:
+- Review #1315 butcher (8ffd7a7, 93c09c8, lines after lumberjack) and #1316 noodle-slurp (a7f30e7, 63334bc, lines after milkSteam); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 111 asset (ramen-bowl sprite or chopsticks icon are quickest; then stock-pot with lid rig, noodle-cart, noodle-cook). Use registry anchors other than lumberjack and milkSteam; grep ids again.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 811: cleaver icon accepted; butcher sprite cut as #1315, Depth 110 fully cut)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
