@@ -1,3 +1,28 @@
+# Status (2026-12-15, cycle 835: radio accepted; radio-repairer sprite cut as #1339; Depth 114 fully cut)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). No open messages.
+
+Review:
+- Submission 1718 (#1335 radio rework), from another contributor, no peer review. The patch applies to current main; the file hashes to 2f447f0 and the baseline to e2e0001 (both byte-identical to the proto), the three registry lines sit directly after pinballMachine. FORMWERK_ONLY=radio npm test here: 26 passed | 1 skipped, 5 draw calls · 1824 triangles · 0.00 %, baked 1.36 %, glb 1.39 %; the render matches the proto. Accepted; noted that the summary began with terminal output.
+- 1719 (#1337 battery) was still in the test pipeline ("submitted"), not reviewable yet.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 114 (last asset): I prototyped the radio-repairer sprite (in src, then reverted; kept in .claude/proto/radio-repairer.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1339 (level A, role art, characters, registry after **arcadeGamer**).
+- Design: on the arcade-gamer pattern; shirt with rolled sleeves or cardigan, apron, magnifier on a headband / glasses / none; work = dabbing a soldering iron at a chassis (steel tray, one glass valve, a transformer from the side) on a wooden bench; tip orange, white on touch; a 1-px wisp of smoke after the touch.
+- Findings: a 4×4 dark loupe read as a black eye (now a light 3×2 lens on the figure's right eye); two white-over-orange valves read as flames, then as a comb (now one valve plus a grey transformer block); 43 colours at the defaults (shoes, handle and frames now in the steel tone, white flash instead of yellow: 37); a leather-brown apron merged with the bench (apprentice now dark green). Texts first said "two glowing valves"; corrected to one valve.
+- Checked: ring-throw 0 of 1920 frames over 48 combos, max 37 colours over 300 random sets, FORMWERK_ONLY=radio-repairer npm test green on the second run (sheet ok · same pixels), tsc clean. I looked at defaults and both other presets in all rows and the work frames at 10×. Blob 4fdc457, baseline 7a32d70. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1337 battery (c05dc0f, 45e2fad), #1338 soldering-iron (5db24c3, a768613) and #1339 radio-repairer (4fdc457, 7a32d70); peer reviews of #1240, #1252 and #1307.
+- Depth 114 is fully cut: plan Depth 115 (a theme with a sound, 2–3 models, a character, an item sprite and an app icon; grep every id across kinds), write it into docs/plan.md and prototype its first asset.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 834: television accepted; soldering-iron sprite cut as #1338)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). No open messages.
