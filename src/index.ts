@@ -174,6 +174,7 @@ import { rockingHorse as rockingHorseAsset } from "./assets/props/rocking-horse"
 import { podium as podiumAsset } from "./assets/props/podium";
 import { cameraTripod as cameraTripodAsset } from "./assets/props/camera-tripod";
 import { micStand as micStandAsset } from "./assets/props/mic-stand";
+import { pinballMachine as pinballMachineAsset } from "./assets/props/pinball-machine";
 import { studioLight as studioLightAsset } from "./assets/props/studio-light";
 import { ropeBarrier as ropeBarrierAsset } from "./assets/props/rope-barrier";
 import { windsock as windsockAsset } from "./assets/props/windsock";
@@ -466,6 +467,7 @@ export const rockingHorse = bauer(rockingHorseAsset);
 export const podium = bauer(podiumAsset);
 export const cameraTripod = bauer(cameraTripodAsset);
 export const micStand = bauer(micStandAsset);
+export const pinballMachine = bauer(pinballMachineAsset);
 export const studioLight = bauer(studioLightAsset);
 export const ropeBarrier = bauer(ropeBarrierAsset);
 export const windsock = bauer(windsockAsset);

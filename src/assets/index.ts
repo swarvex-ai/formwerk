@@ -171,6 +171,7 @@ import { rockingHorse } from "./props/rocking-horse";
 import { podium } from "./props/podium";
 import { cameraTripod } from "./props/camera-tripod";
 import { micStand } from "./props/mic-stand";
+import { pinballMachine } from "./props/pinball-machine";
 import { studioLight } from "./props/studio-light";
 import { ropeBarrier } from "./props/rope-barrier";
 import { windsock } from "./props/windsock";
@@ -423,6 +424,7 @@ export const ASSETS: AnyAsset[] = [
   podium,
   cameraTripod,
   micStand,
+  pinballMachine,
   studioLight,
   ropeBarrier,
   windsock,
