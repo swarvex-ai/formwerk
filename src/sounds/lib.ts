@@ -184,6 +184,7 @@ import { rollingPin as rollingPinSound } from "./effects/rolling-pin";
 import { bellows as bellowsSound } from "./effects/bellows";
 import { strop as stropSound } from "./effects/strop";
 import { flashCharge as flashChargeSound } from "./effects/flash-charge";
+import { radioTune as radioTuneSound } from "./effects/radio-tune";
 import { quench as quenchSound } from "./ambience/quench";
 import { sleighBells as sleighBellsSound } from "./movement/sleigh-bells";
 
@@ -385,5 +386,6 @@ export const rollingPin = klang(rollingPinSound);
 export const bellows = klang(bellowsSound);
 export const strop = klang(stropSound);
 export const flashCharge = klang(flashChargeSound);
+export const radioTune = klang(radioTuneSound);
 export const quench = klang(quenchSound);
 export const sleighBells = klang(sleighBellsSound);
