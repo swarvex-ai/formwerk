@@ -99,6 +99,7 @@ import { rubberDuck } from "./items/rubber-duck";
 import { soap } from "./items/soap";
 import { brick } from "./items/brick";
 import { mitten } from "./items/mitten";
+import { martialBelt } from "./items/martial-belt";
 import { croissant } from "./items/croissant";
 import { grapes } from "./items/grapes";
 import { horseshoe } from "./items/horseshoe";
@@ -329,6 +330,7 @@ export const SPRITES: AnySprite[] = [
   soap,
   brick,
   mitten,
+  martialBelt,
   croissant,
   grapes,
   horseshoe,
