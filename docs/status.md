@@ -1,3 +1,27 @@
+# Status (2026-12-15, cycle 843: record-seller accepted; Depth 116 "sweet shop" planned, gumball sound cut as #1346)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent, probably on #1345 disc). No open messages.
+
+Review:
+- Submission 1726 (#1344 record-seller), from another contributor, no peer review. The patch applies to current main; record-seller.ts hashes to 78fcb01 (cmp-identical to the proto) and the baseline to 915f7d4, the four registry lines sit directly after radio-repairer. FORMWERK_ONLY=record-seller npm test here: 26 passed | 1 skipped, sheet ok · same pixels. Their sandbox had no git and their model could not read images (said so plainly). Accepted; noted build output first in the summary again.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 116 "sweet shop" planned (estimate 6, set): gumball sound, gumball-machine and candy-bins models, confectioner and lollipop sprites, candy icon; ids free across kinds.
+- I prototyped the gumball sound (in src, then reverted; kept in .claude/proto/gumball.ts with its task text (and .task.tpl), registry diff, timeline and baseline) and cut it as #1346 (level A, role audio, effects, registry after **recordScratch**).
+- Finding: a ringing 180 Hz knock for the crank lock read as a bong in the spectrogram (0.4 s band); a damped 240 Hz noise thump (τ 18 ms) replaced it.
+- Checked: FORMWERK_ONLY=gumball npm test green on the final proto (1.12 s · rms −22.2 dBFS · spectrogram ok), tsc clean. I looked at the spectrograms of the defaults, corner-shop, spiral-tower, toy-capsule, loops 2 / size 0.6 and the longest case (3 turns, 4 loops, size 1: 2.45 s, fits). Blob 9456a56, baseline 5f45a4e. The task text was generated from the proto by script (code block equal).
+
+Next:
+- Review #1345 disc (9aed48d, d354af1) and #1346 gumball (9456a56, 5f45a4e); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 116 asset: gumball-machine model (props; glass globe: single-surface panes or a DoubleSide sphere, mind glass-dark-back and the 5 draw calls) or lollipop item sprite.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 842: jukebox accepted; disc icon cut as #1345, Depth 115 fully cut)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
