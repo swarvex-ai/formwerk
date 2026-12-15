@@ -179,6 +179,7 @@ import { weathervane } from "./props/weathervane";
 import { safe } from "./props/safe";
 import { atm } from "./props/atm";
 import { arcadeCabinet } from "./props/arcade-cabinet";
+import { television } from "./props/television";
 import { pizzaBox } from "./props/pizza-box";
 import { instrumentTray } from "./props/instrument-tray";
 import { campfire } from "./props/campfire";
@@ -432,6 +433,7 @@ export const ASSETS: AnyAsset[] = [
   safe,
   atm,
   arcadeCabinet,
+  television,
   pizzaBox,
   instrumentTray,
   campfire,
