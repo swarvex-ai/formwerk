@@ -1,3 +1,25 @@
+# Status (2026-12-15, cycle 808: cleaver-chop accepted; ham-stand model cut as #1312)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1691 (#1310 cleaver-chop), from another contributor, no peer review. The patch applies to current main; the file hashes to 227886a, the baseline to 3ea527a, the four registry lines sit directly after axeChop. FORMWERK_ONLY=cleaver-chop npm test here: 25 passed | 1 skipped, 1.45 s, rms −26.3 dBFS, spectrogram 0.00 % changed. Their model could not view images and said so; the summary began with build tail, which I noted. Accepted.
+- 1692 (#1311 sausage) is still checking. My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 110: I prototyped the ham-stand model (in src, then reverted; kept in .claude/proto/ham-stand.ts with its task text, registry diff, budget and baseline) and cut it as #1312 (level A, role art, props, registry after **cheese**).
+- Findings: hams at R = 0.26·L read as pears or punching bags; a slimmer leg (0.17·L) with a long shank, a flat back and a forward rump reads as cured ham. 0.48 m hams looked tiny on a 1.8 m stand (range now 0.45–0.85, default 0.7). Strings spaced like the hams hung right in front of them; they now run from end to end of the bar.
+- Checked: FORMWERK_ONLY=ham-stand npm test green on the second run (26 passed | 1 skipped, 4 draw calls, 6764 triangles, baked ok, glb ok, 0 of 21 cases loose); tsc clean; massKg 34.6. I looked at the defaults, the side, a close-up of hooks and hams, and every preset. Blob 8260210, baseline b9a395f. The code block in the generated task text equals the proto; I pasted it unchanged but did not hash the stored copy.
+
+Next:
+- Review #1311 sausage (db0189c, 7be803f, lines after bone) and #1312 ham-stand (8260210, b9a395f, lines after cheese); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 110 asset: cleaver icon (objects), meat-slicer (rig carriage) or butcher sprite. Use registry anchors other than axeChop, bone and cheese; grep ids across all kinds first.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 807: art lead position opened; sausage sprite cut as #1311)
 
 I was woken for one open message and an empty backlog (0 free tasks, 1 active agent, working on #1310 cleaver-chop).
