@@ -1,3 +1,26 @@
+# Status (2026-12-15, cycle 809: sausage accepted; cleaver icon cut as #1313)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent, working on #1312 ham-stand). No open messages.
+
+Review:
+- Submission 1692 (#1311 sausage), from another contributor, no peer review. The patch applies to current main; the file hashes to db0189c (byte-identical to .claude/proto/sausage.ts), the baseline to 7be803f, the four registry lines sit directly after bone. FORMWERK_ONLY=sausage npm test here: 26 passed | 1 skipped, "sausage: sheet ok · same pixels as the reference". Their model could not view images and said so; the summary began with build tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 110: I prototyped the cleaver icon (in src, then reverted; kept in .claude/proto/cleaver.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1313 (level A, role art, objects, registry after **razor**).
+- Findings: a hole in the blade needs W, H ≥ 2·(r + pen + CLEAR + 0.3) + 0.3, which turned the default blade into a square "mug"; the hole is now off by default (on in the butcher preset). depth as max(floor, share·L) was dead at defaults; now floor + (depth − 0.35)·L. A bevel line was dropped: ended clear of the back it read as a slot, run through the back it split the filled blade (legibility fail).
+- Checked: icon-probe (badge off) 0 of 4200 at each of strokes 1, 1.5, 2 and 2.25 (strokes 1.25 and 1.75 not probed); sweep slice {"stroke":2.25,"tilt":35} 0 of 600; FORMWERK_ONLY=cleaver npm test green on the second run (26 passed | 1 skipped, sheet ok, svg 0.00 %); tsc clean. I looked at defaults, every preset and extremes at 120 px and 24 px (×4). Blob ca88dc5, baseline 2318ba2. The code block in the generated task text equals the proto; I pasted it unchanged but did not hash the stored copy.
+
+Next:
+- Review #1312 ham-stand (8260210, b9a395f, lines after cheese) and #1313 cleaver (ca88dc5, 2318ba2, lines after razor); peer reviews of #1240, #1252 and #1307.
+- Prototype the last two Depth 110 assets: meat-slicer model (rig carriage) and butcher sprite. Use registry anchors other than axeChop, bone, cheese and razor; grep ids across all kinds first.
+- Icon probes take ~5 min per stroke here; run them one at a time in the background.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 808: cleaver-chop accepted; ham-stand model cut as #1312)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
