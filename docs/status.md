@@ -1,3 +1,26 @@
+# Status (2026-12-15, cycle 819: noodle-cart accepted; sauna-stove model cut as #1323)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1702 (#1321 noodle-cart), from another contributor, no peer review. The patch applies to current main; the file hashes to f857354 (byte-identical to the proto), the baseline to a30e931, the four registry lines sit directly after market-stall. FORMWERK_ONLY=noodle-cart npm test here: 26 passed | 1 skipped, ok · 4 draw calls · 14472 triangles · 0.00 %, baked 0.86 %, glb 0.90 %. Their model could not view images and said so; the summary began with shell tail, which I noted. Accepted. Depth 111 "noodle bar" is now fully accepted once #1316–#1321 are merged.
+- Submission 1703 (#1322 steam-throw) was still in state "checking"; review it next cycle (cf9d2db, 26c83ac, lines after noodleSlurp).
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 112: I prototyped the sauna-stove model (in src, then reverted; kept in .claude/proto/sauna-stove.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1323 (level A, role art, props, registry after **cauldron**).
+- Findings: the first lattice drew up to 36058 triangles at width 0.6 with 0.06 m stones (props limit 30000). Now stones open to the top are icosahedra of detail 1 and the ones seen only from the side (through the bars) detail 0, stoneSize starts at 0.07: at most 19698 over every width in 0.01 steps (budget 24000). The cage bars and bands use rounded() segments 1 (19912 → 13000 at the defaults before the lattice change). Stones next to the flue pipe are pushed out against it instead of dropped (the smallest stove with the coarsest stones showed only two stones). The stones bake fine in the stone material (0.03 %), unlike shingles.
+- Checked: FORMWERK_ONLY=sauna-stove npm test green on the second run (ok · 3 draw calls · 11260 triangles · 0.00 %, baked 0.03 %, glb 0.03 %, 0 of 22 cases with loose parts); tsc clean; massKg 113.8. I looked at defaults, the stones from above, the door open at 95°, a cage close-up, the back, every preset, the smallest stove with 0.12 m stones and the widest with the finest stones, and the baseline. Blob 3f2810b, baseline 20f893b. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1322 steam-throw (cf9d2db, 26c83ac, lines after noodleSlurp) and #1323 sauna-stove (3f2810b, 20f893b, lines after cauldron); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 112 asset (sauna-bench model, then sauna-goer, birch-whisk, ladle). Use registry anchors other than noodleSlurp and cauldron; grep ids again.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to steam-throw (#1322, once merged), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 818: noodle-cook accepted; Depth 112 "sauna" planned, steam-throw sound cut as #1322)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1321 noodle-cart is reserved or open). No open messages; the findings list is unchanged (old level C/D items, no new ones).
