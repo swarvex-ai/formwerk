@@ -1,3 +1,26 @@
+# Status (2026-12-15, cycle 827: joystick accepted; arcade-cabinet model cut as #1331)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1330 gamepad is reserved). No open messages.
+
+Review:
+- Submission 1710 (#1329 joystick), from another contributor, no peer review. The patch applies to current main; the file hashes to 9875874 and the baseline to 438aa8c (both byte-identical to the proto), the four registry lines sit directly after lever. FORMWERK_ONLY=joystick npm test here: 26 passed | 1 skipped, sheet ok · same pixels. Their model could not view images and their sandbox had no git, both said; the summary began with build tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 113: I prototyped the arcade-cabinet model (in src, then reverted; kept in .claude/proto/arcade-cabinet.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1331 (level A, role art, props, registry after **atm**).
+- Design: one side profile (z, y) extruded twice: the black cabinet between, and two painted side panels 2 cm proud at the front; screen bezel, speaker grilles, marquee, control deck with per-player joystick and buttons, coin door. 5 materials (paint, plastic, metal, two glows).
+- Findings: my first deck used Math.PI / 2 + pa and rotateX(-pa) (deck tilted the wrong way); fixed to π/2 − pa and rotateX(+pa), same sign rule as the atm keypad. Effective density 250 gave 190.8 kg; 160 gives 124.5 kg (real uprights 110–140 kg).
+- Checked: FORMWERK_ONLY=arcade-cabinet npm test green on the second run (5 draw calls · 3104 triangles · 0.00 %), contacts 0 of 21, heaviest 3440 (budget 5000), tsc clean. I looked at the defaults, side, back, the panel close-up, smallest with 6 buttons, largest with 1 player, every preset and the baseline. Blob 454ab53, baseline 48ef134. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1330 gamepad (9075daa, 4ed526b, after golf) and #1331 arcade-cabinet (454ab53, 48ef134, after atm); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 113 asset (left: pinball-machine model, arcade-gamer sprite). Registry anchors other than golf and atm while those are open; grep the id again.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 826: pinball-bumper accepted; gamepad icon cut as #1330)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents; #1329 joystick is submitted, its check still running). No open messages.
