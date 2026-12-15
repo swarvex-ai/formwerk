@@ -5,6 +5,7 @@ import { villager } from "./characters/villager";
 import { barber } from "./characters/barber";
 import { clockmaker } from "./characters/clockmaker";
 import { chessPlayer } from "./characters/chess-player";
+import { arcadeGamer } from "./characters/arcade-gamer";
 import { winemaker } from "./characters/winemaker";
 import { stableHand } from "./characters/stable-hand";
 import { zookeeper } from "./characters/zookeeper";
@@ -214,6 +215,7 @@ export const SPRITES: AnySprite[] = [
   barber,
   clockmaker,
   chessPlayer,
+  arcadeGamer,
   winemaker,
   stableHand,
   zookeeper,
