@@ -118,6 +118,7 @@ import { coffeeBean } from "./objects/coffee-bean";
 import { tennis } from "./objects/tennis";
 import { basketballIcon } from "./objects/basketball-icon";
 import { billiardBall } from "./objects/billiard-ball";
+import { martialBeltIcon } from "./objects/martial-belt-icon";
 import { hockeyStick } from "./objects/hockey-stick";
 import { skateboardIcon } from "./objects/skateboard-icon";
 import { chequeredFlag } from "./objects/chequered-flag";
@@ -252,6 +253,7 @@ export const ICONS: AnyIcon[] = [
   tennis,
   basketballIcon,
   billiardBall,
+  martialBeltIcon,
   hockeyStick,
   skateboardIcon,
   chequeredFlag,
