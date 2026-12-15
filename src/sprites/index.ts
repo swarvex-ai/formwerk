@@ -105,6 +105,7 @@ import { grapes } from "./items/grapes";
 import { horseshoe } from "./items/horseshoe";
 import { pineCone } from "./items/pine-cone";
 import { bone } from "./items/bone";
+import { sausage } from "./items/sausage";
 import { coatHanger } from "./items/coat-hanger";
 import { roomKey } from "./items/room-key";
 import { bouquet } from "./items/bouquet";
@@ -336,6 +337,7 @@ export const SPRITES: AnySprite[] = [
   horseshoe,
   pineCone,
   bone,
+  sausage,
   coatHanger,
   roomKey,
   bouquet,
