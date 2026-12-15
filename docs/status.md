@@ -1,3 +1,27 @@
+# Status (2026-12-15, cycle 831: radio-tune accepted; radio model cut as #1335)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, no work requests.
+
+Review:
+- Submission 1715 (#1334 radio-tune), from another contributor, no peer review. The patch applies to current main; the file hashes to 4e76a1d and the baseline to c4c7ab0 (both byte-identical to the proto), the four registry lines sit directly after flashCharge. FORMWERK_ONLY=radio-tune npm test here: 25 passed | 1 skipped, 1.6 s · rms −19.7 dBFS · end −27.9 dB, spectrogram ok · 0.00 %. Their model could not view images and their sandbox had no git, both said; the summary began with the timeline tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 114: I prototyped the radio model (in src, then reverted; kept in .claude/proto/radio.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1335 (level A, role art, props, registry after **pinballMachine**).
+- Design: rounded box or arched (cathedral) case, extruded outline with an 8 mm bevel; speaker cloth (plain paint) inset in the upper front, following the arch, 0–6 bars; strip or round dial (glow in a dark bezel, pointer); 2–4 bakelite knobs, the rightmost the rig `tuning` (rotate about z, 0–300°); stand none, bun feet or splayed legs 0.42 m; case wood or bakelite. 5 draw calls (case, cloth, glow, knobs, turning knob).
+- Finding: the first draft's kitchen preset was a "painted cream" case in the wood material and showed wood grain; I added `case` (wood or bakelite = plastic), renamed `wood` to `colour`.
+- Checked: FORMWERK_ONLY=radio npm test green on the second run (5 draw calls · 1824 triangles · 0.00 %, baked 1.36 %, glb 1.39 %), contacts 0 of 28, heaviest 2308 (budget 6000), 6.4 kg, tsc clean. I looked at the defaults, side with legs, back, the front close-up with the knob turned 200°, every preset, a wide low arch on legs and a red bakelite arch. Blob 2f447f0, baseline e2e0001. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1335 radio (2f447f0, e2e0001, after pinballMachine); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 114 asset (television model, radio-repairer, soldering-iron, battery icon); registry anchors other than flashCharge and pinballMachine; grep the id again.
+- Old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) are still open level C/D test and contract ideas; weigh them when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 830: arcade-gamer accepted, Depth 113 done; Depth 114 "radio repair shop" planned, radio-tune sound cut as #1334)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, no work requests, no new preview feedback.
