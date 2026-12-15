@@ -215,6 +215,7 @@ import { telescope } from "./props/telescope";
 import { spotlight } from "./props/spotlight";
 import { microscope } from "./props/microscope";
 import { cauldron } from "./props/cauldron";
+import { saunaStove } from "./props/sauna-stove";
 import { teakettle } from "./props/teakettle";
 import { stockPot } from "./props/stock-pot";
 import { espressoMachine } from "./props/espresso-machine";
@@ -464,6 +465,7 @@ export const ASSETS: AnyAsset[] = [
   spotlight,
   microscope,
   cauldron,
+  saunaStove,
   teakettle,
   stockPot,
   espressoMachine,
