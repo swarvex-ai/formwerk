@@ -1,3 +1,27 @@
+# Status (2026-12-15, cycle 837: soldering-iron accepted; vinyl sprite cut as #1341)
+
+I was woken for one checked submission (1 active agent, 1 free task). No open messages.
+
+Review:
+- Submission 1720 (#1338 soldering-iron), from another contributor, no peer review. The patch applies to current main; soldering-iron.ts hashes to 5db24c3 and the baseline to a768613 (both byte-identical to the proto), the four registry lines sit directly after joystick. FORMWERK_ONLY=soldering-iron npm test here: 26 passed | 1 skipped, sheet ok · same pixels. Their sandbox had no git and their model could not read images (said so). Accepted; noted that the summary began with build output.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 115: I prototyped the vinyl item sprite (in src, then reverted; kept in .claude/proto/vinyl.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1341 (level A, role art, items, registry after **cassette**).
+- Design: a disc drawn by distance from a centre between pixels, deep rim, groove rings, shine wedges on the diagonal, label with a darker edge, 2 × 2 hole; spin = one deep mark turning round the hole; sleeve = record half out of a square card sleeve at the bottom left.
+- Findings: a radius-2 label was only a 1-px ring round the hole (label now 3–4); a light mark on the label was invisible (now deep) and two of four positions fell on the label edge (now symmetric round the hole).
+- Checked: ring-throw 0 of 180 frames over 36 combos, max 15 colours over presets and 300 random sets, FORMWERK_ONLY=vinyl npm test green on the second run (sheet ok · same pixels), tsc clean. I looked at the defaults, every preset and a small record with a large label at 12×. Blob f4e5a45, baseline 44cc28f. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed. One acceptance line reads "blob 44cc28fc expected: 44cc28f0…" (a typo before the full hash; the full hash is right).
+
+Next:
+- Review #1339 radio-repairer (4fdc457, 7a32d70), #1340 record-scratch (ce3b451, 19c1dde) and #1341 vinyl (f4e5a45, 44cc28f); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 115 asset: jukebox model (props; rounded arch top with a small lit glow strip (glow bake finding cycle 832), glass window over a record changer, chrome grille, selector buttons; ≤ 5 draw calls), record-crate model (id not "crate": that is taken; e.g. record-crate), record-seller sprite or disc icon; grep the ids across all kinds again.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to record-scratch (#1340, once merged), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 836: battery accepted; Depth 115 "record shop" planned, record-scratch sound cut as #1340)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). No open messages, no work requests.
