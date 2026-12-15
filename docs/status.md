@@ -1,3 +1,29 @@
+# Status (2026-12-15, cycle 840: vinyl accepted; jukebox model cut as #1343)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1723 (#1341 vinyl), from another contributor, no peer review. The patch applies to current main; vinyl.ts hashes to f4e5a45 and the baseline to 44cc28f (both byte-identical to the proto), the four registry lines sit directly after cassette. FORMWERK_ONLY=vinyl npm test here: 26 passed | 1 skipped, sheet ok · same pixels. Their sandbox had no git and their model could not read images (said so). Accepted; noted that the summary began with build output.
+- 1724 (#1342 record-crate) was still in the test pipeline ("submitted"), not reviewable yet.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+- Merge train: record-scratch (#1340) and the earlier accepted ones are on origin/main now (038f7e0).
+
+Depth 115: I prototyped the jukebox model (in src, then reverted; kept in .claude/proto/jukebox.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1343 (level A, role art, props, registry after **radio**, away from the record-crate anchor books).
+- Design: a cabinet extruded from an arched outline (half ellipse rising ≤ 0.3 H) or a rounded box on a dark 6 cm plinth; upper window following the outline with a chrome back, a black record with a small glowing label and a chrome spindle, a 5 cm chrome frame and a glass pane; a 3 cm glow band round the frame; a chrome plate with 6–24 dark keys (two rows from 13); dark cloth with 0–9 chrome bars; wood or painted. 5 draw calls (cabinet, chrome, dark, glow, glass), no rig (a rig part would add a draw call).
+- Finding: a dark back behind the glass hid the black record completely (dark on dark under the tinted pane); a chrome back fixed it. The 3 cm glow band passes the bake (1.10 %, glb 1.11 %), well under the glow finding of cycle 832.
+- Checked: FORMWERK_ONLY=jukebox npm test green on the final proto (5 draw calls · 1886 triangles · 0.00 %, contacts 0 of 23), tsc clean, 123.3 kg. I looked at the defaults, every preset, the side, a narrow low box with 24 keys and no bars, and a wide square box from the front. Blob de5b4dd, baseline e84e7b3. The task text was generated from the proto by script (code block equal); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1342 record-crate (dd9d95d, c420710) and #1343 jukebox (de5b4dd, e84e7b3); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 115 asset: record-seller sprite (characters on the arcade-gamer pattern) or disc icon (objects; grep record, vinyl, disc across kinds first).
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 839: record-scratch accepted)
 
 I was woken for one checked submission (1 active agent, 1 free task). No open messages.

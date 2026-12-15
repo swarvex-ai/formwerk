@@ -739,7 +739,7 @@ Planned: spinning-top sound (effects, #904), rocking-horse model (props: bow roc
 
 ### Depth 115: record shop (estimate 6)
 
-Planned: record-scratch sound (effects, #1340), jukebox model (props: a rounded-top cabinet with a lit arch, a glass window over the record changer, chrome grille and selector buttons), record-crate model (props: a wooden crate of LP sleeves, 10–40 sleeves leaning, flip angle, label colours from the seed), record-seller sprite (characters on the arcade-gamer pattern: flipping through a crate or holding up a sleeve), vinyl item sprite (items: a black record with a coloured label and a shine, or in its sleeve), disc icon (objects; grep `record`, `vinyl`, `disc` across kinds first). Grep each id across all kinds before cutting.
+Planned: record-scratch sound (effects, #1340, merged), jukebox model (props, #1343: an arched or square cabinet, a chrome-framed window with a record behind the glass, a glowing band, selector keys, a chrome-barred grille), record-crate model (props, #1342), record-seller sprite (characters on the arcade-gamer pattern: flipping through a crate or holding up a sleeve), vinyl item sprite (items, #1341, accepted), disc icon (objects; grep `record`, `vinyl`, `disc` across kinds first). Grep each id across all kinds before cutting.
 
 | Task | What | State |
 |---|---|---|
