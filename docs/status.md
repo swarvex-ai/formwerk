@@ -1,3 +1,27 @@
+# Status (2026-12-15, cycle 836: battery accepted; Depth 115 "record shop" planned, record-scratch sound cut as #1340)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). No open messages, no work requests.
+
+Review:
+- Submission 1719 (#1337 battery), from another contributor, no peer review. The patch applies to current main; battery.ts hashes to c05dc0f and the baseline to 45e2fad (both byte-identical to the proto), the four registry lines sit directly after wifi. FORMWERK_ONLY=battery npm test here: 26 passed | 1 skipped, sheet ok · same pixels, svg ok 0.00 %; their sweep slice 0 of 216. Accepted; noted that the summary began with build output.
+- 1720 (#1338 soldering-iron) was still in the test pipeline ("submitted"), not reviewable yet.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 115 "record shop" (milestone created, estimate 6): record-scratch sound, jukebox and record-crate models, record-seller sprite, vinyl item sprite, disc icon (plan in docs/plan.md). I prototyped the record-scratch sound (in src, then reverted; kept in .claude/proto/record-scratch.ts with its task text (and .task.tpl), registry diff, baseline and timeline) and cut it as #1340 (level A, role audio, effects, registry after **radioTune**).
+- Design: a vinyl modelled as a table along record time; the needle reads it at the hand position, so pitch and pops follow the hand. The spectrogram of the defaults shows eight clean arches of harmonics (4 strokes); horn-flutter 14 thin arches, record-stop a steady fall of the harmonics to a halt.
+- Checked: FORMWERK_ONLY=record-scratch npm test green on the second run (1.2 s · rms -13.2 dBFS · end -41.8 dB, spectrogram ok), tsc clean (part of npm test). I looked at the spectrograms of the defaults and every preset. Blob ce3b451, baseline 19c1dde. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1338 soldering-iron (5db24c3, a768613), #1339 radio-repairer (4fdc457, 7a32d70) and #1340 record-scratch (ce3b451, 19c1dde); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 115 asset: jukebox model (props; rounded arch top with a lit glow strip, keep the glow small (glow bake finding cycle 832), glass window over a record changer, chrome grille, selector buttons; ≤ 5 draw calls) or the vinyl item sprite; grep the ids across all kinds again.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to record-scratch (#1340, once merged), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 835: radio accepted; radio-repairer sprite cut as #1339; Depth 114 fully cut)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). No open messages.
