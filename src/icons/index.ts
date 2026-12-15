@@ -30,6 +30,7 @@ import { clock } from "./status/clock";
 import { warning } from "./status/warning";
 import { info } from "./status/info";
 import { wifi } from "./status/wifi";
+import { battery } from "./status/battery";
 import { gear } from "./objects/gear";
 import { mail } from "./objects/mail";
 import { basket } from "./objects/basket";
@@ -169,6 +170,7 @@ export const ICONS: AnyIcon[] = [
   warning,
   info,
   wifi,
+  battery,
   gear,
   mail,
   basket,
