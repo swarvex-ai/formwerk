@@ -1,3 +1,25 @@
+# Status (2026-12-15, cycle 820: steam-throw accepted; sauna-bench model cut as #1324)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1323 sauna-stove is reserved). No open messages.
+
+Review:
+- Submission 1703 (#1322 steam-throw), from another contributor, no peer review. The patch applies to current main; the file hashes to cf9d2db (byte-identical to the proto), the baseline to 26c83ac, the four registry lines sit directly after noodleSlurp. FORMWERK_ONLY=steam-throw npm test here: 25 passed | 1 skipped, 1.2 s, rms −21.5 dBFS, spectrogram ok · 0.00 %. Their model could not view images and their sandbox had no git; the summary began with shell tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 112: I prototyped the sauna-bench model (in src, then reverted; kept in .claude/proto/sauna-bench.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1324 (level A, role art, furniture, registry after **weightBench**).
+- Design: 1–3 tiers, each `rise` higher and `depth` further back; slats on bearers that rest on 60 mm posts, the bearer of a lower tier butts against the next tier's front post; backrest boards on tall posts behind the top tier (outside the seat, so no post pierces a slat); skirt boards in front of the front posts, standing on the seat below (the lowest 0.06 m off the floor). rounded() segments 1 throughout.
+- Checked: FORMWERK_ONLY=sauna-bench npm test green on the second run (ok · 4 draw calls · 3348 triangles · 0.00 %, baked 0.36 %, glb 0.41 %, 0 of 21 cases with loose parts); tsc clean; massKg 62.5; sweep of every length (0.05 steps) × tiers × slats 3/6 × both rises × switches: at most 7560 triangles (budget 9000). I looked at defaults, side, back, a close-up under the seats, every preset, the smallest three-tier bench with skirts, a three-tier side view and the baseline. Blob fb3f6b4, baseline eccdb3d. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1323 sauna-stove (3f2810b, 20f893b, lines after cauldron) and #1324 sauna-bench (fb3f6b4, eccdb3d, lines after weightBench); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 112 asset (sauna-goer sprite, then birch-whisk, ladle). Use registry anchors other than cauldron and weightBench; grep ids again.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 819: noodle-cart accepted; sauna-stove model cut as #1323)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
