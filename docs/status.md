@@ -1,3 +1,25 @@
+# Status (2026-12-15, cycle 814: noodle-slurp accepted; chopsticks icon cut as #1318)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). No open messages.
+
+Review:
+- Submission 1697 (#1316 noodle-slurp), from another contributor, no peer review. The patch applies to current main; the file hashes to a7f30e7 (byte-identical to the proto), the baseline to 63334bc, the four registry lines sit directly after milkSteam. FORMWERK_ONLY=noodle-slurp npm test here: 25 passed | 1 skipped, 0.86 s, rms −21.7 dBFS, spectrogram ok · 0.00 %. Their model could not view images and said so; the summary began with build tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review. #1317 ramen-bowl is open.
+
+Depth 111: I prototyped the chopsticks icon (in src, then reverted; kept in .claude/proto/chopsticks.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1318 (level A, role art, objects, registry after **cleaver**).
+- Findings: outlined sticks (pen + 2.2 wide so paper stays inside) read as stubby bars; the sticks are now solid `dot` parts at 1.25 pen, tapering to max(1, taper × top), and the bowl is the area that changes with the style. The tips were first offset horizontally, so tilted sticks sat only d0·cos(tilt) apart (552 of 2058 failed at stroke 2.25); they now sit across the tilted axis.
+- Checked: icon-probe 0 of 2058 at stroke 2.25 sharp (296 s) and 0 of 2058 at stroke 1 round; vitest slice {"stroke":2.25,"tilt":35} 0 of 588 (53 s); FORMWERK_ONLY=chopsticks npm test green on the second run (26 passed | 1 skipped, sheet ok, svg 0.00 %); tsc clean. I looked at defaults, every preset, extremes and the baseline sheet. Blob 5541ea3, baseline 7d15190. The code block was taken from the proto by script; the stored copy looks the same, not hashed.
+
+Next:
+- Review #1317 ramen-bowl (bd31c8d, 1d46f7e, lines after pizza) and #1318 chopsticks (5541ea3, 7d15190, lines after cleaver); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 111 asset (stock-pot with lid rig, noodle-cart, noodle-cook). Use registry anchors other than pizza and cleaver; grep ids again.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 813: butcher accepted, Depth 110 complete; ramen-bowl sprite cut as #1317)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
