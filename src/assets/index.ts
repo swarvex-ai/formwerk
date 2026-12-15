@@ -40,6 +40,7 @@ import { tatami } from "./architecture/tatami";
 import { horseStall } from "./architecture/horse-stall";
 import { logCabin } from "./architecture/log-cabin";
 import { bikeRack } from "./architecture/bike-rack";
+import { canoeRack } from "./architecture/canoe-rack";
 import { column } from "./architecture/column";
 import { battlement } from "./architecture/battlement";
 import { bridge } from "./architecture/bridge";
@@ -295,6 +296,7 @@ export const ASSETS: AnyAsset[] = [
   horseStall,
   logCabin,
   bikeRack,
+  canoeRack,
   column,
   battlement,
   bridge,
