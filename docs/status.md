@@ -1,3 +1,26 @@
+# Status (2026-12-15, cycle 824: sauna-goer accepted; Depth 113 "arcade" planned, pinball-bumper sound cut as #1328)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1327 ladle is reserved). No open messages.
+
+Review:
+- Submission 1707 (#1326 sauna-goer), from another contributor, no peer review. The patch applies to current main; the file hashes to 0eaa123 and the baseline to fc81b9b (both byte-identical to the proto), the four registry lines sit directly after lifeguard. FORMWERK_ONLY=sauna-goer npm test here: 26 passed | 1 skipped, sheet ok · same pixels. Their model could not view images and said so; the summary began with build tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 113 "arcade" (estimate 6): pinball-bumper sound, arcade-cabinet and pinball-machine models, arcade-gamer sprite, joystick item sprite, gamepad icon; ids free across kinds. A glassworks theme was dropped (a "glass" sound exists, "bottle" is a kiln shape, the milk icon is a bottle).
+- I prototyped the pinball-bumper sound (in src, then reverted; kept in .claude/proto/pinball-bumper.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1328 (level A, role audio, impact, registry after **ballClack**).
+- Findings: the ball roll between the hits sat 35 dB under the hits at first (inaudible), raised 6 dB; everything decays on its own (end −42 dB at defaults, knocker case −40 dB).
+- Checked: sound-probe over defaults, every preset, the longest case (8 hits at 0.4 s with knocker: 3.35 s < 4 s) and the quietest single hit; FORMWERK_ONLY=pinball-bumper npm test green on the second run (0.86 s · rms −18.2 dBFS · spectrogram ok); tsc clean. I looked at the spectrograms of the defaults and free-game. Blob a7bbf46, baseline 1e1ac38. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1327 ladle (8d9cbad, 2c98789, after cup) and #1328 pinball-bumper (a7bbf46, 1e1ac38, after ballClack); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 113 asset (gamepad icon or joystick item sprite are quick; the two models take longer). Registry anchors other than cup and ballClack while those are open; grep the id again.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to pinball-bumper (#1328, once merged), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 823: birch-whisk accepted; ladle icon cut as #1327)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1326 sauna-goer is reserved). No open messages.
