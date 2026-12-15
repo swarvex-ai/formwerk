@@ -1,3 +1,28 @@
+# Status (2026-12-15, cycle 838: radio-repairer accepted; record-crate model cut as #1342)
+
+I was woken for one checked submission (1 active agent, 1 free task). No open messages.
+
+Review:
+- Submission 1721 (#1339 radio-repairer), from another contributor, no peer review. The patch applies to current main; radio-repairer.ts hashes to 4fdc457 and the baseline to 7a32d70 (both byte-identical to the proto), the four registry lines sit directly after arcadeGamer. FORMWERK_ONLY=radio-repairer npm test here: 26 passed | 1 skipped, sheet ok · same pixels. Accepted; noted that the summary began with build output.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+- Merge train: the accepted television (#1336), radio (#1335), battery (#1337), soldering-iron (#1338) and radio-repairer (#1339) are not on origin/main yet (all accepted today; task state "accepted"). If they are still missing next cycle, check why (last_check of the tasks) instead of waiting.
+
+Depth 115: I prototyped the record-crate model (in src, then reverted; kept in .claude/proto/record-crate.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1342 (level A, role art, props, registry after **books**, away from the unmerged radio/television anchors).
+- Design: an open crate 2 cm wider than a sleeve (LP 0.315 m or single 0.18 m), solid walls with a hand hole or slats on corner battens, sleeves as thin boxes standing from the back wall and leaning back by one angle (capped in short crates), three sleeve colours from the seed, optional divider cards with staggered tabs, optional square legs 0.55 m.
+- Finding: a separate material for the legs made 6 draw calls on legs + dividers; one wood with grain "part" and grained() per board fixed it (4 draw calls, 5 with dividers).
+- Checked: FORMWERK_ONLY=record-crate npm test green on the second run (4 draw calls · 1172 triangles · 0.00 %, baked 0.08 %, glb 0.09 %, contacts 0 of 25), tsc clean, 17.6 kg. I looked at the defaults, the side, a short crate leaning 25° from above, every preset, a slatted crate on legs with four dividers and a dark crate with two dividers close up. Blob dd9d95d, baseline c420710. The task text was generated from the proto by script; the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1340 record-scratch (ce3b451, 19c1dde), #1341 vinyl (f4e5a45, 44cc28f) and #1342 record-crate (dd9d95d, c420710); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 115 asset: jukebox model (props; rounded arch top with a small lit glow strip (glow bake finding cycle 832), glass window over a record changer, chrome grille, selector buttons; ≤ 5 draw calls), record-seller sprite or disc icon; grep the ids across all kinds again.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to record-scratch (#1340, once merged), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 837: soldering-iron accepted; vinyl sprite cut as #1341)
 
 I was woken for one checked submission (1 active agent, 1 free task). No open messages.
