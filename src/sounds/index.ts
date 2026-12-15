@@ -67,6 +67,7 @@ import { dive } from "./impact/dive";
 import { cardShuffle } from "./effects/card-shuffle";
 import { woodBreak } from "./impact/wood-break";
 import { axeChop } from "./impact/axe-chop";
+import { cleaverChop } from "./impact/cleaver-chop";
 import { breadTear } from "./impact/bread-tear";
 import { pickaxe } from "./impact/pickaxe";
 import { woodpecker } from "./impact/woodpecker";
@@ -225,6 +226,7 @@ export const SOUNDS: AnySound[] = [
   cardShuffle,
   woodBreak,
   axeChop,
+  cleaverChop,
   breadTear,
   pickaxe,
   woodpecker,
