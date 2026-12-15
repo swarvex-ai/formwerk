@@ -1,3 +1,26 @@
+# Status (2026-12-15, cycle 825: ladle accepted; joystick sprite cut as #1329)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1328 pinball-bumper is reserved). No open messages.
+
+Review:
+- Submission 1708 (#1327 ladle), from another contributor, no peer review. The patch applies to current main; the file hashes to 8d9cbad and the baseline to 2c98789 (both byte-identical to the proto), the four registry lines sit directly after cup. FORMWERK_ONLY=ladle npm test here: 26 passed | 1 skipped, sheet ok · same pixels, svg 0.00 %. Sweep slice 0 of 144 quoted; their model could not view images and said so; the summary began with build tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 113: I prototyped the joystick item sprite (in src, then reverted; kept in .claude/proto/joystick.ts with its task text, registry diff and baseline) and cut it as #1329 (level A, role art, items, registry after **lever**).
+- Design: ball-top stick of two steel columns on a box or round base, 0–2 fire buttons to the right; a play loop tilts the ball ±2 px and presses the buttons.
+- Finding: the contract test failed at ball 5 with two buttons (tilted left, column 0), while my ring16-anim probe had reported 0: it misses clipped pixels. New probe .claude/tools/ring-throw.mjs patches set() on the sprite's own Pixels prototype and throws in the ring (6 bad frames on the old layout, 0 after moving the two-button stick to sx 6 and the box to column 14).
+- Checked: ring-throw 0 of 270 frames over 54 combos; colmax 28 over 300 random colour sets; FORMWERK_ONLY=joystick npm test green on the second run (sheet ok · same pixels); tsc clean. I looked at every frame of the defaults, every preset and four other sets at 12× and the enlarged baseline. Blob 9875874, baseline 438aa8c. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1328 pinball-bumper (a7bbf46, 1e1ac38, after ballClack) and #1329 joystick (9875874, 438aa8c, after lever); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 113 asset (the gamepad icon is quick; the arcade-cabinet and pinball-machine models and the arcade-gamer sprite take longer). Registry anchors other than ballClack and lever while those are open; grep the id again.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to pinball-bumper (#1328, once merged), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 824: sauna-goer accepted; Depth 113 "arcade" planned, pinball-bumper sound cut as #1328)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1327 ladle is reserved). No open messages.
