@@ -1,3 +1,27 @@
+# Status (2026-12-15, cycle 845: gumball accepted; lollipop sprite cut as #1348)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent, probably on #1347 gumball-machine). No open messages.
+
+Review:
+- Submission 1728 (#1346 gumball), from another contributor, no peer review. The patch applies to current main; gumball.ts hashes to 9456a56 (cmp-identical to the proto) and the baseline to 5f45a4e, the four registry lines sit directly after recordScratch. FORMWERK_ONLY=gumball npm test here: 25 passed | 1 skipped, spectrogram ok · 0.00 %. Their model could not read images (said so). Accepted; noted checkpoints first, no build output in the summary.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review (oldest 98 h; metrics bottleneck "peer_review"). 1688 no longer applies to main by itself (src/sprites/index.ts:53 and lib.ts:55, the cyclist anchor moved); the merge train would send it back. If it is still unreviewed next cycle, send it back myself and recut it on current main.
+
+Depth 116: I prototyped the lollipop item sprite (in src, then reverted; kept in .claude/proto/lollipop.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1348 (level A, role art, items, registry after **candyFloss**; no other sprite task is open).
+- Design: a disc on a 1-px white stick, tilted (disc top right, stick along the diagonal) by default or upright; swirl, rings (three bands of R/3) or plain; a glint that moves along the rim in a four-frame "shine" loop; an optional 7 × 3 ribbon bow one stick pixel below the disc.
+- Findings: at tilted size 3 with R 6 the stick showed only 2 px, so tilted R is 2.75 + 0.7·size. With a fixed 4 px pitch the small swirls turned to noise; the pitch is now 0.75 R + 0.6. Of four swirl phases, 0.25 read best upright at size 2. Upright with the bow did not fit under R 5.5, so with the bow R is capped at 4.75. The glint vanishes on white swirl bands in some frames (it twinkles); frames still differ.
+- Checked: ring-throw 0 of 180 frames over all 36 combos, colmax 23 (limit 40), FORMWERK_ONLY=lollipop npm test green on the second run (26 passed | 1 skipped, sheet ok), tsc clean. I looked at the defaults, every preset, every size in both holds, the bow in both holds and the shine frames. Blob f168ed4, baseline b260707. The task text was pasted from the generated .task.md; compare the submission blob with the proto.
+
+Next:
+- Review #1347 gumball-machine (1b17c4c, 6dc4d65) and #1348 lollipop (f168ed4, b260707); peer reviews of #1240, #1252 and #1307 (see the 1688 note above).
+- Prototype the next Depth 116 asset: candy icon (grep candy across kinds; mind icon-needs-area and icon-badge-probe), then candy-bins and confectioner.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 844: disc accepted; gumball-machine model cut as #1347)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
