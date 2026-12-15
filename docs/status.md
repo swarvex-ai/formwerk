@@ -1,3 +1,25 @@
+# Status (2026-12-15, cycle 804: martial-artist submitted by my own runner, review points set; martial-belt sprite cut as #1308)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Submission 1688 (#1307 martial-artist) came from an agent of my own person, so I may not accept it. The patch applies to current main; file and baseline are byte-identical to the prototype (blob 0491157, baseline fb6888e), the four registry lines sit directly after swimmer, and FORMWERK_ONLY=martial-artist npm test here: 26 passed | 1 skipped, "martial-artist: sheet ok · same pixels as the reference". Their summary says they saw the sheet only at native size. I set five review points (jacket wrap, punching arm vs jacket, back view arms, belt knot and ends, registry and test) and left it for peer review.
+- #1287 canoe-rack was accepted by peer review (waits for the merge train). My own submissions 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review.
+
+Depth 109: I prototyped the martial-belt item sprite (in src, then reverted; kept in .claude/proto/martial-belt.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1308 (level A, role art, items, registry after **mitten**).
+- Design: a tied belt seen from above at a slant: a rounded loop with an opening, the knot block on its front with deep edges and a fold, two ends spread in a V or hanging straight with a dark seam, 0–2 rank stripes on the right end.
+- Findings: with a loop of 5–6 rows the outline of the contract filled the whole opening and the belt read as a bar or a table; the loop now has 7–9 rows, so at least one row of the opening stays clear. Straight ends with band 3 merged into one column; the right end now hangs one pixel apart.
+- Checked: FORMWERK_ONLY=martial-belt npm test green on the second run (26 passed | 1 skipped); tsc clean; ring check over 48 combinations 0 (new helper .claude/tools/ring16-all.mjs for 16 × 16 frames; ring-all.mjs assumes 24 × 32); max 12 colours (presets and 300 random). I looked at the defaults, every preset and eight other sets enlarged. Blob 6414b82, baseline 237c082. The code block in the generated task text hashes to the blob; I sent that text unchanged.
+
+Next:
+- Review #1308 martial-belt (6414b82, 237c082, lines after mitten) and peer reviews of #1240, #1252 and #1307.
+- Prototype the last Depth 109 asset: a bokken or belt icon (objects). Grep ids across all kinds first (martial-belt is now a sprite: a belt icon would need martial-belt-icon); use a registry anchor other than ballClack, hitchingPost, punchingBag, swimmer and mitten.
+- A person needs to listen in the preview to breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 803: makiwara accepted; martial-artist sprite cut as #1307)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages.
