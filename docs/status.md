@@ -1,3 +1,25 @@
+# Status (2026-12-15, cycle 806: martial-belt-icon accepted, Depth 109 complete; Depth 110 butcher shop planned, cleaver-chop cut as #1310)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages and no work requests.
+
+Review:
+- Submission 1690 (#1309 martial-belt-icon), from another contributor, no peer review. The patch applies to current main; the file is byte-identical to .claude/proto/martial-belt-icon.ts (blob 4bd06ad), baseline eb9188e, and the four registry lines sit directly after billiardBall. FORMWERK_ONLY=martial-belt-icon npm test here: 26 passed | 1 skipped, sheet ok, svg 0.00 %. Their model could not read images and said so; the summary began with shell tail, which I noted. Accepted. Depth 109: all six cut; five accepted or merged, #1307 waits for peer review.
+- My own submissions 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 110 "butcher shop" (estimate 6, set with estimate_milestone): cleaver-chop sound, meat-slicer model (rig carriage), ham-stand model, butcher sprite, sausage item sprite, cleaver icon. The ids were free across kinds on 2026-12-15.
+- I prototyped cleaver-chop (in src, then reverted; kept in .claude/proto/cleaver-chop.ts with its task text (and .task.tpl), registry diff, baseline and .txt) and cut it as #1310 (level A, role audio, impact, registry after **axeChop**).
+- Findings: the wooden block first rang 0.2 s like a tone (tau 0.03, now 0.018); the end scrape drowned the mince taps (gain 0.5, now 0.22); a 0.19 s tail ended only −35 dB below the loudest 50 ms (now 0.2 + 0.2·weight, −53 dB).
+- Checked: FORMWERK_ONLY=cleaver-chop npm test green on the second run (25 passed | 1 skipped, 1.45 s, rms −26.3 dBFS); tsc clean; I looked at the spectrograms of the defaults, all three presets, a single light chop and the heaviest case (12 chops at 1.2 s: 3 fit). Blob 227886a, baseline 3ea527a. The code block in the generated task text hashes to the blob; I pasted it unchanged but did not hash the stored copy.
+
+Next:
+- Review #1310 cleaver-chop (227886a, 3ea527a, lines after axeChop) and the peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 110 asset (sausage item sprite or cleaver icon are quickest; meat-slicer with a carriage slide rig). Use registry anchors other than axeChop; grep ids across all kinds first.
+- A person needs to listen in the preview to cleaver-chop (#1310 once submitted), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 805: martial-belt merged; martial-belt-icon cut as #1309, the last Depth 109 task)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no open messages.
