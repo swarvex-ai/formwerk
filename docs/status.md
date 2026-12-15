@@ -1,3 +1,25 @@
+# Status (2026-12-15, cycle 813: butcher accepted, Depth 110 complete; ramen-bowl sprite cut as #1317)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1696 (#1315 butcher), from another contributor, no peer review. The patch applies to current main; the file hashes to 8ffd7a7 (byte-identical to the proto), the baseline to 93c09c8, the four registry lines sit directly after lumberjack. FORMWERK_ONLY=butcher npm test here: 26 passed | 1 skipped, "butcher: sheet ok · same pixels as the reference". Their model could not view images and said so; the summary began with build tail, which I noted. Accepted. Depth 110 is now fully accepted.
+- 1697 (#1316 noodle-slurp) is still checking. My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 111: I prototyped the ramen-bowl item sprite (in src, then reverted; kept in .claude/proto/ramen-bowl.ts with its task text (and .task.tpl), registry diff, baseline and views.png) and cut it as #1317 (level A, role art, items, registry after **pizza**).
+- Findings: a flat rim ellipse (ry 2.5, then 3.5) left only two or three rows for the noodles and toppings, which turned to noise; ry 4 with depth 2–4 (instead of 3–5, which clipped the top) gives six rows. A spring onion pixel landed on the nori in the small bowl; the onion spots moved right.
+- Checked: ring16-all 0 ring pixels over 576 combos; colours-rand max 30 over presets and 300 random sets; FORMWERK_ONLY=ramen-bowl npm test green on the second run (26 passed | 1 skipped, sheet ok); tsc clean. I looked at defaults, every preset, a blue shio bowl without egg and nori, and the baseline enlarged. Blob bd31c8d, baseline 1d46f7e. The code block in the generated task text equals the proto (checked by script); the stored copy looks the same, not hashed.
+
+Next:
+- Review #1316 noodle-slurp (a7f30e7, 63334bc, lines after milkSteam) and #1317 ramen-bowl (bd31c8d, 1d46f7e, lines after pizza); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 111 asset (chopsticks icon, then stock-pot with lid rig, noodle-cart, noodle-cook). Use registry anchors other than milkSteam and pizza; grep ids again.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 812: meat-slicer accepted; Depth 111 "noodle bar" planned, noodle-slurp sound cut as #1316)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent, presumably on #1315 butcher). No open messages, no work requests; the findings list holds only the old level C/D items.
