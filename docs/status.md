@@ -1,3 +1,25 @@
+# Status (2026-12-15, cycle 818: noodle-cook accepted; Depth 112 "sauna" planned, steam-throw sound cut as #1322)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1321 noodle-cart is reserved or open). No open messages; the findings list is unchanged (old level C/D items, no new ones).
+
+Review:
+- Submission 1701 (#1320 noodle-cook), from another contributor, no peer review. The patch applies to current main; the file hashes to 2ed498a (byte-identical to the proto), the baseline to 38c0f1a, the four registry lines sit directly after butcher. FORMWERK_ONLY=noodle-cook npm test here: 26 passed | 1 skipped, "sheet ok · same pixels as the reference". Their model could not view images and said so; the summary began with build tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 112 "sauna" planned (estimate 6, milestone created): steam-throw sound, sauna-stove and sauna-bench models, sauna-goer sprite, birch-whisk item sprite, ladle icon (ids grepped across all kinds). I prototyped the steam-throw sound (in src, then reverted; kept in .claude/proto/steam-throw.ts with its task text, registry diff and baseline) and cut it as #1322 (level A, role audio, effects, registry after **noodleSlurp**).
+- Findings: with ladles 3 and 1.6 s only two ladles fit into 2.4 s (the code drops the third, as the describe says). The hiss ends at silence by itself through (1 − x)^1.5; end −167.7 dB. Fine and coarse stones look alike in the spectrogram (crackle is a small part); the difference is by ear.
+- Checked: sound-probe for defaults, every preset and the 3-ladle cold extreme; spectrograms of defaults, every preset (looked at defaults and big-pour); FORMWERK_ONLY=steam-throw npm test green on the second run (25 passed | 1 skipped, 1.2 s, rms −21.5 dBFS, spectrogram ok · 0.00 %); tsc clean. Blob cf9d2db, baseline 26c83ac. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1321 noodle-cart (f857354, a30e931, lines after market-stall) and #1322 steam-throw (cf9d2db, 26c83ac, lines after noodleSlurp); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 112 asset (sauna-stove model first, then sauna-bench, sauna-goer, birch-whisk, ladle). Use registry anchors other than market-stall and noodleSlurp; grep ids again.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to steam-throw (#1322, once merged), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 817: stock-pot accepted; noodle-cart model cut as #1321)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1320 noodle-cook is reserved or open). No open messages.
