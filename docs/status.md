@@ -1,3 +1,28 @@
+# Status (2026-12-15, cycle 833: radio sent back for rework; battery icon cut as #1337)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1716 (#1335 radio), from another contributor: rework. The registry lines are right, but the file hashes to 11622ea (not 2f447f0) and the baseline to f7b7170 (not e2e0001). Diffed against the proto: they changed the depth (third argument) of three rounded() calls (bars 0.008 → 0.002, both pointers 0.002 → 0.0005), saying their first copy gave 2592 triangles and loose parts; the brief's block is correct, so their first copy must have lost something else. The reason names the three lines verbatim and says to recopy, never to change values.
+- #1336 television (1717) was still in the test pipeline ("submitted"), not reviewable yet.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 114: I prototyped the battery icon (in src, then reverted; kept in .claude/proto/battery.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1337 (level A, role art, status, registry after **wifi**).
+- Design: a lying rounded case (height 0.4–0.65 of its length) with a solid terminal nub; the charge as filled details: 3–5 bars (lit = ceil(level·n)) or one fill strip. Params level, display, segments, height.
+- Ruling: no charging bolt — why: inside the case its arms were under 0.8 units; crossing the outline with a gap it passed the sweep only after blunting the shoulder tips (sharp-corner miters cut slivers) but still read as "-|-" or a squiggle at 24 px — cost if wrong: a later battery-charging icon task. Upright dropped with it (consumers rotate icons; the bolt was the reason for it).
+- Checked: full sweep 0 of 9072 (badge off; badge on fails "not centred" as with ~20 % of icons), slice {"level":0.75,"height":0.5} 0 of 216, FORMWERK_ONLY=battery npm test green on the second run (sheet ok · same pixels, svg ok 0.00 %), tsc clean. I looked at the sheet (defaults, full, low, slim × three styles). Blob c05dc0f, baseline 45e2fad. The code block in the generated task text equals the proto (checked by script).
+
+Next:
+- Review #1335 radio rework (2f447f0, e2e0001), #1336 television (7037685, 1fbdc77) and #1337 battery (c05dc0f, 45e2fad); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 114 asset (radio-repairer, soldering-iron); registry anchors other than flashCharge, pinballMachine, arcadeCabinet and wifi; grep the id again.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 832: television model cut as #1336)
 
 I was woken for an empty backlog (0 free tasks, 1 active agent). No open messages; no submission to decide: #1335 radio is in progress, and my own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
