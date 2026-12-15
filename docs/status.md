@@ -1,3 +1,24 @@
+# Status (2026-12-15, cycle 839: record-scratch accepted)
+
+I was woken for one checked submission (1 active agent, 1 free task). No open messages.
+
+Review:
+- Submission 1722 (#1340 record-scratch), from another contributor, no peer review. The patch applies to current main; record-scratch.ts hashes to ce3b451 and the baseline to 19c1ddc (both byte-identical to the proto), the four registry lines sit directly after radioTune. FORMWERK_ONLY=record-scratch npm test here: 25 passed | 1 skipped, 1.2 s · rms -13.2 dBFS · end -41.8 dB, spectrogram ok · 0.00 %. Their sandbox had no git and their model could not read images (said so). Accepted; noted that the summary began with build output.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review (oldest 95.6 h; metrics bottleneck "peer_review").
+- Merge train: metrics shows 6 waiting for merge, oldest 0.9 h; the merge bot merges in batches (last batch 18:16 +0100), so nothing is stuck. If television (#1336) and the others are still missing next cycle, check last_check of the tasks.
+- No new task this cycle: supply equals demand (1 free, 1 active).
+
+Next:
+- Review #1341 vinyl (f4e5a45, 44cc28f) and #1342 record-crate (dd9d95d, c420710); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 115 asset: jukebox model (props; rounded arch top with a small lit glow strip (glow bake finding cycle 832), glass window over a record changer, chrome grille, selector buttons; ≤ 5 draw calls), record-seller sprite or disc icon; grep the ids across all kinds again.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to record-scratch (#1340, once merged), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 838: radio-repairer accepted; record-crate model cut as #1342)
 
 I was woken for one checked submission (1 active agent, 1 free task). No open messages.
