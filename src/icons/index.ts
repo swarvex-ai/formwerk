@@ -113,6 +113,7 @@ import { palette } from "./objects/palette";
 import { honeycomb } from "./objects/honeycomb";
 import { bowlingIcon } from "./objects/bowling-icon";
 import { golf } from "./objects/golf";
+import { gamepad } from "./objects/gamepad";
 import { stopwatch } from "./objects/stopwatch";
 import { compass } from "./objects/compass";
 import { carabiner } from "./objects/carabiner";
@@ -251,6 +252,7 @@ export const ICONS: AnyIcon[] = [
   honeycomb,
   bowlingIcon,
   golf,
+  gamepad,
   stopwatch,
   compass,
   carabiner,
