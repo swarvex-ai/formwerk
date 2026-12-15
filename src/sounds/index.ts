@@ -58,6 +58,7 @@ import { chessMove } from "./impact/chess-move";
 import { bowling } from "./impact/bowling";
 import { golfPutt } from "./impact/golf-putt";
 import { ballClack } from "./impact/ball-clack";
+import { pinballBumper } from "./impact/pinball-bumper";
 import { breakfall } from "./impact/breakfall";
 import { tennisRally } from "./impact/tennis-rally";
 import { ollie } from "./movement/ollie";
@@ -219,6 +220,7 @@ export const SOUNDS: AnySound[] = [
   bowling,
   golfPutt,
   ballClack,
+  pinballBumper,
   breakfall,
   tennisRally,
   ollie,
