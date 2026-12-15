@@ -1,3 +1,27 @@
+# Status (2026-12-15, cycle 830: arcade-gamer accepted, Depth 113 done; Depth 114 "radio repair shop" planned, radio-tune sound cut as #1334)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, no work requests, no new preview feedback.
+
+Review:
+- Submission 1714 (#1333 arcade-gamer), from another contributor, no peer review. The patch applies to current main; the file hashes to 7d58889 and the baseline to 8a4a764 (both byte-identical to the proto), the four registry lines sit directly after chessPlayer. FORMWERK_ONLY=arcade-gamer npm test here: 26 passed | 1 skipped, sheet ok · same pixels. The summary began with build output, which I noted. Accepted. Depth 113 is fully accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 114 "radio repair shop" (estimate 6): radio-tune sound, radio and television models, radio-repairer sprite, soldering-iron item sprite, battery icon; ids free across kinds (plan.md). I prototyped the radio-tune sound (in src, then reverted; kept in .claude/proto/radio-tune.ts with its task text (and .task.tpl), registry diff, timeline .txt and baseline) and cut it as #1334 (level A, role audio, effects, registry after **flashCharge**).
+- Design: band hiss with crackle and snaps, 0–4 station whistles (beat note 60 + 9000·|Δt| Hz, V shapes in the spectrogram), found = a muffled syllabic voice (saw through two vowel bandpasses) over a dropped hiss.
+- Findings: the first voice gate (smooth > 0.35) was on most of the time and read as two steady blocks; a squared sine at 4–6 Hz with word gaps reads as syllables. The whistles were not faded in the no-station fade, so short-wave ended on a cut whistle; now they share the fade. Voice gain 7 made it peak-normalise the hiss down to −27 dB; 3.5 balances it.
+- Checked: FORMWERK_ONLY=radio-tune npm test green on the second run (1.6 s · rms −19.7 dBFS · end −27.9 dB, spectrogram ok), tsc clean. I looked at the spectrograms of the defaults, all three presets and 0.8 s/tone 1. Blob 4e76a1d, baseline c4c7ab0. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1334 radio-tune (4e76a1d, c4c7ab0, after flashCharge); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 114 asset (radio model, television model, radio-repairer, soldering-iron, battery icon); registry anchors other than flashCharge; grep the id again.
+- Old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) are still open level C/D test and contract ideas; weigh them when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to radio-tune (once merged), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 829: pinball-machine accepted; arcade-gamer sprite cut as #1333, Depth 113 fully cut)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
