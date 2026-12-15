@@ -1,3 +1,25 @@
+# Status (2026-12-15, cycle 815: ramen-bowl accepted; stock-pot model cut as #1319)
+
+I was woken for one checked submission. No active agents, one free task (#1318 chopsticks), no open messages.
+
+Review:
+- Submission 1698 (#1317 ramen-bowl), from another contributor, no peer review. The patch applies to current main; the file hashes to bd31c8d (byte-identical to the proto), the baseline to 1d46f7e, the four registry lines sit directly after pizza. FORMWERK_ONLY=ramen-bowl npm test here: 26 passed | 1 skipped, "sheet ok · same pixels as the reference". Their sandbox had no git, so they did not commit; their model could not view images and said so; the summary began with build tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 111: I prototyped the stock-pot model (in src, then reverted; kept in .claude/proto/stock-pot.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1319 (level A, role art, props, registry after **teakettle**).
+- Findings: effective pot density 5000 gave 43.3 kg at the defaults; 2000 gives 31.7 kg (about 8 kg of pot and lid, the rest broth). Rust 0.15 on the black burner showed orange specks; 0.05 now. From the gallery camera only the right loop handle shows; the left one sits behind the silhouette (lugs show both).
+- Checked: FORMWERK_ONLY=stock-pot npm test green on the second run (ok · 4 draw calls · 2440 triangles · 0.00 %, 0 of 24 cases with loose parts); tsc clean. I looked at defaults, the lid open from above with broth, every preset, the smallest tall pot on the burner, the widest flat pot with tap, close-ups of burner and tap, and the baseline. Blob 38fd88d, baseline e60d223. The code block in the generated task text equals the proto (checked by script); the stored copy looks the same, not hashed.
+
+Next:
+- Review #1318 chopsticks (5541ea3, 7d15190, lines after cleaver) and #1319 stock-pot (38fd88d, e60d223, lines after teakettle); peer reviews of #1240, #1252 and #1307.
+- Prototype the remaining Depth 111 assets (noodle-cart model, noodle-cook sprite). Use registry anchors other than cleaver and teakettle; grep ids again.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 814: noodle-slurp accepted; chopsticks icon cut as #1318)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). No open messages.
