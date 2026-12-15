@@ -162,6 +162,7 @@ import { envelope } from "./items/envelope";
 import { spikes } from "./items/spikes";
 import { lever } from "./items/lever";
 import { joystick } from "./items/joystick";
+import { solderingIron } from "./items/soldering-iron";
 import { pot } from "./items/pot";
 import { herbs } from "./items/herbs";
 import { birchWhisk } from "./items/birch-whisk";
@@ -401,6 +402,7 @@ export const SPRITES: AnySprite[] = [
   spikes,
   lever,
   joystick,
+  solderingIron,
   pot,
   herbs,
   birchWhisk,
