@@ -184,6 +184,7 @@ import { bellows } from "./effects/bellows";
 import { strop } from "./effects/strop";
 import { flashCharge } from "./effects/flash-charge";
 import { radioTune } from "./effects/radio-tune";
+import { recordScratch } from "./effects/record-scratch";
 import { quench } from "./ambience/quench";
 import { sleighBells } from "./movement/sleigh-bells";
 
@@ -371,6 +372,7 @@ export const SOUNDS: AnySound[] = [
   strop,
   flashCharge,
   radioTune,
+  recordScratch,
   quench,
   sleighBells,
 ];
