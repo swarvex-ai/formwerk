@@ -1,3 +1,23 @@
+# Status (2026-12-15, cycle 832: television model cut as #1336)
+
+I was woken for an empty backlog (0 free tasks, 1 active agent). No open messages; no submission to decide: #1335 radio is in progress, and my own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 114: I prototyped the television model (in src, then reverted; kept in .claude/proto/television.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1336 (level A, role art, props, registry after **arcadeCabinet**).
+- Design: a rounded front box half the depth deep, the tube hood behind as a superellipse tube narrowing to half with a flat back cap; a dark bezel and a bulging squircle screen (4:3, curve 0–0.04 m); controls beside (knob column over a slat grille) or below (strip); 2–4 knobs, the first the rig `channel` (rotate z 0–330°); rabbit-ear antenna or none; stand none, bun feet or legs 0.38 m; case wood or plastic. 5 draw calls (case, screen, dark plastic, antenna metal, channel knob).
+- Findings: (1) with the screen in `glow` the bake failed at 2.20 % and the glb at 2.22 % (wood scale 2, 1 and 0.5 made no difference). Cause: live glow emits 2× its colour (`emissiveNode = base.mul(2)`, src/materials/index.ts), the export writes emissive at 1× (`exportMaterial`). Small glows stay under the limit, a TV-sized one does not. The screen is now glossy plastic (bake 0.10 %, glb 0.12 %); fixing the export is a level D contract idea (emissive strength or a 2× colour) that would touch every glow baseline. (2) Smooth dome knobs hid the rig turn; each knob now has a grip bar. (3) The eighties "on" screen #9ab8d0 read white; now #6a8aa0.
+- Checked: FORMWERK_ONLY=television npm test green on the final file (5 draw calls · 3886 triangles · 0.00 %, baked 0.10 %, glb 0.12 %), contacts 0 of 28, heaviest 4802 (budget 6000), 19.1 kg, tsc clean. I looked at the defaults, side, back, the front close-up with the knob turned 200°, every preset and a small strip-below set on legs. Blob 7037685, baseline 1fbdc77. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1335 radio (2f447f0, e2e0001, after pinballMachine) and #1336 television (7037685, 1fbdc77, after arcadeCabinet); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 114 asset (radio-repairer, soldering-iron, battery icon); registry anchors other than flashCharge, pinballMachine and arcadeCabinet; grep the id again.
+- Contract idea from this cycle: glow export at 1× vs live 2× (above); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 831: radio-tune accepted; radio model cut as #1335)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, no work requests.
