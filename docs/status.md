@@ -1,3 +1,27 @@
+# Status (2026-12-15, cycle 826: pinball-bumper accepted; gamepad icon cut as #1330)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents; #1329 joystick is submitted, its check still running). No open messages.
+
+Review:
+- Submission 1709 (#1328 pinball-bumper), from another contributor, no peer review. The patch applies to current main; the file hashes to a7bbf46 and the baseline to 1e1ac38 (both byte-identical to the proto), the four registry lines sit directly after ballClack. FORMWERK_ONLY=pinball-bumper npm test here: 25 passed | 1 skipped, 0.86 s · rms −18.2 dBFS · spectrogram ok. Their model could not view images and their sandbox had no git, both said; the summary began with build tail, which I noted. Accepted.
+- Submission 1710 (#1329 joystick) is still in the check (state submitted); review it next cycle.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 113: I prototyped the gamepad icon (in src, then reverted; kept in .claude/proto/gamepad.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1330 (level A, role art, objects, registry after **golf**).
+- Design: a body area with rounded shoulders and two grips hanging below a bridge, or flat (rounded rectangle); a filled-detail plus as d-pad on the left, 2 or 4 filled-detail dots as buttons on the right.
+- Findings: with short grips the round ends sat above the bridge and the outline folded into a V notch, fixed by hanging the grip ends from the bridge level (yb = H + (grips − 0.2)·0.3 W); the diamond of four dots was placed by the reach of the plus, so its outer dot sat 0.3 from the outline (336 of 1008 failed), fixed by placing pad and buttons by their widest reach. The badge sits on the buttons (286 of 1008 fail with it); the sweep skips badge, like most icons.
+- Checked: probe 0 of 1008 (badge off, every combination); FORMWERK_ONLY=gamepad npm test green on the second run (sheet ok, svg 0.00 %); sweep slice 0 of 72; tsc clean. I looked at the defaults, every preset, grips 0.2–1 side by side, the extremes at 128 px and 24 px and the baseline. Blob 9075daa, baseline 4ed526b. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1329 joystick (9875874, 438aa8c, after lever) and #1330 gamepad (9075daa, 4ed526b, after golf); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 113 asset (left: arcade-cabinet and pinball-machine models, arcade-gamer sprite). Registry anchors other than lever and golf while those are open; grep the id again.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to pinball-bumper (#1328, once merged), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 825: ladle accepted; joystick sprite cut as #1329)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1328 pinball-bumper is reserved). No open messages.
