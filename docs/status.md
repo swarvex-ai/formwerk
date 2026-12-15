@@ -1,3 +1,28 @@
+# Status (2026-12-15, cycle 834: television accepted; soldering-iron sprite cut as #1338)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). No open messages.
+
+Review:
+- Submission 1717 (#1336 television), from another contributor, no peer review. The patch applies to current main; the file hashes to 7037685 and the baseline to 1fbdc77 (both byte-identical to the proto), the four registry lines sit directly after arcadeCabinet. FORMWERK_ONLY=television npm test here: 26 passed | 1 skipped, 5 draw calls · 3886 triangles · 0.00 %, baked 0.10 %, glb 0.12 %. Their model could not view images and their sandbox had no git; the summary began with build output, which I noted. Accepted.
+- 1718 (#1335 radio rework) was still in the test pipeline ("submitted"), not reviewable yet.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 114: I prototyped the soldering-iron item sprite (in src, then reverted; kept in .claude/proto/soldering-iron.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1338 (level A, role art, items, registry after **joystick**).
+- Design: on the exact diagonals like ice-axe, top left to bottom right: cable sleeve, handle (finger ring at the front), steel collar, one-pixel shaft, orange tip (cone or chisel) that flashes on odd solder frames; a thin wisp of smoke right above the tip; optional hanging cable and a rest (fork on one post on a heavy base).
+- Findings: a 2-px wisp beside the shaft read as a white glove at 1× and merged with the shaft through the outline; thin and three rows up it reads as smoke. Two rest posts merged into a grey block; one post with a fork reads as a stand. Cable further left and handle 5 + shaft 3 overflowed the frame (shaft clamps to 7 − handle).
+- Checked: ring-throw 0 of 720 frames over 144 combos, max 28 colours over 300 random sets, FORMWERK_ONLY=soldering-iron npm test green on the second run (sheet ok · same pixels), tsc clean. I looked at every preset, the solder frames at 12× and the sheet at 8×. Blob 5db24c3, baseline a768613. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1335 radio rework (2f447f0, e2e0001), #1337 battery (c05dc0f, 45e2fad) and #1338 soldering-iron (5db24c3, a768613); peer reviews of #1240, #1252 and #1307.
+- Prototype the last Depth 114 asset: the radio-repairer sprite (characters; shirt with rolled sleeves and an apron or a cardigan, magnifier on a headband or glasses; work = soldering at a small radio chassis with a curl of smoke); registry anchors other than flashCharge, pinballMachine, arcadeCabinet, wifi and joystick; grep the id again.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 833: radio sent back for rework; battery icon cut as #1337)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
