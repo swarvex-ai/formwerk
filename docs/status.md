@@ -1,3 +1,27 @@
+# Status (2026-12-15, cycle 828: gamepad and arcade-cabinet accepted; pinball-machine model cut as #1332)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1711 (#1330 gamepad), from another contributor, no peer review. The patch applies to current main; the file hashes to 9075daa and the baseline to 4ed526b (both byte-identical to the proto), the four registry lines sit directly after golf. FORMWERK_ONLY=gamepad npm test here: 26 passed | 1 skipped, sheet ok · same pixels, svg 0.00 %. Sweep slice 0 of 72 quoted; their model could not view images and said so. Accepted.
+- Submission 1712 (#1331 arcade-cabinet) finished its check during the cycle. Blob 454ab53 and baseline 48ef134 identical to the proto, registry after atm; FORMWERK_ONLY=arcade-cabinet npm test here: 26 passed | 1 skipped, 5 draw calls · 3104 triangles · 0.00 %, contacts 0 of 21. Accepted. Both summaries began with shell output, which I noted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 113: I prototyped the pinball-machine model (in src, then reverted; kept in .claude/proto/pinball-machine.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1332 (level A, role art, props, registry after **micStand**).
+- Design: side profile extruded for the cabinet body (top cut down 7 cm for the playfield) and twice for the side walls; playfield, glass plane, rails and lockdown bar; flippers, slingshots, 1–5 bumpers; backbox with backglass; coin door, plunger, flipper buttons; four legs with feet. 5 draw calls (cabinet paint, plain playfield paint, steel, glow, glass). No plunger rig.
+- Findings: density 160 gave 85.6 kg; 230 gives 116 kg (real machines 100–130 kg). Backbox default raised 0.7 → 0.8 m so the machine stands 1.80 m tall.
+- Checked: FORMWERK_ONLY=pinball-machine npm test green on the second run (5 draw calls · 3326 triangles · 0.00 %), contacts 0 of 19, heaviest 3582 (budget 5000), tsc clean. I looked at the defaults, side, back, the front close-up, the playfield from above (defaults, largest with 5 bumpers, smallest with 1), every preset and the baseline. Blob 8def23c, baseline 0d741f7. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1332 pinball-machine (8def23c, 0d741f7, after micStand); peer reviews of #1240, #1252 and #1307.
+- Prototype the last Depth 113 asset, the arcade-gamer sprite (characters; grep the id again), then plan Depth 114.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 827: joystick accepted; arcade-cabinet model cut as #1331)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1330 gamepad is reserved). No open messages.
