@@ -181,6 +181,7 @@ import { swimRing } from "./items/swim-ring";
 import { lifeJacket } from "./items/life-jacket";
 import { sprayCan } from "./items/spray-can";
 import { cassette } from "./items/cassette";
+import { vinyl } from "./items/vinyl";
 import { filmRoll } from "./items/film-roll";
 import { bee } from "./creatures/bee";
 import { bat } from "./creatures/bat";
@@ -422,6 +423,7 @@ export const SPRITES: AnySprite[] = [
   lifeJacket,
   sprayCan,
   cassette,
+  vinyl,
   filmRoll,
 ];
 export const spriteById = (id: string) => SPRITES.find((s) => s.id === id);
