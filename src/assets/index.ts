@@ -174,6 +174,7 @@ import { cameraTripod } from "./props/camera-tripod";
 import { micStand } from "./props/mic-stand";
 import { pinballMachine } from "./props/pinball-machine";
 import { radio } from "./props/radio";
+import { jukebox } from "./props/jukebox";
 import { studioLight } from "./props/studio-light";
 import { ropeBarrier } from "./props/rope-barrier";
 import { windsock } from "./props/windsock";
@@ -430,6 +431,7 @@ export const ASSETS: AnyAsset[] = [
   micStand,
   pinballMachine,
   radio,
+  jukebox,
   studioLight,
   ropeBarrier,
   windsock,
