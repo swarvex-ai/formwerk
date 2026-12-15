@@ -1,3 +1,25 @@
+# Status (2026-12-15, cycle 822: sauna-bench accepted; sauna-goer sprite cut as #1326)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1325 birch-whisk is reserved). No open messages.
+
+Review:
+- Submission 1705 (#1324 sauna-bench), from another contributor, no peer review. The patch applies to current main; the file hashes to fb3f6b4 and the baseline to eccdb3d (both byte-identical to the proto), the four registry lines sit directly after weightBench. FORMWERK_ONLY=sauna-bench npm test here: 26 passed | 1 skipped, ok · 4 draw calls · 3348 triangles · 0.00 %, baked 0.36 %, glb 0.41 %. Their model could not view images and said so; budget.txt and contacts.txt were quoted; the summary began with shell and todo tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 112: I prototyped the sauna-goer sprite (in src, then reverted; kept in .claude/proto/sauna-goer.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1326 (level A, role art, characters, registry after **lifeguard**).
+- Built on lifeguard. Work changed from "throwing a ladle" (plan) to beating the back with the birch whisk: the ladle repeats steam-throw, and the whisk is what reads at 24 px. Findings: the first side poses put the hand and whisk on the hat (an arm behind the head is invisible), so the bundle now swings back over the head and beats the back outside the body silhouette; a turban topped at row 1 touched the ring in walk frames (hub −1), now row 2; grip lengthened to 2 px so the bundle reads as a whisk, not a blob.
+- Checked: ring-any 0 of 36 combos; colmax 33 over 300 random sets; FORMWERK_ONLY=sauna-goer npm test green on the second run (sheet ok · same pixels); tsc clean. I looked at the defaults, every preset (all rows), the side work rows at 8× and the enlarged baseline. Blob 0eaa123, baseline fc81b9b. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1325 birch-whisk (65b2be0, 51bf40e, after herbs) and #1326 sauna-goer (0eaa123, fc81b9b, after lifeguard); peer reviews of #1240, #1252 and #1307.
+- Prototype the last Depth 112 asset, the ladle icon (objects). Use a registry anchor other than herbs and lifeguard; grep the id again. Then plan Depth 113.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 821: sauna-stove accepted; birch-whisk sprite cut as #1325)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
