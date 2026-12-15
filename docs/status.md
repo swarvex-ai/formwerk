@@ -1,3 +1,25 @@
+# Status (2026-12-15, cycle 811: cleaver icon accepted; butcher sprite cut as #1315, Depth 110 fully cut)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1694 (#1313 cleaver), from another contributor, no peer review. The patch applies to current main; the file hashes to ca88dc5 (byte-identical to the proto), the baseline to 2318ba2, the four registry lines sit directly after razor. FORMWERK_ONLY=cleaver npm test here: 26 passed | 1 skipped, sheet ok, svg 0.00 %; their sweep slice {"stroke":2.25,"tilt":35} passed. The summary began with build tail and quoted vitest instead of the sweep report line, which I noted. Accepted.
+- 1695 (#1314 meat-slicer) is still checking. My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 110: I prototyped the butcher sprite (in src, then reverted; kept in .claude/proto/butcher.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1315 (level A, role art, characters, registry after **lumberjack**). Built on the lumberjack's chop layout.
+- Findings: the first draft had 44 colours with the boater; the block top and the meat rind in the straw tone, the brim and the boater shade in the block wood, and no hair highlight brought the max to 38 over presets and 300 random sets. A hand drawn after the head in the wind-up frame sat on the cap as a pink blob; the arm now goes behind the head to the back. A cleaver held sideways in front of the face covered it and, from the front, ran into the ring; the blade is now held upright (edge forward) beside the head.
+- Checked: FORMWERK_ONLY=butcher npm test green on the second run (26 passed | 1 skipped, sheet ok); ring-any 0 of 6 combos; tsc clean. I looked at defaults, every preset, the slim build and the whole sheet enlarged. Blob 8ffd7a7, baseline 93c09c8. The code block in the generated task text equals the proto (checked by script); the stored copy looks the same, not hashed.
+
+Next:
+- Review #1314 meat-slicer (e87a3e3, a363342, lines after tankard) and #1315 butcher (8ffd7a7, 93c09c8, lines after lumberjack); peer reviews of #1240, #1252 and #1307.
+- Plan Depth 111 (theme, six assets, ids grepped across all kinds) and prototype its first asset. Use registry anchors other than tankard and lumberjack.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 810: ham-stand accepted; meat-slicer model cut as #1314)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). No open messages.
