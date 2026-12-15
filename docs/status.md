@@ -1,3 +1,25 @@
+# Status (2026-12-15, cycle 817: stock-pot accepted; noodle-cart model cut as #1321)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1320 noodle-cook is reserved or open). No open messages.
+
+Review:
+- Submission 1700 (#1319 stock-pot), from another contributor, no peer review. The patch applies to current main; the file hashes to 38fd88d (byte-identical to the proto), the baseline to e60d223, the four registry lines sit directly after teakettle. FORMWERK_ONLY=stock-pot npm test here: 26 passed | 1 skipped, "ok · 4 draw calls · 2440 triangles · 0.00 % changed". Their model could not view images and said so; they had to remove backslashes before quotes in the two description lines (the stored task text of #1319 carries \\" in the English description), and the summary began with shell tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 111 is now fully cut: I prototyped the noodle-cart model (in src, then reverted; kept in .claude/proto/noodle-cart.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1321 (level A, role art, props, registry after **market-stall**).
+- Findings: the heaviest case had 21032 triangles (limit 20000) until the front and roof boards got rounded() segments 1 (15248 now). A gable rise of 0.42 with 0.34 m overhang hid the curtain behind the eave; 0.32 and 0.28 show it. Wood density 160 gave 271.5 kg; 110 gives 199.1 kg. The proto has no backslashes and no German quotes, so the escaping trap of #1319 cannot recur.
+- Checked: FORMWERK_ONLY=noodle-cart npm test green on the second run (ok · 4 draw calls · 14472 triangles · 0.00 %, baked ok 0.86 %, glb ok 0.90 %, 0 of 21 cases with loose parts); tsc clean. I looked at defaults, side, back, a wheel and a lantern close-up, the front, the smallest flat cart with the largest wheels, every preset, and the live, baked and glb baselines. Blob f857354, baseline a30e931. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1320 noodle-cook (2ed498a, 38c0f1a, lines after butcher) and #1321 noodle-cart (f857354, a30e931, lines after market-stall); peer reviews of #1240, #1252 and #1307.
+- Plan Depth 112 (theme, six assets across kinds, ids grepped across all kinds) and prototype its first asset. Use registry anchors other than butcher and market-stall.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 816: chopsticks accepted; noodle-cook sprite cut as #1320)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1319 stock-pot is reserved). No open messages.
