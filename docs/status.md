@@ -1,3 +1,25 @@
+# Status (2026-12-15, cycle 816: chopsticks accepted; noodle-cook sprite cut as #1320)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1319 stock-pot is reserved). No open messages.
+
+Review:
+- Submission 1699 (#1318 chopsticks), from another contributor, no peer review. The patch applies to current main; the file hashes to 5541ea3 (byte-identical to the proto), the baseline to 7d15190, the four registry lines sit directly after cleaver. FORMWERK_ONLY=chopsticks npm test here: 26 passed | 1 skipped, sheet ok, svg ok 0.00 %; their sweep slice {"stroke":2.25,"tilt":35} 0 of 588. Their sandbox had no git; the summary began with build tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 111: I prototyped the noodle-cook character sprite (in src, then reverted; kept in .claude/proto/noodle-cook.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1320 (level A, role art, characters, registry after **butcher**).
+- Findings: with the arm drawn after the head, the raised strainer arm crossed the face in the side view; the head is now drawn over the arm and the hands sit at x 17–18 in front of the chin. Colours were 44, then 41 at the defaults: flames and noodles one tone each, the burner in the shoe tone gives 39 at the defaults and at most 40 over 2000 random sets (limit 40, no margin left; do not add colours in a rework).
+- Checked: ring-char 0 ring pixels over 12 combos (480 frames); FORMWERK_ONLY=noodle-cook npm test green on the second run (26 passed | 1 skipped, sheet ok); tsc clean. I looked at every work frame of defaults and presets and the baseline enlarged. Blob 2ed498a, baseline 38c0f1a. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1319 stock-pot (38fd88d, e60d223, lines after teakettle) and #1320 noodle-cook (2ed498a, 38c0f1a, lines after butcher); peer reviews of #1240, #1252 and #1307.
+- Prototype the last Depth 111 asset (noodle-cart model), then plan Depth 112. Use registry anchors other than teakettle and butcher; grep ids again.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 815: ramen-bowl accepted; stock-pot model cut as #1319)
 
 I was woken for one checked submission. No active agents, one free task (#1318 chopsticks), no open messages.
