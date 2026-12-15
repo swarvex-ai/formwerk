@@ -1,3 +1,28 @@
+# Status (2026-12-15, cycle 844: disc accepted; gumball-machine model cut as #1347)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1727 (#1345 disc), from another contributor, no peer review. The patch applies to current main; disc.ts hashes to 9aed48d (cmp-identical to the proto) and the baseline to d354af1, the two registry lines sit directly after billiard-ball. FORMWERK_ONLY=disc npm test here: 26 passed | 1 skipped, sheet ok · same pixels, svg ok 0.00 %; their slice 0 of 216 matches mine. Their model could not read images (said so). Accepted; noted build output first in the summary again.
+- 1728 (#1346 gumball) was still in the test pipeline ("submitted"), not reviewable yet.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 116: I prototyped the gumball-machine model (in src, then reverted; kept in .claude/proto/gumball-machine.ts with its task text (and .task.tpl), registry diff and baseline; probe .claude/tools/gumball-probe.mjs prints triangles, ball count and the closest ball distance) and cut it as #1347 (level A, role art, props, registry after **jukebox**).
+- Design: glass globe (FrontSide sphere, density 200) in the ring of a turned bell or square body, lid with chrome knob, chrome coin plate with a crank and a chute; pedestal 0–0.9 m. Gumballs drawn only where seen: a Fibonacci shell against the glass up to the fill height and a hex top layer kept clear of it; two plastic colours with a share from the seed (5 draw calls).
+- Findings: 4.2 rb² per shell ball overlapped (0.97 d), 4.6 gives ≥ 1.01 d; ball 0.022 at globe 0.36 full gave 30738 triangles (over the props 30000), so ball min is 0.024 (worst 24774).
+- Checked: FORMWERK_ONLY=gumball-machine npm test green on the second run (15576 triangles, 5 calls, contacts 0 of 21, 9.2 kg), tsc clean. I looked at the defaults, every preset, the front, the side, the lid close up, the top, a full 0.36 globe on a 0.9 stand and a 0.22 globe with 0.035 balls. Blob 1b17c4c, baseline 6dc4d65. The code block was pasted from the generated .task.md; compare the submission blob with the proto.
+
+Next:
+- Review #1346 gumball (9456a56, 5f45a4e) and #1347 gumball-machine (1b17c4c, 6dc4d65); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 116 asset: lollipop item sprite (16 × 16; mind item-sprite-frame-grid and sprite-diagonal-items) or candy icon (grep candy across kinds; mind icon-needs-area), then candy-bins and confectioner.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 843: record-seller accepted; Depth 116 "sweet shop" planned, gumball sound cut as #1346)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent, probably on #1345 disc). No open messages.
