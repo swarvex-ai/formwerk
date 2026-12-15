@@ -77,6 +77,7 @@ import { aperture } from "./objects/aperture";
 import { spool } from "./objects/spool";
 import { razor } from "./objects/razor";
 import { cleaver } from "./objects/cleaver";
+import { chopsticks } from "./objects/chopsticks";
 import { anchorIcon } from "./objects/anchor-icon";
 import { hourglassIcon } from "./objects/hourglass-icon";
 import { lighthouseIcon } from "./objects/lighthouse-icon";
@@ -213,6 +214,7 @@ export const ICONS: AnyIcon[] = [
   spool,
   razor,
   cleaver,
+  chopsticks,
   anchorIcon,
   hourglassIcon,
   lighthouseIcon,
