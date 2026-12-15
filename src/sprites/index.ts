@@ -14,6 +14,7 @@ import { astronaut } from "./characters/astronaut";
 import { racingDriver } from "./characters/racing-driver";
 import { lumberjack } from "./characters/lumberjack";
 import { butcher } from "./characters/butcher";
+import { noodleCook } from "./characters/noodle-cook";
 import { postman } from "./characters/postman";
 import { teacher } from "./characters/teacher";
 import { scientist } from "./characters/scientist";
@@ -219,6 +220,7 @@ export const SPRITES: AnySprite[] = [
   racingDriver,
   lumberjack,
   butcher,
+  noodleCook,
   postman,
   teacher,
   scientist,
