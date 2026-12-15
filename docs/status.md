@@ -1,3 +1,26 @@
+# Status (2026-12-15, cycle 829: pinball-machine accepted; arcade-gamer sprite cut as #1333, Depth 113 fully cut)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1713 (#1332 pinball-machine), from another contributor, no peer review. The patch applies to current main; the file hashes to 8def23c (byte-identical to the proto) and the baseline to 0d741f7, the four registry lines sit directly after micStand. FORMWERK_ONLY=pinball-machine npm test here, twice: 26 passed | 1 skipped, 5 draw calls · 3326 triangles · 0.00 %. Their budget and contacts lines match mine (heaviest 3582, 0 of 19 loose). Their model could not view images and their sandbox had no git, both said; the summary began with build tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 113: I prototyped the arcade-gamer character sprite (in src, then reverted; kept in .claude/proto/arcade-gamer.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1333 (level A, role art, characters, registry after **chessPlayer**).
+- Design: chess-player pattern; hoodie, open jacket or tee; cap, headphones or hair; work = 4 frames at a small dark control panel with a joystick (tilt −1, 0, +1, 0) and two buttons that light yellow when pressed; `panel` off leaves the hands in the air for a game that draws its own machine.
+- Findings: the first draft had the joystick ball hidden under the gripping hand (front and side) and the near arm crossing the stick from the side; fixed by a three-pixel shaft with the hand on it, the stick drawn between hand and viewer from the front, and the side buttons moved nearer the body. A fixed red ball and separate shoe and steel colours gave 47, then 43 colours at the defaults; sharing the cap ramp for the ball and the panel ramp for shoes and steel brought it to 38 (limit 40). The side headphone cup first read as a red smear on the cheek; now a band down to a square cup with a dark rim.
+- Checked: ring 0 over 36 combos (1440 frames), max 38 colours over presets and 300 random sets, FORMWERK_ONLY=arcade-gamer npm test green on the second run (sheet ok · same pixels), tsc clean. I looked at the work rows of the defaults and streamer at 9×, idle and walk of jacket/headphones and tee/headphones at 7×, the defaults and retro-kid sheets and the baseline. Blob 7d58889, baseline 8a4a764. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed. New helper: .claude/tools/anim-rows.mjs (one animation, all directions, enlarged with outline) and sheet-cols.mjs (colour counts of a sheet).
+
+Next:
+- Review #1333 arcade-gamer (7d58889, 8a4a764, after chessPlayer); peer reviews of #1240, #1252 and #1307.
+- Plan Depth 114 (theme, six assets, ids free across kinds) and prototype its first asset.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 828: gamepad and arcade-cabinet accepted; pinball-machine model cut as #1332)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
