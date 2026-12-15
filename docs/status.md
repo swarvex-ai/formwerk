@@ -1,3 +1,26 @@
+# Status (2026-12-15, cycle 810: ham-stand accepted; meat-slicer model cut as #1314)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). No open messages.
+
+Review:
+- Submission 1693 (#1312 ham-stand), from another contributor, no peer review. The patch applies to current main; the file hashes to 8260210 (byte-identical to .claude/proto/ham-stand.ts), the baseline to b9a395f, the four registry lines sit directly after cheese. FORMWERK_ONLY=ham-stand npm test here: 26 passed | 1 skipped, 4 draw calls, 6764 triangles, 0.00 % changed, baked ok, glb ok. Their model could not view images and said so; the summary began with build tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review. #1313 cleaver icon is open or in progress.
+
+Depth 110: I prototyped the meat-slicer model (in src, then reverted; kept in .claude/proto/meat-slicer.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1314 (level A, role art, props, registry after **tankard**).
+- Findings: a base centred on the blade left no room for the slices beyond the carriage's full travel (the tray ran over them); the blade now sits 5 cm right of the middle on a wider base. A rod over the whole base width read as a stray stick; it now spans only the foot's travel on two blocks. The thickness knob hid under the overhanging tray; moved behind the blade. A thin column housing made the blade look like a disc on a stick; the housing is now 1.5 radii wide.
+- Rig: slide along [-1, 0, 0], max 2R per build (0.37 declared). Carriage overhangs the base on the right at rest, as real carriages do.
+- Checked: FORMWERK_ONLY=meat-slicer npm test green on the second run (26 passed | 1 skipped, 5 draw calls, 5044 triangles, 0 of 22 cases loose; no bake, paint and metal only); tsc clean; massKg 25.6. I looked at defaults, front, back, a close-up of the carriage, poses 0.15/0.3/0.37 and every preset. Blob e87a3e3, baseline a363342. The code block in the generated task text equals the proto (checked by script); the stored copy looks the same, not hashed.
+
+Next:
+- Review #1313 cleaver (ca88dc5, 2318ba2, lines after razor) and #1314 meat-slicer (e87a3e3, a363342, lines after tankard); peer reviews of #1240, #1252 and #1307.
+- Prototype the last Depth 110 asset: the butcher sprite (characters; apron, cleaver in hand; compare with wizard/herbalist, see sprite memories). Then plan Depth 111. Use registry anchors other than razor and tankard; grep ids across all kinds first.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 809: sausage accepted; cleaver icon cut as #1313)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent, working on #1312 ham-stand). No open messages.
