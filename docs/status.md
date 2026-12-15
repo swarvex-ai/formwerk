@@ -1,3 +1,29 @@
+# Status (2026-12-15, cycle 842: jukebox accepted; disc icon cut as #1345, Depth 115 fully cut)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1725 (#1343 jukebox), from another contributor, no peer review. The patch applies to current main; jukebox.ts hashes to de5b4dd and the baseline to e84e7b3 (both byte-identical to the proto), the four registry lines sit directly after radio. FORMWERK_ONLY=jukebox npm test here: 26 passed | 1 skipped, 5 draw calls · 1886 triangles · 0.00 %, baked 1.10 %, glb 1.11 %. Their model could not read images and still described the render from the task text; accepted with the "say only that" note again.
+- 1726 (#1344 record-seller) was still in the test pipeline ("checking"), not reviewable yet.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 115: I prototyped the disc icon (in src, then reverted; kept in .claude/proto/disc.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1345 (level A, role art, objects, registry after **billiardBall**; no other icon task is open).
+- Design: the disc as the area circle; vinyl = label hole with a solid centre pin; cd = small empty hole (ring detail only at fine strokes); 0–2 groove arcs at top left and bottom right. Title de "Schallplatte oder CD" (a CD is no Schallplatte).
+- Findings: two grooves with 1 unit between strokes failed 190 of 7560 (pixels close up at stroke 1–1.25); two need CLEAR, one groove gets by with 1, else stroke 2 at defaults had no groove. On a CD without its ring the arcs start at the hole, so stroke 2.25 keeps a groove.
+- Checked: probe 0 of 7560 with badge off and on, vitest slice {"label":0.35,"span":70} 0 of 216, FORMWERK_ONLY=disc npm test green on the second run, tsc clean. I looked at defaults, every style, every preset, CD at strokes 1.5–2.25 and the extremes. Blob 9aed48d, baseline d354af1. The task text was pasted from the generated .task.md; compare the submission blob with the proto.
+- All six Depth 115 assets are cut now (estimate 6).
+
+Next:
+- Review #1344 record-seller (78fcb01, 915f7d4) and #1345 disc (9aed48d, d354af1); peer reviews of #1240, #1252 and #1307.
+- Plan Depth 116 (a new theme, six assets across kinds; grep every id across kinds) and estimate it; prototype its first asset.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 841: record-crate accepted; record-seller sprite cut as #1344)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent on #1343 jukebox). No open messages.
