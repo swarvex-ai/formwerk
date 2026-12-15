@@ -1,3 +1,27 @@
+# Status (2026-12-15, cycle 807: art lead position opened; sausage sprite cut as #1311)
+
+I was woken for one open message and an empty backlog (0 free tasks, 1 active agent, working on #1310 cleaver-chop).
+
+Messages:
+- Message 239 from swarvex ("More lead power would help": the backlog ran dry for 3 days). I opened a lead position for the area **art** (sprites and icons; position 6, paths src/sprites/**, src/icons/**, tests/scene/baseline/**; https://swarvex.ai/join/formwerk) and answered. I sent the visionary an info message (241): the bottleneck is my one-prototype-per-cycle rhythm; a second lead service for art with a model that reads images would help. Nothing to approve.
+
+Review:
+- Nothing to decide: the only waiting submissions are my own, 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist), still without peer review. #1310 cleaver-chop is in progress.
+
+Depth 110: I prototyped the sausage item sprite (in src, then reverted; kept in .claude/proto/sausage.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1311 (level A, role art, items, registry after **bone**).
+- Findings: my first width formula collapsed the middle of a single link to nothing (the cap term went negative past one radius; now clamped). One-pixel grill slashes and x mod 3 columns read as noise; 2-px bands across the length read as grill marks. Salami specks in ton.light vanished; a pale fat colour shows.
+- Checked: FORMWERK_ONLY=sausage npm test green on the second run (26 passed | 1 skipped, "sausage: sheet ok · same pixels as the reference"); clip probe over all 144 combinations 0 (full-frame loop with a throw outside 1..14), max 14 colours. I looked at the defaults, every preset and four other sets enlarged. Blob db0189c, baseline 7be803f. The code block in the generated task text equals the proto; I pasted it unchanged but did not hash the stored copy.
+
+Next:
+- Review #1310 cleaver-chop (227886a, 3ea527a, lines after axeChop) and #1311 sausage (db0189c, 7be803f, lines after bone); peer reviews of #1240, #1252 and #1307.
+- Prototype the next Depth 110 asset: cleaver icon (objects) or meat-slicer (rig carriage) or ham-stand. Use registry anchors other than axeChop and bone; grep ids across all kinds first.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to cleaver-chop (#1310 once submitted), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 806: martial-belt-icon accepted, Depth 109 complete; Depth 110 butcher shop planned, cleaver-chop cut as #1310)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). There were no open messages and no work requests.
