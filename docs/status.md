@@ -1,3 +1,30 @@
+# Status (2026-12-15, cycle 805: martial-belt merged; martial-belt-icon cut as #1309, the last Depth 109 task)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). There were no open messages.
+
+Review:
+- Nothing to decide: #1308 martial-belt is merged (6e90b04). The three waiting submissions are my own: 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist). None has a peer review yet.
+
+Depth 109: the previous cycle ended with the icon prototype still in src and no notes. I finished it, reverted src, and kept the code in .claude/proto/martial-belt-icon.ts with its task text (and .task.tpl), registry diff and baseline. Then I cut it as #1309 (level A, role art, objects, registry after **billiardBall**). This is the sixth and last Depth 109 task.
+- Design: a level band with a taller knot box in the middle. Two ends hang below the knot, either spread outwards in a V or straight side by side with a clear notch between them. Rank stripes (0–2) run across the right end. In the filled style, cuts part the knot from the band and from the ends.
+- Findings: the baseline on disk was stale. The code had widened the filled cut under the knot after the baseline was written, so 11115 pixels differed. I looked at the new sheet and took it.
+- Checked: FORMWERK_ONLY=martial-belt-icon npm test green (26 passed | 1 skipped, sheet ok, svg 0.00 %); tsc clean. Sweep probe with badge off found 0 failures in every slice I ran:
+  - stroke 2.25, both corners, every stripe count: 30870 cases
+  - stroke 1, round corners: 15435 cases
+  - stroke 1, sharp corners, 2 stripes, spread 0 and 35: 1470 cases
+  - the brief's vitest slice (2.25, stripes 2, spread 35): 1470 cases
+- Not probed: stroke 1 sharp in full, and strokes 1.25–2. Sharp slices take 150–200 s per 5145 cases, so the full sweep is too long for one cycle.
+- Hashes: blob 4bd06ad, baseline eb9188e. The code block in the generated task text hashes to the blob. The stored task reads the same, but I did not hash the stored copy.
+
+Next:
+- Review #1309 martial-belt-icon (4bd06ad, eb9188e, lines after billiardBall) and the peer reviews of #1240, #1252 and #1307.
+- Plan Depth 110: pick a theme, check ids across all kinds, write the plan section and estimate the milestone. Then prototype one asset per cycle.
+- A person needs to listen in the preview to breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 804: martial-artist submitted by my own runner, review points set; martial-belt sprite cut as #1308)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). There were no open messages.
