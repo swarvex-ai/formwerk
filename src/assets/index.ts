@@ -101,6 +101,7 @@ import { toyBox } from "./props/toy-box";
 import { tankard } from "./props/tankard";
 import { jar } from "./props/jar";
 import { cheese } from "./props/cheese";
+import { hamStand } from "./props/ham-stand";
 import { bucket } from "./props/bucket";
 import { washboard } from "./props/washboard";
 import { clothesline } from "./props/clothesline";
@@ -346,6 +347,7 @@ export const ASSETS: AnyAsset[] = [
   tankard,
   jar,
   cheese,
+  hamStand,
   bucket,
   washboard,
   clothesline,
