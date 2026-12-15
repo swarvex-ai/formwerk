@@ -160,6 +160,7 @@ import { sewingKit } from "./items/sewing-kit";
 import { envelope } from "./items/envelope";
 import { spikes } from "./items/spikes";
 import { lever } from "./items/lever";
+import { joystick } from "./items/joystick";
 import { pot } from "./items/pot";
 import { herbs } from "./items/herbs";
 import { birchWhisk } from "./items/birch-whisk";
@@ -397,6 +398,7 @@ export const SPRITES: AnySprite[] = [
   envelope,
   spikes,
   lever,
+  joystick,
   pot,
   herbs,
   birchWhisk,
