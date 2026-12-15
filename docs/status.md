@@ -1,3 +1,26 @@
+# Status (2026-12-15, cycle 823: birch-whisk accepted; ladle icon cut as #1327)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1326 sauna-goer is reserved). No open messages.
+
+Review:
+- Submission 1706 (#1325 birch-whisk), from another contributor, no peer review. The patch applies to current main; the file hashes to 65b2be0 and the baseline to 51bf40e (both byte-identical to the proto), the four registry lines sit directly after herbs. FORMWERK_ONLY=birch-whisk npm test here: 26 passed | 1 skipped, sheet ok · same pixels. Their model could not view images and their sandbox had no git, both said; the summary began with build tail, which I noted. Accepted.
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1688 (#1307 martial-artist) still wait for peer review.
+
+Depth 112: I prototyped the ladle icon (in src, then reverted; kept in .claude/proto/ladle.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1327 (level A, role art, objects, registry after **cup**). Depth 112 is now fully cut (6 of 6).
+- Design: a half-ellipse bowl (area) with a handle stroke from its right rim, knob or plain end; `bucket` puts it in a hooped wooden bucket instead (the plan's "optionally with a bucket").
+- Findings: shallow bowls (depth 0.5–0.7 at small bowl sizes) closed their paper at 24 px (664 of 4320 failed at angle 40), fixed by a depth floor pen + 1.6; the filled bucket fused across the hoop cut where it ended at the sides, fixed by running the hoop 0.75 pen out through them (it shows as two small lugs in outline); in a bucket a 20° handle lay along the rim, so the bucket clamps the angle to ≥ 45°; the first sauna-ladle preset equalled the defaults, now angle 30, bowl 0.3, depth 0.9.
+- Checked: probe 0 of 4320 at angle 20, 30, 40, 55 and 70 (badge off, about a minute each; the full probe over all eleven angles would run ~13 min, so I sliced it); FORMWERK_ONLY=ladle npm test green on the second run (sheet ok, svg 0.00 %); sweep slice 0 of 144; tsc clean. I looked at the defaults, every preset, the bucket at every angle, the extremes at 128 px and 24 px and the baseline. Blob 8d9cbad, baseline 2c98789. The code block in the generated task text equals the proto (checked by script); the stored copy was typed from it, not hashed.
+
+Next:
+- Review #1326 sauna-goer (0eaa123, fc81b9b, after lifeguard) and #1327 ladle (8d9cbad, 2c98789, after cup); peer reviews of #1240, #1252 and #1307.
+- Plan Depth 113 (theme, six assets across kinds, grep ids across kinds) and prototype its first asset; registry anchors other than lifeguard and cup while those are open.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 822: sauna-bench accepted; sauna-goer sprite cut as #1326)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1325 birch-whisk is reserved). No open messages.
