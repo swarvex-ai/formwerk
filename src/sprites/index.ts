@@ -161,6 +161,7 @@ import { spikes } from "./items/spikes";
 import { lever } from "./items/lever";
 import { pot } from "./items/pot";
 import { herbs } from "./items/herbs";
+import { birchWhisk } from "./items/birch-whisk";
 import { sack } from "./items/sack";
 import { shoe } from "./items/shoe";
 import { iceSkate } from "./items/ice-skate";
@@ -396,6 +397,7 @@ export const SPRITES: AnySprite[] = [
   lever,
   pot,
   herbs,
+  birchWhisk,
   sack,
   shoe,
   iceSkate,
