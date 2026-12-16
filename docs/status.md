@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 861: top-hat accepted, Depth 118 done; Depth 119 perfumery planned, perfume-spray sound cut as #1364)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1746 (#1363 top-hat), from another contributor, no peer review. File and baseline identical to the proto (ca23bbb, e7a3ebf), registry lines directly after hardHat. FORMWERK_ONLY=top-hat npm test here: 26 passed | 1 skipped, sheet ok, svg 0.00 %. Accepted with the usual note (checkpoint answers first, no build output). Depth 118 is complete (6 of 6 accepted).
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 119 "perfumery" (milestone created, estimate 6): sound perfume-spray, models perfume-organ and alembic, sprites perfumer and perfume, icon perfume-bottle (ids free across kinds; see docs/plan.md).
+- I prototyped the perfume-spray sound (in src, then reverted; kept in .claude/proto/perfume-spray.ts with its task text (.task.md, .task.tpl), registry diff, spectrogram and timeline) and cut it as #1364 (level A, role audio, effects, registry after **hatbox**).
+- Findings: the refill breath through a one-pole LowPass put the loudest bin at 47 Hz (sub-audible-hum memory); a 700 Hz band-pass fixed it. At 0.7 the breath was as loud as the mist; 0.3 sits it about 12 dB under.
+- Checked: FORMWERK_ONLY=perfume-spray npm test green on the second run (25 passed, spectrogram ok), tsc clean; I looked at the spectrograms of the defaults and room-spray, and the level timelines of every preset and the 4-puff extreme (2.12 s of 2.4). Blob f08ee7e, baseline 33df02c (the baseline was written before a German text fix in the force describe; the spectrogram check still reads 0.00 %).
+
+Next:
+- Review #1364 perfume-spray (f08ee7e, 33df02c); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 119 asset (perfume-organ or alembic model; grep ids across kinds first) and cut it, so the backlog does not run dry.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 860: hat sprite accepted; top-hat icon cut as #1363, Depth 118 all cut)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages; findings unchanged.
