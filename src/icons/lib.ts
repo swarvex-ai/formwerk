@@ -127,6 +127,7 @@ import { basketballIcon as basketballIconIcon } from "./objects/basketball-icon"
 import { billiardBall as billiardBallIcon } from "./objects/billiard-ball";
 import { disc as discIcon } from "./objects/disc";
 import { candy as candyIcon } from "./objects/candy";
+import { bottle as bottleIcon } from "./objects/bottle";
 import { martialBeltIcon as martialBeltIconIcon } from "./objects/martial-belt-icon";
 import { hockeyStick as hockeyStickIcon } from "./objects/hockey-stick";
 import { skateboardIcon as skateboardIconIcon } from "./objects/skateboard-icon";
@@ -277,6 +278,7 @@ export const basketballIcon = zeichen(basketballIconIcon);
 export const billiardBall = zeichen(billiardBallIcon);
 export const disc = zeichen(discIcon);
 export const candy = zeichen(candyIcon);
+export const bottle = zeichen(bottleIcon);
 export const martialBeltIcon = zeichen(martialBeltIconIcon);
 export const hockeyStick = zeichen(hockeyStickIcon);
 export const skateboardIcon = zeichen(skateboardIconIcon);
