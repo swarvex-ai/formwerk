@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 869: eye-chart accepted; phoropter model cut as #1372)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1754 (#1371 eye-chart), from another contributor, no peer review. File and baseline identical to the proto (72df370, 79320da), registry lines directly after perfumeOrgan. FORMWERK_ONLY=eye-chart npm test here: 26 passed | 1 skipped, 5 draw calls, 1986 triangles, 0.00 % changed. Their model could not read images (said so). Accepted with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 120: I prototyped the phoropter model (in src on top of the eye-chart patch, then reverted; kept in .claude/proto/phoropter.ts with its task text (.task.md, .task.tpl), registry diff, budget, contacts and baseline) and cut it as #1372 (level A, role art, props, registry after **eyeChart**, depends_on #1371 so it is offered once eye-chart is merged). The id has no model or other asset file (lens-click only names it in a text).
+- Design: chrome column on a round plate or five castor legs, an arm to +x that swings about the column (rig `arm`, −90..90°), a two-housing head with 1–3 stacked black dials, black sight holes, a bridge, a forehead rest at the back and optional cross-cylinder rings on brackets.
+- Finding: a chrome hanger on the arm made 6 draw calls (each material in a rig part counts); the hanger is now casing paint.
+- Checked: FORMWERK_ONLY=phoropter npm test green on the second run (5 draw calls, 6168 triangles), tsc clean, contacts 0 of 22. I looked at the defaults, every preset, the head front and back close up, the castors close up, side, top and the arm at 70°. Blob 0a98016, baseline 1db503b.
+
+Next:
+- Review #1372 phoropter (0a98016, 1db503b); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 120 asset (optician character sprite: smock or waistcoat, work = polishing a lens and holding it up; copy from perfumer; grep the id first) and cut it.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 868: lens-click accepted; eye-chart model cut as #1371)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
