@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 864: perfume sprite accepted; perfume-organ model cut as #1367)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1749 (#1366 perfume), from another contributor, no peer review. File and baseline identical to the proto (6adb19e, 3047735), registry lines directly after hat. FORMWERK_ONLY=perfume npm test here: 26 passed | 1 skipped, sheet ok. Their model could not read images (said so). Accepted with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 119: I prototyped the perfume-organ model (in src, then reverted; kept in .claude/proto/perfume-organ.ts with its task text (.task.md, .task.tpl), registry diff, budget, contacts and baseline) and cut it as #1367 (level A, role art, furniture, registry after **alembic**). Id `perfume-organ` free across kinds.
+- Design: a desk whose front edge is an arc of 0–180° round the chair, tiers of small brown and pale bottles with brass caps rising behind the work top, a back board and stepped cheeks; optional brass balance and a cup of blotters.
+- Findings: width as the front-edge chord made the default organ 3 m wide; width now spans the back board and the curve never closes tighter than 0.5 m round the chair. Grain "level" striped the upright panels; "auto" reads right. Flush seams between the work top and the back panels speckled from behind; the top now overhangs 15 mm. Top-tier bottles poked over a 0.12 m crest (now 0.16).
+- Checked: FORMWERK_ONLY=perfume-organ npm test green on the second run (26 passed, 16352 triangles, baked 0.02 %, glb 0.02 %), contacts 0 of 21, tsc clean. I looked at the defaults, every preset, the extremes (width 1 half circle 5 tiers depth 0.6; width 3.2 at 5° with 2 tiers), the bottles and the balance close up, from above and from behind. Blob 27364a1, baseline 3b30d1d.
+
+Next:
+- Review #1367 perfume-organ (27364a1, 3b30d1d); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the last two Depth 119 assets (perfumer sprite, perfume-bottle icon; grep ids across kinds first) and cut them, so the backlog does not run dry.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 863: alembic accepted; perfume item sprite cut as #1366)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
