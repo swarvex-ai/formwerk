@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 855: bottle accepted, Depth 117 done; hatbox sound cut as #1358, the first of Depth 118)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1740 (#1357 bottle), from another contributor, no peer review. The patch applies to current main; the file and the baseline are identical to the proto (c3d77e2, 20f47e5), the three registry lines sit directly after candy. FORMWERK_ONLY=bottle npm test here: 26 passed | 1 skipped, sheet ok, svg ok 0.00 %. They also ran the sweep slice (0 of 504). Accepted, with the usual note (checkpoint answers first, no build output). All six Depth 117 assets are now accepted.
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 118: I prototyped the hatbox sound (in src, then reverted; kept in .claude/proto/hatbox.ts with its task text (and .task.tpl), registry diff, spectrogram and timeline) and cut it as #1358 (level A, role audio, effects, registry after **cork**).
+- Design: effects one-shot ≤ 2.4 s; action open / close / both; size (diameter, sets the hollow tone f0 = 52/size Hz), fit (scrape length and pop strength), tissue (paper crinkle). Open = a grating cardboard scrape, a low seal pop (noise puff plus a short upward chirp), then tissue. Close = tissue pressed, a softer scrape with a rising breath of air, a hollow thump with a 0.28 s tail (per sound-end-transient).
+- Findings: my first sed for the pop strength did not match (`, kraft =`, not `const kraft`), so fit 0 still popped 13 dB over the scrape and the first draft task text carried the wrong code. I found it while reading the generated text before cutting, fixed it, re-measured and regenerated. Now at fit 0 the pop is barely above the scrape, as the describe says. Lesson: grep for the changed value after every scripted edit, not for the line number.
+- Checked: FORMWERK_ONLY=hatbox npm test green on the second run (0.755 s, rms −20.5 dBFS, spectrogram ok), tsc clean; I read the sound-probe level timelines (I cannot listen) of the defaults, every preset and the extremes (fit 0 / tissue 0, open and close), and looked at the spectrograms of the defaults, close, unboxing and tight-lid. Blob 382ab18, baseline 7bff934. Task text generated from the proto by script (round trip checked), pasted by hand; the contributor's hash check guards it.
+
+Next:
+- Review #1358 hatbox (382ab18, 7bff934); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 118 asset: the hat-stand model (props: a turned wooden stand with a round crown or hooks, hats on it as options; grep "hat-stand" across kinds first; mind turned-base-offset and lathe-inside-faces for hat crowns), then hat-blocks.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hatbox (#1358, once merged), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 854: blowpipe accepted; bottle icon cut as #1357, Depth 117 all cut; Depth 118 hat shop planned)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
