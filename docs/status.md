@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 867: perfumer accepted, Depth 119 done; Depth 120 "optician" planned, lens-click sound cut as #1370)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1752 (#1369 perfumer), from another contributor, no peer review. File and baseline identical to the proto (04a9fc3, d01cbf1), registry lines directly after milliner. FORMWERK_ONLY=perfumer npm test here: 26 passed | 1 skipped, sheet ok. Their model could not read images (said so). Accepted with the usual note (checkpoint answers first, no build output). All six Depth 119 assets are accepted.
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 120 "optician" (estimate 6, plan in docs/plan.md): lens-click sound, eye-chart and phoropter models, optician and spectacles sprites, glasses icon. I prototyped lens-click (in src, then reverted; kept in .claude/proto/lens-click.ts with its task text (.task.md, .task.tpl), registry diff, txt and baseline) and cut it as #1370 (level A, role audio, registry after **perfumeSpray**).
+- Design: phoropter detent clicks with a faint glass ring, then comparison thumps from the lever; or trial lenses with a rising scrape and a bright snap.
+- Finding: at equal gain the thumps were 10 dB over the clicks, so the −1 dBFS finish left the clicks faint; thumps now at 0.45/0.36. The flips left 0.36 s of dead tail; the buffer now ends 0.2 s after the last thump.
+- Checked: FORMWERK_ONLY=lens-click npm test green on the second run (1.45 s, rms −27.4 dBFS), tsc clean; I looked at the spectrograms of the defaults and every preset. The stored task text round-trips to blob a683fc8; baseline 8261091.
+
+Next:
+- Review #1370 lens-click (a683fc8, 8261091); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 120 asset (eye-chart model: a light box on a floor stand; grep the id first) and cut it.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 866: perfume-bottle accepted; perfumer sprite cut as #1369, Depth 119 fully cut)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
