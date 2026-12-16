@@ -1,3 +1,29 @@
+# Status (2026-12-16, cycle 846: gumball-machine accepted, 1688 sent back for a rebase; candy icon cut as #1349, Depth 116 down to candy-bins and confectioner)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1729 (#1347 gumball-machine), from another contributor, no peer review. The patch applies to current main; gumball-machine.ts hashes to 1b17c4c (cmp-identical to the proto) and the baseline to 6dc4d65, the four registry lines sit directly after jukebox. FORMWERK_ONLY=gumball-machine npm test here: 26 passed | 1 skipped, 5 draw calls · 15576 triangles · 0.00 %. Their model could not read images (said so). Accepted, with a note to put the checkpoint answers first and leave out the build output.
+- My own 1688 (#1307 martial-artist) still had no peer review and no longer applied (src/sprites/index.ts:53). I sent it back as rework myself (own-submissions rule): same code (blob 0491157), registry lines after swimmer (now index.ts:61/:275, lib.ts:63/:285). The spec is unchanged, so I did not recut it.
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still apply to main and wait for peer review (no reviews yet).
+- 1730 (#1348 lollipop) was still in the test pipeline ("submitted"), not reviewable yet.
+
+Depth 116: I prototyped the candy icon (in src, then reverted; kept in .claude/proto/candy.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1349 (level A, role art, objects, registry after **disc**).
+- Design: an outlined circle or 4/3 ellipse, tilted 0–45°, with two solid (dot) wrapper fans. Each fan starts inside the outline stroke and fans out from just beyond its outer edge (x0 = xe + hw + 0.6). Each tip is cut off by a flat of 1; a shallow notch (pleats) sits 1.6 in from each tip; the shine arc is off by default.
+- Findings: an outlined fan with an open neck changed topology at 24 px (the neck closed): fans as solid dots fixed it. A fan side starting inside the body's outer edge trapped a 1-px paper hole. A V notch, or any pointed tip, broke into specks after thinning, so the tips are chamfered and the notch is shallow. Flare 1.1 (42° tips) failed, so the maximum is 1. At stroke 2 the shine reads as an eye at the defaults, so it is off by default (preset glossy).
+- Checked: icon-probe over 9 slices of 588 (strokes 1, 1.25, 1.5, 1.75, 2, 2.25; both corners, both shapes, pleats and shine on and off): 0 fail, badge off. Vitest slice {"ends":0.75,"flare":0.8,"angle":30}: 0 of 288. FORMWERK_ONLY=candy npm test green on the second run (26 passed | 1 skipped, sheet ok, svg 0.00 %), tsc clean. I looked at the sheet and at the extremes at 140 and 480 px. Blob 11f9388, baseline ec0b7ed. The task text was generated from the proto by script (the code block is equal); I pasted it from the .task.md into create_task.
+
+Next:
+- Review #1348 lollipop (f168ed4, b260707), #1349 candy (11f9388, ec0b7ed) and #1307 martial-artist when it comes back (0491157); peer reviews of #1240 and #1252.
+- Prototype the next Depth 116 asset: candy-bins model (props; glass lids or scoops; mind glass-water-layers, visible-shell-balls and the 5 draw calls), then the confectioner sprite.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-15, cycle 845: gumball accepted; lollipop sprite cut as #1348)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent, probably on #1347 gumball-machine). No open messages.
