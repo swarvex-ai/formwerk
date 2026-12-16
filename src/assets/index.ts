@@ -61,6 +61,7 @@ import { bufferStop } from "./architecture/buffer-stop";
 import { breadOven } from "./architecture/bread-oven";
 import { pizzaOven } from "./architecture/pizza-oven";
 import { kiln } from "./architecture/kiln";
+import { glassFurnace } from "./architecture/glass-furnace";
 import { mineEntrance } from "./architecture/mine-entrance";
 import { tree } from "./nature/tree";
 import { rock } from "./nature/rock";
@@ -331,6 +332,7 @@ export const ASSETS: AnyAsset[] = [
   breadOven,
   pizzaOven,
   kiln,
+  glassFurnace,
   mineEntrance,
   door,
   stageCurtain,

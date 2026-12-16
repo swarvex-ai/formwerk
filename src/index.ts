@@ -64,6 +64,7 @@ import { bufferStop as bufferStopAsset } from "./assets/architecture/buffer-stop
 import { breadOven as breadOvenAsset } from "./assets/architecture/bread-oven";
 import { pizzaOven as pizzaOvenAsset } from "./assets/architecture/pizza-oven";
 import { kiln as kilnAsset } from "./assets/architecture/kiln";
+import { glassFurnace as glassFurnaceAsset } from "./assets/architecture/glass-furnace";
 import { mineEntrance as mineEntranceAsset } from "./assets/architecture/mine-entrance";
 import { tree as treeAsset } from "./assets/nature/tree";
 import { rock as rockAsset } from "./assets/nature/rock";
@@ -374,6 +375,7 @@ export const bufferStop = bauer(bufferStopAsset);
 export const breadOven = bauer(breadOvenAsset);
 export const pizzaOven = bauer(pizzaOvenAsset);
 export const kiln = bauer(kilnAsset);
+export const glassFurnace = bauer(glassFurnaceAsset);
 export const mineEntrance = bauer(mineEntranceAsset);
 export const tree = bauer(treeAsset);
 export const rock = bauer(rockAsset);
