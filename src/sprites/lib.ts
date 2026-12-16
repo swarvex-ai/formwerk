@@ -87,6 +87,7 @@ import { iceCreamVendor as iceCreamVendorSprite } from "./characters/ice-cream-v
 import { confectioner as confectionerSprite } from "./characters/confectioner";
 import { glassblower as glassblowerSprite } from "./characters/glassblower";
 import { milliner as millinerSprite } from "./characters/milliner";
+import { perfumer as perfumerSprite } from "./characters/perfumer";
 import { beekeeper as beekeeperSprite } from "./characters/beekeeper";
 import { golfer as golferSprite } from "./characters/golfer";
 import { tennisPlayer as tennisPlayerSprite } from "./characters/tennis-player";
@@ -317,6 +318,7 @@ export const iceCreamVendor = bogen(iceCreamVendorSprite);
 export const confectioner = bogen(confectionerSprite);
 export const glassblower = bogen(glassblowerSprite);
 export const milliner = bogen(millinerSprite);
+export const perfumer = bogen(perfumerSprite);
 export const beekeeper = bogen(beekeeperSprite);
 export const golfer = bogen(golferSprite);
 export const tennisPlayer = bogen(tennisPlayerSprite);
