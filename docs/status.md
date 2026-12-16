@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 857: hat-stand accepted; hat-blocks model cut as #1360)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1742 (#1359 hat-stand), from another contributor, no peer review. The patch applies to current main; the file and the baseline are identical to the proto (ccdf2ff, 665c859), the four registry lines sit directly after dressForm. FORMWERK_ONLY=hat-stand npm test here: 26 passed | 1 skipped, 4 draw calls, 4944 triangles, 0.00 % changed, baked and glb 0.01 %. Their model could not read images (said so). Accepted, with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 118: I prototyped the hat-blocks model (in src, then reverted; kept in .claude/proto/hat-blocks.ts with its task text (and .task.tpl), registry diff, budget, contacts and baseline) and cut it as #1360 (level A, role art, props, registry after **dressForm**, or after hatStand once #1359 is merged).
+- Design: a board with 1–5 turned lime-wood crown blocks (dome, flat, tall), each on an optional flat brim block and an optional turned stand; felt hoods with a cord on the first ones. 4 draw calls.
+- Findings: wood grain "auto" drew upright stripes on the turned blocks that read as striped cloth; grain "part" with the pith on each block's axis shows rings on the tops and reads as turned wood. 40 lathe segments gave 17900 triangles at five hooded blocks on stands; 32 keep the heaviest case at 14540 of 16000.
+- Checked: FORMWERK_ONLY=hat-blocks npm test green on the second run (4972 triangles, 4 calls, baked 0.16 %, glb 0.19 %), tsc clean, contacts 0 of 23, 11.2 kg. I looked at the defaults, every preset, the hood close up from the front and from below, five tall hooded blocks on stands and flat hooded blocks without a brim block. Blob 99cfe68, baseline b00c6e7. Task text generated from the proto by script (round trip checked), pasted by hand; the contributor's hash check guards it.
+
+Next:
+- Review #1360 hat-blocks (99cfe68, b00c6e7); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 118 asset: the milliner sprite (characters 24 × 32: waistcoat or smock, pins at the lapel, tape measure round the neck; work = steaming and shaping a felt hat on a block; grep "milliner" across kinds first; mind sprite-prop-room and sprite-colour-budget), then the top-hat item sprite and the hat icon.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 856: hatbox accepted; hat-stand model cut as #1359)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
