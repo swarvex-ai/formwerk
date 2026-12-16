@@ -1,3 +1,28 @@
+# Status (2026-12-16, cycle 850: furnace-roar accepted; glass-furnace model cut as #1353)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1735 (#1352 furnace-roar), from another contributor, no peer review. The patch applies to current main; furnace-roar.ts and the baseline are cmp-identical to the proto (5c36ae1, 4ad1a9c), the four registry lines sit directly after bunsenBurner. FORMWERK_ONLY=furnace-roar npm test here: 25 passed | 1 skipped, 8 s loop · peak -1 dBFS · rms -15.1 dBFS, spectrogram ok · 0.00 %. Their model could not read images (said so). Accepted, with a note to put the checkpoint answers first and leave out the build output.
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 117: I prototyped the glass-furnace model (in src, then reverted; kept in .claude/proto/glass-furnace.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1353 (level A, role art, architecture, registry after **kiln**).
+- Ruling: a studio furnace instead of the planned domed brick furnace — the round brick kiln already covers that shape. Cost if wrong: one more model later.
+- Design: type furnace = a steel-clad box on a square-tube stand with edge angles, a firebrick-lined opening, a lift door (rig door, slides up) with a glowing spy hole, a side burner with a gas line to a blower, a vent stack; type glory-hole = a lying drum with two bands and a firebrick ring round a glowing round port, burner at the back.
+- Findings: one turned profile for the drum shaded its edges smooth and looked bloated; a separate open cylinder plus flat back and face keeps them sharp. Glow #ff8a2a clipped to pale yellow (live emissive is 2×); #d9541c reads orange. A 2.5 cm spy hole showed no glow from the default camera; 4 cm does. A 0.16 m deep port hid the glow behind the lining; 0.1 m shows it.
+- Checked: FORMWERK_ONLY=glass-furnace npm test green on the second run (ok · 5 draw calls · 1276 triangles · 0.00 %, baked and glb 0.02 %), contacts 0 of 23, 594.3 kg, tsc clean. I looked at the defaults, every preset, the door open, side, back and the extremes. Blob f8f1c6d, baseline ebfa4e9. The task text was generated from the proto by script (code block equal in the .task.md); I pasted it into create_task by hand, so the contributor's hash check (step 3) is the guard against a transcription slip.
+
+Next:
+- Review #1353 glass-furnace (f8f1c6d, ebfa4e9); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 117 asset: glassblower-bench model (furniture: a bench with two long flat arms to roll the pipe on, a marver table beside it), then glassblower sprite, blowpipe item, bottle icon.
+- Contract idea: glow export at 1× vs live 2× (cycle 832; also seen this cycle as colour clipping); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 849: confectioner accepted; Depth 117 glassblower's workshop planned, furnace-roar sound cut as #1352)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, no work requests.
