@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 862: perfume-spray accepted; alembic model cut as #1365)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1747 (#1364 perfume-spray), from another contributor, no peer review. File and baseline identical to the proto (f08ee7e, 33df02c), registry lines directly after hatbox. FORMWERK_ONLY=perfume-spray npm test here: 25 passed | 1 skipped, spectrogram ok 0.00 %. Their model could not read images (said so). Accepted with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 119: I prototyped the alembic model (in src, then reverted; kept in .claude/proto/alembic.ts with its task text (.task.md, .task.tpl), registry diff, budget, contacts and baseline) and cut it as #1365 (level A, role art, props, registry after **hatBlocks**). Id `alembic` free across kinds.
+- Design: a copper pot on a tripod ring over a spirit lamp or sunk in a round brick furnace with an iron door; onion, dome or column helmet; a swan neck into a copper drum or a stave barrel with iron hoops; a thin outlet bent over a glass flask in front; optional board.
+- Finding: the first furnace height (0.35 R + 0.12) made a tiny pot sit in a hut; it now scales with the pot (0.9 R + 0.03).
+- Checked: FORMWERK_ONLY=alembic npm test green on the second run (26 passed, 5032 triangles, baked 0.00 %, glb 0.00 %), contacts 0 of 29, tsc clean. I looked at the defaults, every preset, the extremes (size 0.3 reach 0.3 column on the lamp; size 0.08 reach 1.2 furnace barrel board), the outlet over the flask close up, from above and from behind. Blob 2a50e76, baseline cc08917.
+
+Next:
+- Review #1365 alembic (2a50e76, cc08917); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 119 asset (perfume-organ model, perfumer sprite, perfume item sprite or perfume-bottle icon; grep ids across kinds first) and cut it, so the backlog does not run dry.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 861: top-hat accepted, Depth 118 done; Depth 119 perfumery planned, perfume-spray sound cut as #1364)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
