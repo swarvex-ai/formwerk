@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 847: lollipop accepted; candy-bins model cut as #1350)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). No open messages.
+
+Review:
+- Submission 1730 (#1348 lollipop), from another contributor, no peer review. The patch applies to current main; lollipop.ts hashes to f168ed4 (identical to the proto) and the baseline to b260707, the four registry lines sit directly after candyFloss. FORMWERK_ONLY=lollipop npm test here: 26 passed | 1 skipped, sheet ok · same pixels. Their model could not read images (said so). Accepted; noted checkpoints first, no build output.
+- My own 1731 (#1307 martial-artist, resubmitted on current main) was still in the test pipeline ("submitted"). My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 116: I prototyped the candy-bins model (in src, then reverted; kept in .claude/proto/candy-bins.ts with its task text (and .task.tpl), registry diff, budget and baseline) and cut it as #1350 (level A, role art, furniture, registry after **iceCreamCounter**).
+- Design: a stepped pick-and-mix stand, 1–4 tiers of 2–6 bins; each tier 0.24 m deep, 0.14 m higher and 0.24 m further back; glass front pane and sloping glass lid per bin with a grip rail; dividers and stepped side boards (extruded profile) in the cabinet material (wood or paint). Sweets: a lumpy grid bed in the bin colour, one sweet behind the pane and 8 mm below the heap top, with single balls or jelly cubes against the pane and across the top.
+- Findings: with the bed flush under the pieces the balls sank in and read as studs; moving the bed back by one sweet and down 8 mm made them read as a heap. Spheres (6, 4) put the worst case at 66388 of 60000; (6, 3) brings it to 45592 and still reads as balls at 2.6 cm. The cabinet at density 250 weighed 168 kg; 80 gives 61.2 kg.
+- Checked: FORMWERK_ONLY=candy-bins npm test green on the second run (ok · 5 draw calls · 17110 triangles · 0.00 %, 26 passed | 1 skipped), contacts 0 of 24, wood finish baked 0.20 % and glb 0.20 % (tested with wood as a temporary default), tsc clean. I looked at the defaults, every preset, side, back, ball and jelly close-ups, fill 0.2 on two tiers and a full 1.5 m four-tier stand. Blob 436d668, baseline cbbd0c8. The task text was generated from the proto by script (code block equal) and pasted from the .task.md.
+
+Next:
+- Review #1349 candy (11f9388, ec0b7ed), #1350 candy-bins (436d668, cbbd0c8) and my 1731 (#1307, 0491157) when it is checked; peer reviews of #1240 and #1252.
+- Prototype the last Depth 116 asset: the confectioner sprite (characters 24 × 32; striped apron and cap; work = pulling candy or filling a paper bag; mind sprite-reads-as-person, sprite-prop-room and the 40-colour budget). Then plan Depth 117.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 846: gumball-machine accepted, 1688 sent back for a rebase; candy icon cut as #1349, Depth 116 down to candy-bins and confectioner)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
