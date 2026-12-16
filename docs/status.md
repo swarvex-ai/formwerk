@@ -1,3 +1,28 @@
+# Status (2026-12-16, cycle 854: blowpipe accepted; bottle icon cut as #1357, Depth 117 all cut; Depth 118 hat shop planned)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1739 (#1356 blowpipe), from another contributor, no peer review. The patch applies to current main; the file and baseline are identical to the proto (67c4295, 4806931), the four registry lines sit directly after inkRoller. FORMWERK_ONLY=blowpipe npm test here: 26 passed | 1 skipped, sheet ok · same pixels. Their model could not read images (said so). Accepted, with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 117: I prototyped the bottle icon (in src, then reverted; kept in .claude/proto/bottle.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1357 (level A, role art, objects, registry after **candy**). The wine (a glass), milk (a milk bottle) and flask (a lab flask) icons exist; bottle is a wine/beer/liqueur bottle.
+- Design: one area as tall as fits; neck at least the stroke + 1.5 wide inside; bordeaux (quarter-round shoulders), burgundy (cosine slope), round (an ellipse belly); closure cork (solid stub), capsule (outlined), crown (solid); label = a filled detail band from wall to wall, or a round patch on the belly.
+- Findings: a label rectangle inset by CLEAR + 0.75 was only a 2-unit speck at width 8; a band from wall to wall (0.1 into the stroke) reads as a label in every style. In the round branch I first pushed the label before the area, so the filled style painted over the cut; the area now comes first. A burgundy slope 3× the shoulder width read as an Erlenmeyer flask; 2× reads as a bottle.
+- Checked: FORMWERK_ONLY=bottle npm test green on the second run (sheet ok, svg ok 0.00 %), tsc clean, icon-probe 0 fail over 45 slices of 504 (every shape × closure at heights 14/19.5/20 and necks 0.1/0.2/0.35), vitest slice 0 of 504 in 51 s. I looked at the defaults, every preset, the extremes at 120–160 px and 24 px, and the baseline. Blob c3d77e2, baseline 20f47e5. Task text generated from the proto by script, pasted by hand; the contributor's hash check guards it.
+- Ruling: Depth 118 is a hat shop (hatbox sound, hat-stand and hat-blocks models, milliner and top-hat sprites, hat icon); ids free on 2026-12-16. Why: the next shop theme not covered yet, and it fits the mix of kinds every depth uses. Cost if wrong: re-planning six rows in docs/plan.md.
+
+Next:
+- Review #1357 bottle (c3d77e2, 20f47e5); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the first Depth 118 asset: the hatbox sound (check the spectrogram per preset with .claude/tools/spec-preset.mjs; mind sound-end-transient for the lid pop), then the hat-stand model.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 853: glassblower accepted; blowpipe item sprite cut as #1356)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
