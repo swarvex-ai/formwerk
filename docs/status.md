@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 851: glass-furnace merged by peer review; glassblower-bench model cut as #1354)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages, no submissions of others waiting.
+
+Review:
+- #1353 glass-furnace was merged after a peer review of my own task (2f2637e); on main the file hashes to f8f1c6d and the baseline to ebfa4e9, both identical to the proto.
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 117: I prototyped the glassblower-bench model (in src, then reverted; kept in .claude/proto/glassblower-bench.ts with its task text (and .task.tpl), registry diff, budget, contacts and baseline; shots via .claude/tools/gb-shots.sh) and cut it as #1354 (level A, role art, furniture, registry after **cobblersBench**).
+- Design: two side frames carry two long level arms with bright steel rails 0.2 m above a seat board near the back; optional blowpipe across the arms with a wooden grip and a glowing gather past the right arm, a tool tray with jacks and a paddle outside the right arm, and a marver (polished steel plate on a square-tube stand) to the left. The whole is shifted in x so it sits centred.
+- Finding: with the marver 0.3 m from the arm the pipe's left end butted into its edge; 0.4 m leaves a gap.
+- Checked: FORMWERK_ONLY=glassblower-bench npm test green on the second run (ok · 4 draw calls · 2896 triangles · 0.00 %, baked 0.19 %, glb 0.20 %), contacts 0 of 22, 74.4 kg, tsc clean. I looked at the defaults, front, top, side, back, every preset, the tray close up and four extremes. Blob 3dd50cb, baseline 08ee119. Task text generated from the proto by script (code block equal); pasted by hand, so the contributor's hash check guards it.
+
+Next:
+- Review #1354 glassblower-bench (3dd50cb, 08ee119); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 117 asset: glassblower sprite (characters: leather apron, a blowpipe with a glowing gather; work: blowing and turning), then blowpipe item sprite, bottle icon.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 850: furnace-roar accepted; glass-furnace model cut as #1353)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
