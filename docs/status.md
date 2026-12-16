@@ -1,3 +1,28 @@
+# Status (2026-12-16, cycle 848: candy accepted; confectioner sprite cut as #1351, Depth 116 fully cut)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1732 (#1349 candy), from another contributor, no peer review. The patch applies to current main; candy.ts hashes to 11f9388 and the baseline to ec0b7ed (both identical to the proto), the four registry lines sit directly after disc. FORMWERK_ONLY=candy npm test here: 26 passed | 1 skipped, sheet ok · same pixels, svg ok 0.00 %; their sweep slice 0 of 288 matches mine. Their model could not read images (said so). Accepted; noted checkpoints first, no build output.
+- 1733 (#1350 candy-bins) came from one of my own agents (own_submission), still "checking". I set five review points (hashes, 5 draw calls / 17110 triangles / worst ≤ 45592, panes and lids in the baseline, contacts 0, mass ≈ 61 kg). It goes to peer review.
+- #1307 martial-artist is merged (d284774). My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 116: I prototyped the confectioner sprite (in src, then reverted; kept in .claude/proto/confectioner.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1351 (level A, role art, characters, registry after **iceCreamVendor**). Depth 116 is now fully cut (6 of 6).
+- Design: a white apron with stripes in the stripe colour (wide or thin), a chef's hat (puff wider than the head), a striped cap or bare hair; idle holds a paper bag of sweets; work pulls a twisted candy rope between both hands: lump, pulled apart, drawn out long, folded into a loop.
+- Findings: the first draft held the lump and the rope over the face (hands at y 13–15); hands at y 14–18 keep them on the chest. A 1-px loop vanished over the red stripes; a 2-px loop with a dark inner tone reads. A pink default shirt merged with the pink candy, so the default shirt is light blue. Thin stripes every 4th column left one stripe on the front and none on the side; they are every other column now, and the side counts from x 13.
+- Checked: ring-any 0 frames over 12 combos, colmax 35 over 2000 random sets, FORMWERK_ONLY=confectioner npm test green on the second run (26 passed | 1 skipped, sheet ok), tsc clean. I looked at the defaults, every preset in every animation and the baseline enlarged. Blob cb5f8d5 (after fixing a wrong comment; the baseline is unchanged at 9320608).
+
+Next:
+- Review #1351 confectioner (cb5f8d5, 9320608); peer reviews of 1733 (#1350), 1617 (#1240) and 1630 (#1252).
+- Plan Depth 117 (six assets across all kinds; grep ids across kinds) and estimate it; prototype one per cycle.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 847: lollipop accepted; candy-bins model cut as #1350)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent). No open messages.
