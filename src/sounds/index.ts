@@ -104,6 +104,7 @@ import { guardWhistle } from "./effects/guard-whistle";
 import { rain } from "./ambience/rain";
 import { fire } from "./ambience/fire";
 import { bunsenBurner } from "./ambience/bunsen-burner";
+import { furnaceRoar } from "./ambience/furnace-roar";
 import { sizzle } from "./ambience/sizzle";
 import { hum } from "./ambience/hum";
 import { thunder } from "./ambience/thunder";
@@ -293,6 +294,7 @@ export const SOUNDS: AnySound[] = [
   rain,
   fire,
   bunsenBurner,
+  furnaceRoar,
   sizzle,
   hum,
   thunder,
