@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 853: glassblower accepted; blowpipe item sprite cut as #1356)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1738 (#1355 glassblower), from another contributor, no peer review. The patch applies to current main; the file and baseline are cmp-identical to the proto (aa98c6e, 050c2f0), the four registry lines sit directly after confectioner. FORMWERK_ONLY=glassblower npm test here: 26 passed | 1 skipped, sheet ok · same pixels. Their model could not read images (said so). Accepted, with the usual note (checkpoints first, no build output).
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 117: I prototyped the blowpipe item sprite (in src, then reverted; kept in .claude/proto/blowpipe.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1356 (level A, role art, items, registry after **inkRoller**).
+- Design: on the exact diagonals like birch-whisk; a two-row steel tube, a brass mouthpiece, a wooden grip a pixel thicker, a round gather at the top right (hot: yellow spot, orange, red rim; cooled: glass colour).
+- Findings: a disc drawn in (a, c) units hugged the corner and read as a square block; a pixel disc of 4, 5 or 7 px (r 1.6, 2.3, 3.3, odd sizes centred on a pixel) reads round. A dark rim all round made the hot gather read as a tomato; only the lower-right rim is shaded now. The fit loop must scan past the frame (−8 … 24), or pixels beyond it are never tested.
+- Checked: FORMWERK_ONLY=blowpipe npm test green on the second run (sheet ok · same pixels), tsc clean, ring16 0 of 80 combos, max 26 colours over the presets and 500 random sets. I looked at the defaults, every preset, every gather hot and cooled, and the baseline enlarged. Blob 67c4295, baseline 4806931. Task text generated from the proto by script, pasted by hand; the contributor's hash check guards it.
+
+Next:
+- Review #1356 blowpipe (67c4295, 4806931); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the last Depth 117 asset: bottle icon (objects: a wine bottle or round flask, optional label and cork; grep "bottle" across kinds first), then plan Depth 118.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 852: glassblower-bench accepted; glassblower sprite cut as #1355)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
