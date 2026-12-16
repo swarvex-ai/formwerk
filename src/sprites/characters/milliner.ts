@@ -21,7 +21,7 @@ export const milliner = defineSprite({
       describe: { de: "Eine Weste mit Knöpfen über dem Hemd (die Hemdärmel bleiben sichtbar) oder ein langer Arbeitskittel mit Ärmeln, der bis über die Knie reicht.", en: "A buttoned waistcoat over the shirt (the shirt sleeves stay visible) or a long work smock with sleeves that reaches past the knees." } },
     hair: { type: "choice", options: ["short", "bun"], default: "bun", label: { de: "Frisur", en: "Hair style" },
       labels: { short: { de: "kurz", en: "short" }, bun: { de: "Dutt", en: "bun" } },
-      describe: { de: "Kurzes Haar, oder langes Haar, oben am Hinterkopf zu einem Dutt gesteckt.", en: "Short hair, or long hair pinned up in a bun at the back of the head." } },
+      describe: { de: "Kurzes Haar oder langes Haar, oben am Hinterkopf zu einem Dutt gesteckt.", en: "Short hair, or long hair pinned up in a bun at the back of the head." } },
     skin: { type: "color", default: "#e8b890", label: { de: "Haut", en: "Skin" },
       describe: { de: "Hautfarbe von Gesicht und Händen, von hell bis dunkel.", en: "Skin colour of face and hands, from light to dark." } },
     hairColour: { type: "color", default: "#6a3a24", label: { de: "Haarfarbe", en: "Hair colour" },
