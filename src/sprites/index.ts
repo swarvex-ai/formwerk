@@ -137,6 +137,7 @@ import { coin } from "./items/coin";
 import { gem } from "./items/gem";
 import { crown } from "./items/crown";
 import { hat } from "./items/hat";
+import { perfume } from "./items/perfume";
 import { scroll } from "./items/scroll";
 import { key } from "./items/key";
 import { shavingBrush } from "./items/shaving-brush";
@@ -387,6 +388,7 @@ export const SPRITES: AnySprite[] = [
   gem,
   crown,
   hat,
+  perfume,
   scroll,
   key,
   shavingBrush,
