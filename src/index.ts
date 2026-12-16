@@ -22,6 +22,7 @@ import { cardCatalogue as cardCatalogueAsset } from "./assets/furniture/card-cat
 import { filingCabinet as filingCabinetAsset } from "./assets/furniture/filing-cabinet";
 import { barCounter as barCounterAsset } from "./assets/furniture/bar-counter";
 import { iceCreamCounter as iceCreamCounterAsset } from "./assets/furniture/ice-cream-counter";
+import { candyBins as candyBinsAsset } from "./assets/furniture/candy-bins";
 import { receptionDesk as receptionDeskAsset } from "./assets/furniture/reception-desk";
 import { piano as pianoAsset } from "./assets/furniture/piano";
 import { table as tableAsset } from "./assets/furniture/table";
@@ -331,6 +332,7 @@ export const cardCatalogue = bauer(cardCatalogueAsset);
 export const filingCabinet = bauer(filingCabinetAsset);
 export const barCounter = bauer(barCounterAsset);
 export const iceCreamCounter = bauer(iceCreamCounterAsset);
+export const candyBins = bauer(candyBinsAsset);
 export const receptionDesk = bauer(receptionDeskAsset);
 export const piano = bauer(pianoAsset);
 export const table = bauer(tableAsset);
