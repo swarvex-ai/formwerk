@@ -196,6 +196,7 @@ import { yarnBasket } from "./props/yarn-basket";
 import { catTree } from "./props/cat-tree";
 import { dressForm } from "./props/dress-form";
 import { hatStand } from "./props/hat-stand";
+import { hatBlocks } from "./props/hat-blocks";
 import { well } from "./props/well";
 import { cart } from "./vehicles/cart";
 import { mineCart } from "./vehicles/mine-cart";
@@ -458,6 +459,7 @@ export const ASSETS: AnyAsset[] = [
   catTree,
   dressForm,
   hatStand,
+  hatBlocks,
   well,
   cart,
   mineCart,
