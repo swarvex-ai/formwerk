@@ -153,6 +153,7 @@ import { watering } from "./effects/watering";
 import { grainPour } from "./effects/grain-pour";
 import { cork } from "./effects/cork";
 import { hatbox } from "./effects/hatbox";
+import { perfumeSpray } from "./effects/perfume-spray";
 import { cuckoo } from "./effects/cuckoo";
 import { fizz } from "./effects/fizz";
 import { blowOut } from "./effects/blow-out";
@@ -344,6 +345,7 @@ export const SOUNDS: AnySound[] = [
   grainPour,
   cork,
   hatbox,
+  perfumeSpray,
   cuckoo,
   fizz,
   blowOut,
