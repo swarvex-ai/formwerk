@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 858: hat-blocks accepted; milliner sprite cut as #1361)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1743 (#1360 hat-blocks), from another contributor, no peer review. The file and baseline are identical to the proto (99cfe68, b00c6e7). Their registry lines sit after dressForm, where the hat-stand lines (merged since) now are: plain `git apply` and `-C1` fail, `git apply -3` places them after hatStand cleanly. FORMWERK_ONLY=hat-blocks npm test on that result: 26 passed | 1 skipped, 4972 triangles, baked 0.16 %, glb 0.19 %. Accepted, with a note to rebase before submitting. If the merge train rejects it, it comes back with its report; the fix is the four lines after hatStand.
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 118: I prototyped the milliner sprite (in src, then reverted; kept in .claude/proto/milliner.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1361 (level A, role art, characters, registry after **glassblower**).
+- Design: waistcoat over a shirt or a long smock, a yellow tape measure round the neck, pins at the lapel, short hair or a bun; at work a felt hat on a wooden block, one hand under it, the other smoothing it, steam rising.
+- Findings: steam over the chin read as a white beard, so in the front view it rises beside the hat; the back work row had identical frames (frames-differ test), so the arm moves and steam shows over the shoulder; a navy felt hat vanished on a navy smock; the tape on the body edge cost two outline colours (39 → 37).
+- Checked: FORMWERK_ONLY=milliner npm test green on the second run (26 passed, sheet ok), tsc clean, ring 0 of 320 frames, max 37 colours over 2000 random sets. I looked at every row at the defaults and every preset. Blob 7d26454, baseline 4b538e0. Task text generated from the proto by script (round trip checked).
+
+Next:
+- Review #1361 milliner (7d26454, 4b538e0); watch whether the merge train accepts 1743 (hat-blocks); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 118 asset: the top-hat item sprite (items 16 × 16: a top hat, bowler or straw boater; grep "top-hat" across kinds first; mind item-sprite-frame-grid), then the hat icon (grep "hat" across kinds: hard-hat exists).
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 857: hat-stand accepted; hat-blocks model cut as #1360)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
