@@ -142,6 +142,7 @@ import { fishingRod } from "./items/fishing-rod";
 import { honeyJar } from "./items/honey-jar";
 import { quill } from "./items/quill";
 import { inkRoller } from "./items/ink-roller";
+import { blowpipe } from "./items/blowpipe";
 import { paintTube } from "./items/paint-tube";
 import { toothbrush } from "./items/toothbrush";
 import { oilCan } from "./items/oil-can";
@@ -389,6 +390,7 @@ export const SPRITES: AnySprite[] = [
   honeyJar,
   quill,
   inkRoller,
+  blowpipe,
   paintTube,
   toothbrush,
   oilCan,
