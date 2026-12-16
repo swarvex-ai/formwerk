@@ -198,6 +198,7 @@ import { spinningWheel as spinningWheelAsset } from "./assets/props/spinning-whe
 import { yarnBasket as yarnBasketAsset } from "./assets/props/yarn-basket";
 import { catTree as catTreeAsset } from "./assets/props/cat-tree";
 import { dressForm as dressFormAsset } from "./assets/props/dress-form";
+import { hatStand as hatStandAsset } from "./assets/props/hat-stand";
 import { well as wellAsset } from "./assets/props/well";
 import { cart as cartAsset } from "./assets/vehicles/cart";
 import { mineCart as mineCartAsset } from "./assets/vehicles/mine-cart";
@@ -499,6 +500,7 @@ export const spinningWheel = bauer(spinningWheelAsset);
 export const yarnBasket = bauer(yarnBasketAsset);
 export const catTree = bauer(catTreeAsset);
 export const dressForm = bauer(dressFormAsset);
+export const hatStand = bauer(hatStandAsset);
 export const well = bauer(wellAsset);
 export const cart = bauer(cartAsset);
 export const mineCart = bauer(mineCartAsset);
