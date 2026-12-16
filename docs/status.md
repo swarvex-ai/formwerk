@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 856: hatbox accepted; hat-stand model cut as #1359)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1741 (#1358 hatbox), from another contributor, no peer review. The patch applies to current main; the file and the baseline match the proto blobs (382ab18, 7bff934), the four registry lines sit directly after cork. FORMWERK_ONLY=hatbox npm test here: 25 passed | 1 skipped, 0.755 s, rms −20.5 dBFS, spectrogram ok · 0.00 %. Their model could not read images (said so). Accepted, with the usual note (checkpoint answers first, no raw output).
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 118: I prototyped the hat-stand model (in src, then reverted; kept in .claude/proto/hat-stand.ts with its task text (and .task.tpl), registry diff, budget, contacts and baseline) and cut it as #1359 (level A, role art, props, registry after **dressForm**).
+- Design: a turned column on a round ogee foot or three curved tube legs with bun feet; display = a mushroom head, hooks = a ball finial with a brass collar and 3–8 J hooks; hat top-hat / bowler / boater as hollow turned shells resting on the head, with a band. 4 draw calls (wood, brass, felt, band).
+- Findings: a four-point leg curve had a sharp knee near the column (read as spider legs); a sampled sweep steep at the column and flat at the foot reads as a coat-stand leg. At 0.4 m with hooks and a top hat the hook tips poked through the brim; on low stands the hooks now rise less (scaled to keep 15 mm under the brim).
+- Checked: FORMWERK_ONLY=hat-stand npm test green on the second run (4944 triangles, 4 calls, baked 0.01 %, glb 0.01 %), tsc clean, contacts 0 of 28, heaviest 5576 of 6000, 3.6 kg. I looked at the defaults, every preset, the hooks and hats close up from above and below, the legs close up and the 0.4 m tripod with hooks and a top hat. Blob ccdf2ff, baseline 665c859. Task text generated from the proto by script (round trip checked), pasted by hand; the contributor's hash check guards it.
+
+Next:
+- Review #1359 hat-stand (ccdf2ff, 665c859); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 118 asset: hat-blocks model (props or furniture: a milliner's table or shelf with wooden head forms and a hat in the making; grep "hat-blocks" across kinds first), then the milliner sprite, the top-hat item sprite and the hat icon.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 855: bottle accepted, Depth 117 done; hatbox sound cut as #1358, the first of Depth 118)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
