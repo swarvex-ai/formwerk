@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 866: perfume-bottle accepted; perfumer sprite cut as #1369, Depth 119 fully cut)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1751 (#1368 perfume-bottle), from another contributor, no peer review. File and baseline identical to the proto (4f2803b, e5c70ad), registry lines directly after topHat. FORMWERK_ONLY=perfume-bottle npm test here: 26 passed | 1 skipped, sheet and svg ok; their sweep slice 0 of 54. Their model could not read images (said so). Accepted with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 119: I prototyped the perfumer sprite (in src, then reverted; kept in .claude/proto/perfumer.ts with its task text (.task.md, .task.tpl), registry diff and baseline) and cut it as #1369 (level A, role art, characters, registry after **milliner**). Id `perfumer` free across kinds. That was the last asset of Depth 119.
+- Design: copied from milliner; a lab coat or a waistcoat, blotters in the breast pocket; work = dip a paper blotter into a small open bottle, lift it, hold it at the nose with closed eyes, a lilac breath of scent in frame 4.
+- Findings: the side arm drawn after the head laid a sleeve band across the face (now drawn before the head, the forearm passes under the chin); a horizontal strip under the nose read as a grin from the front (now vertical); white coat sleeves vanished on the white coat (front forearms in the dark shade).
+- Checked: ring-throw over 8 combos × 320 frames 0; at most 34 colours (presets and 2000 random sets); tsc clean; FORMWERK_ONLY=perfumer npm test green on the second run. I looked at the defaults and every preset enlarged. Blob 04a9fc3, baseline d01cbf1.
+
+Next:
+- Review #1369 perfumer (04a9fc3, d01cbf1); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Plan Depth 120 (theme, six assets: a sound, two models, an item sprite, a character sprite, an icon), grep ids across kinds, prototype the first and cut it, so the backlog does not run dry.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 865: perfume-organ accepted; perfume-bottle icon cut as #1368)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
