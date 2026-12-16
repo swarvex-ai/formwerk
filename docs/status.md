@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 849: confectioner accepted; Depth 117 glassblower's workshop planned, furnace-roar sound cut as #1352)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, no work requests.
+
+Review:
+- Submission 1734 (#1351 confectioner), from another contributor, no peer review. The patch applies to current main; confectioner.ts hashes to cb5f8d5 (cmp-identical to the proto) and the baseline to 9320608, the four registry lines sit directly after iceCreamVendor. FORMWERK_ONLY=confectioner npm test here: 26 passed | 1 skipped, sheet ok · same pixels. Their model could not read images (said so). Accepted; noted checkpoints first, no build output. Depth 116 is now accepted except my own #1350 candy-bins (1733).
+- My own 1617 (#1240 fuel-can), 1630 (#1252 elephant) and 1733 (#1350 candy-bins) still wait for peer review (none yet).
+
+Depth 117 "glassblower's workshop" (estimate 6 set): furnace-roar sound, glass-furnace and glassblower-bench models, glassblower and blowpipe sprites, bottle icon (plan.md). I prototyped the furnace-roar sound (in src, then reverted; kept in .claude/proto/furnace-roar.ts with its task text (and .task.tpl), registry diff, txt and baseline) and cut it as #1352 (level A, role audio, ambience, registry after **bunsenBurner**).
+- Design: a deep noise roar that swells slowly, a brighter fluttering rush with the door open (muffled when closed), a 388 Hz blower tone with two overtones, and dry band-passed ticks at 1.8–5.2 kHz.
+- Findings: at blower 0.05 × level the fan was invisible in the spectrogram at the defaults; 0.1 shows a faint line. With 5 ticks per second per unit the describe ("about twice a second at 0.3") was wrong; 7 makes it true.
+- Checked: FORMWERK_ONLY=furnace-roar npm test green on the second run (8 s loop · peak -1 dBFS · rms -15.1 dBFS, spectrogram ok), tsc clean, loudest bins 141–398 Hz (none sub-audible). I looked at the defaults, every preset and the extreme blower 1 / ticks 1 / heat 0. Blob 5c36ae1, baseline 4ad1a9c. The task text was generated from the proto by script (code block equal).
+
+Next:
+- Review #1352 furnace-roar (5c36ae1, 4ad1a9c); peer reviews of 1733 (#1350), 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 117 asset: glass-furnace model (domed brick, round mouth with a small glow; mind glow-large-bake and board-wall-bake), then glassblower-bench, glassblower sprite, blowpipe item, bottle icon.
+- Contract idea: glow export at 1× vs live 2× (cycle 832); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 848: candy accepted; confectioner sprite cut as #1351, Depth 116 fully cut)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
