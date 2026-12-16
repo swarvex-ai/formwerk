@@ -1,3 +1,27 @@
+# Status (2026-12-16, cycle 872: spectacles accepted; glasses icon cut as #1375, Depth 120 fully cut)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, no work requests.
+
+Review:
+- Submission 1757 (#1374 spectacles), from another contributor, no peer review. File and baseline identical to the proto (994b744, a515a1f), registry lines directly after the perfume item lines. FORMWERK_ONLY=spectacles npm test here: 26 passed | 1 skipped, sheet ok. Their model could not read images (said so). Accepted with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 120: I prototyped the glasses icon (in src, then reverted; kept in .claude/proto/glasses.ts with its task text (.task.md, .task.tpl), registry diff and baseline) and cut it as #1375 (level A, role art, objects, registry after **perfumeBottle**). Id `glasses` free across kinds. That is the last of the six Depth 120 assets.
+- Design: two lens areas side by side, round / square / cat-eye, height 0.6–1 of the width, an arched bridge stroke, optional short temples; duotone gives tinted lenses.
+- Findings: cat-eye lenses lifted only at the top-outer quadrant read as flat-topped; tilting the whole ellipse 0.2 rad with the outer end up reads as cat-eye. Tilted inner ends pinched a pocket under the bridge (pushed the lenses out 0.12 h). Round rims nearly touching close a pocket under the bridge: solid under the arch when the rim gap is below CLEAR + 0.6; a flat block under an arched bridge left a pinhole at stroke 1.25 and 1 (block follows the arch). Small lenses at bridge 4 with temples closed the opening at 2.25 (h ≥ pen + 2.4).
+- Checked: icon probe over every combination at all six strokes, 0 of 1512 each; FORMWERK_ONLY=glasses npm test green on the second run (sheet ok, svg ok 0.00 %); tsc clean; vitest slice {stroke 2.25, bridge 2, temples} 0 of 126 (11 s). I looked at the defaults, every preset and the extremes at 140 px and 24 px, and the baseline. Blob c9da45a, baseline c2e7d8d.
+
+Next:
+- Review #1375 glasses (c9da45a, c2e7d8d); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Start Depth 121. Proposal: tattoo studio (no tattoo file exists yet): tattoo-machine sound (effects: a coil machine buzzing in bursts), tattoo-chair model (furniture: a reclining client chair on a pump base; rig recline), flash-stand model (props: an easel or floor stand with framed flash sheets; wall mounts fail), tattooist sprite (characters: work = tattooing with the machine, wiping with a cloth), ink-bottle item sprite (items 16 × 16), tattoo-machine icon (objects). Grep every id across kinds first, write the Depth 121 section in docs/plan.md and estimate_milestone, then prototype one per cycle.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 871: optician accepted; spectacles sprite cut as #1374)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
