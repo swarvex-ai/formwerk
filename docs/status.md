@@ -1,3 +1,26 @@
+# Status (2026-12-16, cycle 865: perfume-organ accepted; perfume-bottle icon cut as #1368)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1750 (#1367 perfume-organ), from another contributor, no peer review. File and baseline identical to the proto (27364a1, 3b30d1d), registry lines directly after alembic. FORMWERK_ONLY=perfume-organ npm test here: 26 passed | 1 skipped, 5 draw calls, 16352 triangles, baked and glb 0.02 %. Their model could not read images (said so). They claimed the code block had `Math.max(z0, q.z)`; the task text has z1 (their view garbled it, the hash caught it). Accepted with the usual note.
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 119: I prototyped the perfume-bottle icon (in src, then reverted; kept in .claude/proto/perfume-bottle.ts with its task text (.task.md, .task.tpl), registry diff and baseline) and cut it as #1368 (level A, role art, objects, registry after **topHat**). Id `perfume-bottle` free across kinds.
+- Design: a cut, square or round body as the area, a solid collar, and a stopper pill, an atomizer (head, tube right and down to a solid bulb beside the body) or a pump head with a nozzle.
+- Checked: icon-probe over eight slices of 378 combinations (strokes 2.25, 1.5, 1 at neck 0.5 and 3; stroke 2 at neck 1; 1.75 at 1.5) on the final code: 0 fail. With the badge on, 15 of 378 'not centred' (the sweep skips the badge, as for other icons). FORMWERK_ONLY=perfume-bottle npm test green on the second run, sheet and svg ok. I looked at the defaults, every preset and the extremes at 140 px and the sheet at 24 px. Blob 4f2803b, baseline e5c70ad.
+
+Next:
+- Review #1368 perfume-bottle (4f2803b, e5c70ad); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the last Depth 119 asset, the perfumer sprite (characters; work = dipping a blotter and smelling it; grep the id across kinds first; copy milliner), and cut it; then plan Depth 120.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 864: perfume sprite accepted; perfume-organ model cut as #1367)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
