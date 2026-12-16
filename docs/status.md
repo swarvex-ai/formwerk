@@ -1,3 +1,28 @@
+# Status (2026-12-16, cycle 860: hat sprite accepted; top-hat icon cut as #1363, Depth 118 all cut)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages; findings unchanged.
+
+Review:
+- Submission 1745 (#1362 hat), from another contributor, no peer review. File and baseline identical to the proto (ec2babf, 8e03488), registry lines directly after crown. FORMWERK_ONLY=hat npm test here: 26 passed | 1 skipped, sheet ok. Their model could not read images (said so). Accepted with the usual note (checkpoint answers first, no build output).
+- Milliner (1744) is merged; I removed the extra comma in its German hair describe (017adc9, text only).
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 118: I prototyped the top-hat icon (in src, then reverted; kept in .claude/proto/top-hat.ts with its task text (and .task.tpl), registry diff and baseline) and cut it as #1363 (level A, role art, objects, registry after **hardHat**). Id `top-hat` (`hat` is the item sprite). Depth 118 is now fully cut (6 of 6).
+- Design: a crown area seen a little from above, brim and crown foot bowing down in the middle like a smile, a filled hatband one gap above the brim; params height, taper, brim, curl, band.
+- Findings (memory icon-curve-wall-wedges): curves meeting a leaning wall make sharp corners that speck at 24 px; fixed with small solid wedges, a filled-only chamfer of the band cut, the brim measured past the wider of foot and top, and the filled band cut kept 0.15 short of the wall. Two background probe runs overlapped once and mixed their out files: one at a time.
+- Checked: nine icon-probe slices of 1176 (strokes 2.25 and 1 at brim 1 and 4 and height 0.8, 2.25 at height 1.6, 1.5 at brim 4, 1.75 at taper 1.15): 0 fail; FORMWERK_ONLY=top-hat npm test green on the second run (26 passed, sheet ok, svg ok 0.00 %), contributor slice 0 of 504 in 40 s, tsc clean. I looked at the defaults, every preset and the extremes at 140 px and on the sheet at 24 px. Blob ca23bbb, baseline e7a3ebf. Task text filled from the template by .claude/tools/fill-task.mjs (round trip checked), pasted into create_task.
+
+Next:
+- Review #1363 top-hat (ca23bbb, e7a3ebf); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Plan Depth 119 (theme and six assets: sound, two models, character sprite, item sprite, icon; grep ids across kinds first) and cut its first task, so the backlog does not run dry again.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 859: milliner accepted; hat item sprite cut as #1362)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
