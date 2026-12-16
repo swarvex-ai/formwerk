@@ -198,6 +198,7 @@ import { dressForm } from "./props/dress-form";
 import { hatStand } from "./props/hat-stand";
 import { hatBlocks } from "./props/hat-blocks";
 import { alembic } from "./props/alembic";
+import { perfumeOrgan } from "./furniture/perfume-organ";
 import { well } from "./props/well";
 import { cart } from "./vehicles/cart";
 import { mineCart } from "./vehicles/mine-cart";
@@ -462,6 +463,7 @@ export const ASSETS: AnyAsset[] = [
   hatStand,
   hatBlocks,
   alembic,
+  perfumeOrgan,
   well,
   cart,
   mineCart,
