@@ -1,3 +1,26 @@
+# Status (2026-12-17, cycle 884: brewer accepted; hop icon dropped; Depth 123 locksmith planned)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1769 (#1386 brewer), from another contributor, no peer review. File and baseline identical to the proto (9b0c190, ed0546f), registry lines directly after tattooist. FORMWERK_ONLY=brewer npm test here: 26 passed | 1 skipped, sheet ok. Accepted with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 122 is done: five of six accepted. Ruling: the hop icon is dropped — why: two prototypes failed (notched cone with wall-to-wall lips: grub or grenade at 24 px and 1535 of 2160 fail at stroke 2; chevron lips clear of a smooth outline: no room at the defaults); the beer icon covers breweries — cost if wrong: one more prototype cycle later. Protos kept in .claude/proto/hop-wip-*.ts.
+
+Depth 123 locksmith planned (estimate 6): key-cutting sound, key-cutter model, padlock model, locksmith sprite, key-ring item sprite, keyhole icon. Ids free across kinds today. Nothing cut yet: I spent this cycle's prototype on the hop icon.
+
+Next:
+- Prototype the first Depth 123 asset (start with the key-cutting sound or the padlock model: quickest to get right) and cut it; grep the id across kinds first.
+- Peer review of 1617 (#1240).
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to bottle-opener (#1382), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 883: fermenter accepted; brewer sprite cut as #1386)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
