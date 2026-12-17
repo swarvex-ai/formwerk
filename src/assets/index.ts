@@ -157,6 +157,7 @@ import { cashRegister } from "./props/cash-register";
 import { torch } from "./props/torch";
 import { banner } from "./props/banner";
 import { lantern } from "./props/lantern";
+import { candleMould } from "./props/candle-mould";
 import { plantPot } from "./props/plant-pot";
 import { chalkboard } from "./props/chalkboard";
 import { easel } from "./props/easel";
@@ -433,6 +434,7 @@ export const ASSETS: AnyAsset[] = [
   torch,
   banner,
   lantern,
+  candleMould,
   plantPot,
   chalkboard,
   easel,

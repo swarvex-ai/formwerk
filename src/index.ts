@@ -160,6 +160,7 @@ import { cashRegister as cashRegisterAsset } from "./assets/props/cash-register"
 import { torch as torchAsset } from "./assets/props/torch";
 import { banner as bannerAsset } from "./assets/props/banner";
 import { lantern as lanternAsset } from "./assets/props/lantern";
+import { candleMould as candleMouldAsset } from "./assets/props/candle-mould";
 import { plantPot as plantPotAsset } from "./assets/props/plant-pot";
 import { chalkboard as chalkboardAsset } from "./assets/props/chalkboard";
 import { easel as easelAsset } from "./assets/props/easel";
@@ -476,6 +477,7 @@ export const cashRegister = bauer(cashRegisterAsset);
 export const torch = bauer(torchAsset);
 export const banner = bauer(bannerAsset);
 export const lantern = bauer(lanternAsset);
+export const candleMould = bauer(candleMouldAsset);
 export const plantPot = bauer(plantPotAsset);
 export const chalkboard = bauer(chalkboardAsset);
 export const easel = bauer(easelAsset);
