@@ -743,7 +743,8 @@ Planned: key-cutting sound (effects: a key blank clamped, the cutter wheel spinn
 
 | Task | What | State |
 |---|---|---|
-| #1387 | key-cutting sound (effects; registry after bottleOpener; blob 8c6e2ac, baseline 6536fac) | open |
+| #1387 | key-cutting sound (effects; registry after bottleOpener; blob 8c6e2ac, baseline 6536fac) | accepted |
+| #1388 | padlock model (props; registry after fermenter; blob a0c4460, baseline 90f0e19) | open |
 
 ### Depth 122: brewery (estimate 6, 5 accepted, hop icon dropped)
 

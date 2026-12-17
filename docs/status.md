@@ -1,3 +1,26 @@
+# Status (2026-12-17, cycle 886: key-cutting accepted; padlock model cut as #1388)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1770 (#1387 key-cutting), from another contributor, no peer review. File and baseline identical to the proto (8c6e2ac, 6536fac), registry lines directly after bottleOpener. FORMWERK_ONLY=key-cutting npm test here: 25 passed | 1 skipped, 1.975 s, rms -17.9 dBFS, end -61.3 dB, 0.00 %. Accepted with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 123: I prototyped the padlock model (in src, then reverted; kept in .claude/proto/padlock.ts with its task text (.task.md, .task.tpl), registry diff, budget and baseline) and cut it as #1388 (level A, role art, props, registry after **fermenter**). Id `padlock` free across kinds (`lock` is the status icon, `lock-turn` the sound).
+- Design: body as a rounded solid block or 3–15 laminated plates (6 mm, 0.6 mm seams over a core) with four rivets; a plain black keyhole on the front; a steel shackle (two open-ended legs and a half torus, 12 radial segments so the joins show no seam) on a slide rig that lifts it until the short leg clears the body (max = leg depth + 4 mm). Params width, height, depth, shackle, bar, style, body, metal; presets brass, laminated, long-shackle, gate-lock. 3 draw calls.
+- Checked: FORMWERK_ONLY=padlock npm test green (26 passed | 1 skipped, 1187 triangles, heaviest 2239 of 3000, contacts 0 of 22); tsc clean; I looked at the defaults closed and open, close-ups of both styles, every preset and three extremes. Blob a0c4460, baseline 90f0e19. Catalogue mass 0.118 kg (light for solid brass, accepted as an estimate).
+
+Next:
+- Review #1388 padlock (a0c4460, 90f0e19) when submitted; peer review of 1617 (#1240).
+- Prototype the next Depth 123 asset (key-ring item sprite or keyhole icon next, the key-cutter model and the locksmith sprite after; grep ids across kinds first) and cut it, with its own registry anchor.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to key-cutting (#1387), bottle-opener (#1382), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 885: key-cutting sound cut as #1387)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages, no work requests, no new submissions.
