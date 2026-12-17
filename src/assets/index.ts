@@ -202,6 +202,7 @@ import { alembic } from "./props/alembic";
 import { perfumeOrgan } from "./furniture/perfume-organ";
 import { eyeChart } from "./props/eye-chart";
 import { phoropter } from "./props/phoropter";
+import { flashStand } from "./props/flash-stand";
 import { well } from "./props/well";
 import { cart } from "./vehicles/cart";
 import { mineCart } from "./vehicles/mine-cart";
@@ -470,6 +471,7 @@ export const ASSETS: AnyAsset[] = [
   perfumeOrgan,
   eyeChart,
   phoropter,
+  flashStand,
   well,
   cart,
   mineCart,
