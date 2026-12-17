@@ -1,3 +1,27 @@
+# Status (2026-12-17, cycle 891: paper-fold accepted; book-press model cut as #1393)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, work requests or preview feedback.
+
+Review:
+- Submission 1775 (#1392 paper-fold), from another contributor, no peer review. File and baseline identical to the proto (79829e2, 9cb901d), registry lines identical to the proto diff (after keyCutting). FORMWERK_ONLY=paper-fold npm test here: 25 passed | 1 skipped, 1.188 s, rms -21.9 dBFS, spectrogram 0.00 %. Accepted with the usual note (checkpoint answers first, no raw timeline).
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 124: I prototyped the book press (in src, then reverted; kept in .claude/proto/book-press.ts with its task text (.task.md, .task.tpl), registry diff, budget and baseline) and cut it as #1393 (level A, role art, props, registry after **keyCutter**). Id `book-press` free across kinds.
+- Design: cast base plate, two columns with foot blocks, a crown with a nut boss; a threaded steel screw down to a platen that rests on 0–5 books (seeded sizes, boards, spine to the front, cream page block). Handwheel with four spokes or a bar with two balls. Rig `platen` slides up along y (platen, screw and handle together; max per build, to just under the crown). Params width, height, books, handle, colour, cover; presets bindery, nipping, folio. 5 draw calls.
+- Findings: rounded() book parts at 2 segments pushed the defaults to 8676 triangles; 1 segment gives 6372 with no visible change (cf. rounded-segments-timber). Solid cast density gave 104.7 kg; cored castings at 3600 kg/m³ give 56.9 kg.
+- Checked: FORMWERK_ONLY=book-press npm test green on the second run (26 passed | 1 skipped, 6372 triangles, 0.00 %), contacts 0 of 21; tsc clean; heaviest case 7956 of 9000; looked at defaults, open, both presets, a stack close-up, side and top views and the extremes (narrow tall empty and wide low with five books, opened fully). Blob b009239, baseline 6097657.
+
+Next:
+- Review #1393 book-press (b009239, 6097657) when submitted; peer review of 1617 (#1240).
+- Prototype the next Depth 124 asset (sewing-frame model, bookbinder sprite, tome item sprite, notebook icon) and cut it with its own registry anchor; grep each id again before cutting.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to paper-fold (#1392), key-cutting (#1387), bottle-opener (#1382), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 890: locksmith accepted, key-ring dropped, Depth 123 done; Depth 124 bookbinder planned, paper-fold sound cut as #1392)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, work requests or preview feedback.

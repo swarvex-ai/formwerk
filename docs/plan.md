@@ -743,7 +743,8 @@ Planned: paper-fold sound (effects: a sheet folded and creased with a bone folde
 
 | Task | What | State |
 |---|---|---|
-| #1392 | sound: paper-fold (effects ≤ 2.5 s; per fold a crackle of band-passed noise at 5000 − 3200·paper Hz with a jittered gain (0.22 + 0.08·paper s), a pat of low-passed noise, then 1–3 bone-folder strokes: band-pass 2200 → 3800 Hz × (1.25 − 0.45·paper) with grain from rng(seed + 1 + 3n + k) and a 220 Hz press scaled by pressure; folds 1–2, the second 0.85×; stroke 0.15–0.45 s shrinks to fit 2.3 s; presets letter, signature, card; 1.188 s at defaults, rms −21.9 dBFS, heaviest 2.48 s; code verbatim from .claude/proto/paper-fold.ts blob 79829e2, baseline 9cb901d; after keyCutting) | open |
+| #1392 | sound: paper-fold (effects ≤ 2.5 s; per fold a crackle of band-passed noise at 5000 − 3200·paper Hz with a jittered gain (0.22 + 0.08·paper s), a pat of low-passed noise, then 1–3 bone-folder strokes: band-pass 2200 → 3800 Hz × (1.25 − 0.45·paper) with grain from rng(seed + 1 + 3n + k) and a 220 Hz press scaled by pressure; folds 1–2, the second 0.85×; stroke 0.15–0.45 s shrinks to fit 2.3 s; presets letter, signature, card; 1.188 s at defaults, rms −21.9 dBFS, heaviest 2.48 s; code verbatim from .claude/proto/paper-fold.ts blob 79829e2, baseline 9cb901d; after keyCutting) | accepted (1775) |
+| #1393 | model: book-press (props; cast base plate, two columns with foot blocks, crown with nut boss, threaded steel screw to a platen on 0–5 seeded books (boards, spine to the front, page block), handwheel with 4 spokes or a bar with 2 balls; rig platen slides up along y to just under the crown; width 0.3–0.6, height 0.4–0.8; presets bindery, nipping, folio; 5 draw calls, 6372 triangles, heaviest 7956 of 9000; 56.9 kg; code verbatim from .claude/proto/book-press.ts blob b009239, baseline 6097657; after keyCutter) | open |
 
 ### Depth 123: locksmith (estimate 6, 5 accepted, key-ring dropped)
 
