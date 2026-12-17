@@ -230,6 +230,7 @@ import { bicycle } from "./vehicles/bicycle";
 import { iceCreamCart } from "./vehicles/ice-cream-cart";
 import { anchor } from "./props/anchor";
 import { candlestick } from "./props/candlestick";
+import { dippingRack } from "./props/dipping-rack";
 import { metronome } from "./props/metronome";
 import { chessClock } from "./props/chess-clock";
 import { scales } from "./props/scales";
@@ -505,6 +506,7 @@ export const ASSETS: AnyAsset[] = [
   iceCreamCart,
   anchor,
   candlestick,
+  dippingRack,
   metronome,
   chessClock,
   scales,
