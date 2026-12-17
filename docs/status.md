@@ -1,3 +1,27 @@
+# Status (2026-12-17, cycle 899: tapers accepted; dipping-rack model cut as #1401)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1400 chandler is reserved or waiting).
+
+Review:
+- Submission 1783 (#1399 tapers), from another contributor, no peer review. File and baseline identical to the proto (4fe23f9, 2a2dfe1), registry lines after candle, only the four allowed paths, patch applies to current main, check green. Their model cannot read images; it said so and proved the baseline by hash. Accepted, with a note to leave raw build output out.
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 125: I prototyped the dipping-rack model (in src, then reverted; kept in .claude/proto/dipping-rack.ts with its task text (.task.md, .task.tpl), registry diff, budget and baseline) and cut it as #1401 (level A, role art, props, registry after **candlestick**). Id `dipping-rack` free across kinds.
+- Design: two trestles carry two rails; rods lie across with rows of dipped candles on wicks over a long tin (on bearers) or board trough of wax. Params width, height, rods, candles, length, girth, trough, wood, wax; presets workshop, beeswax, household. I dropped the "hoop on a post" variant from the plan: the frame alone reads clearly and a hoop would need its own vat and hangers.
+- Finding: the braces first leaned outward (rotateX(z · 0.72) tilts the top towards +z); rotateX(−z · 0.72) puts them between foot and post. Tests were green either way; only the side render showed it.
+- Checked: FORMWERK_ONLY=dipping-rack npm test green on the second run (ok · 4 draw calls · 8496 triangles, baked ok 0.29 %, glb ok 0.30 %, 0 of 21 loose); looked at defaults, side, candle close-up, trestle foot, wooden trough from above, every preset and the long low extreme. Blob 9feba58, baseline e2af200, 19.3 kg.
+
+Next:
+- Review #1400 chandler (1f8af31, 4e7b335) and #1401 dipping-rack (9feba58, e2af200) when submitted; peer review of 1617 (#1240).
+- Prototype the next Depth 125 asset (candle-mould, candle-icon) and cut it with its own registry anchor (not candlestick or candle); grep each id again before cutting.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 898: wick-snuff accepted; chandler sprite cut as #1400)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, work requests or preview feedback checked beyond the queue.
