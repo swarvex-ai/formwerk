@@ -1,3 +1,27 @@
+# Status (2026-12-17, cycle 888: key icon accepted; key-cutter model cut as #1390)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1772 (#1389 key-icon), from another contributor, no peer review. File and baseline identical to the proto (f3d24e6, 5545aa4), registry lines identical to the proto diff (after wrench). FORMWERK_ONLY=key-icon npm test here: 26 passed | 1 skipped, sheet ok, svg 0.00 %. Accepted with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 123: I prototyped the key cutting machine (in src, then reverted; kept in .claude/proto/key-cutter.ts with its task text (.task.md, .task.tpl), registry diff, budget and baseline) and cut it as #1390 (level A, role art, props, registry after **padlock**). Id `key-cutter` free across kinds.
+- Design: base, tall motor housing at the back, a head with a spindle along x: cutter wheel and optional black wire brush (boolean) on the left, tracer pin on the right; a carriage (slide rig along x, 0–0.03 m) with two vices holding a blank and a cut key (brass, steel or none), a lever with a ball and a guide rod behind. Params width, height, cutter, brush, keys, colour; presets shop, compact, heavy. 5 draw calls (4 without brush), 4860 triangles, budget 6000.
+- Findings: the first head sat so low that the key bows (top at key edge + 7 mm) cut into it at the small cutter; the head now starts 12 mm under the spindle. The guide rod stuck out of the narrow base; it now ends 12 mm past the carriage. The switch moved to the housing side so it never meets the head.
+- Checked: FORMWERK_ONLY=key-cutter npm test green on the second run (26 passed | 1 skipped, 0.00 %), contacts 0 of 23; tsc clean; looked at defaults closed and open, a vice close-up, both presets, a side view and the narrow low large-cutter extreme without keys. Blob 3455bcf, baseline 21c8e74, catalogue mass 7.3 kg.
+
+Next:
+- Review #1390 key-cutter (3455bcf, 21c8e74) when submitted; peer review of 1617 (#1240).
+- Prototype the last Depth 123 asset: the locksmith character sprite (compare with an existing character for face, shoulders and hands; work prop beside the feet), and decide on the key-ring sprite (bunch of 3–5 keys on a ring, or drop it with a ruling since `key` and `room-key` exist). Then plan Depth 124.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to key-cutting (#1387), bottle-opener (#1382), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 887: padlock accepted; key icon cut as #1389)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.

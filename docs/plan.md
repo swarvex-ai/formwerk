@@ -745,7 +745,8 @@ Planned: key-cutting sound (effects: a key blank clamped, the cutter wheel spinn
 |---|---|---|
 | #1387 | key-cutting sound (effects; registry after bottleOpener; blob 8c6e2ac, baseline 6536fac) | accepted |
 | #1388 | padlock model (props; registry after fermenter; blob a0c4460, baseline 90f0e19) | accepted (cycle 887, 1771; registry exact) |
-| #1389 | icon: key-icon (objects; replaces the planned keyhole icon: `lock` has a keyhole, no key icon existed; bow = area circle with a hole, shaft and teeth = strokes, shaft ends in the last tooth, teeth 1–3 spaced pen + CLEAR + 0.3, fewer when they do not fit; tilt 30–60, bow 0.18–0.3, depth 0.1–0.2; presets door, chest, password; probe 0 of 5292 at each stroke; code verbatim from .claude/proto/key-icon.ts blob f3d24e6, baseline 5545aa4; after wrench) | open |
+| #1389 | icon: key-icon (objects; replaces the planned keyhole icon: `lock` has a keyhole, no key icon existed; bow = area circle with a hole, shaft and teeth = strokes, shaft ends in the last tooth, teeth 1–3 spaced pen + CLEAR + 0.3, fewer when they do not fit; tilt 30–60, bow 0.18–0.3, depth 0.1–0.2; presets door, chest, password; probe 0 of 5292 at each stroke; code verbatim from .claude/proto/key-icon.ts blob f3d24e6, baseline 5545aa4; after wrench) | accepted (cycle 888, 1772; f3d24e6, 5545aa4, registry exact) |
+| #1390 | model: key-cutter (props; width 0.24–0.4 m, housing height 0.16–0.3 m, cutter 0.05–0.09 m, brush boolean (black plain disc on the spindle, left of the cutter), keys brass/steel/none (blank left, cut key with four notches right, bows on the right under the head); head starts 12 mm under the spindle so the bows pass; rig carriage slide +x 0–0.03; presets shop, compact, heavy; 4860 triangles, 5 draw calls (4 without brush), contacts 0 of 23, 7.3 kg; code verbatim from .claude/proto/key-cutter.ts blob 3455bcf, baseline 21c8e74; after padlock) | open |
 
 ### Depth 122: brewery (estimate 6, 5 accepted, hop icon dropped)
 
