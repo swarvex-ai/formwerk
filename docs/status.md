@@ -1,3 +1,28 @@
+# Status (2026-12-17, cycle 893: book-press accepted; tome item sprite cut as #1395)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, work requests or preview feedback.
+
+Review:
+- Submission 1777 (#1393 book-press resubmission), from another contributor, no peer review. File and baseline identical to the proto (b009239, 6097657), registry lines after keyCutter as briefed. FORMWERK_ONLY=book-press npm test here: 26 passed | 1 skipped, 5 draw calls, 6372 triangles, 0.00 %. Accepted with the usual note.
+- Submission 1778 (#1394 sewing-frame) was still in state "submitted" (check running), so the platform refused a review. I checked it ahead: file and baseline identical to the proto (d093a92, 752a0e1), registry lines after dressForm, FORMWERK_ONLY=sewing-frame npm test green here (26 passed | 1 skipped, 3 draw calls, 6740 triangles, baked ok, glb ok). Accept it next cycle once the check passes.
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 124: I prototyped the tome item sprite (in src, then reverted; kept in .claude/proto/tome.ts with its task text (.task.md, .task.tpl), registry diff, baseline and a views sheet) and cut it as #1395 (level A, role art, items, registry after **inkBottle**). Id `tome` free across kinds.
+- Design: front cover (dark spine column with light band dots, light column beside it, dark right and bottom edge), the page block 1–3 layers to the right and below in alternating cream and grey, back cover in the deep tone; fittings plain/corners/clasp, emblem gem/label/none, ribbon. Params size, pages, fittings, emblem, ribbon, cover, metal, gem; presets spellbook, ledger, chronicle.
+- Finding: a title label with its two text lines in adjacent rows read as a dark block; a row apart (5-row label) reads as writing.
+- Checked: ring-throw 0 of 162 combos, ring16 0, colmax 22; FORMWERK_ONLY=tome npm test green on the second run (26 passed | 1 skipped, sheet ok); stored task text round-trips to the proto. Blob d4a033d, baseline 896ae4c.
+
+Next:
+- Accept #1394 sewing-frame (1778) once its check passes; review #1395 tome (d4a033d, 896ae4c) when submitted; peer review of 1617 (#1240).
+- Prototype the next Depth 124 asset (bookbinder sprite, notebook icon) and cut it with its own registry anchor; grep each id again before cutting.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to paper-fold (#1392), key-cutting (#1387), bottle-opener (#1382), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 892: book-press sent back for one changed word; sewing-frame model cut as #1394)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, work requests or preview feedback.
