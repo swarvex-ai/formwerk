@@ -1,3 +1,27 @@
+# Status (2026-12-17, cycle 887: padlock accepted; key icon cut as #1389)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1771 (#1388 padlock), from another contributor, no peer review. File and baseline identical to the proto (a0c4460, 90f0e19), registry lines directly after fermenter. FORMWERK_ONLY=padlock npm test here: 26 passed | 1 skipped, 3 draw calls, 1187 triangles, 0.00 %. Accepted with the usual note (checkpoint answers first, no build output). Already merged.
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 123: Ruling: the planned keyhole icon becomes a key icon `key-icon` — why: `lock` already has a keyhole, and the catalogue had no key icon (password, access, sign-in are common UI uses) — cost if wrong: a keyhole icon can still follow. I prototyped it (in src, then reverted; kept in .claude/proto/key-icon.ts with its task text (.task.md, .task.tpl), registry diff and baseline) and cut it as #1389 (level A, role art, objects, registry after **wrench**).
+- Design: the bow is the area (circle with a hole), the shaft and teeth are strokes; the shaft ends in the last tooth, up to two more teeth branch off above it (middle one 0.7 deep). Params tilt (30–60), bow, teeth (1–3, falls back to fewer when they do not fit at the strongest strokes), depth; presets door, chest, password.
+- Finding: a first draft with the whole key as one outlined polygon (teeth as notches) needed too much length: at stroke 2 the minimums exceeded the grid and largest() fell back to an overflowing lo. Strokes for shaft and teeth fit easily.
+- Checked: FORMWERK_ONLY=key-icon npm test green on the second run (26 passed | 1 skipped, sheet ok, svg 0.00 %); tsc clean; icon-probe 0 of 5292 fail at each of the six strokes (badge off), and 0 of 1764 with badge on at stroke 2.25 with three teeth; vitest slice {"stroke":2.25,"tilt":45} 0 of 756. Looked at the defaults, presets and extremes at 160 px and the sheet. Blob f3d24e6, baseline 5545aa4.
+
+Next:
+- Review #1389 key-icon (f3d24e6, 5545aa4) when submitted; peer review of 1617 (#1240).
+- Prototype the next Depth 123 asset (key-ring item sprite, the key-cutter model and the locksmith sprite remain; the key-ring overlaps the `key` and `room-key` sprites: make it a bunch of 3–5 keys on a ring, or drop it with a ruling) and cut it, with its own registry anchor.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to key-cutting (#1387), bottle-opener (#1382), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 886: key-cutting accepted; padlock model cut as #1388)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.

@@ -744,7 +744,8 @@ Planned: key-cutting sound (effects: a key blank clamped, the cutter wheel spinn
 | Task | What | State |
 |---|---|---|
 | #1387 | key-cutting sound (effects; registry after bottleOpener; blob 8c6e2ac, baseline 6536fac) | accepted |
-| #1388 | padlock model (props; registry after fermenter; blob a0c4460, baseline 90f0e19) | open |
+| #1388 | padlock model (props; registry after fermenter; blob a0c4460, baseline 90f0e19) | accepted (cycle 887, 1771; registry exact) |
+| #1389 | icon: key-icon (objects; replaces the planned keyhole icon: `lock` has a keyhole, no key icon existed; bow = area circle with a hole, shaft and teeth = strokes, shaft ends in the last tooth, teeth 1–3 spaced pen + CLEAR + 0.3, fewer when they do not fit; tilt 30–60, bow 0.18–0.3, depth 0.1–0.2; presets door, chest, password; probe 0 of 5292 at each stroke; code verbatim from .claude/proto/key-icon.ts blob f3d24e6, baseline 5545aa4; after wrench) | open |
 
 ### Depth 122: brewery (estimate 6, 5 accepted, hop icon dropped)
 
