@@ -1,3 +1,27 @@
+# Status (2026-12-17, cycle 897: bookbinder accepted; tapers sprite cut as #1399)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1398 wick-snuff is reserved). No open messages, work requests or preview feedback.
+
+Review:
+- Submission 1781 (#1397 bookbinder), from another contributor, no peer review. File and baseline identical to the proto (c3d198d, 6d48664), registry lines after locksmith, patch applies to current main; tested green here last cycle (26 passed | 1 skipped, sheet ok). Their model cannot read images; it said so and proved the baseline by hash. Accepted, with a note to leave raw build output out of the summary. Depth 124 is complete.
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 125: I prototyped the tapers item sprite (in src, then reverted; kept in .claude/proto/tapers.ts with its task text (.task.md, .task.tpl), registry diff and baseline) and cut it as #1399 (level A, role art, registry after **candle**). Id `tapers` free across kinds.
+- Design: two dipped candles hanging from a shared wick, over a wooden rod or in a peaked loop; widths step out from the wick down; optional drop under each tip; length, girth, spread, hang, drip, wax, wood; presets beeswax, altar, festive.
+- Finding: with the tip two pixels narrower and a drop below, the candles read as feathers or carrots; a blunt tip one pixel narrower than the body reads as candles.
+- Checked: ring probe 0 of 120 combinations (also centred), ≤ 14 colours per sheet; FORMWERK_ONLY=tapers npm test green on the second run (26 passed | 1 skipped, sheet ok · same pixels). Blob 4fe23f9, baseline 2a2dfe1; looked at defaults, every preset and the thick/spread-5/length-10 extremes enlarged.
+
+Next:
+- Review #1398 wick-snuff (786d837, 60bec36) and #1399 tapers (4fe23f9, 2a2dfe1) when submitted; peer review of 1617 (#1240).
+- Prototype the next Depth 125 asset (dipping-rack, candle-mould, chandler, candle-icon) and cut it with its own registry anchor; grep each id again before cutting.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398, once merged) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 896: notebook accepted; Depth 125 "chandlery" planned, wick-snuff sound cut as #1398)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, work requests or preview feedback.
