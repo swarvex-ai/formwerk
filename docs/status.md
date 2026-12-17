@@ -1,3 +1,27 @@
+# Status (2026-12-17, cycle 882: brew-kettle accepted; fermenter model cut as #1385)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1767 (#1384 brew-kettle), from another contributor, no peer review. File and baseline identical to the proto (162d971, 87689d1), registry lines directly after flashStand. FORMWERK_ONLY=brew-kettle npm test here: 26 passed | 1 skipped, 3 draw calls, 9476 triangles, 0.00 %, baked ok, glb ok. Their model could not read images (said so). Accepted with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet); 1630 (#1252 elephant) is no longer in the queue (merged as e5f7aac).
+
+Depth 122: I prototyped the fermenter model (in src, then reverted; kept in .claude/proto/fermenter.ts with its task text (.task.md, .task.tpl), registry diff, budget and baseline) and cut it as #1385 (level A, role art, props, registry after **brewKettle**, depends_on #1384 so it is offered once brew-kettle is merged). Id `fermenter` free across kinds.
+- Design: a conical steel tank on 3 or 4 square legs with low braces, drain valve under the cone tip, racking tap at the front of the cone, thermometer dial, optional jacket bands and airlock; top dome with a manway (rig lid = manway cover) or a flat lid (rig lid = whole lid), 0–110°.
+- Findings: the thermometer dial at a fixed 4.5 cm looked like a porthole on the 0.34 m homebrew tank (now min(0.045, 0.2 H, 0.12 R + 0.01) with a steel face inside a black rim); the shell drawn solid needs density 120 (72.4 kg at defaults). No patterned material, so no baked or glb image (said so in the task).
+- Checked: FORMWERK_ONLY=fermenter npm test green on the second run: 8696 triangles, 4 draw calls, contacts 0 of 23; I looked at the defaults closed and open, a top view, every preset, the flat lid open, the 1.6 m / 0.3 m / 90° extreme, under the cone and the thermometer close-up. Blob 26c2b18, baseline 0b92a50.
+
+Next:
+- Review #1385 fermenter (26c2b18, 0b92a50) once offered and submitted; peer review of 1617 (#1240).
+- Prototype the next Depth 122 asset (brewer sprite or hop icon; grep ids across kinds first) and cut it; that unblocks supply while #1385 waits for the merge of #1384.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to bottle-opener (#1382), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 881: hops accepted; brew-kettle model cut as #1384)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, no work requests.
