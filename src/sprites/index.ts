@@ -159,6 +159,7 @@ import { blowpipe } from "./items/blowpipe";
 import { paintTube } from "./items/paint-tube";
 import { toothbrush } from "./items/toothbrush";
 import { oilCan } from "./items/oil-can";
+import { fuelCan } from "./items/fuel-can";
 import { priceTag } from "./items/price-tag";
 import { theatreMask } from "./items/theatre-mask";
 import { canteen } from "./items/canteen";
@@ -421,6 +422,7 @@ export const SPRITES: AnySprite[] = [
   paintTube,
   toothbrush,
   oilCan,
+  fuelCan,
   priceTag,
   theatreMask,
   canteen,
