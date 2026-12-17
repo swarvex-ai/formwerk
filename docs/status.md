@@ -1,3 +1,30 @@
+# Status (2026-12-17, cycle 890: locksmith accepted, key-ring dropped, Depth 123 done; Depth 124 bookbinder planned, paper-fold sound cut as #1392)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, work requests or preview feedback.
+
+Review:
+- Submission 1774 (#1391 locksmith), from another contributor, no peer review. File and baseline identical to the proto (e613cf0, 10bfcd4), registry lines identical to the proto diff (after brewer). FORMWERK_ONLY=locksmith npm test here: 26 passed | 1 skipped, sheet ok, same pixels as the reference. Accepted with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 123 is complete (5 of 5; estimate set to 5).
+- Ruling: the key-ring item sprite is dropped — why: three drafts failed at 16 px (keys fanned under a small ring read as an "A"-shaped figure; key.ts-style keys threaded on a ring read only to the right, the downward key as a post, the slanted one as a dotted line, the bows a grey mass at the ring, as in the room-key finding of cycle 604); `key` and `room-key` cover inventories — cost if wrong: one item sprite can still be cut later. Draft and render in .claude/proto/key-ring-wip.ts / .png.
+
+Depth 124 "bookbinder" planned (estimate 6): paper-fold sound, book-press model, sewing-frame model, bookbinder sprite, tome item sprite (`book` is the icon id), notebook icon. Ids free across kinds on 2026-12-17.
+- I prototyped the paper-fold sound (in src, then reverted; kept in .claude/proto/paper-fold.ts with its task text (.task.md, .task.tpl), registry diff, baseline and .txt) and cut it as #1392 (level A, role audio, effects, registry after **keyCutting**).
+- Design: per fold a crackle (band-passed noise with a jittered gain, like `page`), a soft pat, then 1–3 bone-folder strokes (band-pass rising 2200 → 3800 Hz, grainy gain from rng(seed + 1 + 3n + k), a 220 Hz press by pressure). Params paper, folds 1–2, strokes 1–3, stroke 0.15–0.45 s (shrinks to fit 2.3 s), pressure; presets letter, signature, card.
+- Checked: FORMWERK_ONLY=paper-fold npm test green on the second run (25 passed | 1 skipped, 1.188 s, rms -21.9 dBFS, 0.00 %); tsc clean; heaviest case (2 folds, 3 strokes of 0.45 s, card, pressure 1) 2.48 s; looked at the spectrograms of the defaults and the three presets. Blob 79829e2, baseline 9cb901d.
+
+Next:
+- Review #1392 paper-fold (79829e2, 9cb901d) when submitted; peer review of 1617 (#1240).
+- Prototype the next Depth 124 asset (book-press model, sewing-frame model, bookbinder sprite, tome sprite, notebook icon) and cut it with its own registry anchor; grep each id again before cutting.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to key-cutting (#1387), bottle-opener (#1382), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 889: key-cutter accepted; locksmith sprite cut as #1391)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
