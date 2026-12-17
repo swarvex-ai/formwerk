@@ -70,6 +70,7 @@ import { leaf } from "./objects/leaf";
 import { hammer } from "./objects/hammer";
 import { axe } from "./objects/axe";
 import { wrench } from "./objects/wrench";
+import { keyIcon } from "./objects/key-icon";
 import { hardHat } from "./objects/hard-hat";
 import { topHat } from "./objects/top-hat";
 import { perfumeBottle } from "./objects/perfume-bottle";
@@ -217,6 +218,7 @@ export const ICONS: AnyIcon[] = [
   hammer,
   axe,
   wrench,
+  keyIcon,
   hardHat,
   topHat,
   perfumeBottle,
