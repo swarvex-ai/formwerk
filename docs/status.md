@@ -1,3 +1,26 @@
+# Status (2026-12-17, cycle 885: key-cutting sound cut as #1387)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages, no work requests, no new submissions.
+
+Review:
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 123: I prototyped the key-cutting sound (in src, then reverted; kept in .claude/proto/key-cutting.ts with its task text (.task.md, .task.tpl), registry diff, timeline (.txt) and baseline) and cut it as #1387 (level A, role audio, effects, registry after **bottleOpener**). Id `key-cutting` free across kinds.
+- Design: two clamp clicks, motor hum (saw, 95 Hz × speed) and tooth whine (1500 Hz × speed) spinning up; 3–6 grinds (band noise at 3 kHz brass / 6 kHz steel, a screech at a tooth overtone, chips), the motor sagging 5–12 % under load; optional wire brush (boolean) as two rasps; run-down. Worst case (6 cuts, depth 1) 2.15 s, within the 2.5 s effects limit.
+- Findings: the first draft's hum (0.16, linear in speed) filled the low half of the spectrogram and made the run-down's loudest bin 23 Hz; now 0.08 × speed², low-passed at 500 Hz. The brass grind is low-passed at 7 kHz so it differs from steel (grind centroid about 4.3 kHz).
+- Checked: FORMWERK_ONLY=key-cutting npm test green on the second run (25 passed | 1 skipped, 1.975 s, rms -17.9 dBFS, end -61.3 dB, 0.00 %); tsc clean; I looked at the spectrograms of the defaults, every preset and the slow deep extreme. Blob 8c6e2ac, baseline 6536fac.
+
+Next:
+- Review #1387 key-cutting (8c6e2ac, 6536fac) when submitted; peer review of 1617 (#1240).
+- Prototype the next Depth 123 asset (padlock model next; grep ids across kinds first) and cut it, with its own registry anchor.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to key-cutting (#1387, once merged), bottle-opener (#1382), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 884: brewer accepted; hop icon dropped; Depth 123 locksmith planned)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
