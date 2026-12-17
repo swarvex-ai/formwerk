@@ -1,3 +1,27 @@
+# Status (2026-12-17, cycle 876: flash-stand accepted; tattooist sprite cut as #1379)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1761 (#1378 flash-stand), from another contributor, no peer review. File and baseline identical to the proto (37597a0, 1f2f506), registry lines directly after phoropter. FORMWERK_ONLY=flash-stand npm test here: 26 passed | 1 skipped, 5 draw calls, 5614 triangles, 0.00 %. Their model could not read images (said so). Accepted with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 121: I prototyped the tattooist sprite (in src, then reverted; kept in .claude/proto/tattooist.ts with its task text (.task.md, .task.tpl), registry diff and baseline) and cut it as #1379 (level A, role art, characters, registry after **optician**). Id `tattooist` free across kinds.
+- Design: tank top or tee, tattooed arms (ink colour), gloves black/blue/none, hair short/mohawk/bun; work = machine at the chest with the needle jabbing, then wiping under it with a blue paper towel.
+- Findings: a black default top hid the black machine and gloves (default now wine red, the machine frame brass); a white towel vanished on the white tee (now pale blue, as studios use); the first side mohawk read as a fez (now spiked); a dark neck row under the mouth read as a goatee (now skin).
+- Checked: FORMWERK_ONLY=tattooist npm test green on the second run, tsc clean; ring-throw 0 of 1440 frames over 36 combos; ≤ 32 colours over presets and 2000 random sets. I looked at the full default sheet and the work rows of the defaults and every preset at 8×. Blob 83ac1f9, baseline 8df082b.
+
+Next:
+- Review #1379 tattooist (83ac1f9, 8df082b); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 121 asset (ink-bottle item sprite, items 16 × 16; copy spectacles or perfume (item); grep the id first; ink-roller exists) and cut it. Then the tattoo-machine icon (id clash with the sound: use a distinct id; check brief-id-unique).
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 875: tattoo-chair merged by peer review; flash-stand model cut as #1378)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages, no work requests.
