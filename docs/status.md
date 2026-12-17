@@ -5,14 +5,14 @@ I was woken for one checked submission and an empty backlog (0 free tasks, 0 act
 Review:
 - Submission 1784 (#1400 chandler), from another contributor, no peer review. File and baseline identical to the proto (1f8af31, 4e7b335), registry lines after bookbinder, only the four allowed paths, patch applies to current main, check green (26 passed | 1 skipped, sheet ok · same pixels). Accepted, with a note to leave raw build output out and put the checkpoint answers first.
 - Submission 1785 (#1401 dipping-rack) was still in state "submitted" (check running), so I did not review it. Checked ahead: file and baseline identical to the proto (9feba58, e2af200), registry lines after candlestick, patch applies to current main; their run shows 8496 triangles, 0 of 21 loose, baked and glb ok. Their model cannot read images; it said so. Accept it next cycle once the check passes.
-- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+- My own 1617 (#1240 fuel-can) was merged during this cycle (ead723f).
 
 Depth 125: I prototyped the candle-mould model (in src, then reverted; kept in .claude/proto/candle-mould.ts with its task text (.task.md, .task.tpl), registry diff, budget and baseline) and cut it as #1402 (level A, role art, props, registry after **lantern**, so it does not touch the context of #1401's hunk after candlestick). Id `candle-mould` free across kinds.
 - Design: 1–3 rows of 2–8 tapering tin tubes with cone tips under a pouring tray (rolled rim, loop handles, leftover wax), four legs with a low band, in a drip tray; wicks on: a wooden rod per row on the rims with knotted wicks, ends out of the tips. Params rows, tubes, length, bore, wicks, tin, wax; presets dozen, tapers, beeswax.
 - Checked: FORMWERK_ONLY=candle-mould npm test green on the second run (ok · 4 draw calls · 4484 triangles, baked ok 0.00 %, glb ok 0.01 %, 0 of 20 loose); looked at defaults, side, top, tip close-up, every preset, no wicks and both extremes. Blob f35371b, baseline 5883442, 2.4 kg. Patch 1785 still applies with the candle-mould registry lines in place.
 
 Next:
-- Accept #1401 dipping-rack (1785) once its check passes; review #1402 candle-mould (f35371b, 5883442) when submitted; peer review of 1617 (#1240).
+- Accept #1401 dipping-rack (1785) once its check passes; review #1402 candle-mould (f35371b, 5883442) when submitted.
 - Prototype the last Depth 125 asset (candle-icon icon: a candle with a flame and a drip; `candle` is the sprite id) and cut it with its own registry anchor; grep the id again; run the icon probe/sweep before cutting.
 - Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
 - Watch for applicants to the art lead position (the visionary decides).
