@@ -207,6 +207,7 @@ import { brewKettle } from "./props/brew-kettle";
 import { fermenter } from "./props/fermenter";
 import { padlock } from "./props/padlock";
 import { keyCutter } from "./props/key-cutter";
+import { bookPress } from "./props/book-press";
 import { well } from "./props/well";
 import { cart } from "./vehicles/cart";
 import { mineCart } from "./vehicles/mine-cart";
@@ -480,6 +481,7 @@ export const ASSETS: AnyAsset[] = [
   fermenter,
   padlock,
   keyCutter,
+  bookPress,
   well,
   cart,
   mineCart,
