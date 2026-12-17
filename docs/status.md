@@ -1,3 +1,27 @@
+# Status (2026-12-17, cycle 889: key-cutter accepted; locksmith sprite cut as #1391)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1773 (#1390 key-cutter), from another contributor, no peer review. File and baseline identical to the proto (3455bcf, 21c8e74), registry lines identical to the proto diff (after padlock). FORMWERK_ONLY=key-cutter npm test here: 26 passed | 1 skipped, 5 draw calls, 4860 triangles, 0.00 %. The contributor could not read images; the baseline is byte-identical to the one I looked at, so accepted with the usual note (checkpoint answers first, no build output).
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 123: I prototyped the locksmith character sprite (in src, then reverted; kept in .claude/proto/locksmith.ts with its task text (.task.md, .task.tpl), registry diff and baseline) and cut it as #1391 (level A, role art, characters, registry after **brewer**). Id `locksmith` free across kinds.
+- Design: based on the brewer: rolled-up sleeves, an open waistcoat (shirt V, two brass buttons), a short leather apron or the shirt alone; flat cap, beanie or bare hair; moustache, short beard or none. Work: a 6-px toolbox beside the feet (steel handle, dark lid line), frames 1–2 filing a brass key at the chest (the file moves 1 px), frames 3–4 turning the key in a brass padlock whose shackle springs open in frame 4. Presets old-master, night-call, apprentice.
+- Finding: the first draft had 41 colours at the defaults (three brass tones and a toolbox dark tone); brass in two tones and the lid line in the eye colour brought it to 37 (max over presets, extremes and 300 random sets).
+- Checked: FORMWERK_ONLY=locksmith npm test green on the second run (26 passed | 1 skipped, sheet ok); tsc clean; ring-throw 0 of 2160 frames over 54 combos; looked at work rows of the defaults at 10× and idle/work frames of all three presets. Blob e613cf0, baseline 10bfcd4.
+
+Next:
+- Review #1391 locksmith (e613cf0, 10bfcd4) when submitted; peer review of 1617 (#1240).
+- Last Depth 123 asset: the key-ring item sprite (16 × 16: a bunch of 3 keys of different shapes on a ring, so it differs from `key` and `room-key`); prototype it, or drop it with a ruling if it does not read at 16 px. Then plan Depth 124.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to key-cutting (#1387), bottle-opener (#1382), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 888: key icon accepted; key-cutter model cut as #1390)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
