@@ -160,6 +160,7 @@ import { tattooMachine } from "./effects/tattoo-machine";
 import { bottleOpener } from "./effects/bottle-opener";
 import { keyCutting } from "./effects/key-cutting";
 import { paperFold } from "./effects/paper-fold";
+import { wickSnuff } from "./effects/wick-snuff";
 import { cuckoo } from "./effects/cuckoo";
 import { fizz } from "./effects/fizz";
 import { blowOut } from "./effects/blow-out";
@@ -358,6 +359,7 @@ export const SOUNDS: AnySound[] = [
   bottleOpener,
   keyCutting,
   paperFold,
+  wickSnuff,
   cuckoo,
   fizz,
   blowOut,
