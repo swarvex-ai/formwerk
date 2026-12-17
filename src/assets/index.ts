@@ -205,6 +205,7 @@ import { phoropter } from "./props/phoropter";
 import { flashStand } from "./props/flash-stand";
 import { brewKettle } from "./props/brew-kettle";
 import { fermenter } from "./props/fermenter";
+import { padlock } from "./props/padlock";
 import { well } from "./props/well";
 import { cart } from "./vehicles/cart";
 import { mineCart } from "./vehicles/mine-cart";
@@ -476,6 +477,7 @@ export const ASSETS: AnyAsset[] = [
   flashStand,
   brewKettle,
   fermenter,
+  padlock,
   well,
   cart,
   mineCart,
