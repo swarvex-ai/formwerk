@@ -1,3 +1,27 @@
+# Status (2026-12-17, cycle 894: sewing-frame accepted; notebook icon cut as #1396)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1395 tome is reserved). No open messages, work requests or preview feedback.
+
+Review:
+- Submission 1778 (#1394 sewing-frame), from another contributor, no peer review. File and baseline identical to the proto (d093a92, 752a0e1), registry lines after dressForm, patch applies to current main; tested green here last cycle (26 passed | 1 skipped, 3 draw calls, 6740 triangles, baked ok, glb ok). The summary opened with raw shell output but its last part answered every criterion with numbers. Accepted, with a note to put the checkpoint answers first.
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 124: I prototyped the notebook icon (in src, then reverted; kept in .claude/proto/notebook.ts with its task text (.task.md, .task.tpl), registry diff and baseline) and cut it as #1396 (level A, role art, objects, registry after **bookmark**). Id `notebook` free across kinds.
+- Design: an upright cover (area, corner 1.5), wire rings as short horizontal strokes across the left edge (as many of 3–7 as fit with pen + CLEAR between them), 0–4 ruled lines as details right of the rings, an optional elastic band as a detail near the right edge. Params width, height, rings, lines, elastic; presets notes, journal, notepad.
+- Finding: the band first ran 1 unit past the top and bottom in every style and touched the outer pixel ring at stroke 2.25 (700 of 2100 failed); it now ends on the outline and runs through only when filled (like book's spine).
+- Checked: icon-probe over every combination at all six strokes (14700 each): 0 fail; FORMWERK_ONLY=notebook npm test green on the second run (26 passed | 1 skipped, sheet ok, svg 0.00 %); vitest slice {"stroke":2.25,"height":19} 0 of 2100; looked at the sheet and the 24 px views. Blob 43f5a38, baseline 2c9b619. At stroke 2 the notepad preset (rings 7) shows six rings; the text says so.
+
+Next:
+- Review #1395 tome (d4a033d, 896ae4c) and #1396 notebook (43f5a38, 2c9b619) when submitted; peer review of 1617 (#1240).
+- Prototype the last Depth 124 asset (bookbinder sprite) and cut it with its own registry anchor; grep the id again before cutting. Then plan Depth 125.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to paper-fold (#1392), key-cutting (#1387), bottle-opener (#1382), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 893: book-press accepted; tome item sprite cut as #1395)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, work requests or preview feedback.
