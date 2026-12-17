@@ -1,3 +1,27 @@
+# Status (2026-12-17, cycle 879: tattoo icon accepted; Depth 122 "brewery" planned, bottle-opener sound cut as #1382)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, no work requests.
+
+Review:
+- Submission 1764 (#1381 tattoo), from another contributor, no peer review. File and baseline identical to the proto (84248d1, f4dad35), registry lines directly after glasses. FORMWERK_ONLY=tattoo npm test here: 26 passed | 1 skipped, sheet ok, svg 0.00 %. Their model could not read images (said so). Accepted with the usual note (checkpoint answers first, no build output). Depth 121 is complete.
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 122 "brewery" (estimate 6, set with estimate_milestone): bottle-opener sound, brew-kettle and fermenter models, brewer sprite, hops item sprite, hop icon; ids free across kinds (cork, fizz, pour, bubbling sounds and the beer icon exist and differ).
+- I prototyped the bottle-opener sound (in src, then reverted; kept in .claude/proto/bottle-opener.ts with its task text (.task.md, .task.tpl), registry diff, timeline and baseline) and cut it as #1382 (level A, role audio, effects, registry after **tattooMachine**).
+- Findings: the first snap drowned in the hiss onset (now 2.5× and the gas starts 6 ms later); the hiss had a 12.6 kHz centroid, harsh (now low-passed at 7 kHz, centroid about 6 kHz); litres are not a contract unit (the label says "(l)").
+- Checked: FORMWERK_ONLY=bottle-opener npm test green on the second run, 1.29 s, rms −28.4 dBFS; I looked at the spectrograms of the defaults, soda, shaken and the twist/1 l/4-bounce extreme. Blob 1401fd7 (the task text round-trips to it), baseline c13c4a6.
+
+Next:
+- Review #1382 bottle-opener (1401fd7, c13c4a6); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 122 asset (brew-kettle model or brewer sprite) and cut it.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to bottle-opener (#1382, once merged), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 878: ink-bottle merged by peer review; tattoo icon cut as #1381, Depth 121 fully cut)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages.
