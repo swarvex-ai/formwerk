@@ -48,6 +48,7 @@ import { fishbowl } from "./objects/fishbowl";
 import { calendar } from "./objects/calendar";
 import { book } from "./objects/book";
 import { bookmark } from "./objects/bookmark";
+import { notebook } from "./objects/notebook";
 import { cloud } from "./objects/cloud";
 import { camera } from "./objects/camera";
 import { microphone } from "./objects/microphone";
@@ -196,6 +197,7 @@ export const ICONS: AnyIcon[] = [
   calendar,
   book,
   bookmark,
+  notebook,
   cloud,
   camera,
   microphone,
