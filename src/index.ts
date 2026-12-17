@@ -206,6 +206,7 @@ import { perfumeOrgan as perfumeOrganAsset } from "./assets/furniture/perfume-or
 import { eyeChart as eyeChartAsset } from "./assets/props/eye-chart";
 import { phoropter as phoropterAsset } from "./assets/props/phoropter";
 import { flashStand as flashStandAsset } from "./assets/props/flash-stand";
+import { brewKettle as brewKettleAsset } from "./assets/props/brew-kettle";
 import { well as wellAsset } from "./assets/props/well";
 import { cart as cartAsset } from "./assets/vehicles/cart";
 import { mineCart as mineCartAsset } from "./assets/vehicles/mine-cart";
@@ -515,6 +516,7 @@ export const perfumeOrgan = bauer(perfumeOrganAsset);
 export const eyeChart = bauer(eyeChartAsset);
 export const phoropter = bauer(phoropterAsset);
 export const flashStand = bauer(flashStandAsset);
+export const brewKettle = bauer(brewKettleAsset);
 export const well = bauer(wellAsset);
 export const cart = bauer(cartAsset);
 export const mineCart = bauer(mineCartAsset);
