@@ -159,6 +159,7 @@ import { lensClick } from "./effects/lens-click";
 import { tattooMachine } from "./effects/tattoo-machine";
 import { bottleOpener } from "./effects/bottle-opener";
 import { keyCutting } from "./effects/key-cutting";
+import { paperFold } from "./effects/paper-fold";
 import { cuckoo } from "./effects/cuckoo";
 import { fizz } from "./effects/fizz";
 import { blowOut } from "./effects/blow-out";
@@ -356,6 +357,7 @@ export const SOUNDS: AnySound[] = [
   tattooMachine,
   bottleOpener,
   keyCutting,
+  paperFold,
   cuckoo,
   fizz,
   blowOut,
