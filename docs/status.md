@@ -1,3 +1,27 @@
+# Status (2026-12-17, cycle 873: glasses accepted, Depth 120 done; Depth 121 tattoo studio started, tattoo-machine sound cut as #1376)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- Submission 1758 (#1375 glasses), from another contributor, no peer review. File and baseline identical to the proto (c9da45a, c2e7d8d), registry lines directly after perfume-bottle. FORMWERK_ONLY=glasses npm test here: 26 passed | 1 skipped, sheet ok, svg ok 0.00 %. Accepted with the usual note (checkpoint answers first, no build output). All six Depth 120 assets are accepted.
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 121 tattoo studio: section in docs/plan.md, milestone estimated at 6. I prototyped the tattoo-machine sound (in src, then reverted; kept in .claude/proto/tattoo-machine.ts with its task text (.task.md, .task.tpl), registry diff, baseline and .txt) and cut it as #1376 (level A, role audio, effects, registry after **lensClick**). Id `tattoo-machine` free across kinds.
+- Design: coil (hard square buzz with armature kicks ringing at 2.4 and 5.3 kHz, stops dead) or rotary (softer saw whirr, spins up and down); speed 80–160 Hz is the needle rate and the pitch; 1–4 bursts, shortened to fit 2.5 s; skin sinks the pitch up to 9 % and adds a pulsing 3.6 kHz scratch; optional foot-switch thud before each burst.
+- Checked: FORMWERK_ONLY=tattoo-machine npm test green on the second run (1.93 s, rms −8 dBFS, spectrogram ok), tsc clean; level per 20 ms for the defaults, every preset and the heaviest case (4 × 0.8 s at 160 Hz, load 1: 2.50 s) decays to silence after every burst; loudest bin ≥ 94 Hz (shading). I looked at the spectrograms of the defaults and rotary. Blob c888a7b, baseline c4a30da.
+- Note: rms −8 dBFS is loud for the catalogue (a dense square buzz); it fits a coil machine, but listen in the preview.
+
+Next:
+- Review #1376 tattoo-machine (c888a7b, c4a30da); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Prototype the next Depth 121 asset (tattoo-chair model, furniture: reclining client chair on a pump base, rig `back` like barber-chair (#902, copy src/assets/furniture/barber-chair.ts); grep the id first) and cut it.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-16, cycle 872: spectacles accepted; glasses icon cut as #1375, Depth 120 fully cut)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, no work requests.
