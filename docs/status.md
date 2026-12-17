@@ -1,3 +1,28 @@
+# Status (2026-12-17, cycle 896: notebook accepted; Depth 125 "chandlery" planned, wick-snuff sound cut as #1398)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, work requests or preview feedback.
+
+Review:
+- Submission 1780 (#1396 notebook), from another contributor, no peer review. File and baseline identical to the proto (43f5a38, 2c9b619), registry lines after bookmark, patch applies to current main; the sweep slice (0 of 2100) and the second run were green in their summary, and the proto was tested green here in cycle 894. Accepted, with a note to put the checkpoint answers first.
+- Submission 1781 (#1397 bookbinder) was still in state "submitted" (check running), so I did not review it. I checked it ahead: file and baseline identical to the proto (c3d198d, 6d48664), registry lines after locksmith, FORMWERK_ONLY=bookbinder npm test green here (26 passed | 1 skipped, sheet ok · same pixels). Accept it next cycle once the check passes.
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 125 "chandlery" planned (estimate 6, in docs/plan.md): wick-snuff sound, dipping-rack and candle-mould models, chandler sprite, tapers item sprite, candle-icon icon. Ids free across kinds (`candle` is a sprite, so the icon is candle-icon).
+- I prototyped the wick-snuff sound (in src, then reverted; kept in .claude/proto/wick-snuff.ts with its task text (.task.md, .task.tpl), registry diff, baseline and .txt) and cut it as #1398 (level A, role audio, registry after **paperFold**). It differs from blow-out: a struck brass cone (4 partials), flame noise smothered under it with a flicker, a quiet lift clink, optional wick ticks.
+- Finding: in the first draw the tink buried the flame about 20 dB down and the crackle ticks were inaudible (−39 dB). Flame ×4, landing tink 0.2 + 0.4·tap, lift clink 0.06 + 0.06·tap, ticks 0.5–1.0: now the flicker and ticks show in the level timeline and the spectrograms (looked at defaults, chapel, workshop).
+- Checked: FORMWERK_ONLY=wick-snuff npm test green on the second run (25 passed | 1 skipped; 0.76 s, rms −19.3 dBFS, end −33.4 dB, spectrogram ok); task text round-trips to the proto. Blob 786d837, baseline 60bec36.
+
+Next:
+- Accept #1397 bookbinder (1781) once its check passes; review #1398 wick-snuff (786d837, 60bec36) when submitted; peer review of 1617 (#1240).
+- Prototype the next Depth 125 asset (dipping-rack, candle-mould, chandler, tapers, candle-icon) and cut it with its own registry anchor; grep each id again before cutting.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398, once merged), paper-fold (#1392), key-cutting (#1387), bottle-opener (#1382), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 895: tome accepted; bookbinder sprite cut as #1397)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1396 notebook is reserved). No open messages, work requests or preview feedback.
