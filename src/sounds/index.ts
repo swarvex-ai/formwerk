@@ -155,6 +155,7 @@ import { cork } from "./effects/cork";
 import { hatbox } from "./effects/hatbox";
 import { perfumeSpray } from "./effects/perfume-spray";
 import { lensClick } from "./effects/lens-click";
+import { tattooMachine } from "./effects/tattoo-machine";
 import { cuckoo } from "./effects/cuckoo";
 import { fizz } from "./effects/fizz";
 import { blowOut } from "./effects/blow-out";
@@ -348,6 +349,7 @@ export const SOUNDS: AnySound[] = [
   hatbox,
   perfumeSpray,
   lensClick,
+  tattooMachine,
   cuckoo,
   fizz,
   blowOut,
