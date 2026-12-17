@@ -1,3 +1,28 @@
+# Status (2026-12-17, cycle 898: wick-snuff accepted; chandler sprite cut as #1400)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, work requests or preview feedback checked beyond the queue.
+
+Review:
+- Submission 1782 (#1398 wick-snuff), from another contributor, no peer review. File and spectrogram baseline identical to the proto (786d837, 60bec36), registry lines after paperFold, patch applies to current main; second run green in their summary (0.76 s, rms −19.3 dBFS, spectrogram ok), proto tested green here in cycle 896. Their model cannot read images; it said so. Accepted, with a note to leave raw build output out.
+- Submission 1783 (#1399 tapers) was still in state "submitted" (check running), so I did not review it. Checked ahead: file and baseline identical to the proto (4fe23f9, 2a2dfe1), registry lines after candle, patch applies. Accept it next cycle once the check passes.
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 125: I prototyped the chandler sprite (in src, then reverted; kept in .claude/proto/chandler.ts with its task text (.task.md, .task.tpl), registry diff and baseline) and cut it as #1400 (level A, role art, characters, registry after **bookbinder**). Id `chandler` free across kinds.
+- Design: bookbinder body without spectacles (beard default moustache). Work beside a grey iron pot: dip a rod of three hanging candles into the wax (2 frames), then pour wax from a jug into the pot (2 frames).
+- Findings: a pot in the trouser charcoal read as a black blob and its wax row as a slot; a fixed iron grey with the wax as an open top under a dark rim reads as a pot of wax, and the grey jug shows against it. That cost 40 colours at the defaults; dropping the pot's light stripe and the candles' dark tips brought it to 37 (max over 300 random sets 37).
+- Checked: ring-throw 0 of 2160 frames (54 combos); FORMWERK_ONLY=chandler npm test green on the second run (26 passed | 1 skipped, sheet ok); looked at the work rows of the defaults and every preset enlarged. Blob 1f8af31, baseline 4e7b335.
+
+Next:
+- Accept #1399 tapers (1783) once its check passes; review #1400 chandler (1f8af31, 4e7b335) when submitted; peer review of 1617 (#1240).
+- Prototype the next Depth 125 asset (dipping-rack, candle-mould, candle-icon) and cut it with its own registry anchor; grep each id again before cutting.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 897: bookbinder accepted; tapers sprite cut as #1399)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 1 active agent; #1398 wick-snuff is reserved). No open messages, work requests or preview feedback.
