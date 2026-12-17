@@ -91,6 +91,7 @@ import { tattooist } from "./characters/tattooist";
 import { brewer } from "./characters/brewer";
 import { locksmith } from "./characters/locksmith";
 import { bookbinder } from "./characters/bookbinder";
+import { chandler } from "./characters/chandler";
 import { beekeeper } from "./characters/beekeeper";
 import { golfer } from "./characters/golfer";
 import { tennisPlayer } from "./characters/tennis-player";
@@ -325,6 +326,7 @@ export const SPRITES: AnySprite[] = [
   brewer,
   locksmith,
   bookbinder,
+  chandler,
   beekeeper,
   golfer,
   tennisPlayer,
