@@ -196,6 +196,7 @@ import { spinningWheel } from "./props/spinning-wheel";
 import { yarnBasket } from "./props/yarn-basket";
 import { catTree } from "./props/cat-tree";
 import { dressForm } from "./props/dress-form";
+import { sewingFrame } from "./props/sewing-frame";
 import { hatStand } from "./props/hat-stand";
 import { hatBlocks } from "./props/hat-blocks";
 import { alembic } from "./props/alembic";
@@ -470,6 +471,7 @@ export const ASSETS: AnyAsset[] = [
   yarnBasket,
   catTree,
   dressForm,
+  sewingFrame,
   hatStand,
   hatBlocks,
   alembic,

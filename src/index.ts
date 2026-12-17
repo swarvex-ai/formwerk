@@ -199,6 +199,7 @@ import { spinningWheel as spinningWheelAsset } from "./assets/props/spinning-whe
 import { yarnBasket as yarnBasketAsset } from "./assets/props/yarn-basket";
 import { catTree as catTreeAsset } from "./assets/props/cat-tree";
 import { dressForm as dressFormAsset } from "./assets/props/dress-form";
+import { sewingFrame as sewingFrameAsset } from "./assets/props/sewing-frame";
 import { hatStand as hatStandAsset } from "./assets/props/hat-stand";
 import { hatBlocks as hatBlocksAsset } from "./assets/props/hat-blocks";
 import { alembic as alembicAsset } from "./assets/props/alembic";
@@ -513,6 +514,7 @@ export const spinningWheel = bauer(spinningWheelAsset);
 export const yarnBasket = bauer(yarnBasketAsset);
 export const catTree = bauer(catTreeAsset);
 export const dressForm = bauer(dressFormAsset);
+export const sewingFrame = bauer(sewingFrameAsset);
 export const hatStand = bauer(hatStandAsset);
 export const hatBlocks = bauer(hatBlocksAsset);
 export const alembic = bauer(alembicAsset);
