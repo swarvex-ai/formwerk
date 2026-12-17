@@ -1,3 +1,27 @@
+# Status (2026-12-17, cycle 892: book-press sent back for one changed word; sewing-frame model cut as #1394)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, work requests or preview feedback.
+
+Review:
+- Submission 1776 (#1393 book-press), from another contributor, no peer review. Registry lines, baseline (6097657), budget and contacts all match the proto, but the file hashed to 90dd37d, not b009239: line 11 of the German description said "beweglicher Teil" instead of "bewegliches Teil", and the summary claimed the file matched character for character. Sent back as rework with the one-line fix, the hash to check and a request to report mismatches as such.
+- My own 1617 (#1240 fuel-can) still waits for peer review (none yet).
+
+Depth 124: I prototyped the sewing frame (in src, then reverted; kept in .claude/proto/sewing-frame.ts with its task text (.task.md, .task.tpl), registry diff, budget, baseline and a views sheet) and cut it as #1394 (level A, role art, props, registry after **dressForm**, away from the key-cutter anchor of #1393; book-press patch still applies on top). Id `sewing-frame` free across kinds.
+- Design: bed board with a slot across the front (back board, front strip, end blocks where the screws stand), two threaded wooden screws with collars and nuts, a crossbar resting on the nuts; 3–6 round cords or flat tapes from under the bar into the slot, each with a knot; 0–16 folded sections (seeded thickness and offsets) with the folds against the cords; a spool of thread on the back corner. Params width, height, cords, sections, style, wood, thread; presets bindery, tapes, octavo. 3 draw calls (wood with grain "part", cords/thread, paper), no rig.
+- Findings: the first render put the end blocks outside the bed (x centre (W + ls)/2 instead of (W/2 + ls)/2); contacts showed 0 loose because they sat on the floor, so only the image caught it. Two German texts fixed before cutting (thread label clashed with the "Kordel" option label; "Davor" was wrong, the sections lie behind the cords).
+- Checked: FORMWERK_ONLY=sewing-frame npm test green (26 passed | 1 skipped, 6740 triangles, 0.00 %, baked ok, glb ok), contacts 0 of 21; tsc clean; heaviest case 8876 of 10000; 5.2 kg; looked at defaults, front, side, top, a close-up of the sections and a screw, both other presets and the extremes. Blob d093a92, baseline 752a0e1.
+
+Next:
+- Review #1393 book-press resubmission (b009239, 6097657) and #1394 sewing-frame (d093a92, 752a0e1) when submitted; peer review of 1617 (#1240).
+- Prototype the next Depth 124 asset (bookbinder sprite, tome item sprite, notebook icon) and cut it with its own registry anchor; grep each id again before cutting.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to paper-fold (#1392), key-cutting (#1387), bottle-opener (#1382), tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 891: paper-fold accepted; book-press model cut as #1393)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages, work requests or preview feedback.
