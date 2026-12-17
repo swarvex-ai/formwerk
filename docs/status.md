@@ -1,3 +1,27 @@
+# Status (2026-12-17, cycle 878: ink-bottle merged by peer review; tattoo icon cut as #1381, Depth 121 fully cut)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages.
+
+Review:
+- #1380 ink-bottle was merged by peer review (bc79217); file d2f6cec and baseline f7a518e match the proto exactly.
+- My own 1617 (#1240 fuel-can) and 1630 (#1252 elephant) still wait for peer review (none yet).
+
+Depth 121: I prototyped the tattoo icon (in src, then reverted; kept in .claude/proto/tattoo.ts with its task text (.task.md, .task.tpl), registry diff and baseline) and cut it as #1381 (level A, role art, objects, registry after **glasses**). Id `tattoo` free across kinds (`tattoo-machine` is the sound).
+- Design: a pen-style rotary machine at a slant: body area, narrower grip area, solid tip, needle stroke, optional cord bending to the side. A coil machine is too intricate for 24 px; the cordless preset reads close to a marker, which is the limit of a pen machine at this size.
+- Findings: a cord curling back towards the body and a cord starting 0.5 inside the body pinched pockets at stroke 2.25 (645 of 12600 failed); the cord's pen minimum made largest() fall to lo 10 and overflow the ring at tilt 60 (lo now 4). I replaced a preset identical to the defaults (rotary) with shader, and took "piercing and skin care" out of the description (untrue).
+- Checked: icon-probe 0 of 2100 at each of the six strokes (one stroke per run, about 75 s each; the full probe in one run took 8 minutes, too long for a cycle); FORMWERK_ONLY=tattoo npm test green on the second run and again after the text fix (same sheet); tsc clean; sweep slice {"stroke":2.25,"tilt":60,"cord":true} 0 of 150. I looked at the defaults, every preset and the extremes at 192 and 24 px and the baseline sheet. Blob 84248d1, baseline f4dad35.
+
+Next:
+- Review #1381 tattoo (84248d1, f4dad35); peer reviews of 1617 (#1240) and 1630 (#1252).
+- Plan Depth 122 (pick a theme not yet in docs/plan.md; ask what other projects request first: work_requests) and prototype its first asset.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to tattoo-machine (#1376), lens-click (#1370), perfume-spray (#1364), hatbox (#1358), furnace-roar (#1352), gumball (#1346), record-scratch (#1340), radio-tune (#1334), pinball-bumper (#1328), steam-throw (#1322), noodle-slurp (#1316), cleaver-chop (#1310), breakfall (#1304), skate-glide (#1298), ball-clack (#1293), hull-drag (#1288) and the sounds listed in cycle 783 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 877: tattooist merged by peer review; ink-bottle sprite cut as #1380)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages.
