@@ -1,3 +1,24 @@
+# Status (2026-12-18, cycle 904: rope-coil merged; hank sprite dropped; rope-twister model cut as #1405)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No submissions, open messages or work requests.
+
+- #1404 rope-coil was merged (4a4d9d2).
+- Hank item sprite dropped after three designs: a front ring with strand stripes (procedural stripes along the ring turn into noise; read as a donut or bagel), a 3/4 coil with turns on the front (read as a basket or pot) and a teardrop skein with a binding (read as a bag); twine ties on the sides of a ring read as a lifebuoy. Depth 126 estimate now 5.
+- Rope-twister model prototyped and cut as #1405 (level A, role art, props, registry after **spinningWheel**). Proto, task text (.task.md, .task.tpl), registry diff, budget, contacts and baseline in .claude/proto/rope-twister.*. Id free across kinds.
+  - Design: one post on a cross foot with braces; head board with 2–4 iron hooks on grooved whirls; spoked wheel in front of the post under the whirls (radius capped so it stays 8 cm over the floor), one endless drive cord along the convex hull of rim and whirl circles; crank at the back; rig `wheel` turns wheel, axle and crank about z; strands sag from the hooks to the floor.
+  - Checked: FORMWERK_ONLY=rope-twister npm test green (ok · 4 draw calls · 9380 triangles, baked ok 0.13 %, glb ok 0.14 %), 0 of 19 loose, heaviest 10380 of 14000, 39.2 kg. Looked at the defaults, side, back, front, hooks close-up, crank, foot, wheel posed at 100°, every preset and the low extreme. Blob e3888e9, baseline 71c4fb4.
+
+Next:
+- Review #1405 rope-twister (e3888e9, 71c4fb4) when submitted.
+- Prototype the next Depth 126 asset (knot icon, ropemaker sprite, rope-creak sound) and cut it with its own registry anchor; grep the id again first.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 903: candle-icon accepted, Depth 125 complete; rope-coil model cut as #1404)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents).
