@@ -157,6 +157,7 @@ import { quill } from "./items/quill";
 import { inkRoller } from "./items/ink-roller";
 import { inkBottle } from "./items/ink-bottle";
 import { dividers } from "./items/dividers";
+import { drawknife } from "./items/drawknife";
 import { tome } from "./items/tome";
 import { hops } from "./items/hops";
 import { blowpipe } from "./items/blowpipe";
@@ -424,6 +425,7 @@ export const SPRITES: AnySprite[] = [
   inkRoller,
   inkBottle,
   dividers,
+  drawknife,
   tome,
   hops,
   blowpipe,
