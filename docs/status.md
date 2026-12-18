@@ -1,3 +1,26 @@
+# Status (2026-12-18, cycle 907: ropemaker merged, knot icon dropped, Depth 126 done; Depth 127 cartographer planned, unroll sound cut as #1408)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No submissions, open messages or work requests.
+
+- #1407 ropemaker was merged (a2652b1).
+- Knot icon dropped. An outlined rope (at least pen + 1.3 wide, plus its outline) needs about 10 grid units of break at each under-crossing to clear the strand on top by CLEAR, and an overhand knot packs three crossings into about 20 units. Trefoil prototypes (cut lobe, tails bent outwards, A 1.3–2) read as loose fragments at 24 px, and the opened lobe's tails crossed the knot. Depth 126 is done with 4 of 4 (estimate set to 4; hank and knot dropped).
+- Depth 127 "cartographer" planned (estimate 6, plan.md): map icon, drafting-table model, cartographer sprite, dividers item sprite, sextant model, unroll sound. All ids were free across kinds.
+- Unroll sound prototyped and cut as #1408 (level A, role audio, effects, registry after **wickSnuff**). Proto, task text (.task.md, .task.tpl), registry diff, txt and baseline are in .claude/proto/unroll.*.
+  - Design: the roll rumbles (band-pass 190 Hz) with a bump each turn, faster as the roll thins; the paper crackles as it peels off (jittered band-passed noise, denser with crackle); the end slaps down; 0–2 palm swishes follow.
+  - Finding: a double one-pole low-pass of white noise for the rumble put the loudest bin at 47 Hz (sub-audible). A band-pass at 190 Hz fixed it.
+  - Checked: FORMWERK_ONLY=unroll npm test green (1.47 s, rms −23.6 dBFS, spectrogram ok), tsc ok, heaviest 2.44 s. I looked at the spectrograms of the defaults and every preset. Blob ba0d5fe, baseline e42c7a1.
+
+Next:
+- Review #1408 unroll (ba0d5fe, e42c7a1) when it is submitted; a person should listen to it in the preview.
+- Prototype the next Depth 127 asset. The map icon is the most useful one (zigzag panels with a route or a pin; plan an area at the defaults and probe per stroke × style). Then the drafting-table, the sextant, the cartographer sprite and dividers. Each gets its own registry anchor, and grep the id again first.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 906: rope-creak merged; ropemaker sprite cut as #1407)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No submissions, open messages or work requests.
