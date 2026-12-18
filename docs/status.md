@@ -1,3 +1,24 @@
+# Status (2026-12-18, cycle 915: drawknife merged, shaving-horse model cut as #1416)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1415 drawknife is merged (9c87535). #1414 hoop-drive (submission 1798, my own) is still waiting for a peer review; the review points are set, nothing for me to do.
+- I prototyped the shaving-horse model and cut it as #1416 (level A, role art, props, registry after **sawhorse**). Proto, task text (.task.md, .task.tpl), registry diff, budget, contacts and baseline are in .claude/proto/shaving-horse.*. The id is free across kinds.
+  - Design: a long bench on four splayed eight-sided legs; a work rest sloping up toward the rider on a block; a clamp arm on a pin through the bench (rig `clamp`, rotate about −z); dumbhead (one arm, a head block overhanging toward the rider, a foot bar) or frame (two arms outside the bench, cross bar, foot bar); an optional light oak stave under the head.
+  - Finding: opening the arm swings the far end of the head down along its arc; on flat rests (10°) it sank into the work before 20°. The build now scans 1–20° and narrows the rig's max to where the far sole corner still clears the work (6–11° at 10°, 20° from about 20°).
+  - Checked: FORMWERK_ONLY=shaving-horse npm test green (3 draw calls, 2000 triangles, baked ok, glb ok, contacts 0 of 21), tsc ok. I looked at the defaults, side views closed and open for both styles, both heads close up, a flat rest without stave open, both presets, and live/baked/glb. Blob 54351a5, baseline e32280c.
+
+Next:
+- Watch #1414 hoop-drive in peer review; review #1416 shaving-horse (54351a5, e32280c) when it is submitted.
+- Prototype the next Depth 128 asset (raised-barrel model, cooper sprite or barrel-icon). Grep the id again first; its own registry anchor.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 914: hoop-drive submitted to peer review, drawknife sprite cut as #1415)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). #1414 hoop-drive was waiting as my own submission. No open messages or work requests.
