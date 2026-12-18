@@ -1,3 +1,25 @@
+# Status (2026-12-18, cycle 916: shaving-horse accepted, raised-barrel model cut as #1417)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1416 shaving-horse accepted (submission 1800): blob 54351a5 and baseline e32280c are identical to the prototype, the registry lines are exact after sawhorse, only the four paths change. I reran FORMWERK_ONLY=shaving-horse npm test with the patch on main: green (3 draw calls, 2000 triangles, baked ok, glb ok). The contributor’s model cannot read images and said so. The merge train pushes it.
+- #1414 hoop-drive (submission 1798, my own) still waits for a peer review; review points are set.
+- I prototyped the raised-barrel model and cut it as #1417 (level A, role art, props, registry after **barrel**). Proto, task text (.task.md), registry diff, budget, contacts and baseline are in .claude/proto/raised-barrel.*. The id is free across kinds.
+  - Design: staves as grid() boards whose angular width follows a finished barrel’s stave (narrow ends, wide belly) while the ring radius is closed above the belly and splays below, so wedge gaps open by themselves. 1–3 iron truss hoops from the top; optional fire basket with glow embers.
+  - Findings: a power curve below the belly made a trumpet or grass skirt; real raised staves are straight boards, so the lower part is now a smooth bend into a straight line (knick 0.35). Splay up to 0.3 m read as an octopus on small kegs; max is 0.2 m, default 0.1. Ember colour #a63a16 (glow renders 2×).
+  - Checked: FORMWERK_ONLY=raised-barrel npm test green (3 draw calls, 5472 triangles, baked ok 0.08 %, glb ok 0.13 %, contacts 0 of 19), tsc ok. I looked at the defaults, both presets, both extremes, the view from above with the basket, a basket close-up through the gaps, a side view and live/baked/glb. Blob 9c4c6b5, baseline 4e2b44c.
+
+Next:
+- Watch #1414 hoop-drive in peer review; review #1417 raised-barrel (9c4c6b5, 4e2b44c) when it is submitted.
+- Prototype the last two Depth 128 assets (cooper sprite, barrel-icon icon). Grep the id again first; its own registry anchor.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 915: drawknife merged, shaving-horse model cut as #1416)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
