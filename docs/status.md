@@ -1,3 +1,24 @@
+# Status (2026-12-18, cycle 906: rope-creak merged; ropemaker sprite cut as #1407)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No submissions, open messages or work requests.
+
+- #1406 rope-creak was merged (e02aaf6).
+- Ropemaker sprite prototyped from the chandler and cut as #1407 (level A, role art, registry after **chandler**). Proto, task text (.task.md, .task.tpl), registry diff and baseline in .claude/proto/ropemaker.*. Id free across kinds.
+  - Design: waistcoat / short apron / shirt only, short hair / flat cap / bald, beards as the chandler. Work: a coil on the floor beside the feet, a hank hanging from one hand in front of the chest, the other hand pulls a 2-px rope (light and dark side) out of the coil hand over hand. Chosen over walking backwards paying out fibre, which needs more room than one frame.
+  - Findings: a coil drawn with full-width horizontal grooves and square corners read as a crate; slanted lay marks read as a woven sack. A low coil seen from a little above (top ring round a dark hole, one groove, dark bottom corners) reads as a coil. The rigger preset with a dark blue apron over charcoal trousers hid the apron; it is now brown leather.
+  - Checked: FORMWERK_ONLY=ropemaker npm test green (sheet ok, 26 passed), tsc ok, ring-throw 0 of 2160 frames over 54 combos, at most 35 colours (limit 40). Looked at the defaults and every preset (idle, back and work rows enlarged). Blob d2944c2, baseline 54cda4f.
+
+Next:
+- Review #1407 ropemaker (d2944c2, 54cda4f) when submitted.
+- Last Depth 126 asset: the knot icon (objects: reef or figure-eight knot). Icons with crossing strokes need clearance gaps (see icon memories); prototype and probe before cutting, or drop it with a reason and close the milestone.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398), rope-creak (#1406) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 905: rope-twister merged; rope-creak sound cut as #1406)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No submissions, open messages or work requests.
