@@ -1,3 +1,24 @@
+# Status (2026-12-18, cycle 911: sextant accepted, dividers sprite cut as #1412)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1411 sextant accepted (submission 1795): blob 45cb036 and baseline f9c29d1 are identical to the prototype, the registry lines are exact after telescope, the pipeline is green (5 draw calls, 3040 triangles, baked ok, glb ok, contacts 0 of 23). The contributor's model cannot read images and said so; I had looked at the prototype renders when I cut the task. The merge train pushes it.
+- I prototyped the dividers item sprite and cut it as #1412 (level A, role art, items, registry after **inkBottle**). The proto, task text (.task.md), registry diff and baseline are in .claude/proto/dividers.*. The id is free across kinds.
+  - Design: upright, a knob hinge or a spring bow on top, two one-pixel legs on regular steps (0.5, 0.67 or 1 pixel per row), steel points of 1–3 rows, a shine glint down the left leg.
+  - Findings: two-pixel legs on a gentle slope read as a pair of trousers; an arc with a set screw between the legs made a letter A (dropped); an opening under 0.5 pixel per row fused the legs into a pillar once outlined.
+  - Checked: FORMWERK_ONLY=dividers npm test green (sheet ok, 26 passed), ring-throw 0 of 450 frames over 90 combos, ring16 centred 0 bad, at most 11 colours over 300 random sets. I looked at the defaults, every preset, the extremes and every shine frame enlarged. Blob 870cf07, baseline 45d288f.
+
+Next:
+- Review #1412 dividers (870cf07, 45d288f) when it is submitted.
+- Prototype the last Depth 127 asset: the cartographer sprite (characters 24 × 32; work = drawing at a sloped board with a quill, stepping dividers). Grep the id again first; its own registry anchor.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 910: drafting-table merged, sextant model cut as #1411)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No submissions, open messages or work requests.
