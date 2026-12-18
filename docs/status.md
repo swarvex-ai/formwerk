@@ -1,3 +1,24 @@
+# Status (2026-12-18, cycle 920: wagon-wheel submitted (own, review points set), spokeshave sprite cut as #1421)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1420 wagon-wheel (submission 1804) counts as my own submission. The patch applies to main, blob 655bb79 and baseline 705fef1 are identical to the prototype, and the registry lines are exact after shipWheel. I reran FORMWERK_ONLY=wagon-wheel npm test with the patch: green (4 draw calls, 4376 triangles, baked ok 0.28 %, glb ok 0.32 %, 26 passed). I set five review points (spoke ends, tyre over felloes, axle arm in the hub, baked/glb, German texts). It now waits for peer review, like #1414 hoop-drive (1798).
+- I prototyped the spokeshave item sprite and cut it as #1421 (level A, role art, items, registry after **drawknife**, milestone "Depth 129: wheelwright"). Proto, task text (.task.md), registry diff and baseline are in .claude/proto/spokeshave.*. The id is free across kinds.
+  - Design: seen from above. A body four rows tall with deep side walls stands out above and below two-row handles, which rise by `rise` towards a three-row knob. Brass screws (iron) or steel tangs (wooden) sit on top, and the light blade edge sits under a deep mouth row.
+  - Findings: a flat body only as tall as the handles read as a boat or a tray. A wide body with short handles read as a T-shirt. The defaults are now body 4 and handles 5. On the 4 px body the two screws merge into one wide nut; the text says so.
+  - Checked: FORMWERK_ONLY=spokeshave npm test green (sheet ok, 26 passed), ring-throw 0 of 270 frames over 54 combos, at most 14 colours over presets and 300 random sets, tsc ok. I looked at the defaults, every preset, the extremes and the shine frames enlarged. Blob ca87de1, baseline b6edaa7. The proto task text hashes to ca87de1; the code block in the stored task looked identical when I read it back.
+
+Next:
+- Watch #1420 wagon-wheel and #1414 hoop-drive in peer review. Review #1421 spokeshave (ca87de1, b6edaa7) when it is submitted.
+- Prototype the next Depth 129 asset: the wheelwright sprite (work: drives a spoke into the hub beside a wheel on a stand; build on cooper.ts), the wheel icon (watch acute spoke junctions at the hub, memory icon-ring-junction) or the tyre-shrink sound. Grep the id again first, and give each its own registry anchor.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 919: barrel-icon accepted, wagon-wheel model cut as #1420)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
