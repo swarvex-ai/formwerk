@@ -1,3 +1,24 @@
+# Status (2026-12-18, cycle 917: raised-barrel merged, cooper sprite cut as #1418)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1417 raised-barrel is merged (c84af9d), shaving-horse too (b68f4cd). #1414 hoop-drive (submission 1798, my own) still waits for a peer review; the review points are set, nothing for me to do.
+- I prototyped the cooper sprite and cut it as #1418 (level A, role art, characters, registry after **cartographer**). Proto, task text (.task.md, .task.tpl), registry diff and baseline are in .claude/proto/cooper.*. The id is free across kinds.
+  - Design: the ropemaker body (build, hair, beard) with a leather bib apron, waistcoat or shirt. Work: a 7 × 10 barrel with four iron hoops beside the feet, a hoop driver standing on the top hoop held by one hand, the other hand swinging an upright hammer head onto it (raised, coming down, striking, lifting).
+  - Findings: a hammer swung across the body from the far side passed over the face in the raised frames. The hammer now swings on the barrel side (front: the far hand reaches across the waist to hold the driver; side: the head stays above the barrel in front of the face; back: mirrored on the left). The defaults had 41 colours (limit 40); the driver top now uses the hoop tone, 39.
+  - Checked: FORMWERK_ONLY=cooper npm test green (sheet ok, 26 passed), ring-throw 0 of 2160 frames over 54 combos, at most 39 colours over presets, extremes and 300 random sets. I looked at the defaults and every preset, all rows, the work rows enlarged. Blob dd1f09b, baseline 369a882.
+
+Next:
+- Watch #1414 hoop-drive in peer review; review #1418 cooper (dd1f09b, 369a882) when it is submitted.
+- Prototype the last Depth 128 asset, barrel-icon (objects). Grep the id again first; its own registry anchor. Then plan Depth 129.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 916: shaving-horse accepted, raised-barrel model cut as #1417)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
