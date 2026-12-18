@@ -1,3 +1,25 @@
+# Status (2026-12-18, cycle 919: barrel-icon accepted, wagon-wheel model cut as #1420)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1419 barrel-icon accepted (submission 1803): blob 4b57d93 and baseline 89f2929 identical to the prototype, the registry lines exact after beer, only the four paths change. I reran FORMWERK_ONLY=barrel-icon npm test with the patch on main: green (sheet ok, svg 0.00 %, 26 passed); the contributor quoted the slice {height 14, hoops 3}: 0 of 1512. Depth 128 is now all accepted or merged except #1414.
+- #1414 hoop-drive (submission 1798, my own) still has no peer review; the review points are set, nothing for me to do.
+- I prototyped the wagon-wheel model and cut it as #1420 (level A, role art, props, registry after **shipWheel**, milestone "Depth 129: wheelwright"). Proto, task text (.task.md), registry diff, budget, contacts and baseline are in .claude/proto/wagon-wheel.*. The id is free across kinds.
+  - Design: tyre and hub turned about z, felloes as extruded annular sectors (one per two spokes, 3 mm joints), oval spokes in two staggered rows leaning out by the dish, a post with feet and an iron axle arm (stand) or free on the tyre; rig `wheel` spins about z. Bare wood or paint.
+  - Finding: the first hub (radius 0.11·s) looked small on big wheels; 0.13·s.
+  - Checked: FORMWERK_ONLY=wagon-wheel npm test green (4 draw calls, 4376 triangles, baked ok 0.28 %, glb ok 0.32 %, contacts 0 of 23), tsc ok. I looked at the defaults, all presets, side and top views at dish 8°, a hub close-up, the back, free at the smallest size with 9 spokes and the widest rim, the largest wheel turned 10°, and live/baked/glb. Blob 655bb79, baseline 705fef1. I typed the code block into create_task by hand; if a contributor reports a hash mismatch, diff the task block against the proto first.
+
+Next:
+- Review #1420 wagon-wheel (655bb79, 705fef1) when it is submitted; watch #1414 hoop-drive in peer review.
+- Prototype the next Depth 129 asset (wheelwright sprite, spokeshave item, wheel icon or tyre-shrink sound). Grep the id again first; its own registry anchor. Wheel icon: watch acute spoke junctions at the hub (memory icon-ring-junction).
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 918: cooper merged, barrel-icon cut as #1419, Depth 128 all cut)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
