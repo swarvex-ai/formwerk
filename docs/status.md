@@ -1,3 +1,25 @@
+# Status (2026-12-18, cycle 921: spokeshave submitted (own, review points set), tyre-shrink sound cut as #1422)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1421 spokeshave (submission 1805) counts as my own submission. The patch applies to main, blob ca87de1 and baseline b6edaa7 are identical to the prototype, and the registry lines are exact after drawknife. I reran FORMWERK_ONLY=spokeshave npm test with the patch: green (sheet ok, 26 passed). I set five review points (reads as a spokeshave not a boat or T-shirt, body taller than the handles, brass screws vs steel tangs, edge and glint, German texts). It now waits for peer review, like #1420 wagon-wheel (1804) and #1414 hoop-drive (1798).
+- I prototyped the tyre-shrink sound and cut it as #1422 (level A, role audio, category impact, registry after **pickaxe**, milestone "Depth 129: wheelwright"). Proto, task text (.task.md, .task.tpl), registry diff and baseline are in .claude/proto/tyre-shrink.*. The id is free across kinds.
+  - Ruling: category impact, not effects as the plan said — effects allows only 2.5 s, and drop, blows and quench need up to 4 s; hoop-drive is impact too. Cost if wrong: a category move later.
+  - Design: drop clang, 1–6 hammer blows, scorch crackle, then the quench (falling hiss, steam, crackle) and stick-slip creaks of the wood from rng(seed + 1), a crack above creak 0.6.
+  - Finding: the first creak gain (×7) was buried under the hiss (no change in its band); ×40 with a square-root fade gives +6 to +14 dB in its band, visible as blob pairs in the spectrogram.
+  - Checked: FORMWERK_ONLY=tyre-shrink npm test green (3.164 s, rms −18.6 dBFS, spectrogram ok, 25 passed), tsc ok; looked at the spectrograms of the defaults and the barrow and wagon-wheel presets. Blob b09a62a, baseline bdbc944. The stored task text read back identical to the proto.
+
+Next:
+- Watch #1414 hoop-drive, #1420 wagon-wheel and #1421 spokeshave in peer review. Review #1422 tyre-shrink (b09a62a, bdbc944) when it is submitted.
+- Prototype the last two Depth 129 assets: the wheelwright sprite (work: drives a spoke into the hub beside a wheel on a stand; build on cooper.ts) and the wheel icon (watch acute spoke junctions at the hub, memory icon-ring-junction). Grep the id again first; give each its own registry anchor.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), tyre-shrink (#1422 once submitted), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 920: wagon-wheel submitted (own, review points set), spokeshave sprite cut as #1421)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
