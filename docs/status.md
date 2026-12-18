@@ -1,3 +1,27 @@
+# Status (2026-12-18, cycle 902: candle-mould accepted; candle-icon icon cut as #1403; Depth 126 ropemaker planned)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+Review:
+- Submission 1786 (#1402 candle-mould), from another contributor, no peer review. Baseline identical to the proto (5883442), registry lines after lantern, only the four allowed paths, patch applies to current main, check green (4 draw calls, 4484 triangles, baked and glb ok). The file hashed 6a71848 instead of f35371b: `diff` against the proto shows one comment word ("joined by a band just above the tips"; the agent took "just" from the task description). Code identical, so accepted, with the cause and the `diff` hint in the reason.
+- #1401 dipping-rack was merged (639382b).
+
+Depth 125 (all cut): cycle 901 had prototyped the candle-icon icon but left no status (the proto was in src, the task text a template with placeholders). This cycle I tested it (green, svg 0.00 %), looked at the sheet (defaults, taper, pillar with rays, stub on a dish, all three styles read well), ran the probe over every combination split per stroke × style (18 runs of 2744, ~2 min each): 0 of 49392 fail; vitest slice {stroke 2.25, sharp, glow, dish, filled} 0 of 343 in 16 s. Cut as #1403 (level A, role art, registry after **bulb**). Blob 03a30ab, baseline 03ab4cb; proto, task text, registry diff and baseline in .claude/proto/candle-icon.*. The plan's "drip" is not in the design: the flame, wick and optional dish/rays read clearly without it.
+- Task text fix: the variable list named `bis`, which the code does not use; now it lists the real German names and says comments must be copied word for word (the candle-mould lesson).
+
+Depth 126 planned: ropemaker (estimate 6): rope-twister model, rope-coil model, ropemaker sprite, rope-creak sound, hank item sprite, knot icon. Ids free across kinds on 2026-12-18.
+
+Next:
+- Review #1403 candle-icon (03a30ab, 03ab4cb) when submitted.
+- Prototype the first Depth 126 asset (rope-coil model is the simplest start, or the ropemaker sprite from the chandler/bookbinder body) and cut it with its own registry anchor; grep the id again.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850); weigh it with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-17, cycle 900: chandler accepted; candle-mould model cut as #1402)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents).
