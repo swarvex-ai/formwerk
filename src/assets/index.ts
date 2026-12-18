@@ -241,6 +241,7 @@ import { grindstone } from "./props/grindstone";
 import { printingPress } from "./props/printing-press";
 import { throwingWheel } from "./props/throwing-wheel";
 import { telescope } from "./props/telescope";
+import { sextant } from "./props/sextant";
 import { spotlight } from "./props/spotlight";
 import { microscope } from "./props/microscope";
 import { cauldron } from "./props/cauldron";
@@ -521,6 +522,7 @@ export const ASSETS: AnyAsset[] = [
   printingPress,
   throwingWheel,
   telescope,
+  sextant,
   spotlight,
   microscope,
   cauldron,
