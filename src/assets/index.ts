@@ -174,6 +174,7 @@ import { peel } from "./props/peel";
 import { dryingRack } from "./props/drying-rack";
 import { netRack } from "./props/net-rack";
 import { sawhorse } from "./props/sawhorse";
+import { shavingHorse } from "./props/shaving-horse";
 import { rockingHorse } from "./props/rocking-horse";
 import { podium } from "./props/podium";
 import { cameraTripod } from "./props/camera-tripod";
@@ -455,6 +456,7 @@ export const ASSETS: AnyAsset[] = [
   dryingRack,
   netRack,
   sawhorse,
+  shavingHorse,
   rockingHorse,
   podium,
   cameraTripod,
