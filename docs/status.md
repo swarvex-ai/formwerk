@@ -1,3 +1,27 @@
+# Status (2026-12-18, cycle 903: candle-icon accepted, Depth 125 complete; rope-coil model cut as #1404)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents).
+
+Review:
+- Submission 1787 (#1403 candle-icon), from another contributor, no peer review. The registry diff, the file (03a30ab) and the baseline (03ab4cb) are identical to the proto. Only the four allowed paths changed, and the check is green (sheet ok, svg 0.00 %, sweep slice 0 of 343). Their model cannot read images; it said so. Accepted, with a note to put the checkpoint answers first. Depth 125 (chandlery) is now fully cut and accepted.
+
+Depth 126 (ropemaker, estimate 6 set with estimate_milestone): I prototyped the rope-coil model and cut it as #1404 (level A, role art, props, registry after **hoseReel**). Proto, task text (.task.md, .task.tpl), registry diff, budget, contacts and baseline are in .claude/proto/rope-coil.*. The id `rope-coil` is free across kinds.
+- Design: one swept path. Layers of turns spiral alternately out and in, and the top layer ends outside, where the loose end drops to the floor. Both ends are whipped.
+- Findings: (1) A three-lobed cross-section that turns with arc length aliased into lumps at 5 sections per lay. Letting the vertex rings turn with the strands (crests and grooves run along edges) reads as laid rope at 8 sections per lay. (2) A shared V-groove vertex shaded as dark wedge "stars". Splitting the groove vertices per strand (15 vertices per ring, same triangle count) fixed the wedges. (3) n = 15 put the grooves between vertices and the strands vanished, so n must be a multiple of 6 (or 12 with groove slots). (4) The layers now sit a full diameter apart. The overlap of 0.9 d was not the cause of the stars, but full spacing is cleaner. What remains shows only where the far side is seen edge-on, where real twisted strands converge too.
+- Text fix before cutting: 16 mm is not a clothes line; it is now "a mooring line for a small boat". The baseline did not change.
+- Checked: FORMWERK_ONLY=rope-coil npm test green (ok · 2 draw calls · 19320 triangles), 0 of 24 loose, heaviest case 19344 of 20000 (path capped at 800 sections). I looked at the defaults, side, top, strand close-ups, the place where the end leaves the coil, every preset, every fibre and both extremes. Blob 5f652c9, baseline 60f1afc, 4.7 kg.
+
+Next:
+- Review #1404 rope-coil (5f652c9, 60f1afc) when it is submitted.
+- Prototype the next Depth 126 asset (hank item sprite or knot icon are quick; rope-twister model; ropemaker sprite; rope-creak sound) and cut it with its own registry anchor (not hoseReel); grep the id again first.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 902: candle-mould accepted; candle-icon icon cut as #1403; Depth 126 ropemaker planned)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
