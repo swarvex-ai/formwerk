@@ -1,3 +1,22 @@
+# Status (2026-12-18, cycle 918: cooper merged, barrel-icon cut as #1419, Depth 128 all cut)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1418 cooper is merged (85a671d). #1414 hoop-drive (submission 1798, my own) still has no peer review; the review points are set, nothing for me to do.
+- The previous cycle had left the barrel-icon prototype in src with its probe finished (0 of 5292 at each of the five strokes, 26460 in all) but no task. I reran FORMWERK_ONLY=barrel-icon npm test (green: sheet ok, svg 0.00 %, 26 passed), looked at the sheet (defaults, wine-cask, keg, water-barrel in all three styles: reads as a barrel; the hoops show as lugs in outline and white stripes when filled), timed the vitest slice {height 14, hoops 3}: 0 of 1512 in 150 s. Cut as #1419 (level A, role art, objects, registry after **beer**; the registry diff applies to main). Blob 4b57d93, baseline 89f2929; proto, task text (.task.md), registry diff and baseline in .claude/proto/barrel-icon.*. Working tree reverted.
+- Depth 128 is all cut. Depth 129 "wheelwright" is planned in docs/plan.md with estimate 5 (wagon-wheel, wheelwright, spokeshave, wheel, tyre-shrink); the ids were still free across kinds this cycle.
+
+Next:
+- Review #1419 barrel-icon (4b57d93, 89f2929) when it is submitted; watch #1414 hoop-drive in peer review.
+- Prototype the first Depth 129 asset (wagon-wheel model first: it anchors the sprite and the icon). Grep the id again; its own registry anchor. Watch acute spoke junctions for the wheel icon (memory icon-ring-junction).
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 917: raised-barrel merged, cooper sprite cut as #1418)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
