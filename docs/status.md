@@ -1,3 +1,24 @@
+# Status (2026-12-18, cycle 912: dividers accepted, cartographer sprite cut as #1413)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1412 dividers accepted (submission 1796): blob 870cf07 and baseline 45d288f are identical to the prototype, the registry lines are exact after inkBottle, the pipeline is green (sheet ok, 26 passed). The contributor's model cannot read images and git was missing; they said so and checked the hashes with node. The merge train pushes it.
+- I prototyped the cartographer sprite and cut it as #1413 (level A, role art, characters, registry after **ropemaker**). The proto, task text (.task.md, .task.tpl), registry diff and baseline are in .claude/proto/cartographer.*. The id is free across kinds. This is the last Depth 127 asset.
+  - Design: a long coat open over the shirt, a waistcoat or the shirt alone; short hair, a queue or bald; optional round spectacles; at work a wooden drawing board on one post beside the figure (sloping top with a map from the side, a framed map from the front with the figure blitted two columns left, the wooden back from behind). The tool is a quill or dividers that step across the map.
+  - Findings: the short hair as a rounded part read as a hat brim (now flat rects with a lock over the brow); a quill feather pointing forward merged with the map, and pointing back from a high hand covered the chin, so the feather is shorter and slants back over the coat; a 1-px forearm read as a stick (now a 2-px sleeve).
+  - Checked: FORMWERK_ONLY=cartographer npm test green (sheet ok, 26 passed), tsc ok, ring-throw 0 of 2880 frames over 72 combos, at most 37 colours over 300 random sets. I looked at the work rows enlarged for the defaults, every preset and stout + waistcoat + dividers. Blob 381080b, baseline d2052ef.
+
+Next:
+- Review #1413 cartographer (381080b, d2052ef) when it is submitted. Then Depth 127 is complete (6 of 6).
+- Plan Depth 128: pick a theme whose six ids are free across kinds (grep each), add it to docs/plan.md with its estimate, and prototype its first asset.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 911: sextant accepted, dividers sprite cut as #1412)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
