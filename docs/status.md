@@ -1,3 +1,25 @@
+# Status (2026-12-18, cycle 908: unroll accepted, map icon cut as #1409)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1408 unroll accepted (submission 1792): blob ba0d5fe and baseline e42c7a1 identical to the prototype, registry lines exact after wickSnuff, pipeline green (1.47 s, rms −23.6 dBFS, spectrogram 0.00 % changed). The merge train pushes it.
+- Map icon prototyped and cut as #1409 (level A, role art, objects, registry after **pin**). Proto, task text (.task.md), registry diff and baseline in .claude/proto/map.*. Id free across kinds.
+  - Design: one area whose top and bottom edges zigzag (folds alternately high and low), 3–4 panels, creases as vertical details. Fold capped at 0.3 of the height and 0.55 of a panel width so sharp corners stay blunt.
+  - Tried and dropped: a route across the panels (an S-curve or a zigzag through the panel centres) and a pin standing on the middle panel with a clear margin. At 24 px both tangled with the creases; the plain sheet reads best (it is also the usual map icon).
+  - Finding: creases inset from the outline failed 489 of 3528 combinations (caps grazing the outline). Running them to the vertex unless filled, and inset by max(pen, 1.5) when filled, gave 0 of 3528 (memory icon-crease-ends).
+  - Checked: FORMWERK_ONLY=map npm test green (sheet ok, svg ok, 26 passed), sweep slice stroke 1 sharp filled 0 of 98. I looked at the sheet (defaults, travel, road-map, flat in three styles). Blob d63e710, baseline 07edac2.
+
+Next:
+- Review #1409 map (d63e710, 07edac2) when it is submitted.
+- Prototype the next Depth 127 asset: the drafting-table model, then the sextant, the cartographer sprite and dividers. Each gets its own registry anchor, and grep the id again first.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 907: ropemaker merged, knot icon dropped, Depth 126 done; Depth 127 cartographer planned, unroll sound cut as #1408)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No submissions, open messages or work requests.
