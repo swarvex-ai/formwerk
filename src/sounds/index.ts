@@ -175,6 +175,7 @@ import { hedgeShears } from "./effects/hedge-shears";
 import { pencilSharpener } from "./effects/pencil-sharpener";
 import { reel } from "./effects/reel";
 import { belayRope } from "./effects/belay-rope";
+import { ropeCreak } from "./effects/rope-creak";
 import { spinningTop } from "./effects/spinning-top";
 import { drumroll } from "./effects/drumroll";
 import { jackhammer } from "./effects/jackhammer";
@@ -374,6 +375,7 @@ export const SOUNDS: AnySound[] = [
   pencilSharpener,
   reel,
   belayRope,
+  ropeCreak,
   spinningTop,
   drumroll,
   jackhammer,
