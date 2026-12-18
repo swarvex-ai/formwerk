@@ -1,3 +1,24 @@
+# Status (2026-12-18, cycle 910: drafting-table merged, sextant model cut as #1411)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No submissions, open messages or work requests.
+
+- #1410 drafting-table was merged (7041558); blob 11f4aab and baseline 24631fb are identical to the prototype.
+- I prototyped the sextant model and cut it as #1411 (level A, role art, props, registry after **telescope**). The proto, registry diff, budget, contacts and baseline are in .claude/proto/sextant.*. The id is free across kinds.
+  - Design: a brass sextant upright on a wooden stand (round or square base, post into a handle behind the frame). Frame with the arc, side bars, middle bar and a cross bar or two rings; silver scale with ticks; horizon mirror on the left bar; telescope level in front on a rising piece outside the right bar; index arm (rig `arm`, about −z) with the index mirror, a clamp round the arc and a drum.
+  - Findings: a short telescope at a large radius ended before its rising piece (contacts: tube floating 9 mm). Starting the tube at max(mirror + 26 mm, lug − 0.6 L) fixed it (0 of 23). With the arm travel 7° shorter than the arc, a 60° sextant read only to 106°; now `arc` is the travel, and the limb and bars reach 5–6° past both ends, so it reads to 120°.
+  - Checked: FORMWERK_ONLY=sextant npm test green (5 draw calls, 3040 triangles, baked ok, glb ok), tsc ok, 2.2 kg. I looked at the defaults, side, top and back views, the arm at 0 and at the full sweep, a close-up of the rising piece with the arm at 0 at radius 0.25, the smallest radius with the longest telescope, and every preset. Blob 45cb036, baseline f9c29d1.
+
+Next:
+- Review #1411 sextant (45cb036, f9c29d1) when it is submitted.
+- Prototype the last two Depth 127 assets: the cartographer sprite (work = drawing at a sloped board) and the dividers item sprite. Each gets its own registry anchor; grep the id again first.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 909: map accepted, drafting-table model cut as #1410)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
