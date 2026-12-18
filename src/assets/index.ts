@@ -254,6 +254,7 @@ import { winePress } from "./props/wine-press";
 import { saddleRack } from "./props/saddle-rack";
 import { choppingBlock } from "./props/chopping-block";
 import { hoseReel } from "./props/hose-reel";
+import { ropeCoil } from "./props/rope-coil";
 import { lobsterPot } from "./props/lobster-pot";
 import { scarecrow } from "./props/scarecrow";
 import { coffin } from "./props/coffin";
@@ -531,6 +532,7 @@ export const ASSETS: AnyAsset[] = [
   saddleRack,
   choppingBlock,
   hoseReel,
+  ropeCoil,
   lobsterPot,
   scarecrow,
   coffin,
