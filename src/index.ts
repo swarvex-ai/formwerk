@@ -197,6 +197,7 @@ import { instrumentTray as instrumentTrayAsset } from "./assets/props/instrument
 import { campfire as campfireAsset } from "./assets/props/campfire";
 import { anvil as anvilAsset } from "./assets/props/anvil";
 import { spinningWheel as spinningWheelAsset } from "./assets/props/spinning-wheel";
+import { ropeTwister as ropeTwisterAsset } from "./assets/props/rope-twister";
 import { yarnBasket as yarnBasketAsset } from "./assets/props/yarn-basket";
 import { catTree as catTreeAsset } from "./assets/props/cat-tree";
 import { dressForm as dressFormAsset } from "./assets/props/dress-form";
@@ -515,6 +516,7 @@ export const instrumentTray = bauer(instrumentTrayAsset);
 export const campfire = bauer(campfireAsset);
 export const anvil = bauer(anvilAsset);
 export const spinningWheel = bauer(spinningWheelAsset);
+export const ropeTwister = bauer(ropeTwisterAsset);
 export const yarnBasket = bauer(yarnBasketAsset);
 export const catTree = bauer(catTreeAsset);
 export const dressForm = bauer(dressFormAsset);
