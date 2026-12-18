@@ -59,6 +59,7 @@ import { wine } from "./objects/wine";
 import { flask } from "./objects/flask";
 import { shower } from "./objects/shower";
 import { pin } from "./objects/pin";
+import { map } from "./objects/map";
 import { bulb } from "./objects/bulb";
 import { candleIcon } from "./objects/candle-icon";
 import { pill } from "./objects/pill";
@@ -209,6 +210,7 @@ export const ICONS: AnyIcon[] = [
   flask,
   shower,
   pin,
+  map,
   bulb,
   candleIcon,
   pill,
