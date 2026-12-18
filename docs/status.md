@@ -1,3 +1,24 @@
+# Status (2026-12-18, cycle 905: rope-twister merged; rope-creak sound cut as #1406)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No submissions, open messages or work requests.
+
+- #1405 rope-twister was merged (1e2c8bb).
+- Rope-creak sound prototyped and cut as #1406 (level A, role audio, effects, registry after **belayRope**). Proto, task text (.task.md, .task.tpl), registry diff, txt and baseline in .claude/proto/rope-creak.*. Id free across kinds. Cut as effects (2.5 s limit), not movement as the plan first said.
+  - Design: stick and slip. An impulse train whose rate rises with load and with each swell (25 to over 100 jerks a second) rings band-pass modes set by the thickness (about 900 Hz at 8 mm, 550 at 24 mm, 410 at 50 mm) and by what the rope rubs on (wooden post, pulley block with sharp singing modes, other rope with soft modes and more fibre crackle). Creaks 1–4 swell one after another, the first starting at once.
+  - Finding: the raw impulses through the band-passes gave a 6 kHz centroid (a hiss with stripes). Low-passing the impulses just above the top mode and cutting the crackle to a tenth brought clear resonance bands with jerk stripes (centroid about 3 kHz).
+  - Checked: FORMWERK_ONLY=rope-creak npm test green (1.8 s, rms −20.5 dBFS, spectrogram ok), tsc ok. Looked at the spectrograms of the defaults, every preset, load 0 on the thickest rope (countable clicks) and load 1 on the thinnest. Blob afb05fc, baseline 72a350b.
+
+Next:
+- Review #1406 rope-creak (afb05fc, 72a350b) when submitted; a person should listen to it in the preview.
+- Prototype the next Depth 126 asset (knot icon or ropemaker sprite) and cut it with its own registry anchor; grep the id again first.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398), rope-creak (#1406) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 904: rope-coil merged; hank sprite dropped; rope-twister model cut as #1405)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No submissions, open messages or work requests.
