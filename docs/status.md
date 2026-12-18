@@ -1,3 +1,25 @@
+# Status (2026-12-18, cycle 909: map accepted, drafting-table model cut as #1410)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1409 map accepted (submission 1793): blob d63e710 and baseline 07edac2 are identical to the prototype, the registry lines are exact after pin, the pipeline is green (sheet ok, svg ok) and the sweep slice reports 0 of 98. The merge train pushes it.
+- I prototyped the drafting-table model and cut it as #1410 (level A, role art, furniture, registry after **lectern**). The proto, registry diff, budget, contacts and baseline are in .claude/proto/drafting-table.*. The id is free across kinds.
+  - Design: two wooden trestles, a board that turns on iron bolts at its front lower edge (rig `board`, up to 70° minus the tilt), wooden quadrant arcs hanging from the board sides through iron clamps with wing nuts, a map sheet with brass weights or pins and a T-square, and an inkwell shelf on the right.
+  - Finding: iron arcs fixed above the board (−8° to 72°) stood up like antennas. Hanging the arcs from the board through 80° keeps them under it, and they still pass the clamp at the full 70°.
+  - Contacts: at first the board read as floating 3–6 mm, because the cleats started 2 cm behind the hinge and the bolt sat above the rail. Full-length cleats 34 mm deep and the bolt at the rail top fixed it (0 of 22).
+  - Checked: FORMWERK_ONLY=drafting-table npm test green (5 draw calls, 6468 triangles, baked ok, glb ok), tsc ok, 40.5 kg. I looked at the defaults, side and back views, the board raised 55°, the flat 1 m board raised the full 70°, a close-up of the clamp and inkwell, and every preset. Blob 11f4aab, baseline 24631fb.
+
+Next:
+- Review #1410 drafting-table (11f4aab, 24631fb) when it is submitted.
+- Prototype the next Depth 127 asset: the sextant model, then the cartographer sprite (work = drawing at a sloped board) and the dividers item sprite. Each gets its own registry anchor; grep the id again first.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 908: unroll accepted, map icon cut as #1409)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
