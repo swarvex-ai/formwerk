@@ -155,6 +155,7 @@ import { honeyJar } from "./items/honey-jar";
 import { quill } from "./items/quill";
 import { inkRoller } from "./items/ink-roller";
 import { inkBottle } from "./items/ink-bottle";
+import { dividers } from "./items/dividers";
 import { tome } from "./items/tome";
 import { hops } from "./items/hops";
 import { blowpipe } from "./items/blowpipe";
@@ -420,6 +421,7 @@ export const SPRITES: AnySprite[] = [
   quill,
   inkRoller,
   inkBottle,
+  dividers,
   tome,
   hops,
   blowpipe,
