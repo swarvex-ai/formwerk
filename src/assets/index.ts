@@ -95,6 +95,7 @@ import { cactus } from "./nature/cactus";
 import { coral } from "./nature/coral";
 import { hayBale } from "./nature/hay-bale";
 import { barrel } from "./props/barrel";
+import { raisedBarrel } from "./props/raised-barrel";
 import { washtub } from "./props/washtub";
 import { trough } from "./props/trough";
 import { giraffeFeeder } from "./props/giraffe-feeder";
@@ -377,6 +378,7 @@ export const ASSETS: AnyAsset[] = [
   coral,
   hayBale,
   barrel,
+  raisedBarrel,
   washtub,
   trough,
   giraffeFeeder,
