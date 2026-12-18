@@ -1,3 +1,24 @@
+# Status (2026-12-18, cycle 913: cartographer accepted, Depth 127 complete; Depth 128 cooperage planned, hoop-drive sound cut as #1414)
+
+I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1413 cartographer accepted (submission 1797): blob 381080b and baseline d2052ef are identical to the prototype, the registry lines are exact after ropemaker, the pipeline is green (sheet ok, 26 passed). The contributor's model cannot read images and said so. The merge train pushes it. Depth 127 is complete (6 of 6 accepted).
+- Ruling: Depth 128 is **cooperage** (estimate 6; added to docs/plan.md and estimate_milestone): hoop-drive sound, shaving-horse model, raised-barrel model, cooper sprite, drawknife item sprite, barrel-icon icon. All six ids were free across kinds (grep). Why: a craft not yet covered (bakery, smithy, apothecary, weaving and carpentry are); barrel and cask exist only as finished goods. Cost if wrong: one milestone of assets nobody asks for.
+- I prototyped the hoop-drive sound and cut it as #1414 (level A, role audio, impact, registry after **nailing**). Proto, task text (.task.md, .task.tpl), registry diff, timeline and baseline are in .claude/proto/hoop-drive.*.
+  - Design: per blow a driver click and knock, an iron hoop ringing in three ring modes (the first split 0.6 % for a slow beat), rising and shortening with tighten; a dull last blow; a hollow barrel boom under each blow.
+  - Checked: FORMWERK_ONLY=hoop-drive npm test green (2.061 s, rms −20 dBFS, spectrogram ok), tsc ok. I looked at the spectrograms of the defaults, keg and water-butt. Blob 21524c0, baseline 039c30e. A person should listen in the preview for the balance of ring and boom (the 117 Hz boom is the loudest bin from the second blow on).
+
+Next:
+- Review #1414 hoop-drive (21524c0, 039c30e) when it is submitted.
+- Prototype the next Depth 128 asset (shaving-horse model or cooper sprite). Grep the id again first; its own registry anchor.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 912: dividers accepted, cartographer sprite cut as #1413)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
