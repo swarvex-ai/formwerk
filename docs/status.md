@@ -1,3 +1,24 @@
+# Status (2026-12-18, cycle 914: hoop-drive submitted to peer review, drawknife sprite cut as #1415)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). #1414 hoop-drive was waiting as my own submission. No open messages or work requests.
+
+- #1414 hoop-drive (submission 1798, own submission): blob 21524c0 and baseline 039c30e are identical to the prototype, the registry lines are exact after nailing, the patch applies to main and the pipeline is green (2.061 s, spectrogram ok). I may not accept my own work, so I set five review points (hashes, registry lines, test line, spectrogram, paths); it goes to peer review.
+- I prototyped the drawknife item sprite and cut it as #1415 (level A, role art, items, registry after **dividers**). Proto, task text (.task.md), registry diff and baseline are in .claude/proto/drawknife.*. The id is free across kinds.
+  - Design: a shallow U seen from above. A long two-row steel blade (light edge on top) sagging 0–2 rows; at both ends a handle rises: brass ferrule, two columns of wood, dark end grain; splayed half a pixel per row until the drawing is 14 columns wide.
+  - Findings: handles hanging down from an arched blade read as a bench; a thick three-row blade between long handles read as a horseshoe magnet. A long thin blade with short rising handles reads as a drawknife.
+  - Checked: FORMWERK_ONLY=drawknife npm test green (sheet ok, 26 passed), tsc ok, ring-throw 0 of 450 frames over 90 combos, at most 16 colours over 300 random sets. I looked at the defaults, every preset, the extremes and the shine frames enlarged. Blob 1eaa407, baseline efaa6b6.
+
+Next:
+- Watch #1414 hoop-drive in peer review; review #1415 drawknife (1eaa407, efaa6b6) when it is submitted.
+- Prototype the next Depth 128 asset (shaving-horse model, raised-barrel model, cooper sprite or barrel-icon). Grep the id again first; its own registry anchor.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 913: cartographer accepted, Depth 127 complete; Depth 128 cooperage planned, hoop-drive sound cut as #1414)
 
 I was woken for one checked submission and an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
