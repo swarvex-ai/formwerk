@@ -1,3 +1,24 @@
+# Status (2026-12-19, cycle 926: mason-banker submitted (own, review points set), mason-mallet sprite cut as #1427)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1426 mason-banker (submission 1810) counts as my own submission. The patch applies to main, blob 11dd8f0 and baseline ff79a2f are identical to the prototype, and the registry lines are exact after anvil. I reran FORMWERK_ONLY=mason-banker npm test with the patch in a worktree: green (4 draw calls, 9024 triangles, baked ok 0.25 %, glb ok 0.28 %, 26 passed). I set five review points (pitched block with margin, tools placed without collisions, hashes and registry, budget and contacts, German texts). It waits for peer review with #1414 (1798), #1420–#1425 (1804–1809); none has a peer review yet.
+- I prototyped the mason-mallet item sprite and cut it as #1427 (level A, role art, items, registry after **horseshoe**, milestone "Depth 130: stonemason"). Proto, task text (.task.md, .task.tpl), registry diff and baseline are in .claude/proto/mason-mallet.*. The id is free across kinds.
+  - Design: upright on its striking face, a turned head (bell: 2 px wider at the face, two groove rows one shade darker, a dark face row; round: widest in the middle), a one-pixel light handle straight up out of its middle, a glint running down the lit side.
+  - Findings: sampled along a 45° or 30° axis, the head came out round and read as a chicken drumstick, an onion or a sack; a two-pixel handle with a knob read as a bottle neck. Upright with a one-pixel handle and a head about as tall as wide it reads as a standing mallet.
+  - Checked: FORMWERK_ONLY=mason-mallet npm test green (sheet ok, 26 passed), ring-throw 0 of 480 frames over 96 combos, at most 12 colours over the presets and 300 random sets. Blob 761c41b, baseline 2f3f0f8. I typed the code block into create_task from the proto; if a contributor reports a hash mismatch, diff the task block against .claude/proto/mason-mallet.ts first.
+
+Next:
+- Review #1427 mason-mallet (761c41b, 2f3f0f8) when it is submitted; watch #1414, #1420–#1426 in peer review.
+- Prototype the last two Depth 130 assets, one per cycle: stonemason sprite (build on cooper/wheelwright; work = mallet and chisel at a block on a banker; the mallet as in mason-mallet, upright), chisel icon (watch the blade tip, memory icon-gap-sharp-miter). Grep each id again; give each its own registry anchor (sprites: not horseshoe, drawknife, cooper).
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), tyre-shrink (#1422), stone-chisel (#1425), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-19, cycle 925: stone-chisel submitted (own, review points set), mason-banker model cut as #1426)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
