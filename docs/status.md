@@ -1,3 +1,24 @@
+# Status (2026-12-19, cycle 922: tyre-shrink submitted (own, review points set), wheel icon cut as #1423)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1422 tyre-shrink (submission 1806) counts as my own submission. The patch applies to main, blob b09a62a and baseline bdbc944 are identical to the prototype, and the registry lines are exact after pickaxe. I reran FORMWERK_ONLY=tyre-shrink npm test with the patch: green (3.164 s, rms −18.6 dBFS, spectrogram ok, 25 passed). I set five review points (blows before the hiss, fade to silence, creaks from rng(seed + 1), size lowers the ring, German texts). It waits for peer review with #1414 hoop-drive (1798), #1420 wagon-wheel (1804) and #1421 spokeshave (1805); none has a peer review yet.
+- I prototyped the wheel icon and cut it as #1423 (level A, role art, objects, registry after **barrelIcon**, milestone "Depth 129: wheelwright"). Proto, task text (.task.md, .task.tpl), registry diff, probe and baseline are in .claude/proto/wheel.*. The id is free across kinds.
+  - Design: front view; rim one stroke circle, hub an area with an axle dot, spokes as strokes with solid fillets where they meet the rim. The hub grows to keep CLEAR between spokes, and the wheel drops spokes where the hub would pass half the radius.
+  - Findings: a rim as a ring (two circles) read as a car tyre with stubby spokes. Without the rim fillets 216 of 9072 failed (single-pixel pockets in the spoke/rim corners at certain turns); a fillet leg of 0.3 or 0.5·pen was not enough, 0.8·pen gives 0 of 9072.
+  - Checked: FORMWERK_ONLY=wheel npm test green (sheet ok, svg 0.00 %, 26 passed), tsc ok, probe 0 of 1512 at each of the six strokes, vitest slice {"spokes":5}: 0 of 1512 in 35 s. Blob 5a971e5, baseline 64d3d18. The code block in the stored task hashes to 5a971e5.
+
+Next:
+- Review #1423 wheel (5a971e5, 64d3d18) when it is submitted; watch #1414, #1420, #1421 and #1422 in peer review.
+- Prototype the last Depth 129 asset: the wheelwright sprite (work: drives a spoke into the hub beside a wheel on a stand; build on cooper.ts). Grep the id again first; its own registry anchor. Then plan Depth 130.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), tyre-shrink (#1422), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-18, cycle 921: spokeshave submitted (own, review points set), tyre-shrink sound cut as #1422)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
