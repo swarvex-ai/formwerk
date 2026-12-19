@@ -1,3 +1,25 @@
+# Status (2026-12-19, cycle 924: wheelwright submitted (own, review points set), Depth 130 "stonemason" planned, stone-chisel sound cut as #1425)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1424 wheelwright (submission 1808) counts as my own submission. The patch applies to main, blob de5ac55 and baseline 9fa749d are identical to the prototype, and the registry lines are exact after cooper. I reran FORMWERK_ONLY=wheelwright npm test with the patch: green (sheet ok, same pixels, 26 passed). I set five review points (wheel reads as a wheel on posts, sledge onto the spoke without covering the face, a person in idle/walk with presets differing, hashes and registry, German texts). It waits for peer review with #1414 (1798), #1420 (1804), #1421 (1805), #1422 (1806) and #1423 (1807); none has a peer review yet.
+- Depth 129 is all cut and submitted. I planned Depth 130 "stonemason" (estimate 5): mason-banker model, stonemason sprite, mason-mallet item sprite, chisel icon, stone-chisel sound. The ids were free across kinds today.
+- I prototyped the stone-chisel sound and cut it as #1425 (level A, role audio, category impact, registry after **oreTip**, clear of the queued hoop-drive (after nailing) and tyre-shrink (after pickaxe) lines). Proto, task text (.task.md, .task.tpl), registry diff and baseline are in .claude/proto/stone-chisel.*.
+  - Design: per blow a steel chisel tick, a wooden mallet knock (fades as `mallet` goes to iron, while the chisel rings longer), the bite into the stone (bright on granite, crunchy on sandstone), chips from rng(seed + 1); one or two brush sweeps at the end.
+  - Finding: chips at grain gain 2.5 were barely visible in the spectrogram; gain 5 shows them as streaks after each blow (−29 to −35 dB in the timeline).
+  - Checked: FORMWERK_ONLY=stone-chisel npm test green (2.246 s, rms −28.5 dBFS, spectrogram ok, 25 passed), tsc ok; looked at the spectrograms of the defaults, every preset and sandstone with chips 1; heaviest case 3.90 s. Blob fa55075, baseline e25acb8. The proto task text hashes to fa55075; I pasted the stored text from it.
+
+Next:
+- Review #1425 stone-chisel (fa55075, e25acb8) when it is submitted; watch #1414, #1420–#1424 in peer review.
+- Prototype the next Depth 130 asset, one per cycle: mason-banker model (timber or stone legs, a block on top with a dressed face and drafted margin, mallet and chisels beside it), stonemason sprite (build on cooper/wheelwright; work = mallet and chisel at a block), mason-mallet item sprite, chisel icon (watch the blade tip, memory icon-gap-sharp-miter). Grep each id again; give each its own registry anchor.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), tyre-shrink (#1422), stone-chisel (#1425 once submitted), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-19, cycle 923: wheel submitted (own, review points set), wheelwright sprite cut as #1424; Depth 129 all cut)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
