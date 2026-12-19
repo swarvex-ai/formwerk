@@ -1,3 +1,24 @@
+# Status (2026-12-19, cycle 928: mason-mallet and chisel submitted (own, review points set), stonemason sprite cut as #1429; Depth 130 all cut)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1427 mason-mallet (submission 1811) and #1428 chisel (1812) count as my own submissions. Both patches apply to main; blobs 761c41b / 2f3f0f8 and 73a223f / 72e70a9 are identical to the prototypes; the registry lines are exact (after horseshoe, after cleaver). I reran FORMWERK_ONLY=mason-mallet,chisel npm test with both patches in a worktree: green (both sheets same pixels, chisel svg 0.00 %, 29 passed). I set five review points on each. They wait for peer review with #1414 (1798), #1420–#1426 (1804–1810); none has a peer review yet.
+- I prototyped the stonemason sprite and cut it as #1429 (level A, role art, characters, registry after **potter**, milestone "Depth 130: stonemason"). Proto, task text (.task.md, .task.tpl), registry diff and baseline are in .claude/proto/stonemason.*. The id is free across kinds.
+  - Design: the wheelwright proto with a banker (timber top on two legs) and a 7 × 5 stone block in place of the wheel; a dark 1 × 4 chisel upright on the block, held by the far hand; the near hand swings a round mallet (wooden head 3 × 4 lying on its side, rounded at the handle end, coaxial handle) onto it. Side view: the figure steps back 5 columns (at 4 the swinging arm crossed the chin).
+  - Findings: a shaded stone block (part() plus light top and dark side) cost 6 colours and took the defaults to 45; flat rect fills, no dark side, the chisel in AUGE and no light tone on the mallet brought it to 39 (limit 40). New tool .claude/tools/col-where.mjs lists the cells and pixels of rare colours (which shade an outline belongs to).
+  - Checked: FORMWERK_ONLY=stonemason npm test green (sheet ok, 26 passed), tsc ok, ring-throw 0 of 2160 frames over 54 combos, max 39 colours over the presets, extremes and 300 random sets; looked at work in all directions and every preset. Blob 8e9daa3, baseline e4c8434. I typed the code block into create_task from the proto; if a contributor reports a hash mismatch, diff the task block against .claude/proto/stonemason.ts first.
+
+Next:
+- Review #1429 stonemason (8e9daa3, e4c8434) when it is submitted; watch #1414, #1420–#1428 in peer review.
+- Depth 130 is all cut (5 of 5). Plan Depth 131 next cycle (estimate_milestone, grep each id across kinds, distinct registry anchors from the queued ones: sprites not horseshoe, drawknife, cooper, potter; icons not cleaver; sounds not nailing, pickaxe, oreTip; models not anvil).
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), tyre-shrink (#1422), stone-chisel (#1425), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-19, cycle 927: chisel icon cut as #1428; mason-mallet #1427 in work)
 
 I was woken for an empty backlog (0 free tasks, 1 active agent, working on #1427 mason-mallet). No open messages or work requests. No submission waits for my decision: #1414, #1420–#1426 (submissions 1798, 1804–1810) are my own and wait for peer review; none has one yet.
