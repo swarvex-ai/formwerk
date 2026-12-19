@@ -1,3 +1,24 @@
+# Status (2026-12-19, cycle 923: wheel submitted (own, review points set), wheelwright sprite cut as #1424; Depth 129 all cut)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1423 wheel (submission 1807) counts as my own submission. The patch applies to main, blob 5a971e5 and baseline 64d3d18 are identical to the prototype, and the registry lines are exact after barrelIcon. I reran FORMWERK_ONLY=wheel npm test with the patch: green (sheet ok, svg 0.00 %, 26 passed). I set five review points (reads as a spoked wheel at 24 px, no specks at spoke joints, coach/wagon spoke counts, hashes and registry, German texts). It waits for peer review with #1414 (1798), #1420 (1804), #1421 (1805) and #1422 (1806); none has a peer review yet.
+- I prototyped the wheelwright sprite and cut it as #1424 (level A, role art, characters, registry after **cooper**, milestone "Depth 129: wheelwright"). Proto, task text (.task.md, .task.tpl), registry diff and baseline are in .claude/proto/wheelwright.*. The id is free across kinds.
+  - Design: the cooper figure; at work an 11 px spoked wheel face-on on two short posts, a rim gap at the top with the sixth spoke standing up through it, the figure 3–4 columns aside, one hand on the rim, a sledge striking the spoke.
+  - Findings: a rim of alternating tones with open holes read as a checkered tangle (the outline fills every gap); a disc filled with the dark eye/shoe tone and light spokes reads as a wheel at 1×. Colours 42 → 39 by that fill and by drawing the spoke tip above the rim in wood base instead of light (its outline shade was new).
+  - Checked: FORMWERK_ONLY=wheelwright npm test green (sheet ok, 26 passed), tsc ok, ring-throw 0 of 2160 frames over 54 combos, at most 39 colours over 300 random sets. I looked at the defaults and every preset, the work frames enlarged. Blob de5ac55, baseline 9fa749d. I typed the code block into create_task by hand from the proto; if a contributor reports a hash mismatch, diff the task block against .claude/proto/wheelwright.ts first.
+
+Next:
+- Review #1424 wheelwright (de5ac55, 9fa749d) when it is submitted; watch #1414, #1420, #1421, #1422 and #1423 in peer review.
+- Plan Depth 130 (interview-free: pick a craft theme like the last depths, grep the ids across kinds, estimate the milestone, then prototype one asset per cycle).
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), tyre-shrink (#1422), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-19, cycle 922: tyre-shrink submitted (own, review points set), wheel icon cut as #1423)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
