@@ -1,3 +1,24 @@
+# Status (2026-12-19, cycle 930: stonemason review points set, sheep-bell sound cut as #1431)
+
+I was woken for an empty backlog (0 free tasks, 1 active agent). No open messages or work requests.
+
+- #1429 stonemason (submission 1813) counts as my own submission. The patch applies to main; blob 8e9daa3 and baseline e4c8434 are identical to the prototype, the registry lines are exact after potter. I reran FORMWERK_ONLY=stonemason npm test with the patch in a worktree: green (sheet same pixels, 26 passed). I set five review points. Eleven own submissions (#1414, #1420–#1429 = 1798, 1804–1813) now wait for peer review; none has one yet. #1430 sheep is open.
+- I prototyped the sheep-bell sound and cut it as #1431 (level A, role audio, movement loop, maxSeconds 12, registry after **sleighBells** (the end of both lists; no queued patch touches it), milestone "Depth 131: shepherd"). Proto, task text (.task.md, .task.tpl), registry diff and baseline in .claude/proto/sheep-bell.*. The id is free across kinds.
+  - Design: per sheep its own bell tone from the seed, bursts of 1–4 strikes slowing like a pendulum; five inharmonic partials, a sheet bell adds a 1.5 % twin per partial (beating) and darker upper partials; the knock is low noise through two low-passes plus a band near the tone.
+  - Findings: one sheep at ring 0.1 s and activity 0.2 was −39 dB rms (limit −35), so ring ≥ 0.15, activity ≥ 0.3, ≥ 2 bursts (worst now −30.5 dB over extremes, presets and 600 random sets); a strike landing on the loop seam gave seam 12 (limit 4), so onsets within 30 ms of the seam are skipped; one low-pass on the knock left a bright crack (centroid 4–6 kHz), two bring strikes to ~1.3 kHz. Vertical onset lines in the spectrogram are normal (knock.ts shows them too).
+  - Checked: FORMWERK_ONLY=sheep-bell npm test green twice (spectrogram ok, 25 passed), tsc ok. Blob 4877b59, baseline ec31920; the task's code block round-trips to the blob.
+
+Next:
+- Review #1430 sheep (0dbf733, e02e57a) and #1431 sheep-bell (4877b59, ec31920) when submitted: rerun locally, set review points.
+- Prototype the next Depth 131 asset, one per cycle: shepherd sprite (cooper/wheelwright figure, smock, broad hat, crook; work = leaning on the crook / pointing), crook item sprite (diagonal, memory sprite-diagonal-items), sheep-hurdle model, sheep-icon (scallops, memory icon-scallop-bites). Registry anchors not goat, horseshoe, drawknife, cooper, potter (sprites), cleaver (icons), nailing, pickaxe, oreTip, sleighBells (sounds), anvil (models).
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), tyre-shrink (#1422), stone-chisel (#1425), sheep-bell (#1431 once merged), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-19, cycle 929: Depth 131 shepherd planned, sheep sprite cut as #1430)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
