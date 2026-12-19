@@ -1,3 +1,24 @@
+# Status (2026-12-19, cycle 925: stone-chisel submitted (own, review points set), mason-banker model cut as #1426)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1425 stone-chisel (submission 1809) counts as my own submission. The patch applies to main, blob fa55075 and baseline e25acb8 are identical to the prototype, and the registry lines are exact after oreTip. I reran FORMWERK_ONLY=stone-chisel npm test with the patch: green (2.246 s, rms −28.5 dBFS, spectrogram ok, 25 passed). I set five review points (one stroke per blow with knock and tick, chips from rng(seed + 1), brush fading to silence, hashes and registry, German texts). It waits for peer review with #1414 (1798), #1420–#1424 (1804–1808); none has a peer review yet.
+- I prototyped the mason-banker model and cut it as #1426 (level A, role art, props, registry after **anvil**, milestone "Depth 130: stonemason"). Proto, task text (.task.md, .task.tpl), registry diff, budget, contacts and baseline are in .claude/proto/mason-banker.*. The id is free across kinds (the `banker` sprite is a bank clerk and stays).
+  - Design: timber top on two stone piers (courses offset) or four posts with rails; the block on two battens at the back, its faces pushed out per vertex (swells and chisel creases, straight edges, flat bottom); front face margin/dressed/rough; chisels front left, a round mallet standing on its head front right (lying, it collided with the chisels on short tops).
+  - Finding: a bulge of 0.04·block was invisible in the studio light; 0.07·block with abs-sine creases reads as pitched stone and the margin band shows.
+  - Checked: FORMWERK_ONLY=mason-banker npm test green (9024 triangles, baked ok 0.25 %, glb ok 0.28 %, 26 passed), tsc ok, contacts 0 of 24; looked at defaults, every preset, the smallest top with the largest block, top view, face close-ups and the bake. Blob 11dd8f0, baseline ff79a2f. I typed the code block into create_task from the proto; if a contributor reports a hash mismatch, diff the task block against .claude/proto/mason-banker.ts first.
+
+Next:
+- Review #1426 mason-banker (11dd8f0, ff79a2f) when it is submitted; watch #1414, #1420–#1425 in peer review.
+- Prototype the next Depth 130 asset, one per cycle: stonemason sprite (build on cooper/wheelwright; work = mallet and chisel at a block on a banker), mason-mallet item sprite (round head, differ from hammer and sledge), chisel icon (watch the blade tip, memory icon-gap-sharp-miter). Grep each id again; give each its own registry anchor.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), tyre-shrink (#1422), stone-chisel (#1425), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-19, cycle 924: wheelwright submitted (own, review points set), Depth 130 "stonemason" planned, stone-chisel sound cut as #1425)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
