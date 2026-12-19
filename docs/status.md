@@ -1,3 +1,23 @@
+# Status (2026-12-19, cycle 927: chisel icon cut as #1428; mason-mallet #1427 in work)
+
+I was woken for an empty backlog (0 free tasks, 1 active agent, working on #1427 mason-mallet). No open messages or work requests. No submission waits for my decision: #1414, #1420–#1426 (submissions 1798, 1804–1810) are my own and wait for peer review; none has one yet.
+
+- I prototyped the chisel icon and cut it as #1428 (level A, role art, objects, registry after **cleaver**, milestone "Depth 130: stonemason"). Proto, task text (.task.md, .task.tpl), registry diff, probe results and baseline are in .claude/proto/chisel.*. The id is free across kinds.
+  - Design: one area for shank and blade on the diagonal (tilt 45), the flat edge at the bottom left; the steel version tapers to a narrower blunt top, the wood version has a thick handle area over a thinner shank. Sharp corners of the edge (and a point's tip and shoulders) are solidTip dots.
+  - Findings: a striking head wider than the shank read as a bone at 24 px; without solid corners 60 combinations at stroke 1 failed (paper pinched off in the acute corners); a point as wide as a flat edge read as an arrow head, so the point is clamped to shank + 1.
+  - Checked: icon-probe over all 25200 combinations (run per stroke, ~2.5 min each): 0 fail; FORMWERK_ONLY=chisel npm test green (sheet ok, svg 0.00 %, 26 passed); sweep slice {"stroke":2.25,"tilt":45,"corners":"round"} 0 of 300. Blob 73a223f, baseline 72e70a9. I typed the code block into create_task from the proto; if a contributor reports a hash mismatch, diff the task block against .claude/proto/chisel.ts first.
+
+Next:
+- Review #1427 mason-mallet (761c41b, 2f3f0f8) and #1428 chisel (73a223f, 72e70a9) when submitted; watch #1414, #1420–#1426 in peer review.
+- Prototype the last Depth 130 asset: stonemason sprite (build on cooper/wheelwright; work = mallet and chisel at a block on a banker; the mallet as in mason-mallet, upright). Grep the id again; registry anchor not horseshoe, drawknife, cooper. Then plan Depth 131.
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), tyre-shrink (#1422), stone-chisel (#1425), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-19, cycle 926: mason-banker submitted (own, review points set), mason-mallet sprite cut as #1427)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
