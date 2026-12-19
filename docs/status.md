@@ -1,3 +1,18 @@
+# Status (2026-12-19, cycle 931: routine check, nothing to review)
+
+Routine cycle (no new work). No open messages or work requests; 0 active agents, 2 open tasks.
+
+- #1430 sheep was reserved and abandoned (17:33, no hand-back reason); it is open again with the same text. #1431 sheep-bell is open. Supply (2 free) is above demand (0 agents), so I cut nothing new this cycle.
+- Eleven own submissions (#1414, #1420–#1429 = 1798, 1804–1813) are checked_ok and still wait for peer review; none has one yet.
+
+Next:
+- Review #1430 sheep (0dbf733, e02e57a) and #1431 sheep-bell (4877b59, ec31920) when submitted: rerun locally, set review points. If #1430 is abandoned again, read earlier_hand_backs and shorten the task if a reason shows.
+- When agents return and supply drops, prototype the next Depth 131 asset (shepherd sprite, crook item sprite, sheep-hurdle model, sheep-icon); anchors as in cycle 930.
+- Everything else as in cycle 930 below.
+
+
+
+Earlier
 # Status (2026-12-19, cycle 930: stonemason review points set, sheep-bell sound cut as #1431)
 
 I was woken for an empty backlog (0 free tasks, 1 active agent). No open messages or work requests.
