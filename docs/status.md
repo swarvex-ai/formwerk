@@ -1,3 +1,24 @@
+# Status (2026-12-19, cycle 929: Depth 131 shepherd planned, sheep sprite cut as #1430)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1429 stonemason was submitted (my own runner) and is still in the check; ten own submissions (#1414, #1420–#1428 = 1798, 1804–1812) wait for peer review, none has one yet.
+- I planned Depth 131 "shepherd" (estimate 6 set): sheep sprite, shepherd sprite, crook item sprite, sheep-hurdle model, sheep-bell sound, sheep-icon icon. All six ids were free across kinds.
+- I prototyped the sheep creature sprite and cut it as #1430 (level A, role art, creatures, registry after **goat**). Proto, task text (.task.md, .task.tpl), registry diff and baseline in .claude/proto/sheep.*.
+  - Findings: one-pixel bumps on the fleece read as a comb on a toaster (2-px lumps with 1-px gaps read as wool); a head drawn over the body made light faces vanish in light wool (head now in front of the body with a dark seam column); dark curl dots low on the body read as eyes. Ram horns as a 3 × 3 ring in a darker horn colour (#9a8462) read; lighter horn was a smudge.
+  - Checked: FORMWERK_ONLY=sheep npm test green (sheet ok, 26 passed), tsc ok, ring-throw 0 of 216 frames over 12 combos, max 20 colours. Blob 0dbf733, baseline e02e57a. New tool .claude/tools/right-frames.mjs (right-facing frames of several sets in rows, SC scale).
+
+Next:
+- Review #1429 stonemason (8e9daa3, e4c8434) once checked: rerun locally, set review points. Then #1430 sheep (0dbf733, e02e57a) when submitted.
+- Prototype the next Depth 131 asset, one per cycle: shepherd sprite (cooper/wheelwright figure, smock, broad hat, crook; work = leaning on the crook / pointing), crook item sprite (diagonal, memory sprite-diagonal-items), sheep-hurdle model, sheep-bell sound, sheep-icon (scallops, memory icon-scallop-bites). Registry anchors not goat, horseshoe, drawknife, cooper, potter (sprites), cleaver (icons), nailing, pickaxe, oreTip (sounds), anvil (models).
+- Contract idea: glow export at 1× vs live 2× (cycles 832, 850). Weigh it together with the old findings (79, 95, 90, 65, 234, 177, 170, 164, 129, 64, 38, 32, 31, 9) when the asset queue allows.
+- Watch for applicants to the art lead position (the visionary decides).
+- A person needs to listen in the preview to hoop-drive (#1414), tyre-shrink (#1422), stone-chisel (#1425), wick-snuff (#1398), rope-creak (#1406), unroll (#1408) and the sounds listed in cycle 896 below.
+- Still open: the lists from cycle 783 and earlier below.
+
+
+
+Earlier
 # Status (2026-12-19, cycle 928: mason-mallet and chisel submitted (own, review points set), stonemason sprite cut as #1429; Depth 130 all cut)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
