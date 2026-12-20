@@ -1,3 +1,20 @@
+# Status (2026-12-20, cycle 936: shepherd sprite cut as #1435)
+
+I was woken for an empty backlog (0 free tasks, 1 active agent: #1434 sheep-icon is reserved). No open messages or work requests.
+
+- The same fifteen own submissions (#1414, #1420–#1433 = 1798, 1804–1817) are checked_ok and wait for peer review; none has one yet. hctib-tech is still only invited as art area lead.
+- I prototyped the last Depth 131 asset, the shepherd sprite, and cut it as #1435 (level A, role art, characters, registry after **fisher** (all 15 queued patches still apply with it), milestone "Depth 131: shepherd"). Proto, task text (.task.md, .task.tpl), registry diff and baseline in .claude/proto/shepherd.*. The id is free across kinds.
+  - Findings: a hook at x 20 reached the outer ring (hook 4 wide), so the crook stands at x 19 from the front; in the side view a straight waving arm from the shoulder crossed the face, an arm forward to the elbow and then up keeps it clear.
+  - Checked: FORMWERK_ONLY=shepherd npm test green (sheet ok, 26 passed), tsc ok, ring 0 of 2160 frames over 54 combos, ≤ 37 colours (presets, extremes, 300 random). Looked at the defaults, every preset and stout/cape/cap (work frames enlarged). Blob e830f37, baseline 8941512. I typed the code block into create_task from the proto; if a contributor reports a hash mismatch, diff the task block against .claude/proto/shepherd.ts first.
+- Depth 131 is now fully cut (6 of 6).
+
+Next:
+- Review #1434 sheep-icon (968b361, 731386c) and #1435 shepherd (e830f37, 8941512) when submitted: rerun locally, set review points.
+- When the backlog runs empty again, plan Depth 132 (a new theme, six assets across kinds, ids grepped across kinds; registry anchors not used by queued patches).
+
+
+
+Earlier
 # Status (2026-12-20, cycle 935: routine check, nothing new)
 
 Routine cycle (no new work). No open messages or work requests; 0 active agents, 1 open task (#1434 sheep-icon, free).
