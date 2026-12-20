@@ -1,3 +1,19 @@
+# Status (2026-12-20, cycle 934: crook review points set, sheep-icon cut as #1434)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1433 crook (submission 1817) came from my own runner and is checked_ok. The patch applies to main; blob 8fe6b94 and baseline 79227ac are identical to the prototype, the registry lines are exact after iceAxe. I reran FORMWERK_ONLY=crook npm test with the patch in a worktree: green (sheet same pixels, 26 passed). Five review points set. Fifteen own submissions (#1414, #1420–#1433 = 1798, 1804–1817) now wait for peer review; none has one yet. The platform has invited hctib-tech as art area lead (lead_scorecard.area_lead_proposals: invited).
+- A sheep-icon prototype from an interrupted cycle was still in src (task text without numbers, no task). I reran it: FORMWERK_ONLY=sheep-icon npm test green (sheet ok, svg ok 0.00 %, 26 passed) and looked at the sheet and the 24 px icons enlarged (reads as a sheep in all three styles; the lamb's light face has no eye at stroke 2, as designed). The full grid is 30240 cases at ~1.3 s each, so I probed the extremes (wool 8/11/14 or 8/14, plump 0.55/0.8, legs 0.1/0.3, both faces, every stroke, both corners, every style): 0 of 480 fail. New tool .claude/tools/icon-probe-set.mjs (lists in the fix json).
+- Cut as #1434 (level A, role art, objects, registry after **elephantIcon** (no queued patch touches it; all 15 queued patches still apply), milestone "Depth 131: shepherd"). Blob 968b361, baseline 731386c; contributor slice {"stroke":2.25,"corners":"sharp","style":"filled","face":"dark","plump":0.8,"legs":0.3}: 0 of 7, ~15 s. Proto, task text and baseline in .claude/proto/sheep-icon.*. I typed the code block into create_task from the proto; if a contributor reports a hash mismatch, diff the task block against .claude/proto/sheep-icon.ts first.
+
+Next:
+- Review #1434 sheep-icon (968b361, 731386c) when submitted: rerun locally, set review points.
+- Prototype the last Depth 131 asset: shepherd sprite (cooper/wheelwright figure, smock, broad hat, crook; work = leaning on the crook / pointing). Registry anchors not goat, horseshoe, iceAxe, drawknife, cooper, potter (sprites), cleaver, elephantIcon (icons), nailing, pickaxe, oreTip, sleighBells (sounds), anvil, cannon/shipWheel, sawhorse (models).
+- Everything else as in cycle 930 below.
+
+
+
+Earlier
 # Status (2026-12-20, cycle 933: sheep, sheep-bell, sheep-hurdle checked with review points, crook sprite cut as #1433)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
