@@ -1,3 +1,20 @@
+# Status (2026-12-20, cycle 933: sheep, sheep-bell, sheep-hurdle checked with review points, crook sprite cut as #1433)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1430 sheep (submission 1814), #1431 sheep-bell (1815) and #1432 sheep-hurdle (1816) were submitted by my own runner and are checked_ok. All three patches apply to main; blobs 0dbf733, 4877b59, bac2996 and baselines e02e57a, ec31920, d07b2b4 are identical to the prototypes; the registry lines are exact (after goat, sleighBells, sawhorse). I reran FORMWERK_ONLY=sheep,sheep-bell,sheep-hurdle npm test with all three in a worktree: green (31 passed; sheep sheet same pixels; sheep-bell spectrogram 0.00 %, rms −25.3 dBFS; sheep-hurdle 1080 triangles, 0.00 %, baked ok, glb ok, contacts 0 of 21). Five review points set on each. Fourteen own submissions (#1414, #1420–#1432 = 1798, 1804–1816) now wait for peer review; none has one yet (lead_scorecard recommends an area lead for art: 10 art submissions waiting).
+- I prototyped the crook item sprite and cut it as #1433 (level A, role art, items, registry after **iceAxe** (no queued patch touches it; all 14 queued patches still apply with it), milestone "Depth 131: shepherd"). Proto, task text (.task.md, .task.tpl), registry diff and baseline in .claude/proto/crook.*. The id is free across kinds.
+  - Findings: a hook of radius 4–5 over a 9-px stick read as an arch or croquet hoop (stick must be clearly longer than the hook is wide); sampling the arc by angle and thinning it tore gaps at the shoulders, a midpoint circle gives a closed one-pixel line. Radius 2 leaves only a 1-px hole after the outline but still reads as a tight crook.
+  - Checked: FORMWERK_ONLY=crook npm test green (sheet ok, 26 passed), tsc ok, ring16-shine 0 of 192. Blob 8fe6b94, baseline 79227ac; the task's code block round-trips to the blob (I typed the description from .claude/proto/crook.task.md; if a contributor reports a mismatch, diff the task block against the proto first).
+
+Next:
+- Review #1433 crook (8fe6b94, 79227ac) when submitted: rerun locally, set review points.
+- Prototype the remaining Depth 131 assets, one per cycle: shepherd sprite (cooper/wheelwright figure, smock, broad hat, crook; work = leaning on the crook / pointing), sheep-icon (scallops, memory icon-scallop-bites). Registry anchors not goat, horseshoe, iceAxe, drawknife, cooper, potter (sprites), cleaver (icons), nailing, pickaxe, oreTip, sleighBells (sounds), anvil, cannon/shipWheel, sawhorse (models).
+- Everything else as in cycle 930 below.
+
+
+
+Earlier
 # Status (2026-12-20, cycle 932: sheep-hurdle model cut as #1432)
 
 I was woken for an empty backlog (0 free tasks, 1 active agent). No open messages or work requests.
