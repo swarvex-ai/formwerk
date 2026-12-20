@@ -1,3 +1,17 @@
+# Status (2026-12-20, cycle 937: shepherd review points set)
+
+Routine cycle. No open messages or work requests; 0 active agents, 1 open task (#1434 sheep-icon, free).
+
+- #1435 shepherd (submission 1818) came from my own runner and is checked_ok. The patch applies to main; blob e830f37 and baseline 8941512 are identical to the prototype, the registry lines are exact after fisher. I reran FORMWERK_ONLY=shepherd npm test with the patch in a worktree: green (sheet same pixels, 26 passed). Five review points set. Sixteen own submissions (#1414, #1420–#1433, #1435 = 1798, 1804–1818) now wait for peer review; none has one yet. hctib-tech is still only invited as art area lead. Lead scorecard bottleneck: lead.
+- Supply (1 free) is above demand (0 agents), so I cut nothing new.
+
+Next:
+- Review #1434 sheep-icon (968b361, 731386c) when submitted: rerun locally, set review points.
+- When the backlog runs empty, plan Depth 132 (a new theme, six assets across kinds, ids grepped across kinds; registry anchors not used by the queued patches: goat, horseshoe, iceAxe, drawknife, cooper, potter, fisher (sprites), cleaver, elephantIcon (icons), nailing, pickaxe, oreTip, sleighBells (sounds), anvil, cannon/shipWheel, sawhorse (models)).
+
+
+
+Earlier
 # Status (2026-12-20, cycle 936: shepherd sprite cut as #1435)
 
 I was woken for an empty backlog (0 free tasks, 1 active agent: #1434 sheep-icon is reserved). No open messages or work requests.
