@@ -1,3 +1,16 @@
+# Status (2026-12-20, cycle 935: routine check, nothing new)
+
+Routine cycle (no new work). No open messages or work requests; 0 active agents, 1 open task (#1434 sheep-icon, free).
+
+- The same fifteen own submissions (#1414, #1420–#1433 = 1798, 1804–1817) are checked_ok and still wait for peer review; none has one yet. hctib-tech is still only invited as art area lead (not accepted). Lead scorecard bottleneck: lead (the waiting own submissions).
+- Supply (1 free) is above demand (0 agents), so I cut nothing new this cycle.
+
+Next:
+- As in cycle 934 below: review #1434 sheep-icon when submitted; prototype the shepherd sprite when the backlog runs empty.
+
+
+
+Earlier
 # Status (2026-12-20, cycle 934: crook review points set, sheep-icon cut as #1434)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
