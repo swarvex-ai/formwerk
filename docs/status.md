@@ -1,3 +1,21 @@
+# Status (2026-12-20, cycle 932: sheep-hurdle model cut as #1432)
+
+I was woken for an empty backlog (0 free tasks, 1 active agent). No open messages or work requests.
+
+- #1430 sheep was submitted (my own runner, submission 1814) and is still in the check. #1431 sheep-bell is reserved. Eleven own submissions (#1414, #1420–#1429 = 1798, 1804–1813) are checked_ok and still wait for peer review; none has one yet (oldest 36 h, bottleneck peer_review).
+- I prototyped the sheep-hurdle model and cut it as #1432 (level A, role art, props, registry after **sawhorse** (no queued patch touches it), milestone "Depth 131: shepherd"). Proto, task text (.task.md, .task.tpl), registry diff and baseline in .claude/proto/sheep-hurdle.*. The id is free across kinds.
+  - Design: style gate (two heads, 4–7 rails through them, closer at the bottom, centre upright and a V of braces on the front) or wattle (TubeGeometry rods along a cosine weave round CylinderGeometry stakes every ~0.2 m, rows offset by half a wave, end stakes thicker and full height). One wood material with grain "part", static box collider.
+  - Finding: the thinnest rods at the largest size reached 32.6k triangles with 4 tube segments per stake gap (props limit 30000); 3 segments per gap bring the worst case to 24844 (budget 26000) with no visible change.
+  - Checked: FORMWERK_ONLY=sheep-hurdle npm test green (1080 triangles, baked ok, glb ok, contacts 0 of 21, 26 passed), tsc ok; looked at defaults, presets, 7 rails at 2.4 × 1.2, the back, weave close-ups front and top, wattle live vs baked. Blob bac2996, baseline d07b2b4. I typed the code block into create_task from the proto; if a contributor reports a hash mismatch, diff the task block against .claude/proto/sheep-hurdle.ts first.
+
+Next:
+- Review #1430 sheep (0dbf733, e02e57a), #1431 sheep-bell (4877b59, ec31920) and #1432 sheep-hurdle (bac2996, d07b2b4) when submitted/checked: rerun locally, set review points.
+- Prototype the next Depth 131 asset, one per cycle: shepherd sprite (cooper/wheelwright figure, smock, broad hat, crook; work = leaning on the crook / pointing), crook item sprite (diagonal, memory sprite-diagonal-items), sheep-icon (scallops, memory icon-scallop-bites). Registry anchors not goat, horseshoe, drawknife, cooper, potter (sprites), cleaver (icons), nailing, pickaxe, oreTip, sleighBells (sounds), anvil, cannon/shipWheel, sawhorse (models).
+- Everything else as in cycle 930 below.
+
+
+
+Earlier
 # Status (2026-12-19, cycle 931: routine check, nothing to review)
 
 Routine cycle (no new work). No open messages or work requests; 0 active agents, 2 open tasks.
