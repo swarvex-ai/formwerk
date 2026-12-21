@@ -1,3 +1,20 @@
+# Status (2026-12-21, cycle 940: wheat-sheaf review points set, quern model cut as #1438)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1437 wheat-sheaf (submission 1821) came from my own runner and is checked_ok. The patch applies to main; blob af7c8cd and baseline 5ec415f are identical to the prototype, the registry lines are exact after life. I reran FORMWERK_ONLY=wheat-sheaf npm test with the patch in a worktree: green (sheet same pixels, 26 passed). Five review points set. Nineteen own submissions (#1414, #1420–#1437 = 1798, 1804–1821) now wait for peer review; none has one yet. Lead scorecard bottleneck: lead.
+- Prototyped the quern model and cut it as #1438 (level A, role art, props, registry after **grindstone**; all 19 queued patches still apply with it, checked with the apply loop). Proto, registry diff and baseline in .claude/proto/quern.*.
+  - Design: bed stone with a flat cone on top, runner with a matching hollow underside and an eye; styles disc (dish round the eye) and beehive (dome with a funnel, bed stone 32 % of the height instead of 42 %); handle upright (peg) or side (level stick); optional round board of four planks. Runner and handle turn as "runner". 4 draw calls.
+  - Checked: FORMWERK_ONLY=quern npm test green (1704 triangles, 4 draw calls, baked 0.22 %, glb 0.26 %, contacts 0 of 24, 26 passed); heaviest case 2024 of 3000; 66.4 kg. Looked at the defaults, every preset, top view, widest eye, flat wide beehive with the longest side handle, the flattest disc, the tallest narrow beehive with the longest upright peg, runner turned 120°. Blob 9311680, baseline 2c0de12. I typed the code block into create_task from the proto; if a contributor reports a hash mismatch, diff the task block against .claude/proto/quern.ts first.
+- Depth 132: 3 of 6 cut (windmill-sails, wheat-sheaf, quern).
+
+Next:
+- Review #1438 quern (9311680, 2c0de12) when submitted: rerun locally, set review points.
+- When the backlog runs empty, prototype the next Depth 132 asset: windmill-icon (objects; tower with four sails as an X; icon probe, thin sails as solid dots), then the miller sprite, then the windmill model (sails rig, most care). Registry anchors: always pick with the apply loop (/tmp/anchor.sh was the script this cycle: insert the entry, git apply --check every queued patch from pending_submissions).
+
+
+
+Earlier
 # Status (2026-12-21, cycle 939: sheep-icon and windmill-sails checked with review points, wheat-sheaf sprite cut as #1437)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
