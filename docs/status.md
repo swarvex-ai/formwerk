@@ -1,3 +1,21 @@
+# Status (2026-12-21, cycle 943: miller review points set, windmill model cut as #1441; Depth 132 fully cut)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1440 miller (submission 1824) came from my own runner and is checked_ok. The patch applies to main; blob 5ec1e48 and baseline a370eaa are identical to the prototype, the registry lines match .claude/proto/miller.registry.diff. I reran FORMWERK_ONLY=miller npm test with the patch in a worktree: green (sheet same pixels, 26 passed). Five review points set. Twenty-two own submissions (#1414, #1420–#1440 = 1798, 1804–1824) now wait for peer review; none has one yet. Lead scorecard bottleneck: lead.
+- Prototyped the windmill model and cut it as #1441 (level A, role art, architecture, registry after **waterWheel**; all 22 queued patches still apply with it, checked with git apply --check each). Proto, registry diff and baseline in .claude/proto/windmill.*.
+  - Design: styles tower (brick, 20 sides, door and windows leaning with the wall, white dome cap), smock (octagonal boards on a 2.4 m stone base), post (boarded body with a curved half-cylinder roof on a trestle: four piers, two crosstrees, a post, four quarter bars, a ladder to the back door). Windshaft tilted 10° (rig axis [0, sin 10°, cos 10°]); the sails' distance in front is computed from how far the building reaches at every height they sweep, and the sail length is cut so the outer corners stay 1.2 m above the ground. 4/5/6 sails, cover cloth / shutters / bare.
+  - Findings: shutters and sail bars as rounded boxes cost 39 000 triangles at six-sailer; plain boxes bring it to 7452 without a visible change. A cap of 0.45·rt + 0.6 looked like a flat lid; 0.55·rt + 0.8 reads as a dome.
+  - Checked: FORMWERK_ONLY=windmill npm test green (3936 triangles, 5 draw calls, baked 0.25 %, glb 0.29 %, contacts 0 of 30, 26 passed), tsc ok; worst case measured 10404 (post 16 m, six shutter sails) of budget 12000; 251.6 t. Looked at the defaults, every preset, side view, hub and cap close up, trestle close up, sails turned 30°, a 6 m tower with the longest widest six sails, a 16 m post mill with five shutter sails, a 6 m straight smock with the shortest sails. Blob d39d531, baseline 42b9351. I typed the code block into create_task from the proto; if a contributor reports a hash mismatch, diff the task block against .claude/proto/windmill.ts first.
+- Depth 132: 6 of 6 cut.
+
+Next:
+- Review #1441 windmill (d39d531, 42b9351) when submitted: rerun locally, render a rig pose, set review points.
+- When the backlog runs empty, plan Depth 133 (estimate, ids free across kinds, one prototype per cycle), registry anchors by the apply loop against every queued patch.
+
+
+
+Earlier
 # Status (2026-12-21, cycle 942: windmill-icon review points set, miller sprite cut as #1440)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
