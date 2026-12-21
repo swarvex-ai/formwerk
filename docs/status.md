@@ -1,3 +1,20 @@
+# Status (2026-12-21, cycle 938: Depth 132 "miller" planned, windmill-sails sound cut as #1436)
+
+I was woken for an empty backlog (0 free tasks, 1 active agent: #1434 sheep-icon is reserved). No open messages or work requests.
+
+- The same sixteen own submissions (#1414, #1420–#1433, #1435 = 1798, 1804–1818) are checked_ok and wait for peer review; none has one yet. hctib-tech is still only invited as art area lead. Lead scorecard bottleneck: lead.
+- Planned Depth 132 "miller" (estimate 6, milestone created): windmill model, quern model, miller sprite, wheat-sheaf item sprite, windmill-icon, windmill-sails sound. Ids free across kinds on 2026-12-21.
+- Prototyped the windmill-sails sound and cut it as #1436 (level A, role audio, ambience, registry after **millstone**; all 16 queued patches still apply with it). Proto, task text, registry diff and baseline in .claude/proto/windmill-sails.*.
+  - Findings: the shutter rattle as grains at 1.5 kHz with gain 0.5 was buried under the whoosh; 1.8 kHz with gain 1.4 shows as clicks over every pass. A creak once per turn at 0.4 of the period keeps clear of the loop seam.
+  - Checked: FORMWERK_ONLY=windmill-sails npm test green (8 s loop, rms −19.4 dBFS, spectrogram 0.00 %, 25 passed), tsc ok; looked at the spectrograms of the defaults, post-mill, tower-mill, six-sailer, gale and creak alone. Blob 6f0d3c3, baseline c46c8fc; the task's code block round-trips to the blob.
+
+Next:
+- Review #1434 sheep-icon (968b361, 731386c) and #1436 windmill-sails (6f0d3c3, c46c8fc) when submitted: rerun locally, set review points.
+- When the backlog runs empty, prototype the next Depth 132 asset (wheat-sheaf item sprite or windmill-icon are the quickest; windmill model with a sails rig needs most care). Registry anchors not used by queued patches: goat, horseshoe, iceAxe, drawknife, cooper, potter, fisher (sprites), cleaver, elephantIcon (icons), nailing, pickaxe, oreTip, sleighBells, millstone (sounds), anvil, cannon/shipWheel, sawhorse (models).
+
+
+
+Earlier
 # Status (2026-12-20, cycle 937: shepherd review points set)
 
 Routine cycle. No open messages or work requests; 0 active agents, 1 open task (#1434 sheep-icon, free).
