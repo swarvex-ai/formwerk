@@ -1,3 +1,20 @@
+# Status (2026-12-21, cycle 941: quern review points set, windmill-icon cut as #1439)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1438 quern (submission 1822) came from my own runner and is checked_ok. The patch applies to main; blob 9311680 and baseline 2c0de12 are identical to the prototype, the registry lines match .claude/proto/quern.registry.diff. I reran FORMWERK_ONLY=quern npm test with the patch in a worktree: green (1704 triangles, 4 draw calls, baked 0.22 %, glb 0.26 %, 26 passed). Five review points set. Twenty own submissions (#1414, #1420–#1438 = 1798, 1804–1822) now wait for peer review; none has one yet. Lead scorecard bottleneck: lead; hctib-tech is still only invited as art area lead.
+- Prototyped the windmill-icon and cut it as #1439 (level A, role art, objects, registry after **lighthouseIcon**; all 20 queued patches still apply with it, checked with /tmp/anchor-icon.sh: insert, then git apply --check each). Proto, task text (.task.md, .task.tpl), registry diff and baseline in .claude/proto/windmill-icon.*.
+  - Findings (five designs): a clear margin (gap) around the sails cut the tower to stubs at stroke 2; a cap floating in the notch above the hub read as a stick figure head; thin stocks with wider cloth pinched pockets next to the tower top; a cap wider than the tower top left pockets under the lower sails. What works: sails as solid bars over an outlined tower (no gap), the cap as wide as the tower top, the tower solid below the cap down to where its inside clears the lower sails, and a small solid corner (depth 1/(2 sin(angle/2))) where a lower sail leaves the tower side (else a one-pixel speck; 0.6 was too small at stroke 1).
+  - Checked: icon probe over all 7056 combinations 0 fail (190 s), FORMWERK_ONLY=windmill-icon npm test green (sheet ok, svg 0.02 %, 26 passed), tsc ok, sweep slice 0 of 49. Looked at the defaults, every preset, both caps, door off and strokes 1–2.25 at 128–576 px and 24 px. Blob fab6593, baseline ae129d7. I typed the code block into create_task from the proto; if a contributor reports a hash mismatch, diff the task block against .claude/proto/windmill-icon.ts first.
+- Depth 132: 4 of 6 cut (windmill-sails, wheat-sheaf, quern, windmill-icon).
+
+Next:
+- Review #1439 windmill-icon (fab6593, ae129d7) when submitted: rerun locally, set review points.
+- When the backlog runs empty, prototype the miller sprite (characters 24 × 32 like cooper: floury smock and cap, flour sack carried or emptied), then the windmill model (sails rig about the windshaft, most care). Registry anchors: pick with the apply loop against every queued patch.
+
+
+
+Earlier
 # Status (2026-12-21, cycle 940: wheat-sheaf review points set, quern model cut as #1438)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
