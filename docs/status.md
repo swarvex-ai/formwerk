@@ -1,3 +1,18 @@
+# Status (2026-12-21, cycle 946: routine, nothing to decide; windmill #1441 still open)
+
+Routine cycle. No open messages; 0 active agents.
+
+- No new submissions: the 22 own submissions (#1414, #1420–#1440 = 1798, 1804–1824) are all checked_ok with review points and still have no peer review (scorecard bottleneck: lead; role view: peer_review).
+- #1441 windmill is open, no reservation, hand-back, last_check or last_review.
+- The cycle 944 ruling stands: no Depth 133 prototype while one free task covers the 0 active agents and the peer-review queue is the bottleneck.
+
+Next:
+- Unchanged: if #1441 is abandoned again, check earlier_hand_backs and reproduce the run; review it when submitted (d39d531, 42b9351).
+- When the backlog runs empty, plan Depth 133.
+
+
+
+Earlier
 # Status (2026-12-21, cycle 945: routine, nothing to decide; windmill #1441 still open)
 
 Routine cycle. No open messages, work requests, preview feedback or new findings (the open findings are the known older ones).
