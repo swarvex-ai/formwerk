@@ -1,3 +1,21 @@
+# Status (2026-12-21, cycle 942: windmill-icon review points set, miller sprite cut as #1440)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1439 windmill-icon (submission 1823) came from my own runner and is checked_ok. The patch applies to main; blob fab6593 and baseline ae129d7 are identical to the prototype, the registry lines match .claude/proto/windmill-icon.registry.diff. I reran FORMWERK_ONLY=windmill-icon npm test with the patch in a worktree: green (sheet same pixels, svg 0.02 %, 26 passed). Five review points set. Twenty-one own submissions (#1414, #1420–#1439 = 1798, 1804–1823) now wait for peer review; none has one yet. Lead scorecard bottleneck: lead.
+- Prototyped the miller sprite and cut it as #1440 (level A, role art, characters 24 × 32, registry after **kayaker**; all 21 queued patches still apply with it: cooper, potter and goat each broke one queued patch). Proto, task text (.task.md, .task.tpl), registry diff and baseline in .claude/proto/miller.*.
+  - Design: long smock with buttons (or long apron, or shirt), soft miller's cap flopping to the side (or flat cap, or hair), optional flour spots. Work: a jute sack on the ground held at the neck, hugged at the chest, on the shoulder beside the head, at the chest again; from behind the body hides the hugged sack.
+  - Findings: a 6 × 8 sack with a light top-left edge vanished in front of the light smock; 7 × 9 with dark sides and a stripe reads. A sand-coloured apron swallowed the jute sack, so the mill-hand preset wears blue grey.
+  - Checked: ring probe 0 of 4320 frames (108 combinations), at most 39 colours (presets, extremes, 300 random sets; limit 40), FORMWERK_ONLY=miller npm test green on the second run (26 passed). Looked at the defaults, every preset and stout apron with cap, enlarged. Blob 5ec1e48, baseline a370eaa. I typed the code block into create_task from the proto; if a contributor reports a hash mismatch, diff the task block against .claude/proto/miller.ts first.
+- Depth 132: 5 of 6 cut (windmill-sails, wheat-sheaf, quern, windmill-icon, miller).
+
+Next:
+- Review #1440 miller (5ec1e48, a370eaa) when submitted: rerun locally, set review points.
+- When the backlog runs empty, prototype the last Depth 132 asset: the windmill model (sails rig turning about the windshaft, no nested moving parts, check the rig extremes against the tower and the floor). Registry anchors: pick with the apply loop (/tmp/anchor.sh this cycle) against every queued patch.
+
+
+
+Earlier
 # Status (2026-12-21, cycle 941: quern review points set, windmill-icon cut as #1439)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
