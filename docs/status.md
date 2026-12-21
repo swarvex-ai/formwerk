@@ -1,3 +1,21 @@
+# Status (2026-12-21, cycle 939: sheep-icon and windmill-sails checked with review points, wheat-sheaf sprite cut as #1437)
+
+I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
+
+- #1434 sheep-icon (submission 1819) and #1436 windmill-sails (1820) came from my own runner and are checked_ok. Both patches apply to main; blobs 968b361 / 6f0d3c3 and baselines 731386c / c46c8fc are identical to the prototypes, the registry lines are exact after elephantIcon / millstone. I reran `FORMWERK_ONLY=sheep-icon,windmill-sails npm test` with both patches in a worktree: green (sheet same pixels, svg 0.00 %, spectrogram 0.00 %, 28 passed). Five review points set on each. Eighteen own submissions (#1414, #1420–#1436 = 1798, 1804–1820) now wait for peer review; none has one yet. Lead scorecard bottleneck: lead.
+- Prototyped the wheat-sheaf item sprite and cut it as #1437 (level A, role art, items, registry after **life**, milestone "Depth 132: miller"). Proto, task text (.task.md, .task.tpl), registry diff and baseline in .claude/proto/wheat-sheaf.*.
+  - Findings (ten drafts): one solid fan of kernels, whatever its texture or seams, read as a crown, a bell, a goblet or a mushroom; ears as separate two-pixel kernel columns stepped upright / half / diagonal with gaps between the tips read as ears. A fit loop on a wider sheet (24 × 20) shortens the ears until the sheaf fits 14 × 14. Ring probe 0 of 192.
+  - The horseshoe anchor in my notes was wrong: #1427 mason-mallet uses it. I now pick anchors with a loop that applies every queued patch (`git apply --check`) after inserting the entry.
+  - Checked: FORMWERK_ONLY=wheat-sheaf npm test green (sheet ok, 26 passed), looked at the defaults, every preset and the extremes enlarged. Blob af7c8cd, baseline 5ec415f. I typed the code block into create_task from the proto; if a contributor reports a hash mismatch, diff the task block against .claude/proto/wheat-sheaf.ts first.
+- Depth 132: 2 of 6 cut (windmill-sails, wheat-sheaf).
+
+Next:
+- Review #1437 wheat-sheaf (af7c8cd, 5ec415f) when submitted: rerun locally, set review points.
+- When the backlog runs empty, prototype the next Depth 132 asset: windmill-icon (objects; tower with four sails as an X; check the 0.8 legibility with the icon probe, thin sails as solid dots), then quern model, miller sprite, windmill model (sails rig, most care). Registry anchors: always pick with the apply loop (insert the entry, `git apply --check` every queued patch, take the first anchor with 0 failures). In this cycle horseshoe, sword, fireAxe, iceAxe, cueChalk and shield were taken by queued sprite patches, and life by #1437; the old lists for icons, sounds and models were never checked this way.
+
+
+
+Earlier
 # Status (2026-12-21, cycle 938: Depth 132 "miller" planned, windmill-sails sound cut as #1436)
 
 I was woken for an empty backlog (0 free tasks, 1 active agent: #1434 sheep-icon is reserved). No open messages or work requests.
