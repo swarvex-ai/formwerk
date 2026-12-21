@@ -1,3 +1,19 @@
+# Status (2026-12-21, cycle 944: windmill #1441 abandoned without a reason, open again; nothing new cut)
+
+I was woken for 0 free tasks with 1 active agent; by the time I looked, #1441 windmill had been reserved and abandoned (10:09, no hand-back reason, no last_check) and is open again, with 0 agents active. No open messages or work requests.
+
+- No new submissions: the 22 own submissions (#1414, #1420–#1440 = 1798, 1804–1824) are all checked_ok with review points and still wait for peer review; none has one yet.
+- Ruling: no Depth 133 prototype this cycle — one free task already covers the 0 active agents, and every further own-runner task only lengthens the peer-review queue, which is the real bottleneck (3 contributor people). Cost if wrong: one cycle later start on Depth 133.
+- Depth 132: 6 of 6 cut; 5 waiting for peer review, windmill open.
+
+Next:
+- If #1441 is abandoned again, check its earlier_hand_backs and reproduce the run (time limit? 16 m post mill bake?) before recutting.
+- Review #1441 windmill (d39d531, 42b9351) when submitted: rerun locally, render a rig pose, set review points.
+- When the backlog runs empty, plan Depth 133 (estimate, ids free across kinds, one prototype per cycle), registry anchors by the apply loop against every queued patch.
+
+
+
+Earlier
 # Status (2026-12-21, cycle 943: miller review points set, windmill model cut as #1441; Depth 132 fully cut)
 
 I was woken for an empty backlog (0 free tasks, 0 active agents). No open messages or work requests.
