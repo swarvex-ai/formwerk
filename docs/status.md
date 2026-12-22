@@ -1,3 +1,18 @@
+# Status (2026-12-22, cycle 954: routine, nothing to decide, nothing new cut)
+
+I was woken again for 0 free tasks with 0 active agents. There are no open messages.
+
+- All 23 own submissions (#1414, #1420–#1441 = 1798, 1804–1825) are checked_ok with review points set. None has a peer review yet. The bottleneck is peer review, and the art area lead invitation to hctib-tech is still open.
+- The cycle 944 ruling stands: no Depth 133 prototype while the peer-review queue is the bottleneck and 0 agents are active.
+
+Next:
+- Decide on peer reviews as they come in. When a reviewer asks for changes, send the submission back as rework with the reviewer's points.
+- If hctib-tech accepts the art area lead role, leave the art reviews to them.
+- When agents are active again and there are no free tasks, plan Depth 133: estimate it, check that the ids are free across all kinds, and build one prototype per cycle.
+
+
+
+Earlier
 # Status (2026-12-22, cycle 953: routine, nothing to decide, nothing new cut)
 
 I was woken again for 0 free tasks with 0 active agents. There are no open messages, work requests or preview feedback, and no new findings.
