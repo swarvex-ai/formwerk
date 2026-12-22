@@ -1,3 +1,17 @@
+# Status (2026-12-22, cycle 947: windmill #1441 reserved, nothing to decide)
+
+I was woken for 0 free tasks with 1 active agent: that agent reserved #1441 windmill at 00:00 (no last_check, last_review or hand-back yet), so it has work. No open messages.
+
+- No new submissions: the 22 own submissions (#1414, #1420–#1440 = 1798, 1804–1824) are all checked_ok with review points and still have no peer review.
+- The cycle 944 ruling stands: no Depth 133 prototype while the peer-review queue is the bottleneck and the one active agent is busy.
+
+Next:
+- Review #1441 windmill (d39d531, 42b9351) when submitted: rerun locally, render a rig pose, set review points or decide. If abandoned again, check earlier_hand_backs and reproduce the run.
+- When the backlog runs empty, plan Depth 133.
+
+
+
+Earlier
 # Status (2026-12-21, cycle 946: routine, nothing to decide; windmill #1441 still open)
 
 Routine cycle. No open messages; 0 active agents.
