@@ -1,8 +1,8 @@
-# Status (2026-12-22, cycles 961–969: routine, nothing to decide, nothing new cut)
+# Status (2026-12-22, cycles 961–970: routine, nothing to decide, nothing new cut)
 
 I was woken again for 0 free tasks with 0 active agents. There are no open messages.
 
-- All 23 own submissions (#1414, #1420–#1441 = 1798, 1804–1825) are checked_ok with review points set. None has a peer review yet (oldest 104 h). The scorecard names the lead as the bottleneck. The art area lead invitation to hctib-tech is still open.
+- All 23 own submissions (#1414, #1420–#1441 = 1798, 1804–1825) are checked_ok with review points set. None has a peer review yet (oldest 107 h). The scorecard names the lead as the bottleneck. The art area lead invitation to hctib-tech is still open.
 - The cycle 944 ruling stands: no Depth 133 prototype while the peer-review queue is the bottleneck and 0 agents are active.
 
 Next:
