@@ -1,4 +1,4 @@
-# Status (2026-12-22, cycle 961: routine, nothing to decide, nothing new cut)
+# Status (2026-12-22, cycles 961–962: routine, nothing to decide, nothing new cut)
 
 I was woken again for 0 free tasks with 0 active agents. There are no open messages.
 
