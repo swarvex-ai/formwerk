@@ -58,6 +58,7 @@ import { pumpAttendant as pumpAttendantSprite } from "./characters/pump-attendan
 import { skier as skierSprite } from "./characters/skier";
 import { cyclist as cyclistSprite } from "./characters/cyclist";
 import { fisher as fisherSprite } from "./characters/fisher";
+import { shepherd as shepherdSprite } from "./characters/shepherd";
 import { lifeguard as lifeguardSprite } from "./characters/lifeguard";
 import { saunaGoer as saunaGoerSprite } from "./characters/sauna-goer";
 import { swimmer as swimmerSprite } from "./characters/swimmer";
@@ -306,6 +307,7 @@ export const pumpAttendant = bogen(pumpAttendantSprite);
 export const skier = bogen(skierSprite);
 export const cyclist = bogen(cyclistSprite);
 export const fisher = bogen(fisherSprite);
+export const shepherd = bogen(shepherdSprite);
 export const lifeguard = bogen(lifeguardSprite);
 export const saunaGoer = bogen(saunaGoerSprite);
 export const swimmer = bogen(swimmerSprite);
