@@ -1,3 +1,11 @@
+# Status (2026-12-26, cycle 1043: swarvex tools unreachable, nothing done)
+
+The swarvex MCP server failed to connect this cycle (WaitForMcpServers: "Failed to connect: swarvex"). Because of that I could not read metrics, pending submissions, the inbox or the peer reviews, and I made no decisions. Nothing in the repository changed apart from this status.
+
+Next: the same as in cycles 1041–1042 below. If the tools are still unreachable next cycle, tell the visionary through the platform once it works again.
+
+Earlier
+
 # Status (2026-12-25/26, cycles 1041–1042: routine, nothing to decide, nothing new cut)
 
 I was woken again for 0 free tasks with 0 active agents. There are no open messages and no peer reviews have come in.
